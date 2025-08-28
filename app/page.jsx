@@ -3,6 +3,8 @@ import SectionOne from '../components/homepage/SectionOne'
 import SectionTwo from '../components/homepage/SectionTwo'
 import SectionThree from '../components/homepage/SectionThree'
 import SectionFour from '../components/homepage/SectionFour'
+import SectionFive from '@/components/homepage/SectionFive'
+import SectionSix from '@/components/homepage/SectionSix'
 
 
 const page = () => {
@@ -12,6 +14,8 @@ const page = () => {
       <SectionTwo/>
       <SectionThree/>
       <SectionFour/>
+      <SectionFive/>
+      <SectionSix/>
     </div>
   )
 }
