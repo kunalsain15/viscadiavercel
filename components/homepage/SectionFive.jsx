@@ -31,8 +31,8 @@ const SectionFive = () => {
 
   return (
     <div className="bg-white pb-25">
-      <div className="max-w-6xl mx-auto px-6">
-        <h2 className="text-center text-[2.8vw] font-light mb-13">
+      <div className="2xl:max-w-[1400px] md:max-w-[85%] mx-auto px-6">
+        <h2 className="text-center text-[38px] leading-[45px] font-light mb-13">
           Viscadia forecasting delivers value throughout each stage of the life
           sciences product journey
         </h2>
@@ -40,10 +40,10 @@ const SectionFive = () => {
           {stats.map((item, i) => (
             <div key={i} className="flex flex-col">
               {/* Animated number */}
-              <h3 className="text-[7vw] font-[100] mainColor leading-19">
+              <h3 className="text-[85px] font-[100] mainColor leading-[83px]">
                 <CountUp end={item.value} duration={3} />{item.suffix}
               </h3>
-              <p className="uppercase text-[2vw] font-light text-gray-700">
+              <p className="uppercase text-[26px] font-light text-gray-700">
                 {item.label}
               </p>
               <div className="w-full bg-gray-300 h-[3px] my-3" ></div>
