@@ -1,0 +1,46 @@
+import React from "react";
+
+const RenderSectionsAlternate = ({data,colorType=0}) => {
+  return (
+    <>
+      {data.map((el, indx) => {
+        return (
+          <div key={indx}
+            className={` w-full ${
+              indx % 2 === colorType ? "bg-stone-300" : "bg-white"
+            }`}
+          >
+            <div className={`md:h-[450px] md:max-w-[85%] flex justify-between ${
+                indx % 2 === 0 ? "flex-row" : "flex-row-reverse"
+              }  2xl:max-w-[1400px] mx-auto`}
+            >
+              <div
+                className={`md:h-full md:w-[50%] flex  items-center ${
+                  indx % 2 === 0 ? "justify-start" : "justify-end"
+                }`}
+              >
+                <img
+                  className="h-[300px] object-cover"
+                  src={el.img}
+                  alt={el.img}
+                />
+              </div>
+              <div className="md:h-full md:w-[45%] flex flex-col justify-center">
+                <h3 className="text-[40px] font-light">{el.title}</h3>
+                <p className="text-[24px] font-light">{el.subTitle}</p>
+                <p className="text-[17px] font-light mt-8 opacity-80">
+                  {el.description}
+                </p>
+                <button className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2">
+                  LEARN MORE
+                </button>
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </>
+  );
+};
+
+export default RenderSectionsAlternate;
