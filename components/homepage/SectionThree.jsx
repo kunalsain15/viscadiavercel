@@ -3,7 +3,7 @@ import React from 'react'
 const SectionThree = () => {
   return (
     <div className='max-w-[85%] mx-auto min-h-[400px] flex md:flex-row flex-col mb-20'>
-      <div className='md:w-[75%] h-full'>
+      <div className='w-full h-full'>
         <h3 className='text-[2.8vw] leading-[3.8vw] font-light'>
             The Devil is in the Details - A Checklist for Developing Successful EU Pharma and MedTech Forecasts
         </h3>
