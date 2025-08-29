@@ -1,9 +1,14 @@
-import React from 'react'
 
+import React from 'react'
+import CommonNavbar from "@/component/CommonNavbar";
+import LeaderShipBanner from "@/component/LeaderShipBanner";
+import LeadershipSection from '@/component/LeadershipSection';
 const page = () => {
   return (
-    <div className='text-red-400'>
-      
+    <div>
+      <CommonNavbar />
+      <LeaderShipBanner />
+      <LeadershipSection />
     </div>
   )
 }
