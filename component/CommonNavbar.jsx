@@ -106,40 +106,23 @@ const CommonNavbar = () => {
                                 Case Studies & White Papers
                             </a>
 
-                            {/* Leadership - Dropdown - ACTIVE */}
                             <div
                                 className="relative"
                                 onMouseEnter={() => handleMouseEnter('leadership')}
                                 onMouseLeave={handleMouseLeave}
                             >
-                                <button
-                                    onClick={() => handleTabClick('Leadership')}
-                                    className={`relative px-2 py-8 text-base font-normal flex items-center h-[72px] ${activeTab === 'Leadership'
-                                        ? 'text-black after:content-[""] after:absolute after:left-0 after:right-0 after:bottom-[6px] after:h-[4px] after:bg-black'
-                                        : 'text-[#BD302B] font-light hover:text-[#BD302B]'
-                                        }`}
-                                >
-                                    Leadership
-                                </button>
-
-                                {activeDropdown === 'leadership' && (
-                                    <div className="absolute tracking-wide top-full left-0 w-[220px] bg-white shadow-xl  z-50">
-                                        <div className="py-4">
-                                            <a href="#" className="block px-6 py-3 text-base text-gray-600 hover:bg-red-50 hover:text-[#BD302B]">
-                                                Market Research
-                                            </a>
-                                            <a href="#" className="block px-6 py-3 text-base text-gray-600 hover:bg-red-50 hover:text-[#BD302B]">
-                                                Models and Platforms
-                                            </a>
-                                            <a href="#" className="block px-6 py-3 text-base text-gray-600 hover:bg-red-50 hover:text-[#BD302B]">
-                                                Cycle Support
-                                            </a>
-                                        </div>
-                                    </div>
-                                )}
+                                <Link href="/leadershipbanner">
+                                    <span
+                                        onClick={() => handleTabClick('Leadership')}
+                                        className={`cursor-pointer relative px-2 py-8 text-base font-normal flex items-center h-[72px] ${activeTab === 'Leadership'
+                                            ? 'text-black after:content-[""] after:absolute after:left-0 after:right-0 after:bottom-[6px] after:h-[4px] after:bg-black'
+                                            : 'text-[#BD302B] font-light hover:text-[#BD302B]'
+                                            }`}
+                                    >
+                                        Leadership
+                                    </span>
+                                </Link>
                             </div>
-
-
                             {/* Events & Webinars */}
                             <a
                                 href="#"
@@ -175,10 +158,10 @@ const CommonNavbar = () => {
                             </div></Link>
                     </div>
                 </div>
-            </nav>
+            </nav >
 
             {/* Mobile Menu */}
-            <div className={`md:hidden bg-white border-b border-gray-100 relative z-50 transition-all duration-300 ease-in-out overflow-hidden ${isMobileMenuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'
+            < div className={`md:hidden bg-white border-b border-gray-100 relative z-50 transition-all duration-300 ease-in-out overflow-hidden ${isMobileMenuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'
                 }`}>
                 <div className="px-4 py-4 space-y-2">
                     <div className="flex justify-between items-center mb-4">
@@ -250,8 +233,8 @@ const CommonNavbar = () => {
                         </a>
                     </div>
                 </div>
-            </div>
-        </div>
+            </div >
+        </div >
     );
 };
 

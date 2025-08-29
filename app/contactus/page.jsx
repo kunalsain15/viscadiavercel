@@ -1,7 +1,6 @@
 "use client";
 import React, { useState } from 'react';
-import CommonNavbar from '@/component/CommonNavbar';
-import Footer from '@/component/Footer';
+
 const ContactPage = () => {
     const [formData, setFormData] = useState({
         name: '',
@@ -20,7 +19,7 @@ const ContactPage = () => {
 
     return (
         <>
-            <CommonNavbar />
+
             <div className='grid grid-cols-12 justify-center pt-[110px] pb-[110px]  items-start max-w-[1200px] mx-auto gap-4 min-h-screen bg-white'>
                 <div className='col-span-5 '>
                     <div className="mb-8">
@@ -127,7 +126,7 @@ const ContactPage = () => {
 
                 </div>
             </div>
-            <Footer />
+
         </>
     );
 };
