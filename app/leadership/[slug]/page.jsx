@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import CommonNavbar from "@/component/CommonNavbar";
 import Footer from "@/component/Footer";
-import CommonNavbar from "@/component/CommonNavbar";
 import LeaderShipBanner from "@/component/LeaderShipBanner";
 import LeadershipSection from '@/component/LeadershipSection';
 const leaders = [

@@ -2,7 +2,6 @@
 "use client"
 import Link from 'next/link';
 import React, { useState } from 'react';
-import { ChevronDown } from 'lucide-react';
 
 const CommonNavbar = () => {
     const [activeDropdown, setActiveDropdown] = useState(null);
@@ -26,7 +25,7 @@ const CommonNavbar = () => {
     };
 
     return (
-        <div className="relative px-10 py-2">
+        <div className="relative px-10 py-2 bg-white">
             <nav className="bg-white relative z-50">
                 <div className="mx-auto">
                     <div className="flex justify-between items-center h-[72px] ">
