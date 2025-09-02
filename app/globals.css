@@ -19,25 +19,6 @@
     display: flex !important;
 }
 
-
-/* swiper bullets  */
-.swiper-pagination {
-    position: absolute !important;
-    bottom: 40px !important;
-    left: 50% !important;
-    transform: translateX(-50%) !important;
-    display: flex;
-    justify-content: center;
-    gap: 4px;
-}
-
-.swiper-pagination-bullet {
-    background: #333 !important;
-    opacity: 0.5;
-    height: 10px !important;
-    width: 10px !important;
-}
-
 .swiper-pagination-bullet-active {
     background: #BD302B !important;
     opacity: 1;

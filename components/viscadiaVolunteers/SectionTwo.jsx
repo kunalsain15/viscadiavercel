@@ -1,0 +1,67 @@
+"use client";
+import React from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/pagination";
+
+const SectionTwo = () => {
+  const awards = [
+    {
+      img: "./viscadiaVolunteersAssets/sliderimgsone/Frame-57-1.webp",
+      title : "SUI DHAAGA",
+      text: "Sui Dhaaga is a vocational training center situated in Delhi which helps young girls from weaker section of the society learn stitching – enabling them to be employable and support their families.",
+    },
+    {
+      img: "./viscadiaVolunteersAssets/sliderimgsone/Frame-56-1.webp",
+      title : "CHARITY: WATER",
+      text: "Clean water changes everything. Viscadia is proud to partner with charity: water to help provide clean and safe drinking water to people in developing nations.",
+    },
+     {
+      img: "./viscadiaVolunteersAssets/sliderimgsone/Frame-59.webp",
+      title : "EARTH SAVIOUR FOUNDATION",
+      text: "The Earth Saviours Foundation has been dedicated to serving the underprivileged, providing a safe haven for mistreated animals, and making every possible effort to protect the environment. The selfless, dedicated, committed and vigilant team and volunteers of The Earth Saviours Foundation work day and night to uphold community welfare.",
+    },
+     {
+      img: "./viscadiaVolunteersAssets/sliderimgsone/Frame-58-1.webp",
+      title : "GYANKUNJ",
+      text: "GyanKunj is on a mission to help underprivileged children get access to quality education. With dedicated teachers and smart-classrooms, GyanKunj works at the grassroots to acquaint students with concepts of mathematics, computer science and arts.",
+    },
+    
+  ];
+  return (
+    <div className="min-h-[700px] 2xl:max-w-[1400px] md:max-w-[85%] mx-auto ">
+      <h2 className="text-4xl font-light text-center">
+        Our Charitable Partners
+      </h2>
+      <p className="text-[23px] text-center mt-4 font-light">
+        Over the years we’ve volunteered our time and resources to help
+        organizations that help improve the livelihoods of people in our
+        communities.
+      </p>
+
+      <Swiper
+        spaceBetween={100}
+        slidesPerView={3}
+        loop={true}
+        modules={[Pagination]}
+        pagination={{ clickable: true }}
+        className="pb-10 min-h-[430px] mt-5"
+      >
+        {awards.map((award, index) => (
+          <SwiperSlide key={index} className="flex flex-col justify-start items-center">
+            <img className="h-[150px]" src={award.img} alt={award.img} />
+            <h3 className="text-[26px] leading-6 text-gray-700 font-light mt-3">
+              {award.title}
+            </h3>
+            <p className="text-[16px] leading-6 text-gray-700 font-light mt-3">
+              {award.text}
+            </p>
+          </SwiperSlide>
+        ))}
+      </Swiper>
+    </div>
+  );
+};
+
+export default SectionTwo;
