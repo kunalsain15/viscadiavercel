@@ -25,8 +25,8 @@ const CommonNavbar = () => {
     };
 
     return (
-        <div className="relative px-10 py-2 bg-white">
-            <nav className="bg-white relative z-50">
+        <div className="relative px-10 py-2 bg-white z-30">
+            <nav className="bg-white relative ">
                 <div className="mx-auto">
                     <div className="flex justify-between items-center h-[72px] ">
                         <div className="flex items-center">

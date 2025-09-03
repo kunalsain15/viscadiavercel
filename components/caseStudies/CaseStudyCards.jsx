@@ -1,0 +1,81 @@
+"use client"
+import { caseStudyCardsData, whitePapersData } from "@/data/caseStudy";
+import Link from "next/link";
+import DownloadWhitePaper from "../resuseable/DownloadWhitepaper";
+import { useState } from "react";
+
+const CaseStudyCards = () => {
+  const makeSlug = (str) =>
+    str
+      ?.toLowerCase()
+      .replace(/[^\w\s-]/g, "")
+      .trim()
+      .replace(/\s+/g, "-");
+      
+      const [pdfLink,setPdfLink] = useState(null)
+  return (
+    <div>
+        {pdfLink && <DownloadWhitePaper setPdfLink={setPdfLink} pdfLink={pdfLink}/>}
+      <div className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 flex flex-wrap gap-10">
+        {caseStudyCardsData?.map((el) => (
+          <div className="w-[31%] min-h-[600px] bg-white flex flex-col">
+            <div className="h-[350px] w-full">
+              <img
+                src={el?.img}
+                alt={el?.title}
+                className="w-full h-full object-cover hover:scale-[1.08] transition-transform duration-300 ease-in-out"
+              />
+            </div>
+
+            <div className="flex flex-col justify-between py-5">
+              <div className="min-h-[150px]">
+                <h2 className="text-[30px] leading-[33px] font-light text-black">
+                  {el?.title}
+                </h2>
+                <p className="text-[19px] text-gray-600 font-light mt-2">
+                  {el?.text}
+                </p>
+              </div>
+              <Link
+                href={`/case-studies/${makeSlug(el?.title)}`}
+                className="mt-8 mainBg text-white text-[18px] font-light px-4 py-2 w-fit"
+              >
+                VIEW CASE STUDY
+              </Link>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 flex flex-wrap gap-10">
+        {whitePapersData?.map((el) => (
+          <div className="w-[31%] min-h-[600px] bg-white flex flex-col">
+            <div className="h-[350px] w-full">
+              <img
+                src={el?.img}
+                alt={el?.title}
+                className="w-[80%] h-full object-contain hover:scale-[1.08] transition-transform duration-300 ease-in-out"
+              />
+            </div>
+
+            <div className="flex flex-col justify-between py-5">
+              <div className="min-h-[150px]">
+                <h2 className="text-[30px] leading-[33px] font-light text-black">
+                  {el?.title}
+                </h2>
+                <p className="text-[19px] text-gray-600 font-light mt-2">
+                  {el?.text}
+                </p>
+              </div>
+              <div onClick={()=>setPdfLink(el.pdf)} className="mt-8 cursor-pointer mainBg text-white text-[18px] font-light px-4 py-2 w-fit">
+                VIEW WHITE PAPER
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default CaseStudyCards;

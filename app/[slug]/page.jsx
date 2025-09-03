@@ -34,11 +34,11 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
         </h1>
         {/* Meta */}
         <div className="mt-3 flex flex-wrap items-center gap-1 text-[17px] font-light text-neutral-600">
-          <span>{data.date}</span>
+          <span>{data?.date}</span>
           <span className="h-4 bg-stone-400 w-[1px]" />
           <span>Press Release</span>
           <span className="h-4 bg-stone-400 w-[1px]" />
-          <span>{data.duration}</span>
+          <span>{data?.duration}</span>
         </div>
 
         {/* Hero image */}

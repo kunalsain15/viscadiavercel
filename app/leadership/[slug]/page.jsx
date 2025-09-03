@@ -14,7 +14,7 @@ const leaders = [
         name: "Satish K. Kauta",
         role: "Founder & CEO",
         description: "Satish is the Founder and CEO of Viscadia, with a career spanning more than 25 years in the life sciences industry. Having held forecasting leadership roles in global life science companies such as Pfizer and AbbVie, Satish also has deep experience in market research, new product planning, and business development. As a career-long forecaster, Satish was inspired to build a company with a focused mission to empower the life sciences industry with clarity and confidence through forecasting.",
-        linkedIn: "https://www.linkedin.com/in/satishkauta", // Add actual LinkedIn URLs
+        linkedIn: "https://www.linkedin.com/in/satishkauta",
         paraone: "Experience",
         paratwo: "Satish has provided ongoing forecasting support for multibillion-dollar portfolios and also has extensive experience delivering strategic and analytical support for product launches in a wide variety of therapeutic area",
         parathree: "Satish's commitment to delivering clear, focused forecasts is the driving force behind Viscadia. He believes that the only way to achieve continuous growth is to design detailed, flexible plans built on a solid foundation of data.",

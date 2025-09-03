@@ -8,7 +8,7 @@ const PressReleseCard = () => {
 const makeSlug = (str) =>
   str
     ?.toLowerCase()
-    .replace(/[^\w\s-]/g, "") // remove punctuation/symbols like ®
+    .replace(/[^\w\s-]/g, "") 
     .trim()
     .replace(/\s+/g, "-");
   return (
