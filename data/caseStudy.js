@@ -1154,7 +1154,7 @@ export const whitePapersData = [
     title: "THE UPCOMING CROWDED PIPELINE CRISIS AND WHAT TO DO ABOUT IT",
     text: "A Forecaster’s Perspective",
     img: "./caseStudiesAssets/whitePaper/WP_Thumbnail-297x384.png",
-    pdf : "./pdf/white-paper/Viscadia_White-Paper_Payers-and-the-Inflation-Reduction-Act_R2.pdf"
+    pdf : "./pdf/white-paper/Viscadia_WhitePaper_Upcoming-Crowded-Pipeline-Crisis.pdf"
     
   },
   {

@@ -1,9 +1,9 @@
-"use client"
+"use client";
 import React, { useState } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
-export default function DownloadWhitePaper({pdfLink,setPdfLink}) {
+export default function DownloadWhitePaper({ pdfLink, setPdfLink }) {
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -11,7 +11,6 @@ export default function DownloadWhitePaper({pdfLink,setPdfLink}) {
     company: "",
     title: "",
   });
-
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -21,7 +20,9 @@ export default function DownloadWhitePaper({pdfLink,setPdfLink}) {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const isValid = Object.values(formData).every((field) => field.trim() !== "");
+    const isValid = Object.values(formData).every(
+      (field) => field.trim() !== ""
+    );
     if (!isValid) {
       toast.error("Please fill all required fields.");
       return;
@@ -30,14 +31,17 @@ export default function DownloadWhitePaper({pdfLink,setPdfLink}) {
     toast.loading("Redirecting to download...");
     setTimeout(() => {
       window.open(pdfLink, "_blank");
-      setPdfLink(null)
+      setPdfLink(null);
     }, 1000);
   };
 
   return (
     <div className="h-full w-full fixed top-0 left-0 bg-[#00000027] z-50 flex justify-center items-center">
-      <div className="h-[90%] relative w-[40%] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
-        <i onClick={()=> setPdfLink(null)} className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] shadow-2xl m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"></i>
+      <div className="h-[550px] relative w-[550px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
+        <i
+          onClick={() => setPdfLink(null)}
+          className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] shadow-2xl m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
+        ></i>
 
         <h2 className="text-2xl font-light mainColor text-center">
           Viscadia White Paper
