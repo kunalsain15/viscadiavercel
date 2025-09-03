@@ -2,64 +2,65 @@ export const caseStudyCardsData = [
   {
     title: "GLOBAL PATIENT CASE DEMAND STUDY",
     text: "Global demand study for a rare type of hematological cancer with complex treatment dynamics",
-    img: "./caseStudiesAssets/Global-Patient-384x384.png",
+    img: "../caseStudiesAssets/Global-Patient-384x384.png",
   },
   {
     title: "EARLY-STAGE DEMAND RESEARCH",
     text: "Global demand study for an early-stage oncology treatment in a high unmet need category",
-    img: "./caseStudiesAssets/Early-Demand-384x384.png",
+    img: "../caseStudiesAssets/Early-Demand-384x384.png",
   },
   {
     title: "PIPELINE FORECAST",
     text: "Global model for oncology condition with a complex patient flow",
-    img: "./caseStudiesAssets/Viscadia-Case-Study-Pipeline.webp",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-Pipeline.webp",
   },
   {
     title: "ON-MARKET PRODUCT FORECAST",
     text: "Forecasting with higher accuracy and greater versatility in a competitive market",
-    img: "./caseStudiesAssets/Viscadia-Case-Study-On-Market.webp",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-On-Market.webp",
   },
   {
     title: "GLOBAL LAUNCH FORECAST MODELING",
     text: "Global launch forecast planning for an oncology asset",
-    img: "./caseStudiesAssets/case-study-img7-500x500.webp",
+    img: "../caseStudiesAssets/case-study-img7-500x500.webp",
   },
   {
     title: "GROSS TO NET (GTN) MODELING",
     text: "Designing a dynamic tool for detailed gross to net revenue modeling",
-    img: "./caseStudiesAssets/case-study-img8-500x500.webp",
+    img: "../caseStudiesAssets/case-study-img8-500x500.webp",
   },
   {
     title: "LONG RANGE FORECAST PLANNING",
     text: "Long range planning platform for portfolio assessment",
-    img: "./caseStudiesAssets/case-study-img9-500x500.webp",
+    img: "../caseStudiesAssets/case-study-img9-500x500.webp",
   },
   {
     title: "STRATEGY AND PORTFOLIO OPTIMIZATION",
     text: "Patient-level forecasting for four on-market products with $1B+ in total revenue",
-    img: "./caseStudiesAssets/Viscadia-Case-Study-On-market-Portfolio-Forecast-Management.webp",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-On-market-Portfolio-Forecast-Management.webp",
   },
   {
     title: "GO-TO-MARKET MODEL",
     text: "In-depth patient forecasting and tracking for a rare disease product",
-    img: "./caseStudiesAssets/Viscadia-Case-Study-Go-to-market-forecast-model.webp",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-Go-to-market-forecast-model.webp",
   },
   {
     title: "GLOBAL ONCOLOGY FORECASTING",
     text: "Building forecasting capabilities for a multi-national life science company",
-    img: "./caseStudiesAssets/Viscadia-Case-Study-Global-Oncology-Forecast-Model.webp",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-Global-Oncology-Forecast-Model.webp",
   },
   {
     title: "PAIN MANAGEMENT PORTFOLIO FORECAST",
     text: "Designing a specialized forecast model for pain management portfolio",
-    img: "./caseStudiesAssets/case-study-img10-500x500.webp",
+    img: "../caseStudiesAssets/case-study-img10-500x500.webp",
   },
 ];
 
 export const caseStudyDetailsData = [
   {
     id: 1,
-    img: "./caseStudiesAssets/Global-Patient-384x384.png",
+    urlTitle : "GLOBAL PATIENT CASE DEMAND STUDY",
+    img: "../caseStudiesAssets/Global-Patient-384x384.png",
     title:
       "Global demand study for a rare type of hematological cancer with complex treatment dynamics",
     texts: [
@@ -68,7 +69,7 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Product-Position.png",
+        img: "../caseStudiesAssets/detailsImages/Product-Position.png",
         title: "Product’s positioning amidst evolving market dynamics",
         texts: [
           "Current treatment options comprise a mix of newly launched branded targeted therapies and generic.",
@@ -76,7 +77,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Complex-Patient-1.png",
+        img: "../caseStudiesAssets/detailsImages/Complex-Patient-1.png",
         title:
           "Complex patient segmentation based on eligibility and prior treatment history",
         texts: [
@@ -85,7 +86,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Accelrated.png",
+        img: "../caseStudiesAssets/detailsImages/Accelrated.png",
         title: "Accelerated timeline to meet cross functional needs",
         texts: [
           "An updated forecast incorporating the demand study findings was necessary to drive operational and financial decisions.",
@@ -130,7 +131,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Global study readout with key insights around prescribing behavior and analyses around product potential for each geography.",
@@ -139,7 +140,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Physicians preferred the product for later rather than earlier lines of therapy, due to the lack of direct comparison trials with existing treatment options.",
@@ -147,7 +148,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "Insights from the demand study and the forecast updates supported successful launch planning and played a key role in securing additional investments prior to launch.",
@@ -159,7 +160,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 2,
-    img: "./caseStudiesAssets/Early-Demand-384x384.png",
+    urlTitle : "EARLY-STAGE DEMAND RESEARCH",
+    img: "../caseStudiesAssets/Early-Demand-384x384.png",
     title:
       "Global demand study for an early-stage oncology treatment in a high unmet need category",
     texts: [
@@ -167,14 +169,14 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Significant.png",
+        img: "../caseStudiesAssets/detailsImages/Significant.png",
         title: "Significant clinical uncertainty",
         texts: [
           "Demonstrating clinical benefit vs SOC has been difficult, as illustrated by several recent clinical trial failures in Phase II and Phase III.",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Crowded.png",
+        img: "../caseStudiesAssets/detailsImages/Crowded.png",
         title: "Crowded market with several new competitors",
         texts: [
           "Large number of potential entrants incorporating various new treatment modalities.",
@@ -182,7 +184,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Product-Position.png",
+        img: "../caseStudiesAssets/detailsImages/Product-Position.png",
         title: "Strategic importance",
         texts: [
           "Category with a large patient population and high unmet need in second and later lines of treatment.",
@@ -224,7 +226,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Global PowerPoint report highlighting key analyses and insights for each geography",
@@ -233,7 +235,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Simultaneous management of the demand study and forecast model ensured synergy, enhancing study completeness and facilitating seamless integration of outcomes into the forecast framework.",
@@ -241,7 +243,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "Facilitated the leadership team in presenting a compelling case for continuing clinical development to executives and investors.",
@@ -253,7 +255,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 3,
-    img: "./caseStudiesAssets/Viscadia-Case-Study-Pipeline.webp",
+    urlTitle : "PIPELINE FORECAST",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-Pipeline.webp",
     title: "Global model for oncology condition with a complex patient flow",
     texts: [
       "A large global pharmaceutical company wanted to better understand the product potential of a late-stage, highly targeted pipeline drug candidate for immunotherapy. This drug was indicated for a complex, underserved therapeutic condition.",
@@ -261,21 +264,21 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Complex-1.png",
+        img: "../caseStudiesAssets/detailsImages/Complex-1.png",
         title: "Complex patient flow and treatment paradigm",
         texts: [
           "Multiple indications and lines of therapy constituting an interlinked treatment paradigm, with regional variations in physician preferences and demographic nuances",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Staggered.png",
+        img: "../caseStudiesAssets/detailsImages/Staggered.png",
         title: "Staggered launches,Non-promoted usage",
         texts: [
           "Underserved therapy area combined with multiple indications and staggered launches, leading to significant potential in non-promoted usage",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Cross-Funcitonal.png",
+        img: "../caseStudiesAssets/detailsImages/Cross-Funcitonal.png",
         title: "Cross-functional stakeholder management",
         texts: [
           "Regional stakeholders from 15 participating geographies",
@@ -312,7 +315,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Standard patient flow design harmonizing variations and commonalities in forecasting approach across global regions",
@@ -322,7 +325,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Successfully collaborated and worked harmoniously alongside multiple third-party vendors",
@@ -331,7 +334,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "U.S. leadership gained unprecedented buy-in from all regional counterparts and Global HQ on asset potential",
@@ -344,7 +347,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 4,
-    img: "./caseStudiesAssets/Viscadia-Case-Study-On-Market.webp",
+    urlTitle : "ON-MARKET PRODUCT FORECAST",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-On-Market.webp",
     title:
       "Forecasting with higher accuracy and Greater versatility in a competitive market",
     texts: [
@@ -353,7 +357,7 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Complex-1.png",
+        img: "../caseStudiesAssets/detailsImages/Complex-1.png",
         title: "Data complexity",
         texts: [
           "Product and distribution model involving multiple and disparate data sources",
@@ -363,14 +367,14 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Market-Event-1.png",
+        img: "../caseStudiesAssets/detailsImages/Market-Event-1.png",
         title: "Market event modeling in absence of competitor data",
         texts: [
           "Specialty (non-retail) distribution model across all competitors hindered the availability of market data, and complex market events were impacting product performance — increasing the complexity of the required modeling",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Cross-Funcitonal.png",
+        img: "../caseStudiesAssets/detailsImages/Cross-Funcitonal.png",
         title: "Cross-functional stakeholder needs",
         texts: [
           "Sales, marketing and finance each had distinct objectives for the model, including harmonization of the unit-demand forecast with patient enrollments",
@@ -417,7 +421,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Forecast platform with a comprehensive set of output views and summaries addressing cross-functional stakeholders",
@@ -426,7 +430,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Reduced the MAPE (mean absolute percentage error) by nearly 50% in actual vs. forecast for the new model compared to the existing model",
@@ -435,7 +439,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "Reduced workflow for quarterly LE from ~40 hours to ~8 hours",
@@ -448,7 +452,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 5,
-    img: "./caseStudiesAssets/case-study-img7-500x500.webp",
+    urlTitle : "GLOBAL LAUNCH FORECAST MODELING",
+    img: "../caseStudiesAssets/case-study-img7-500x500.webp",
     title: "Global launch forecast planning for an oncology asset",
     texts: [
       "A large global pharmaceutical company wanted to better understand the product potential of a HER3 directed ADC for the treatment of patients with metastatic NSCLC",
@@ -456,7 +461,7 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Complex-Patient-1.png",
+        img: "../caseStudiesAssets/detailsImages/Complex-Patient-1.png",
         title: "Complex patient segmentation based on treatment history",
         texts: [
           "Tracking patients across multiple lines of therapy",
@@ -465,7 +470,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Lack-of-standard.png",
+        img: "../caseStudiesAssets/detailsImages/Lack-of-standard.png",
         title: "Lack of standard forecast model and process across regions",
         texts: [
           "Different forecasting processes across geographies",
@@ -474,7 +479,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Growing-Need.png",
+        img: "../caseStudiesAssets/detailsImages/Growing-Need.png",
         title: "Growing need for a comprehensive forecast storyboard",
         texts: [
           "Simulating several what if forecast scenarios across geographies",
@@ -528,7 +533,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Viscadia Global Forecast Model (For headquarters)",
@@ -538,7 +543,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Streamlined the global forecasting process through deep collaboration",
@@ -548,7 +553,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "Successfully established robust forecast capabilities across regions and enabled smooth launch forecast planning",
@@ -561,7 +566,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 6,
-    img: "./caseStudiesAssets/gtn.webp",
+    urlTitle : "GROSS TO NET (GTN) MODELING",
+    img: "../caseStudiesAssets/gtn.webp",
     title:
       "Designing a dynamic tool for detailed gross to net revenue modelling",
     texts: [
@@ -570,21 +576,21 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Federal.png",
+        img: "../caseStudiesAssets/detailsImages/Federal.png",
         title: "Federal channels",
         texts: [
           "Accommodating inputs around varying federal discounts across different channels",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Inventory-1.png",
+        img: "../caseStudiesAssets/detailsImages/Inventory-1.png",
         title: "Inventory consideration",
         texts: [
           "Effectively incorporating inventory dynamics across channels and understanding demand distribution across channels",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/ASP.png",
+        img: "../caseStudiesAssets/detailsImages/ASP.png",
         title: "Average selling price (ASP)",
         texts: [
           "Formulating relationship between Wholesaler Acquisition Cost (WAC) and various rebates and chargebacks to estimate Average Selling Price (ASP) across channels",
@@ -631,7 +637,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "A comprehensive tool with insights and outputs enabling analysis of GTN evolution over time.",
@@ -640,7 +646,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Formulated ASP calculation and contractual relationship between Clinics & Group Purchasing Organizations (GPOs)",
@@ -648,7 +654,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "Immediate impact: GTN would serve as an end-to-end tool to understand revenue droppage across various ends and channels and shape commercial strategy",
@@ -660,7 +666,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 7,
-    img: "./caseStudiesAssets/Long-Range-Forecast-Planning.webp",
+    urlTitle : "LONG RANGE FORECAST PLANNING",
+    img: "../caseStudiesAssets/Long-Range-Forecast-Planning.webp",
     title: "Long range planning platform for portfolio assessment",
     texts: [
       "A leading international biotech company wanted an adaptive platform which would provide a real-time depiction of the company’s financials based on the performance of 30+ product-indication combinations having a market worth of around $2B.",
@@ -668,21 +675,21 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Deal.png",
+        img: "../caseStudiesAssets/detailsImages/Deal.png",
         title: "Deal structures",
         texts: [
           "Formulating a flexible and scalable design to accommodate inputs across varying deal structures and partnerships; including but not limited to – royalty, milestone, upfront payment, cost sharing etc.",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Asset.png",
+        img: "../caseStudiesAssets/detailsImages/Asset.png",
         title: "Asset standardization",
         texts: [
           "Categorizing and incorporating the plethora of assets, each varying in aspects such as stage in product life cycle, launch year, modeling complexity etc. onto a standardized template which can be leveraged to efficiently add/edit assets over time.",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Portfolio-1.png",
+        img: "../caseStudiesAssets/detailsImages/Portfolio-1.png",
         title: "Portfolio management & analysis",
         texts: [
           "Aggregating asset and firm level dynamics while accounting for their respective synergies to create a singular yet comprehensive picture of the company portfolio.",
@@ -729,7 +736,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Long Range Planning model with comprehensive set of insights and output views including comparator view that helped the user quantitatively compare changes between different models/scenarios with the help of waterfall charts.",
@@ -737,7 +744,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Enabled leadership to measure and reflect on historical performance and plan strategies for future years.",
@@ -745,7 +752,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Impact",
         texts: [
           "Built an extensive model that serves as the heart and core of Long-Range Planning (LRP) planning cycles at the client’s end till date.",
@@ -757,7 +764,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 8,
-    img: "./caseStudiesAssets/ortfolio.webp",
+    urlTitle : "STRATEGY AND PORTFOLIO OPTIMIZATION",
+    img: "../caseStudiesAssets/ortfolio.webp",
     title: "Patient-level forecasting for Four drugs with 1B+ in total revenue",
     texts: [
       "A top-10 global pharmaceutical company had multiple drugs in their Immunology Business Unit indicated for both acute and prophylactic treatments, including the market-leading therapy with $1B+ in annual revenue. They needed to better understand the impact of new entrants across the complete product portfolio.",
@@ -765,21 +773,21 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Patientlevel.png",
+        img: "../caseStudiesAssets/detailsImages/Patientlevel.png",
         title: "Patient-level data capture",
         texts: [
           "Formulating business rules for translating raw patient data into key metrics such as new starts, continuing patients, drops, and more",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Evolving.png",
+        img: "../caseStudiesAssets/detailsImages/Evolving.png",
         title: "Evolving patient preference",
         texts: [
           "Modeling for a changing treatment paradigm; addressing migration of a considerable patient population from acute treatment to prophylactic therapies",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Portfolio-1.png",
+        img: "../caseStudiesAssets/detailsImages/Portfolio-1.png",
         title: "Portfolio management",
         texts: [
           "Managing evolving forecasting needs for all the drugs in the portfolio, with each drug located at a different position in their respective life cycles",
@@ -821,7 +829,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Patient flow model with comprehensive set of insights, analytics, and output views ",
@@ -829,7 +837,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Incorporate trends from actual patient-level data into forecast planning and goal setting",
@@ -838,7 +846,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Accelerated timeline",
         texts: [
           "Reduced cycle time for data updates by 50% through automation and quality control management to ensure accurate forecasting",
@@ -851,7 +859,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 9,
-    img: "./caseStudiesAssets/Viscadia-Case-Study-Go-to-market-forecast-model.webp",
+    urlTitle : "GO-TO-MARKET MODEL",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-Go-to-market-forecast-model.webp",
     title:
       "Detailed patient-journey tracking and Forecasting for rare disease therapy",
     texts: [
@@ -860,14 +869,14 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Complex-1.png",
+        img: "../caseStudiesAssets/detailsImages/Complex-1.png",
         title: "Complex fulfillment process",
         texts: [
           "Modeling several steps in the patient fulfillment funnel of a small patient population including REMS, echocardiogram assessments, and payer benefit verification",
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Complex-1.png",
+        img: "../caseStudiesAssets/detailsImages/Complex-1.png",
         title: "Lack of history",
         texts: [
           "Formulating forecasting KPIs reflective of the entire population from a small sample size",
@@ -875,7 +884,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Pandemic.png",
+        img: "../caseStudiesAssets/detailsImages/Pandemic.png",
         title: "Pandemic impact",
         texts: [
           "Re-assessing pipeline forecast after product launch amid COVID-19 pandemic",
@@ -893,7 +902,7 @@ export const caseStudyDetailsData = [
       {
         title: "Queue conversion modeling",
         texts:
-          "Tracked the patient acquisition forecast in the model by incorporating average patient-journey time across different pathways",
+          ["Tracked the patient acquisition forecast in the model by incorporating average patient-journey time across different pathways",]
       },
       {
         title: "Short and long-term patient forecasting",
@@ -916,7 +925,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "ViscadiaPatient Diagnostics Dashboard (Refreshed monthly)",
@@ -924,7 +933,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Enabled leadership to track and incorporate trends from the actual patient data into forecast planning and goal setting",
@@ -933,7 +942,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "The forecast model enabled comprehensive and intuitive evaluation of key performance indicators and helped drive stakeholder decisions",
@@ -946,7 +955,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 10,
-    img: "./caseStudiesAssets/Viscadia-Case-Study-Global-Oncology-Forecast-Model.webp",
+    urlTitle : "GLOBAL ONCOLOGY FORECASTING",
+    img: "../caseStudiesAssets/Viscadia-Case-Study-Global-Oncology-Forecast-Model.webp",
     title:
       "Building forecasting capabilities for a complex oncology patient flow",
     texts: [
@@ -955,7 +965,7 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Complex.png",
+        img: "../caseStudiesAssets/detailsImages/Complex.png",
         title: "Complex treatment paradigm",
         texts: [
           "Tracking patients across multiple lines of therapy",
@@ -964,7 +974,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Lack.png",
+        img: "../caseStudiesAssets/detailsImages/Lack.png",
         title: "Lack of global forecasting framework",
         texts: [
           "Regional stakeholders leveraged independent forecasting processes leading to multiple disconnected forecasting narratives",
@@ -972,7 +982,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Gotomodel.png",
+        img: "../caseStudiesAssets/detailsImages/Gotomodel.png",
         title: "Go-to-market modeling",
         texts: [
           "Reconciling forecast with actual demand units post-launch",
@@ -1014,7 +1024,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Viscadia Global Forecast Model (For headquarters)",
@@ -1023,7 +1033,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Streamlined the global forecasting process through deep collaboration",
@@ -1033,7 +1043,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "The forecast model enabled comprehensive and intuitive evaluation of key performance indicators and helped drive stakeholder decisions",
@@ -1046,7 +1056,8 @@ export const caseStudyDetailsData = [
   },
   {
     id: 11,
-    img: "./caseStudiesAssets/pain-management.webp",
+    urlTitle : "PAIN MANAGEMENT PORTFOLIO FORECAST",
+    img: "../caseStudiesAssets/pain-management.webp",
     title:
       "Designing a specialized forecast model for pain management portfolio",
     texts: [
@@ -1055,7 +1066,7 @@ export const caseStudyDetailsData = [
     ],
     challenges: [
       {
-        img: "./caseStudiesAssets/detailsImages/Data-Reconc.png",
+        img: "../caseStudiesAssets/detailsImages/Data-Reconc.png",
         title: "Data reconciliation",
         texts: [
           "Utilizing multiple sources and flavors of data to prepare the repository for the baseline trend forecast",
@@ -1063,7 +1074,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Trend-Forecasting.png",
+        img: "../caseStudiesAssets/detailsImages/Trend-Forecasting.png",
         title: "Trend forecasting",
         texts: [
           "Incorporating an integrated stand-alone data trending tool within the primary model",
@@ -1071,7 +1082,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Lackprocess.png",
+        img: "../caseStudiesAssets/detailsImages/Lackprocess.png",
         title: "Lack of forecast process",
         texts: [
           "Process to compare forecasts across Quarterly cycles to ascertain change drivers",
@@ -1113,7 +1124,7 @@ export const caseStudyDetailsData = [
     ],
     outcomes: [
       {
-        img: "./caseStudiesAssets/detailsImages/End-Deliverable.png",
+        img: "../caseStudiesAssets/detailsImages/End-Deliverable.png",
         title: "End deliverables",
         texts: [
           "Pain Management Portfolio Forecast Model",
@@ -1122,7 +1133,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Key-highlights.png",
+        img: "../caseStudiesAssets/detailsImages/Key-highlights.png",
         title: "Key highlights",
         texts: [
           "Developed a robust model to enhance forecasting process and manage multiple products and assumptions pertaining around them.",
@@ -1130,7 +1141,7 @@ export const caseStudyDetailsData = [
         ],
       },
       {
-        img: "./caseStudiesAssets/detailsImages/Impact.png",
+        img: "../caseStudiesAssets/detailsImages/Impact.png",
         title: "Impact",
         texts: [
           "Enabled the client to visualize the impact of business events using the provided functionality",
@@ -1147,13 +1158,13 @@ export const whitePapersData = [
   {
     title: "PAYERS AND THE INFLATION REDUCTION ACT",
     text: "Initial Perspectives and Forecast Implications",
-    img: "./caseStudiesAssets/whitePaper/Viscadia_whitepaper-cover-image_PAYERS-297x384.png",
+    img: "../caseStudiesAssets/whitePaper/Viscadia_whitepaper-cover-image_PAYERS-297x384.png",
     pdf : "./pdf/white-paper/Viscadia_White-Paper_Payers-and-the-Inflation-Reduction-Act_R2.pdf"
   },
   {
     title: "THE UPCOMING CROWDED PIPELINE CRISIS AND WHAT TO DO ABOUT IT",
     text: "A Forecaster’s Perspective",
-    img: "./caseStudiesAssets/whitePaper/WP_Thumbnail-297x384.png",
+    img: "../caseStudiesAssets/whitePaper/WP_Thumbnail-297x384.png",
     pdf : "./pdf/white-paper/Viscadia_WhitePaper_Upcoming-Crowded-Pipeline-Crisis.pdf"
     
   },
@@ -1161,7 +1172,7 @@ export const whitePapersData = [
     title:
       "OPTIMIZING EARLY-STAGE COMMERCIAL ASSESSMENTS FOR EMERGING BIOPHARMA",
     text: "",
-    img: "./caseStudiesAssets/whitePaper/WP_Thumbnail-1-297x384.png",
+    img: "../caseStudiesAssets/whitePaper/WP_Thumbnail-1-297x384.png",
      pdf : "./pdf/white-paper/Viscadia_Whitepaper_Optimising-Early-Stage-Commercial-Assessments.pdf"
 
   },

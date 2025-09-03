@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import { caseStudyCardsData, whitePapersData } from "@/data/caseStudy";
 import Link from "next/link";
 import DownloadWhitePaper from "../resuseable/DownloadWhitepaper";
@@ -11,11 +11,13 @@ const CaseStudyCards = () => {
       .replace(/[^\w\s-]/g, "")
       .trim()
       .replace(/\s+/g, "-");
-      
-      const [pdfLink,setPdfLink] = useState(null)
+
+  const [pdfLink, setPdfLink] = useState(null);
   return (
     <div>
-        {pdfLink && <DownloadWhitePaper setPdfLink={setPdfLink} pdfLink={pdfLink}/>}
+      {pdfLink && (
+        <DownloadWhitePaper setPdfLink={setPdfLink} pdfLink={pdfLink} />
+      )}
       <div className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 flex flex-wrap gap-10">
         {caseStudyCardsData?.map((el) => (
           <div className="w-[31%] min-h-[600px] bg-white flex flex-col">
@@ -48,8 +50,8 @@ const CaseStudyCards = () => {
       </div>
 
       <div className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 flex flex-wrap gap-10">
-        {whitePapersData?.map((el) => (
-          <div className="w-[31%] min-h-[600px] bg-white flex flex-col">
+        {whitePapersData?.map((el,index) => (
+          <div key={index} className="w-[31%] min-h-[600px] bg-white flex flex-col">
             <div className="h-[350px] w-full">
               <img
                 src={el?.img}
@@ -67,7 +69,10 @@ const CaseStudyCards = () => {
                   {el?.text}
                 </p>
               </div>
-              <div onClick={()=>setPdfLink(el.pdf)} className="mt-8 cursor-pointer mainBg text-white text-[18px] font-light px-4 py-2 w-fit">
+              <div
+                onClick={() => setPdfLink(el?.pdf)}
+                className="mt-8 cursor-pointer mainBg text-white text-[18px] font-light px-4 py-2 w-fit"
+              >
                 VIEW WHITE PAPER
               </div>
             </div>
