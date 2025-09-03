@@ -17,16 +17,46 @@ const ContactPage = () => {
         });
     };
 
+
+    const offices = [
+        {
+            id: 1,
+            city: 'Boston',
+            icon: '/contact/home.png',
+            address1: '185 Alewife Brook Pkwy, Suite 205',
+            address2: 'Cambridge, MA 02138'
+        },
+        {
+            id: 2,
+            city: 'Washington, D.C.',
+            icon: '/contact/washintondc.png',
+            address1: '4250 North Fairfax Drive, Suite 600',
+            address2: 'Arlington, VA 22203'
+        },
+        {
+            id: 3,
+            city: 'Lucerne',
+            icon: '/contact/icon-switzerland.png',
+            address1: 'Platz 10, 6039 Root D4',
+            address2: 'Lucerne, Switzerland'
+        },
+        {
+            id: 4,
+            city: 'Delhi',
+            icon: '/contact/indiagate.png',
+            address1: 'JMD Regent Square, MG Road',
+            address2: 'Gurgaon, Haryana 122002'
+        }
+    ]
     return (
         <>
-
-            <div className='grid grid-cols-12 justify-center pt-[110px] pb-[110px]  items-start max-w-[1200px] mx-auto gap-4 min-h-screen bg-white'>
-                <div className='col-span-5 '>
+            <div className='grid grid-cols-12 xl:px-0 px-5 justify-center pt-[50px] sm:pt-[110px] pb-[50px] sm:pb-[110px]  items-start max-w-[1200px] mx-auto gap-4 min-h-screen bg-white'>
+                <div className='md:col-span-5  col-span-12'>
                     <div className="mb-8">
                         <img src='/contact/VIS-map.png' alt="World Map" className="w-full h-auto" />
                     </div>
-                    <div className="mt-8">
-                        <h1 className="text-4xl lg:text-[34px] font-light text-black mb-6">
+                    <div className="mt-8 sm:text-left text-center">
+                        <h1 className="text-2xl   sm:text-4xl lg:text-[34px] font-light text-black mb-6">
                             Contact Viscadia today!
                         </h1>
                         <p className="text-[#63666A] text-[14px] leading-relaxed">
@@ -38,11 +68,9 @@ const ContactPage = () => {
                         </p>
                     </div>
                 </div>
-                <div className='col-span-7 '>
+                <div className='md:col-span-7 col-span-12'>
                     <div className="max-w-2xl">
-                        {/* Form Grid Container */}
                         <div className="grid grid-cols-2 gap-x-4 gap-y-5">
-                            {/* First Row - Name and Company */}
                             <div className="col-span-1">
                                 <input
                                     type="text"
@@ -115,7 +143,7 @@ const ContactPage = () => {
                             </div>
                         </div>
                     </div>
-                    <div className="frm_submit justify-end flex gap-4">
+                    <div className="frm_submit justify-end flex gap-4 md:mt-0 mt-5">
                         <button
                             className="frm_button_submit bg-[#BD302B] text-white font-sans text-[20px] px-[30px] py-[10px] rounded-sm frm_final_submit"
                             type="submit">
@@ -123,10 +151,25 @@ const ContactPage = () => {
                         </button>
 
                     </div>
-
                 </div>
             </div>
-
+            <div className="bg-[#f1f1f1] py-16">
+                <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    {offices.map((office) => (
+                        <div
+                            key={office.id}
+                            className="flex flex-col items-center justify-between h-40 space-y-2"
+                        >
+                            <img src={office.icon} alt={office.city} />
+                            <h3 className="text-[24px] text-black font-light">{office.city}</h3>
+                            <div className="flex flex-col">
+                                <p className="text-[#63666A] text-base font-light">{office.address1}</p>
+                                <p className="text-[#63666A] text-base font-light">{office.address2}</p>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </div>
         </>
     );
 };

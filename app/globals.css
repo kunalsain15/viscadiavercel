@@ -1,10 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;900&display=swap');
+
 @import "tailwindcss";
 
 * {
     font-family: "Roboto";
 }
+
+.RolesandResponsibilities {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+}
+
 
 .mainBg {
     color: #fff;
@@ -19,8 +27,6 @@
     display: flex !important;
 }
 
-
-/* swiper bullets  */
 .swiper-pagination {
     position: absolute !important;
     bottom: 40px !important;

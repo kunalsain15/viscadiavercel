@@ -3,11 +3,9 @@
 import React from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import CommonNavbar from "@/component/CommonNavbar";
-import Footer from "@/component/Footer";
-import CommonNavbar from "@/component/CommonNavbar";
-import LeaderShipBanner from "@/component/LeaderShipBanner";
-import LeadershipSection from '@/component/LeadershipSection';
+
+import CommonBanner from "@/components/resuseable/CommonBanner";
+
 const leaders = [
     {
         id: 1,
@@ -427,9 +425,9 @@ function Leadership({ params }) {
     }
     return (
         <>
-            <CommonNavbar />
-            <LeaderShipBanner />
-            <LeadershipSection />
+
+            <CommonBanner />
+
             <section className="bg-white text-gray-900 py-12  min-h-screen">
                 <div className="max-w-[1028px] mx-auto">
                     <div className="mb-16 xl:px-0 px-2">
@@ -563,7 +561,7 @@ function Leadership({ params }) {
                     </div>
                 </div>
             </section>
-            <Footer />
+
         </>
     );
 }
