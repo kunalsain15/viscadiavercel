@@ -377,6 +377,7 @@ const CommonNavbar = () => {
                             </a> */}
 
                             {/* Events & Webinars - Dropdown */}
+                            {/* Events & Webinars - Dropdown */}
                             <div
                                 className="relative"
                                 onMouseEnter={() => handleMouseEnter('events')}
@@ -391,17 +392,55 @@ const CommonNavbar = () => {
                                 >
                                     Events & Webinars
                                 </button>
+
                                 {activeDropdown === 'events' && (
-                                    <div className="absolute top-[70px] left-0 w-[220px] bg-white shadow-xl z-50">
-                                        <Link href="/events" className="block px-6 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
-                                            Events
-                                        </Link>
-                                        <Link href="/webinars" className="block px-6 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
-                                            Webinars
-                                        </Link>
+                                    <div className="absolute top-[70px] left-0 w-[240px] bg-white shadow-xl z-50 flex">
+
+                                        {/* Left Tabs (Events / Webinars) */}
+                                        <div className="w-[100px] border-r border-gray-200">
+                                            <button
+                                                className="block w-full text-left px-4 py-2 text-sm hover:text-[#BD302B]"
+                                            >
+                                                Events
+                                            </button>
+                                            <button
+                                                className="block w-full text-left px-4 py-2 text-sm hover:text-[#BD302B]"
+                                            >
+                                                Webinars
+                                            </button>
+                                        </div>
+
+                                        {/* Right Side Event Links */}
+                                        <div className="flex-1">
+                                            <Link href="/events/intellus-institute-2025" className="block px-4 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                INTELLUS INSTITUTE 2025
+                                            </Link>
+                                            <Link href="/events/fpw-2025" className="block px-4 py-2 text-sm text-[#BD302B] hover:text-[#BD302B]">
+                                                FPW 2025
+                                            </Link>
+                                            <Link href="/events/bio-2025" className="block px-4 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                BIO 2025
+                                            </Link>
+                                            <Link href="/events/pmsa-usa-2025" className="block px-4 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                PMSA USA 2025
+                                            </Link>
+                                            <Link href="/events/pmrc-eu-2025" className="block px-4 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                PMRC EU 2025
+                                            </Link>
+                                            <Link href="/events/intellus-summit-2025" className="block px-4 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                INTELLUS SUMMIT 2025
+                                            </Link>
+                                            <Link href="/events/pmrc-usa-2025" className="block px-4 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                PMRC USA 2025
+                                            </Link>
+                                            <Link href="/events/npp-2024" className="block px-4 py-2 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                NPP 2024
+                                            </Link>
+                                        </div>
                                     </div>
                                 )}
                             </div>
+
 
                             {/* Join Viscadia - Dropdown */}
                             <div

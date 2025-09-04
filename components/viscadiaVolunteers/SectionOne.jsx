@@ -1,0 +1,108 @@
+"use client"
+import React from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/pagination";
+
+const SectionOne = () => {
+  const data = [
+    "./viscadiaVolunteersAssets/imageone.webp",
+    "./viscadiaVolunteersAssets/Pulkit-Group.webp",
+    "./viscadiaVolunteersAssets/IMG-20200705-WA0040.webp",
+    "./viscadiaVolunteersAssets/WhatsApp-Image.webp"
+  ];
+
+  return (
+    <div>
+      {/* Hero Section */}
+      <div className="h-[430px] w-full bg-black relative text-white">
+        <img
+          className="h-full w-full object-cover opacity-60"
+          src="./aboutAssets/vis_hero_interior_ABOUT.gif"
+          alt="Viscadia Volunteers Hero"
+        />
+        {/* Overlay text */}
+        <div className="h-full w-full absolute top-0 left-0 z-10">
+          <div className="2xl:max-w-[1400px] md:max-w-[85%] flex justify-end h-[70%] flex-col mx-auto">
+            <h2 className="md:text-[33px] font-extralight">Social Impact</h2>
+            <h3 className=" text-[52px] leading-14 font-[300]">
+              Viscadia Volunteers
+            </h3>
+          </div>
+        </div>
+      </div>
+
+      {/* Statement Section */}
+      <div className="md:h-[250px] py-18 bg-stone-100 text-center mx-auto">
+        <h3 className="text-[29px] leading-[32px] mainColor font-light text-center">
+          Forecasting is complex, but sometimes the answer is clear right from
+          the start:
+        </h3>
+        <h3 className="text-[35px] mt-3 mainColor font-light text-center">
+          our communities need our support.
+        </h3>
+      </div>
+
+      {/* Swiper & Text Section */}
+      <div className="mx-auto md:max-w-[85%] 2xl:max-w-[1400px] py-20">
+        <div className="md:min-h-[450px] flex justify-between">
+          {/* Swiper */}
+          <div className="w-[50%]">
+            <Swiper
+              spaceBetween={30}
+              slidesPerView={1}
+              loop={true}
+              modules={[Pagination]}
+              pagination={{ clickable: true }}
+              className="pb-10 min-h-[430px]"
+            >
+              {data.map((el) => (
+                <SwiperSlide key={el}>
+                  <img
+                    className="h-[350px] object-cover w-full"
+                    src={el}
+                    alt="Viscadia Volunteers"
+                  />
+                </SwiperSlide>
+              ))}
+            </Swiper>
+          </div>
+
+          {/* Text */}
+          <div className="md:h-full md:w-[45%] flex flex-col justify-center pt-10">
+            <h3 className="text-[40px] font-light">Giving Back</h3>
+            <p className="text-[24px] font-light">
+              Our colleagues donate their time and energy to a number of worthwhile causes.
+            </p>
+            <p className="text-[17px] font-light mt-8 opacity-80">
+              Viscadia team members are committed to helping our communities.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* Custom Swiper styles */}
+      <style jsx>{`
+        .swiper-pagination {
+          position: absolute !important;
+          bottom: 40px !important;
+          left: 50% !important;
+          transform: translateX(-50%) !important;
+          display: flex;
+          justify-content: center;
+          gap: 4px;
+        }
+        .swiper-pagination-bullet {
+          background: #333 !important;
+          opacity: 0.5;
+          height: 10px !important;
+          width: 10px !important;
+        }
+       
+      `}</style>
+    </div>
+  );
+};
+
+export default SectionOne;

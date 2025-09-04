@@ -4,7 +4,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 
-import CommonBanner from "@/components/resuseable/CommonBanner";
+
 
 const leaders = [
     {
@@ -13,7 +13,7 @@ const leaders = [
         name: "Satish K. Kauta",
         role: "Founder & CEO",
         description: "Satish is the Founder and CEO of Viscadia, with a career spanning more than 25 years in the life sciences industry. Having held forecasting leadership roles in global life science companies such as Pfizer and AbbVie, Satish also has deep experience in market research, new product planning, and business development. As a career-long forecaster, Satish was inspired to build a company with a focused mission to empower the life sciences industry with clarity and confidence through forecasting.",
-        linkedIn: "https://www.linkedin.com/in/satishkauta", // Add actual LinkedIn URLs
+        linkedIn: "https://www.linkedin.com/in/satishkauta",
         paraone: "Experience",
         paratwo: "Satish has provided ongoing forecasting support for multibillion-dollar portfolios and also has extensive experience delivering strategic and analytical support for product launches in a wide variety of therapeutic area",
         parathree: "Satish's commitment to delivering clear, focused forecasts is the driving force behind Viscadia. He believes that the only way to achieve continuous growth is to design detailed, flexible plans built on a solid foundation of data.",
@@ -52,7 +52,7 @@ const leaders = [
         image: "/casestudies/doug.webp",
         name: "Doug Willson",
         role: "Principal",
-        description: "Doug specializes in early-stage commercial assessments, pre-launch and in-line forecasts, and market sizing studies for pharmaceuticals, biotechnology, medical devices, and diagnostics. Doug also possesses a strong background in business strategy and promotional analytics.",
+        description: "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
         linkedIn: "https://www.linkedin.com/in/douglas-willson-bb04a616",
         paraone: "Experience",
         paratwo: "Doug specializes in early-stage commercial assessments, pre-launch and in-line forecasts, and market sizing studies for pharmaceuticals, biotechnology, medical devices, and diagnostics. Doug also possesses a strong background in business strategy and promotional analytics.",
@@ -87,6 +87,10 @@ const leaders = [
         paratwentyeight: "Ramapo College of New Jersey",
         paratwentyeight: "Product Development and New Product Planning",
         paratwentythiryone: "Rare Diseases",
+        parathirtysix: "Product Development and New Product Planning",
+        parathiryfive: "Cardiovascular/Diabetes",
+        parathirtyfourtyone: "Oncology",
+
     },
     {
         id: 3,
@@ -408,6 +412,45 @@ const leaders = [
         parathirtyone: "ZS Associates",
         parathiryfive: "Epidemiology",
         parathirtyfourty: "Client Engagement Strategy",
+    },
+
+    {
+        id: 10,
+        image: "/events/himanshu.webp",
+        name: 'Himanshu Gurnani',
+        role: "Manager, Strategic Forecasting", // Fixed typo
+        description: "Himanshu works as a Manager, Strategic Forecasting in our Cambridge office. He has more than 8 years of consulting experience in the pharmaceutical industry.",
+        linkedIn: "https://www.linkedin.com/in/himanshugurnani/",
+        paraone: "Experience",
+        paratwo: "Himanshu has extensive analytical experience working in the pharmaceutical & healthcare space. He has helped clients in Forecasting, Commercial Assessment, Sales Planning & Analytics, and formulating Data driven Sales Strategies. He has experience of leading teams & working on projects with both Big & Specialty pharma and has the experience of working with client teams across the globe.",
+        parafour: "Prior to Viscadia, he worked at",
+        imgfour: "/casestudies/imgfour.webp",
+        paranine: "BUSINESS EXPERTISE",
+        paraten: "THERAPEUTIC EXPERTISED",
+        imgfive: "/casestudies/imgfive.webp",
+        paraeleven: "THERAPEUTIC EXPERTISE",
+        paratweleve: "Cardiology",
+        imgsix: "/casestudies/imgsix.webp",
+        paratwnetyfour: "EDUCATION",
+        paratwelve: "Great Leaks Institute of Management",
+        parathirteen: "Pipeline & In-line Asset Forecasting",
+        parafouteen: "Market Research",
+        parafifteen: "Sales & Marketing Analytics",
+        parasixteen: "Forecasting",
+        paraseventteen: "Market Research",
+        paraeighteen: "Vaccines",
+        paranineteen: "Women’s Health",
+        paratwenty: "BA in Economics",
+        paratwentyone: "Ramapo College of New Jersey",
+        paratwentytwo: "BS in Mineral Engineering",
+        paratwentythree: "Women’s Health",
+        paratwentyfour: "BS in Mechanical Engineering",
+        paratwentynineteen: "Indian School of Mines, Dhanbad",
+        parathirtyone: "Trinity Lifesciences",
+        parathiryfive: "Epidemiology",
+        parathirtyfourty: "Client Engagement Strategy",
+        paraseven: "KPMG",
+        parathirtyfourtytwo: "Rare Diseases",
     }
 ];
 
@@ -426,7 +469,7 @@ function Leadership({ params }) {
     return (
         <>
 
-            <CommonBanner />
+
 
             <section className="bg-white text-gray-900 py-12  min-h-screen">
                 <div className="max-w-[1028px] mx-auto">
@@ -532,6 +575,7 @@ function Leadership({ params }) {
                     {/* Business Expertise */}
                     <div className="text-center space-y-5">
                         <img src={leader.imgone} className="mx-auto rotate-270" />
+                        <img src={leader.imgfour} className="mx-auto " />
                         <p className="text-xl font-light">{leader.paranine}</p>
                         <p className="text-base font-light">{leader.parathirteen}</p>
                         <p className="text-base font-light">{leader.parafouteen}</p>
@@ -545,6 +589,7 @@ function Leadership({ params }) {
                     {/* Therapeutic Expertise */}
                     <div className="text-center space-y-5">
                         <img src={leader.imgtwo} className="mx-auto" />
+                        <img src={leader.imgfive} className="mx-auto rotate-270" />
                         <p className="text-xl font-light">{leader.paraten}</p>
                         <p className="text-base font-light">{leader.paraeighteen}</p>
                         <p className="text-base font-light">{leader.parathiryfive}</p>
@@ -554,6 +599,7 @@ function Leadership({ params }) {
                     {/* Education */}
                     <div className="text-center space-y-5">
                         <img src={leader.imgthree} className="mx-auto" />
+                        <img src={leader.imgsix} className="mx-auto" />
                         <p className="text-xl font-light ">{leader.paratwnetyfour}</p>
                         <p className="text-base text-[#000000] font-light ">{leader.paratwentytwo} <br /> <i className="text-[12px] font-light">{leader.paratwentynineteen}</i></p>
                         <p className="text-base text-[#000000] font-light mt-10">{leader.paratwnetyseven} <br /> <i className="text-[12px] font-light">{leader.paratwentyeight}</i></p>
