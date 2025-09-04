@@ -2,7 +2,7 @@
 "use client"
 import React from 'react'
 
-const LeaderShipBanner = () => {
+const CommonBanner = () => {
     return (
         <div>
             <div className="relative w-full h-[400px] bg-cover bg-center" style={{ backgroundImage: "url('/casestudies/vis_hero_interior_LEADERSHIP-2.gif')" }}>
@@ -14,8 +14,8 @@ const LeaderShipBanner = () => {
                     </h1>
                 </div>
             </div>
-            </div>
+        </div>
     )
 }
 
-export default LeaderShipBanner
+export default CommonBanner

@@ -1,6 +1,7 @@
-import CommonNavbar from "@/component/CommonNavbar";
+import CommonNavbar from "@/components/commonNavbar/commonNavbar";
 import "./globals.css";
-import Footer from "@/component/Footer";
+
+import Footer from "@/components/footer/Footer";
 
 export const metadata = {
   title: "Forecasting Expertise | Life Sciences - Viscadia",

@@ -1,7 +1,6 @@
 'use client';
 import React from 'react'
 import Link from 'next/link';
-import Footer from './Footer';
 const leaders = [
     {
         id: 1,
@@ -82,6 +81,7 @@ const slugify = (text) =>
 const LeadershipSection = () => {
     return (
         <>
+
             <div className="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-3 mt-[170px] mb-[170px] gap-8 max-w-[1000px] mx-auto">
                 {leaders.map((person) => {
                     const slug = `leadership-${slugify(person.name)}`
@@ -112,7 +112,7 @@ const LeadershipSection = () => {
                     )
                 })}
             </div>
-            <Footer />
+
         </>
     )
 }
