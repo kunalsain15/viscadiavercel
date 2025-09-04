@@ -13,21 +13,22 @@ const CaseStudyCards = () => {
       .replace(/\s+/g, "-");
 
   const [pdfLink, setPdfLink] = useState(null);
+  const [subTitle, setSubtitle] = useState("");
   return (
     <div>
       {pdfLink && (
-        <DownloadWhitePaper setPdfLink={setPdfLink} pdfLink={pdfLink} />
+        <DownloadWhitePaper subTitle={subTitle} setPdfLink={setPdfLink} pdfLink={pdfLink} />
       )}
       <div className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 flex flex-wrap gap-10">
         {caseStudyCardsData?.map((el) => (
           <div className="w-[31%] min-h-[600px] bg-white flex flex-col">
-            <div className="h-[350px] w-full">
+            <Link href={`/case-studies/${makeSlug(el?.title)}`} className="h-[350px] w-full">
               <img
                 src={el?.img}
                 alt={el?.title}
                 className="w-full h-full object-cover hover:scale-[1.08] transition-transform duration-300 ease-in-out"
               />
-            </div>
+            </Link>
 
             <div className="flex flex-col justify-between py-5">
               <div className="min-h-[150px]">
@@ -70,7 +71,10 @@ const CaseStudyCards = () => {
                 </p>
               </div>
               <div
-                onClick={() => setPdfLink(el?.pdf)}
+                onClick={() => {
+                  setPdfLink(el?.pdf)
+                  setSubtitle(el?.title)
+                }}
                 className="mt-8 cursor-pointer mainBg text-white text-[18px] font-light px-4 py-2 w-fit"
               >
                 VIEW WHITE PAPER

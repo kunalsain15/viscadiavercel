@@ -60,10 +60,6 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
               />
             );
           })}
-
-          <p className="text-sm text-neutral-400">
-            For more information, please contact our media relations team below.
-          </p>
         </article>
 
           <div className="mt-8">

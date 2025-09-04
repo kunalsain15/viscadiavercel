@@ -1,7 +1,6 @@
 import React from 'react'
 
 const DetailsSectionOne = ({data}) => {
-    console.log(data);
     
   return (
    <div>

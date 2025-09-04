@@ -9,12 +9,16 @@
 .mainBg {
     color: #fff;
     background-color: #BD302B;
+    cursor: pointer;
+
 }
 
 .mainColor {
     color: #BD302B;
 }
-
+.mainBg:hover {
+    background-color: #a70d08;
+}
 .dflex {
     display: flex !important;
 }

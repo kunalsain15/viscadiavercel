@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
-export default function DownloadWhitePaper({ pdfLink, setPdfLink }) {
+export default function DownloadWhitePaper({ pdfLink, setPdfLink, title="White Paper",subTitle }) {
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -37,26 +37,26 @@ export default function DownloadWhitePaper({ pdfLink, setPdfLink }) {
 
   return (
     <div className="h-full w-full fixed top-0 left-0 bg-[#00000027] z-50 flex justify-center items-center">
-      <div className="h-[550px] relative w-[550px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
+      <div className="h-[550px] relative w-[650px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
         <i
           onClick={() => setPdfLink(null)}
           className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] shadow-2xl m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
         ></i>
 
         <h2 className="text-2xl font-light mainColor text-center">
-          Viscadia White Paper
+          Viscadia {title}
         </h2>
-        <p className="text-gray-700 text-center mt-2">
-          Please submit this form to download the white paper:
+        <p className="text-gray-700 text-center mt-2 text-[23px] font-light">
+          Please submit this form to download the {title}:
         </p>
-        <p className="italic text-gray-500 font-light text-[14px] text-center mb-6">
-          PAYERS AND THE INFLATION REDUCTION ACT
+        <p className="italic text-gray-500 font-light text-[17px] mt-3 text-center mb-6">
+         {subTitle}
         </p>
 
         {/* Form */}
         <form className="w-full space-y-4" onSubmit={handleSubmit}>
           <div>
-            <label className="block text-sm font-light text-gray-700">
+            <label className="block text-sm font-semibold text-gray-600">
               Name <span className="mainColor">*</span>
             </label>
             <div className="flex space-x-2 mt-1">
@@ -66,7 +66,7 @@ export default function DownloadWhitePaper({ pdfLink, setPdfLink }) {
                 placeholder="First Name"
                 value={formData.firstName}
                 onChange={handleChange}
-                className="w-1/2 border px-3 py-2 rounded-none focus:outline-none focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
+                className="w-1/2 border px-3 py-2 rounded-none focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
               />
               <input
                 type="text"
@@ -74,7 +74,7 @@ export default function DownloadWhitePaper({ pdfLink, setPdfLink }) {
                 placeholder="Last Name"
                 value={formData.lastName}
                 onChange={handleChange}
-                className="w-1/2 border px-3 py-2 rounded-none focus:outline-none focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
+                className="w-1/2 border px-3 py-2 rounded-none focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
               />
             </div>
           </div>
@@ -88,7 +88,7 @@ export default function DownloadWhitePaper({ pdfLink, setPdfLink }) {
               name="email"
               value={formData.email}
               onChange={handleChange}
-              className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
+              className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
             />
           </div>
 
@@ -102,7 +102,7 @@ export default function DownloadWhitePaper({ pdfLink, setPdfLink }) {
                 name="company"
                 value={formData.company}
                 onChange={handleChange}
-                className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
+                className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
               />
             </div>
             <div className="w-1/2">
@@ -114,7 +114,7 @@ export default function DownloadWhitePaper({ pdfLink, setPdfLink }) {
                 name="title"
                 value={formData.title}
                 onChange={handleChange}
-                className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
+                className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
               />
             </div>
           </div>

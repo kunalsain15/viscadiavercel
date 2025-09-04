@@ -59,7 +59,7 @@ export const caseStudyCardsData = [
 export const caseStudyDetailsData = [
   {
     id: 1,
-    urlTitle : "GLOBAL PATIENT CASE DEMAND STUDY",
+    urlTitle: "GLOBAL PATIENT CASE DEMAND STUDY",
     img: "../caseStudiesAssets/Global-Patient-384x384.png",
     title:
       "Global demand study for a rare type of hematological cancer with complex treatment dynamics",
@@ -67,6 +67,8 @@ export const caseStudyDetailsData = [
       "A clinical biopharmaceutical company sought to understand the market potential of a novel, late-stage pipeline drug candidate for a rare form of blood cancer.",
       "Viscadia was tasked with designing and conducting an in-depth demand study in key global markets to gain insights into the current market landscape and future developments, and to inform the forecast model based on the study’s findings.",
     ],
+    mainSubtitle:
+      "Assisted the client in evaluating the product's potential across various patient segments and equipped the forecast for a successful launch planning",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Product-Position.png",
@@ -156,17 +158,19 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/ase-study-pdf/Viscadia_CaseStudy_Global-Patient-Demand_(1).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Global-Patient-Demand_(1).pdf",
   },
   {
     id: 2,
-    urlTitle : "EARLY-STAGE DEMAND RESEARCH",
+    urlTitle: "EARLY-STAGE DEMAND RESEARCH",
     img: "../caseStudiesAssets/Early-Demand-384x384.png",
     title:
       "Global demand study for an early-stage oncology treatment in a high unmet need category",
     texts: [
       "A global pharmaceutical company wanted to understand the market potential for a new therapy in a highly competitive oncology space. Viscadia was asked to design and conduct an early-stage demand study in key global markets to support an updated forecast and a go/no-go decision regarding further clinical development.",
     ],
+    mainSubtitle:
+      "Demand study and updated forecast supported further clinical development for the asset.",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Significant.png",
@@ -251,17 +255,19 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Early-Demand-Research_(2).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Early-Demand-Research_(2).pdf",
   },
   {
     id: 3,
-    urlTitle : "PIPELINE FORECAST",
+    urlTitle: "PIPELINE FORECAST",
     img: "../caseStudiesAssets/Viscadia-Case-Study-Pipeline.webp",
     title: "Global model for oncology condition with a complex patient flow",
     texts: [
       "A large global pharmaceutical company wanted to better understand the product potential of a late-stage, highly targeted pipeline drug candidate for immunotherapy. This drug was indicated for a complex, underserved therapeutic condition.",
       "Viscadia was asked to design and build a custom forecast model spanning all global regions and accommodating key therapeutic and commercial drivers of product performance.",
     ],
+    mainSubtitle:
+      "Client gained unprecedented buy-in from 15 regional counterparts and global HQ",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Complex-1.png",
@@ -343,11 +349,11 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Pipeline-Forecast-_(3).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Pipeline-Forecast-_(3).pdf",
   },
   {
     id: 4,
-    urlTitle : "ON-MARKET PRODUCT FORECAST",
+    urlTitle: "ON-MARKET PRODUCT FORECAST",
     img: "../caseStudiesAssets/Viscadia-Case-Study-On-Market.webp",
     title:
       "Forecasting with higher accuracy and Greater versatility in a competitive market",
@@ -355,6 +361,7 @@ export const caseStudyDetailsData = [
       "A large pharmaceutical/biotechnology company wanted to better understand the product potential of an on-market, non-retail drug distributed through a limited network of specialty pharmacies and distributors in an active, competitive environment.",
       "Viscadia was asked to build a custom forecast model that could integrate seamlessly with the client’s existing Latest Estimate (LE) process and that would also be versatile enough to support multiple stakeholders and the long-term brand planning process.",
     ],
+    mainSubtitle: "Increase in accuracy compared to previous forecast model",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Complex-1.png",
@@ -448,17 +455,19 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_On-Market-Product-Forecast-_(4).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_On-Market-Product-Forecast-_(4).pdf",
   },
   {
     id: 5,
-    urlTitle : "GLOBAL LAUNCH FORECAST MODELING",
+    urlTitle: "GLOBAL LAUNCH FORECAST MODELING",
     img: "../caseStudiesAssets/case-study-img7-500x500.webp",
     title: "Global launch forecast planning for an oncology asset",
     texts: [
       "A large global pharmaceutical company wanted to better understand the product potential of a HER3 directed ADC for the treatment of patients with metastatic NSCLC",
       "Viscadia was tasked with designing and building custom forecast platforms and processes catering to the U.S., EU5, Japan, and China to support cross-functional stakeholder objectives leading up to its launch",
     ],
+    mainSubtitle:
+      "Successfully established robust forecast capabilities across regions and enabled smooth launch forecast planning",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Complex-Patient-1.png",
@@ -562,11 +571,11 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Global-Launch-Forecasting-_(5).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Global-Launch-Forecasting-_(5).pdf",
   },
   {
     id: 6,
-    urlTitle : "GROSS TO NET (GTN) MODELING",
+    urlTitle: "GROSS TO NET (GTN) MODELING",
     img: "../caseStudiesAssets/gtn.webp",
     title:
       "Designing a dynamic tool for detailed gross to net revenue modelling",
@@ -574,6 +583,8 @@ export const caseStudyDetailsData = [
       "All major pharmaceutical and biotech companies require an adaptive platform which would provide a clear view of flow of company’s Gross-to-Net financials. The “Gross to Net” (GTN), in its essence captures droppage accounted via promotional discounts and rebates",
       "Viscadia has developed a GTN calculation platform to analyse the demand and pricing KPIs in an all–encompassing interactive GTN dashboard. It is designed to address all nuances related to federal rebates per US government policies.",
     ],
+    mainSubtitle:
+      "Specialized platform to calculate and aggregate commercial and federal discounts to understand revenue droppage",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Federal.png",
@@ -662,17 +673,19 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Gross-To-Net-GTN-Modeling-_(6).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Gross-To-Net-GTN-Modeling-_(6).pdf",
   },
   {
     id: 7,
-    urlTitle : "LONG RANGE FORECAST PLANNING",
+    urlTitle: "LONG RANGE FORECAST PLANNING",
     img: "../caseStudiesAssets/Long-Range-Forecast-Planning.webp",
     title: "Long range planning platform for portfolio assessment",
     texts: [
       "A leading international biotech company wanted an adaptive platform which would provide a real-time depiction of the company’s financials based on the performance of 30+ product-indication combinations having a market worth of around $2B.",
       "Viscadia was asked to design and build a scalable and dynamic long-range planning model which would aggregate the product and firm level financials from cross-functional stakeholders in order to create an all – encompassing portfolio dashboard.",
     ],
+    mainSubtitle:
+      "Singular platform to synthesize and aggregate asset level forecasts and expenses to support long range planning.",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Deal.png",
@@ -760,17 +773,19 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Long-Range-Forecast-_(7).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Long-Range-Forecast-_(7).pdf",
   },
   {
     id: 8,
-    urlTitle : "STRATEGY AND PORTFOLIO OPTIMIZATION",
-    img: "../caseStudiesAssets/ortfolio.webp",
+    urlTitle: "STRATEGY AND PORTFOLIO OPTIMIZATION",
+    img: "../caseStudiesAssets/portfolio.webp",
     title: "Patient-level forecasting for Four drugs with 1B+ in total revenue",
     texts: [
       "A top-10 global pharmaceutical company had multiple drugs in their Immunology Business Unit indicated for both acute and prophylactic treatments, including the market-leading therapy with $1B+ in annual revenue. They needed to better understand the impact of new entrants across the complete product portfolio.",
       "Viscadia was asked to design, build and deploy forecasting platforms that addressed the end-to-end forecasting needs of the full portfolio, including short-term evaluations, long-range planning, market forecasting and patient analytics.",
     ],
+    mainSubtitle:
+      "Informed key forecast drivers such as persistency, titration curves, and compliance through real time patient data",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Patientlevel.png",
@@ -855,11 +870,11 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Strategy-and-Portfolio-Optimization-_(8).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Strategy-and-Portfolio-Optimization-_(8).pdf",
   },
   {
     id: 9,
-    urlTitle : "GO-TO-MARKET MODEL",
+    urlTitle: "GO-TO-MARKET MODEL",
     img: "../caseStudiesAssets/Viscadia-Case-Study-Go-to-market-forecast-model.webp",
     title:
       "Detailed patient-journey tracking and Forecasting for rare disease therapy",
@@ -867,6 +882,8 @@ export const caseStudyDetailsData = [
       "A specialty pharmaceutical company was planning to launch an oral prescription medication for treatment of seizures associated with a rare pediatric disease. The market landscape included several non-pharmacological therapies and non-targeted drugs.",
       "Viscadia was asked to design and build a go-to-market forecasting model for tracking patient journeys and projecting demand on a weekly basis.",
     ],
+    mainSubtitle:
+      "Helped the client predict patient journey and product demand for a therapy in a $1B rare diseases market",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Complex-1.png",
@@ -901,8 +918,9 @@ export const caseStudyDetailsData = [
       },
       {
         title: "Queue conversion modeling",
-        texts:
-          ["Tracked the patient acquisition forecast in the model by incorporating average patient-journey time across different pathways",]
+        texts: [
+          "Tracked the patient acquisition forecast in the model by incorporating average patient-journey time across different pathways",
+        ],
       },
       {
         title: "Short and long-term patient forecasting",
@@ -951,11 +969,11 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Go-to-Market-_(9).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Go-to-Market-_(9).pdf",
   },
   {
     id: 10,
-    urlTitle : "GLOBAL ONCOLOGY FORECASTING",
+    urlTitle: "GLOBAL ONCOLOGY FORECASTING",
     img: "../caseStudiesAssets/Viscadia-Case-Study-Global-Oncology-Forecast-Model.webp",
     title:
       "Building forecasting capabilities for a complex oncology patient flow",
@@ -963,6 +981,7 @@ export const caseStudyDetailsData = [
       "A global biotechnology company wanted to forecastmarket potential for their oral TKI inhibitor of the HER2 protein, which had been approved for oncology indication for all major markets.",
       "Viscadia was asked to design and build an epidemiology-based patient flow model to construct a market landscape and assess product potential across 22 different markets around the world, while also incorporating regional nuances specific to several key markets.",
     ],
+      mainSubtitle : "Streamlined forecasting processes for a global oncology asset with ~$1.5B total revenue spread across 22 geographies",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Complex.png",
@@ -1052,11 +1071,11 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Global-Oncology-Forecasting-_(10).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Global-Oncology-Forecasting-_(10).pdf",
   },
   {
     id: 11,
-    urlTitle : "PAIN MANAGEMENT PORTFOLIO FORECAST",
+    urlTitle: "PAIN MANAGEMENT PORTFOLIO FORECAST",
     img: "../caseStudiesAssets/pain-management.webp",
     title:
       "Designing a specialized forecast model for pain management portfolio",
@@ -1064,6 +1083,7 @@ export const caseStudyDetailsData = [
       "An upcoming specialty pharmaceutical firm was looking to elevate its forecasting infrastructure for its pain management portfolio.",
       "Viscadia designed and built a statistical trend-based forecast platform for predicting demand across different channels. While accounting for market, product or channel level event impacts. Furthermore, it granted the capability to download essential summaries and execute comprehensive calculations quickly.",
     ],
+      mainSubtitle : "A comprehensive inline model that incorporates the synergistic effect of product/market and contracting events.",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Data-Reconc.png",
@@ -1150,7 +1170,7 @@ export const caseStudyDetailsData = [
         ],
       },
     ],
-    pdf: "./pdf/case-study-pdf/Viscadia_CaseStudy_Pain-Management-Portfolio-_(11).pdf",
+    pdf: "../pdf/case-study-pdf/Viscadia_CaseStudy_Pain-Management-Portfolio-_(11).pdf",
   },
 ];
 
@@ -1159,21 +1179,19 @@ export const whitePapersData = [
     title: "PAYERS AND THE INFLATION REDUCTION ACT",
     text: "Initial Perspectives and Forecast Implications",
     img: "../caseStudiesAssets/whitePaper/Viscadia_whitepaper-cover-image_PAYERS-297x384.png",
-    pdf : "./pdf/white-paper/Viscadia_White-Paper_Payers-and-the-Inflation-Reduction-Act_R2.pdf"
+    pdf: "./pdf/white-paper/Viscadia_White-Paper_Payers-and-the-Inflation-Reduction-Act_R2.pdf",
   },
   {
     title: "THE UPCOMING CROWDED PIPELINE CRISIS AND WHAT TO DO ABOUT IT",
     text: "A Forecaster’s Perspective",
     img: "../caseStudiesAssets/whitePaper/WP_Thumbnail-297x384.png",
-    pdf : "./pdf/white-paper/Viscadia_WhitePaper_Upcoming-Crowded-Pipeline-Crisis.pdf"
-    
+    pdf: "./pdf/white-paper/Viscadia_WhitePaper_Upcoming-Crowded-Pipeline-Crisis.pdf",
   },
   {
     title:
       "OPTIMIZING EARLY-STAGE COMMERCIAL ASSESSMENTS FOR EMERGING BIOPHARMA",
     text: "",
     img: "../caseStudiesAssets/whitePaper/WP_Thumbnail-1-297x384.png",
-     pdf : "./pdf/white-paper/Viscadia_Whitepaper_Optimising-Early-Stage-Commercial-Assessments.pdf"
-
+    pdf: "./pdf/white-paper/Viscadia_Whitepaper_Optimising-Early-Stage-Commercial-Assessments.pdf",
   },
 ];
