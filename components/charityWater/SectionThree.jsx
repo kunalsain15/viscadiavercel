@@ -79,9 +79,9 @@ const SectionThree = () => {
             charity: water to help provide clean and safe drinking water to
             people in developing nations.
           </p>
-          <button className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2">
+          <a href="https://www.charitywater.org/projects/104-20" target="_blank" className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2">
             LEARN MORE
-          </button>
+          </a>
         </div>
       </div>
 
