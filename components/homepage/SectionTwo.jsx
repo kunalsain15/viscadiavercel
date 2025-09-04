@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import React from 'react'
 
 const SectionTwo = () => {
@@ -12,21 +13,21 @@ const SectionTwo = () => {
                <img className='h-[80px] w-[80px] object-cover' src="./homeAssets/Market-Research-Icon.png" alt="" />
                 <p className='text-center text-[23px] font-light mt-2'>Life Sciences Market Research</p>
             </div>
-            <button className='mainBg border-0  w-[150px] h-[40px] flex justify-center items-center'>LEARN MORE</button>
+            <Link href={'/market-research'} className='mainBg border-0  w-[150px] h-[40px] flex justify-center items-center'>LEARN MORE</Link>
         </div>
         <div className='h-[250px] w-[30%] items-center flex flex-col justify-between'>
             <div className='flex justify-center items-center flex-col'>
                <img className='h-[80px] w-[80px] object-cover' src="./homeAssets/Platform-and-Modeling-Icon.png" alt="" />
                 <p className='text-center text-[23px] font-light mt-2'>Forecasting Models & <br />Platforms</p>
             </div>
-            <button className='mainBg border-0  w-[150px] h-[40px] flex justify-center items-center'>LEARN MORE</button>
+            <Link href={'/models-and-platforms'} className='mainBg border-0  w-[150px] h-[40px] flex justify-center items-center'>LEARN MORE</Link>
         </div>
         <div className='h-[250px] w-[30%] items-center flex flex-col justify-between'>
             <div className='flex justify-center items-center flex-col'>
                <img className='h-[80px] w-[80px] object-cover' src="./homeAssets/Cycle-Suppost-Icon.png" alt="" />
                 <p className='text-center text-[23px] font-light mt-2'>Strategic Lifecycle Support</p>
             </div>
-            <button className='mainBg border-0  w-[150px] h-[40px] flex justify-center items-center'>LEARN MORE</button>
+            <Link href={'/cycle-support'} className='mainBg border-0  w-[150px] h-[40px] flex justify-center items-center'>LEARN MORE</Link>
         </div>
       </div>
       <div className='border-b-[1px] border-b-black my-25'></div>
