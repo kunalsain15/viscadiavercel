@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 const RenderSectionsAlternate = ({data,colorType=0}) => {
@@ -21,19 +22,19 @@ const RenderSectionsAlternate = ({data,colorType=0}) => {
               >
                 <img
                   className="h-[300px] object-cover"
-                  src={el.img}
-                  alt={el.img}
+                  src={el?.img}
+                  alt={el?.img}
                 />
               </div>
               <div className="md:h-full md:w-[45%] flex flex-col justify-center">
-                <h3 className="text-[40px] font-light">{el.title}</h3>
-                <p className="text-[24px] font-light">{el.subTitle}</p>
+                <h3 className="text-[40px] font-light">{el?.title}</h3>
+                <p className="text-[24px] font-light">{el?.subTitle}</p>
                 <p className="text-[17px] font-light mt-8 opacity-80">
-                  {el.description}
+                  {el?.description}
                 </p>
-                <button className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2">
+                <Link href={el?.link} className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2">
                   LEARN MORE
-                </button>
+                </Link>
               </div>
             </div>
           </div>

@@ -26,8 +26,8 @@ const SectionSix = () => {
 
         {/* Text under */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-          {awards.map((award, i) => (
-           <div>
+          {awards?.map((award, i) => (
+           <div key={i}>
             <img src={award.img} alt="" />
              <p key={i} className="text-[15px] leading-6 text-gray-700 font-light mt-3">
               {award.text}

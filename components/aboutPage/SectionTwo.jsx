@@ -9,7 +9,7 @@ const SectionTwo = () => {
       subTitle: "The ideals that drive us",
       description:
         "We are deeply committed to a vision of shared growth and success for our clients, colleagues and communities.",
-      link: "/",
+      link: "/core-values",
     },
     {
       img: "./aboutAssets/viscadia-leadership.webp",
@@ -17,7 +17,7 @@ const SectionTwo = () => {
       subTitle: "Our dedicated, experienced management team",
       description:
         "We deliver a forward-thinking approach to precision forecasting, guided by deep expertise.",
-      link: "/",
+      link: "/leadership",
     },
     {
       img: "./aboutAssets/Anjali-Group-2048x1536.webp",
@@ -25,7 +25,7 @@ const SectionTwo = () => {
       subTitle: "Making an impact in vulnerable communities",
       description:
         "We are dedicated to supporting innovative solutions to deep health and educational disparities in our local communities and around the world.",
-      link: "/",
+      link: "/social-impact",
     },
   ];
   return (
