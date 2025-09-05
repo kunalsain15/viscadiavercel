@@ -1,4 +1,5 @@
 "use client"
+import Link from "next/link";
 import React from "react";
 import CountUp from "react-countup";
 
@@ -10,6 +11,7 @@ const SectionFive = () => {
       label: "DAYS",
       description: "Rapidly delivered an in-depth commercial assessment",
       btn: "READ MORE",
+      link : "/case-studies"
     },
     {
       value: 15,
@@ -18,6 +20,7 @@ const SectionFive = () => {
       description:
         "Designed and built a global forecasting model for a complex oncology condition, cutting costs and timelines",
       btn: "SEE HOW",
+        link : "/case-studies"
     },
     {
       value: 50,
@@ -26,6 +29,7 @@ const SectionFive = () => {
       description:
         "Innovative forecasting models for an on-market product cut MAPE (Mean Absolute Percentage Error) in half",
       btn: "LEARN MORE",
+        link : "/case-studies"
     },
   ];
 
@@ -50,9 +54,9 @@ const SectionFive = () => {
               <p className="text-[15px] text-gray-600 min-h-[80px] max-w-[90%] text-start">
                 {item.description}
               </p>
-              <button className="mt-4 mainBg text-white w-[fit-content] text-sm px-5 py-2">
+              <Link href={item?.link} className="mt-4 mainBg text-white w-[fit-content] text-sm px-5 py-2">
                 {item.btn}
-              </button>
+              </Link>
             </div>
           ))}
         </div>
