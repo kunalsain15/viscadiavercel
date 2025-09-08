@@ -15,12 +15,12 @@ const leaders = [
         description: "Satish is the Founder and CEO of Viscadia, with a career spanning more than 25 years in the life sciences industry. Having held forecasting leadership roles in global life science companies such as Pfizer and AbbVie, Satish also has deep experience in market research, new product planning, and business development. As a career-long forecaster, Satish was inspired to build a company with a focused mission to empower the life sciences industry with clarity and confidence through forecasting.",
         linkedIn: "https://www.linkedin.com/in/satishkauta",
         paraone: "Experience",
-        paratwo: "Satish has provided ongoing forecasting support for multibillion-dollar portfolios and also has extensive experience delivering strategic and analytical support for product launches in a wide variety of therapeutic area",
+        paratwo: "Satish has provided ongoing forecasting support for multibillion-dollar portfolios and also has extensive experience delivering strategic and analytical support for product launches in a wide variety of therapeutic areas",
         parathree: "Satish's commitment to delivering clear, focused forecasts is the driving force behind Viscadia. He believes that the only way to achieve continuous growth is to design detailed, flexible plans built on a solid foundation of data.",
         parafour: "Prior to founding Viscadia, Satish held a variety of roles at:",
         parafive: "AbbVie",
-        parasix: "Pfizer",
-        paraseven: "Ther-Rx Corporation",
+        parasix: "Ther-Rx Corporation",
+        paraseven: "Pfizer",
         paraeight: "Organon",
         imgone: "/casestudies/Expertise.png",
         paranine: "BUSINESS EXPERTISE",
@@ -46,6 +46,10 @@ const leaders = [
         paratwentynineteen: "Washington University in St. Louis",
         paratwnetyseven: "BA in Economics",
         paratwentyeight: "Ramapo College of New Jersey",
+        paratweleve: "Cardiovascular/Diabetes",
+        parathiryfive: "Cardiovascular/Diabetes",
+        parathirtyfourtyone: "Oncology",
+        paratwentythree: "Oncology",
     },
     {
         id: 2,
@@ -80,7 +84,7 @@ const leaders = [
         paratwenty: "BA in Economics",
         paratwentyone: "Ramapo College of New Jersey",
         paratwentytwo: "MBA, Olin Business School",
-        paratwentythree: "Oncology",
+
         paratwentyfour: "MBA, Olin Business School",
         paratwentynineteen: "Washington University in St. Louis",
         paratwnetyseven: "BA in Economics",
@@ -90,6 +94,7 @@ const leaders = [
         parathirtysix: "Product Development and New Product Planning",
         parathiryfive: "Cardiovascular/Diabetes",
         parathirtyfourtyone: "Oncology",
+        paratwentythree: "Oncology",
 
     },
     {
@@ -554,7 +559,7 @@ function Leadership({ params }) {
                                         <p className="text-base font-light text-black">{leader.parasix}</p>
 
 
-                                        <div className="space-y-5">
+                                        <div className="space-y-">
                                             <p className="text-base font-light text-black">{leader.parathirtyone}</p>
                                             <p className="text-base font-light text-black">{leader.parathirtytwo}</p>
                                             <p className="text-base font-light text-black">{leader.parathirtythree}</p>
