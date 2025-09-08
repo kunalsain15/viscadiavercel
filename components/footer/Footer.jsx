@@ -1,5 +1,6 @@
 "use client";
 
+import Link from 'next/link';
 import React, { useState } from 'react'
 
 const Footer = () => {
@@ -58,10 +59,10 @@ const Footer = () => {
                                 Useful Links
                             </h2>
                             <ul className="space-y-2 text-center md:text-left">
-                                <li><a href="/case-studies/" className="text-white hover:text-gray-300 text-[16px] font-light">Case Studies</a></li>
-                                <li><a href="/expertise/" className="text-white hover:text-gray-300 text-[16px] font-light">Our Expertise</a></li>
-                                <li><a href="/events" className="text-white hover:text-gray-300 text-[16px] font-light">Events</a></li>
-                                <li><a href="/webinars/" className="text-white hover:text-gray-300 text-[16px] font-light">Webinars</a></li>
+                                <li><Link href="/case-studies/" className="text-white hover:text-gray-300 text-[16px] font-light">Case Studies</Link></li>
+                                <li><Link href="/expertise/" className="text-white hover:text-gray-300 text-[16px] font-light">Our Expertise</Link></li>
+                                <li><Link href="/events" className="text-white hover:text-gray-300 text-[16px] font-light">Events</Link></li>
+                                <li><Link href="/webinars/" className="text-white hover:text-gray-300 text-[16px] font-light">Webinars</Link></li>
                             </ul>
                         </div>
                         <div className="flex flex-col items-center md:items-start">
@@ -69,10 +70,10 @@ const Footer = () => {
                                 Company
                             </h2>
                             <ul className="space-y-2 text-center md:text-left">
-                                <li><a href="/about-us/" className="text-white hover:text-gray-300 text-[16px] font-light">About Us</a></li>
-                                <li><a href="/leadership/" className="text-white hover:text-gray-300 text-[16px] font-light">Leadership</a></li>
-                                <li><a href="/life-at-viscadia" className="text-white hover:text-gray-300 text-[16px] font-light">Life at Viscadia</a></li>
-                                <li><a href="/join-viscadia/careers/" className="text-white hover:text-gray-300 text-[16px] font-light">Careers</a></li>
+                                <li><Link href="/about-us/" className="text-white hover:text-gray-300 text-[16px] font-light">About Us</Link></li>
+                                <li><Link href="/leadership/" className="text-white hover:text-gray-300 text-[16px] font-light">Leadership</Link></li>
+                                <li><Link href="/life-at-viscadia" className="text-white hover:text-gray-300 text-[16px] font-light">Life at Viscadia</Link></li>
+                                <li><Link href="/join-viscadia/careers/" className="text-white hover:text-gray-300 text-[16px] font-light">Careers</Link></li>
                             </ul>
                         </div>
                     </div>

@@ -887,15 +887,15 @@ const CommonNavbar = () => {
                                 </button>
                                 {activeDropdown === 'about' && (
                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
-                                        <a href="#" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                        <Link href="/core-values" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
                                             Our Core Values
-                                        </a>
-                                        <a href="#" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                        </Link>
+                                         <Link href="/social-impact" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
                                             Social Impact
-                                        </a>
-                                        <a href="#" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                        </Link>
+                                        <Link href="/news-press-releases" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
                                             Latest News and Press Releases
-                                        </a>
+                                        </Link>
                                     </div>
                                 )}
                             </div>
@@ -993,12 +993,12 @@ const CommonNavbar = () => {
                                 </button>
                                 {activeDropdown === 'casestudies' && (
                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
-                                        <a href="#" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                        <Link href="/case-studies" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
                                             Case Studies
-                                        </a>
-                                        <a href="#" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                        </Link>
+                                        <Link href="/case-studies" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
                                             White Papers
-                                        </a>
+                                        </Link>
                                     </div>
                                 )}
                             </div>
@@ -1125,17 +1125,17 @@ const CommonNavbar = () => {
                             <div className="flex flex-col items-start p-4">
                                 {/* About Viscadia */}
                                 <div className="w-full">
-                                    <button
+                                    <Link href={'/about-us'}
                                         onClick={() => handleTabClick('About Viscadia')}
                                         className={`w-full text-left py-2 text-base font-normal ${activeTab === 'About Viscadia' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
                                     >
                                         About Viscadia
-                                    </button>
+                                    </Link>
                                     {activeTab === 'About Viscadia' && (
                                         <div className="pl-4">
-                                            <a href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Our Core Values</a>
-                                            <a href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Social Impact</a>
-                                            <a href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Latest News and Press Releases</a>
+                                            <Link href={'/core-values'} className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Our Core Values</Link>
+                                            <Link href={'/social-impact'} className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Social Impact</Link>
+                                            <Link href={'/news-press-releases'} className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Latest News and Press Releases</Link>
                                         </div>
                                     )}
                                 </div>
@@ -1157,16 +1157,16 @@ const CommonNavbar = () => {
                                 </div>
                                 {/* Case Studies & White Papers */}
                                 <div className="w-full">
-                                    <button
+                                    <Link href={'/case-studies'}
                                         onClick={() => handleTabClick('Case Studies & White Papers')}
                                         className={`w-full text-left py-2 text-base font-normal ${activeTab === 'Case Studies & White Papers' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
                                     >
                                         Case Studies & White Papers
-                                    </button>
+                                    </Link>
                                     {activeTab === 'Case Studies & White Papers' && (
                                         <div className="pl-4">
-                                            <a href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Case Studies</a>
-                                            <a href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">White Papers</a>
+                                            <Link href="/case-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Case Studies</Link>
+                                            <Link href="/case-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">White Papers</Link>
                                         </div>
                                     )}
                                 </div>
