@@ -4,6 +4,7 @@ import React from "react";
 import "swiper/css";
 import "swiper/css/pagination";
 import CommonSwiperSection from "@/components/lifeAtViscadia/CommonSwiperSection";
+import Link from "next/link";
 const PeopleFirstSection = () => {
     return (
         <div>
@@ -44,7 +45,7 @@ const PeopleFirstSection = () => {
 
             <CommonSwiperSection
                 slides={[
-                    { img: "/lifeAtViscadia/our-people-first-philosophy-outwards-four.webp" },
+                    { img: "/lifeAtViscadia/team-img.webp" },
                     { img: "/lifeAtViscadia/our-people-first-philosophy-outwards.webp" },
                     { img: "/lifeAtViscadia/serving_communities/community-img4.webp" },
                 ]}
@@ -63,9 +64,16 @@ const PeopleFirstSection = () => {
                         <h2 className="text-[24px] font-light mb-4">
                             Learn more about our core values
                         </h2>
-                        <button className=" font-light tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
+                        {/* <button className=" font-light tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
                             Learn More
                         </button>
+                      */}
+                        <Link href="/core-values">
+                            <button className="font-light cursor-pointer tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
+                                Learn More
+                            </button>
+                        </Link>
+
                     </div>
 
                     <div className="flex flex-col items-center">
@@ -75,18 +83,23 @@ const PeopleFirstSection = () => {
                         <h2 className="text-[24px] font-light mb-4">
                             Learn more about Viscadia Volunteers
                         </h2>
-                        <button className=" tracking-wider font-light text-white rounded-none px-6 py-3 bg-[#BD302B]">
-                            Learn More
-                        </button>
+
+                        <Link href="/viscadia-volunteers">
+                            <button className="font-light cursor-pointer tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
+                                Learn More
+                            </button>
+                        </Link>
                     </div>
                 </div>
             </div>
             {/* Bottom Section */}
             <div className="text-center mt-14 mb-14">
                 <h2 className="text-[38px] font-light text-black mb-4">Do you fit in?</h2>
-                <button className="font-light tracking-wide text-white rounded-none px-6 py-3 bg-[#BD302B]">
-                    Apply Now
-                </button>
+                <Link href="/career">
+                    <button className="font-light cursor-pointer tracking-wide text-white rounded-none px-6 py-3 bg-[#BD302B]">
+                        Apply Now
+                    </button>
+                </Link>
             </div>
         </div>
     );

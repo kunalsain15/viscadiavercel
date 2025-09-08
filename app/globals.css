@@ -31,7 +31,67 @@
     display: flex !important;
 }
 
+
 .swiper-pagination-bullet-active {
     background: #BD302B !important;
     opacity: 1;
+}
+
+
+.elementor-hidden {
+    display: none;
+}
+
+.dropdown-menu {
+    display: none;
+    transition: all 0.3s ease;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+@media (max-width: 767px) {
+    .dropdown:hover .dropdown-menu {
+        display: none;
+    }
+
+    .dropdown.active .dropdown-menu {
+        display: block;
+    }
+}
+
+
+
+
+.mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+}
+
+.mobile-menu {
+    max-height: 500px;
+    /* Adjust this value based on your content height */
+}
+
+.navlinksClass {
+    font-size: 11px !important;
+}
+
+/********hamburger***********/
+.hamburger {
+    display: none;
+}
+
+@media (max-width: 1185px) {
+    .nav-menu {
+        display: none;
+        /* normal menu hide */
+    }
+
+    .hamburger {
+        display: block;
+        /* hamburger show */
+    }
 }

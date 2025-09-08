@@ -1,7 +1,7 @@
-"use client";
+// "use client";
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination } from "swiper/modules";
+import { Pagination, Autoplay } from "swiper/modules"; // ✅ Import Autoplay
 import "swiper/css";
 import "swiper/css/pagination";
 
@@ -16,7 +16,11 @@ const CommonSwiperSection = ({ slides, title, description, reverse = false }) =>
           spaceBetween={30}
           slidesPerView={1}
           loop={true}
-          modules={[Pagination]}
+          modules={[Pagination, Autoplay]} // ✅ Add Autoplay
+          autoplay={{
+            delay: 3000, // 3 seconds
+            disableOnInteraction: false, // Keeps autoplay after user interaction
+          }}
           pagination={{
             clickable: true,
             dynamicBullets: false,
@@ -51,12 +55,12 @@ const CommonSwiperSection = ({ slides, title, description, reverse = false }) =>
         </p>
       </div>
 
-      {/* Custom CSS for CommonSwiperSection - Override Global CSS */}
+      {/* Custom CSS */}
       <style jsx>{`
         .common-swiper-container {
           padding-bottom: 50px;
         }
-        
+
         .common-swiper-container :global(.swiper-pagination) {
           position: absolute !important;
           bottom: 15px !important;
@@ -67,7 +71,7 @@ const CommonSwiperSection = ({ slides, title, description, reverse = false }) =>
           gap: 8px !important;
           width: auto !important;
         }
-        
+
         .common-swiper-container :global(.swiper-pagination-bullet) {
           background: #d1d5db !important;
           opacity: 1 !important;
@@ -78,9 +82,9 @@ const CommonSwiperSection = ({ slides, title, description, reverse = false }) =>
           margin: 0 !important;
           cursor: pointer !important;
         }
-        
+
         .common-swiper-container :global(.swiper-pagination-bullet-active) {
-          background: #BD302B !important;
+          background: #bd302b !important;
           opacity: 1 !important;
           width: 14px !important;
           height: 14px !important;
