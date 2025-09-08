@@ -138,6 +138,7 @@ const leaders = [
         parathirtyfive: "Rutgers University",
         parathiryfive: "Immunology",
 
+
     },
     {
         id: 4,
@@ -178,6 +179,12 @@ const leaders = [
         parathirtythree: "Cheskin",
         parathiryfive: "Immunology and Inflammation",
         parathiryseven: "Ogilvy Worldwide",
+        parathirtyfourtyone: "Rare Disease",
+        parathirtyseven: "Market Research",
+        parathirtysix: "Mergers & Acquisitions",
+        parathirtyeight: "Forecast Modeling",
+
+
     },
     {
         id: 5,
@@ -221,6 +228,7 @@ const leaders = [
         parathirtyfourty: "Client Engagement Strategy",
         parathirtyfourtyone: "Vaccines",
         parathirtyfourtytwo: "Infectious Disease",
+        parenineteen: "Client Engagement Strategy"
 
     },
     {
@@ -479,7 +487,7 @@ function Leadership({ params }) {
             <section className="bg-white text-gray-900 py-12  min-h-screen">
                 <div className="max-w-[1028px] mx-auto">
                     <div className="mb-16 xl:px-0 px-2">
-                        <Link href="/" className="inline-block">
+                        <Link href="/leadership" className="inline-block">
                             <p className="text-base text-[#13D66] font-light hover:text-black cursor-pointer transition-colors">
                                 &lt; Back
                             </p>
@@ -559,7 +567,7 @@ function Leadership({ params }) {
                                         <p className="text-base font-light text-black">{leader.parasix}</p>
 
 
-                                        <div className="space-y-">
+                                        <div className="space-y-2">
                                             <p className="text-base font-light text-black">{leader.parathirtyone}</p>
                                             <p className="text-base font-light text-black">{leader.parathirtytwo}</p>
                                             <p className="text-base font-light text-black">{leader.parathirtythree}</p>
@@ -589,6 +597,8 @@ function Leadership({ params }) {
                         <p className="text-base font-light">{leader.parathirtyseven}</p>
                         <p className="text-base font-light">{leader.parathirtyeight}</p>
                         <p className="text-base font-light">{leader.parathirtynine}</p>
+                        <p className="text-base font-light">{leader.parenineteen}</p>
+
                     </div>
 
                     {/* Therapeutic Expertise */}

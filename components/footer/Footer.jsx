@@ -43,7 +43,7 @@ const Footer = () => {
                             </a>
                         </div>
                         <div className="mb-4 text-center md:text-left">
-                            <a href="/contact-us/" className="text-[14px] mt-10 inline-block px-4 py-2 text-sm font-medium text-white bg-[#BD302B] transition-all duration-300 border">
+                            <a href="/contactus" className="text-[14px] mt-10 inline-block px-4 py-2 text-sm font-medium text-white bg-[#BD302B] transition-all duration-300 border">
                                 Contact Us
                             </a>
                         </div>
@@ -60,7 +60,7 @@ const Footer = () => {
                             <ul className="space-y-2 text-center md:text-left">
                                 <li><a href="/case-studies/" className="text-white hover:text-gray-300 text-[16px] font-light">Case Studies</a></li>
                                 <li><a href="/expertise/" className="text-white hover:text-gray-300 text-[16px] font-light">Our Expertise</a></li>
-                                <li><a href="/view/" className="text-white hover:text-gray-300 text-[16px] font-light">Events</a></li>
+                                <li><a href="/events" className="text-white hover:text-gray-300 text-[16px] font-light">Events</a></li>
                                 <li><a href="/webinars/" className="text-white hover:text-gray-300 text-[16px] font-light">Webinars</a></li>
                             </ul>
                         </div>
@@ -71,7 +71,7 @@ const Footer = () => {
                             <ul className="space-y-2 text-center md:text-left">
                                 <li><a href="/about-us/" className="text-white hover:text-gray-300 text-[16px] font-light">About Us</a></li>
                                 <li><a href="/leadership/" className="text-white hover:text-gray-300 text-[16px] font-light">Leadership</a></li>
-                                <li><a href="/join-viscadia/life-at-viscadia/" className="text-white hover:text-gray-300 text-[16px] font-light">Life at Viscadia</a></li>
+                                <li><a href="/life-at-viscadia" className="text-white hover:text-gray-300 text-[16px] font-light">Life at Viscadia</a></li>
                                 <li><a href="/join-viscadia/careers/" className="text-white hover:text-gray-300 text-[16px] font-light">Careers</a></li>
                             </ul>
                         </div>
@@ -80,8 +80,8 @@ const Footer = () => {
                 <div className="mt-8 text-center">
                     <p className="text-[12px] text-white font-arial font-light">
                         © 2025 Viscadia Inc. All Rights Reserved.{' '}
-                        <a href="https://viscadia.com/privacy/" className="text-white hover:text-gray-300 text-[16px] font-light">Privacy Policy</a>{' '}
-                        <a href="https://viscadia.com/terms-of-use/" className="text-white hover:text-gray-300 text-[16px] font-light">Terms of Use</a>
+                        <a href="https://viscadia.com/privacy/" className="text-white hover:text-gray-300 text-[12px] font-light">Privacy Policy</a>{' '}
+                        <a href="https://viscadia.com/terms-of-use/" className="text-white hover:text-gray-300 text-[12px] font-light">Terms of Use</a>
                     </p>
                 </div>
             </div>

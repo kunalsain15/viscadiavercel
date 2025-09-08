@@ -44,7 +44,7 @@ const PeopleFirstSection = () => {
 
             <CommonSwiperSection
                 slides={[
-                    { img: "/lifeAtViscadia/our-people-first-philosophy-outwards-four.webp" },
+                    { img: "/lifeAtViscadia/team-img.webp" },
                     { img: "/lifeAtViscadia/our-people-first-philosophy-outwards.webp" },
                     { img: "/lifeAtViscadia/serving_communities/community-img4.webp" },
                 ]}

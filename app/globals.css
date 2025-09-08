@@ -70,6 +70,24 @@
     max-height: 500px;
     /* Adjust this value based on your content height */
 }
+
 .navlinksClass {
     font-size: 11px !important;
+}
+
+/********hamburger***********/
+.hamburger {
+    display: none;
+}
+
+@media (max-width: 1185px) {
+    .nav-menu {
+        display: none;
+        /* normal menu hide */
+    }
+
+    .hamburger {
+        display: block;
+        /* hamburger show */
+    }
 }
