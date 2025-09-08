@@ -349,7 +349,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('About Viscadia')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //       ${activeTab === 'About Viscadia'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -381,7 +381,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Forecasting Expertise')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //       ${activeTab === 'Forecasting Expertise'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -460,7 +460,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Case Studies & White Papers')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //       ${activeTab === 'Case Studies & White Papers'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -491,7 +491,7 @@
 //                                 <Link href="/leadership/">
 //                                     <span
 //                                         onClick={() => handleTabClick('Leadership')}
-//                                         className={`relative inline-block py-8 text-base font-normal
+//                                         className={`relative inline-block text-base font-normal
 //         ${activeTab === 'Leadership'
 //                                                 ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                                 : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -510,7 +510,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick("Events & Webinars")}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //         ${activeTab === "Events & Webinars"
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -576,7 +576,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Join Viscadia')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //       ${activeTab === 'Join Viscadia'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -673,7 +673,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('About Viscadia')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //       ${activeTab === 'About Viscadia'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -703,7 +703,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Forecasting Expertise')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //       ${activeTab === 'Forecasting Expertise'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -779,7 +779,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Case Studies & White Papers')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //       ${activeTab === 'Case Studies & White Papers'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -807,7 +807,7 @@
 //                                 <Link href="/leadership/">
 //                                     <span
 //                                         onClick={() => handleTabClick('Leadership')}
-//                                         className={`relative inline-block py-8 text-base font-normal
+//                                         className={`relative inline-block text-base font-normal
 //         ${activeTab === 'Leadership'
 //                                                 ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                                 : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -825,7 +825,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Events & Webinars')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //         ${activeTab === 'Events & Webinars'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -886,7 +886,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Join Viscadia')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative inline-block text-base font-normal
 //       ${activeTab === 'Join Viscadia'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1072,7 +1072,8 @@ const CommonNavbar = () => {
                             </div>
                         </button>
                         {/* Desktop Menu */}
-                        <div className=" gap-4 flex flex-wrap ">
+                       <div className='flex items-center h-full'>
+                         <div className=" gap-4 flex flex-wrap h-[80px] py-3 justify-center items-center ">
                             {/* About Viscadia - Dropdown */}
                             <div
                                 className="relative group"
@@ -1081,7 +1082,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('About Viscadia')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative inline-block text-base font-normal
       ${activeTab === 'About Viscadia'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1111,7 +1112,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('Forecasting Expertise')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative inline-block text-base font-normal
       ${activeTab === 'Forecasting Expertise'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1187,7 +1188,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('Case Studies & White Papers')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative inline-block text-base font-normal
       ${activeTab === 'Case Studies & White Papers'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1215,7 +1216,7 @@ const CommonNavbar = () => {
                                 <Link href="/leadership/">
                                     <span
                                         onClick={() => handleTabClick('Leadership')}
-                                        className={`relative inline-block py-8 text-base font-normal
+                                        className={`relative inline-block text-base font-normal
         ${activeTab === 'Leadership'
                                                 ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                                 : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1233,7 +1234,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('Events & Webinars')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative inline-block text-base font-normal
         ${activeTab === 'Events & Webinars'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1294,7 +1295,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('Join Viscadia')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative inline-block text-base font-normal
       ${activeTab === 'Join Viscadia'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1316,12 +1317,13 @@ const CommonNavbar = () => {
                         </div>
                         {/* Desktop Contact Us Button */}
                         <Link href="/contactus">
-                            <div className=" md:block none  xl:items-center">
+                            <div className=" md:block none  xl:items-center ms-4">
                                 <button className="bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light">
                                     Contact Us
                                 </button>
                             </div>
                         </Link>
+                       </div>
                     </div>
                     {/* Mobile Menu with Smooth Transition */}
                     {isMobileMenuOpen && (
