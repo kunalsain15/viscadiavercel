@@ -447,9 +447,9 @@ const CommonNavbar = () => {
                 <div className="mx-auto">
                     <div className="flex justify-between items-center">
                         <div className="flex items-center">
-                            <div>
+                            <Link href={'/'}>
                                 <img src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg" className="w-full cursor-pointer h-[40px] xl:h-[54px]" alt="Flowbite Logo" />
-                            </div>
+                            </Link>
                         </div>
                         {/* Mobile menu button */}
                         <button
