@@ -70,3 +70,6 @@
     max-height: 500px;
     /* Adjust this value based on your content height */
 }
+.navlinksClass {
+    font-size: 11px !important;
+}
