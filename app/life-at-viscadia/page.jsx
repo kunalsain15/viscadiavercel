@@ -95,7 +95,7 @@ const PeopleFirstSection = () => {
             {/* Bottom Section */}
             <div className="text-center mt-14 mb-14">
                 <h2 className="text-[38px] font-light text-black mb-4">Do you fit in?</h2>
-                <Link href="/career">
+                <Link href="/careers">
                     <button className="font-light cursor-pointer tracking-wide text-white rounded-none px-6 py-3 bg-[#BD302B]">
                         Apply Now
                     </button>
