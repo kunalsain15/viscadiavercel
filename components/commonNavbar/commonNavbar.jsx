@@ -470,7 +470,7 @@ const CommonNavbar = () => {
                                 onMouseEnter={() => handleMouseEnter('about')}
                                 onMouseLeave={handleMouseLeave}
                             >
-                                <button
+                                <Link href={'/about-us'}
                                     onClick={() => handleTabClick('About Viscadia')}
                                     className={`relative inline-block py-8 text-base font-normal
       ${activeTab === 'About Viscadia'
@@ -479,7 +479,7 @@ const CommonNavbar = () => {
                                         }`}
                                 >
                                     About Viscadia
-                                </button>
+                                </Link>
                                 {activeDropdown === 'about' && (
                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
                                         <Link href="/core-values" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
