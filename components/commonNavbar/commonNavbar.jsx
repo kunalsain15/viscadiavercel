@@ -465,35 +465,58 @@ const CommonNavbar = () => {
                         {/* Desktop Menu */}
                         <div className="gap-4 flex flex-wrap items-center">
                             {/* About Viscadia - Dropdown */}
-                            <div
-                                className="relative group"
-                                onMouseEnter={() => handleMouseEnter('about')}
-                                onMouseLeave={handleMouseLeave}
-                            >
-                                <Link href={'/about-us'}
-                                    onClick={() => handleTabClick('About Viscadia')}
-                                    className={`relative inline-block py-8 text-base font-normal
-      ${activeTab === 'About Viscadia'
-                                            ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                                            : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-                                        }`}
-                                >
-                                    About Viscadia
-                                </Link>
-                                {activeDropdown === 'about' && (
-                                    <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
-                                        <Link href="/core-values" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
-                                            Our Core Values
-                                        </Link>
-                                        <Link href="/social-impact" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
-                                            Social Impact
-                                        </Link>
-                                        <Link href="/news-press-releases" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
-                                            Latest News and Press Releases
-                                        </Link>
-                                    </div>
-                                )}
-                            </div>
+                           <div
+    className="relative group"
+    onMouseEnter={() => handleMouseEnter('about')}
+    onMouseLeave={handleMouseLeave}
+>
+    <Link href={'/about-us'}
+        onClick={() => handleTabClick('About Viscadia')}
+        className={`relative inline-block py-8 text-base font-normal
+${activeTab === 'About Viscadia'
+    ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+    : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+}`}
+    >
+        About Viscadia
+    </Link>
+    {activeDropdown === 'about' && (
+        <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+            {/* Core Values - no dropdown */}
+            <Link href="/core-values" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                Our Core Values
+            </Link>
+
+            {/* Social Impact - now has sub-dropdown */}
+            <div className="relative group/social">
+                <Link href="/social-impact"
+                    className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                >
+                    Social Impact
+                </Link>
+                {/* Sub-dropdown opens on hover */}
+                <div className="absolute top-0 left-full hidden py-2 group-hover/social:block bg-white shadow-xl w-max z-50">
+                    <Link href="/charity-water"
+                        className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                    >
+                        Charity:water
+                    </Link>
+                    <Link href="/viscadia-volunteers"
+                        className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                    >
+                        Viscadia Volunteers
+                    </Link>
+                </div>
+            </div>
+
+            {/* Press Releases - regular link */}
+            <Link href="/news-press-releases" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                Latest News and Press Releases
+            </Link>
+        </div>
+    )}
+</div>
+
                             {/* Forecasting Expertise - Dropdown */}
                             <div
                                 className="relative group"
