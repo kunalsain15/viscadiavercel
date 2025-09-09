@@ -495,7 +495,7 @@ ${activeTab === 'About Viscadia'
                     Social Impact
                 </Link>
                 {/* Sub-dropdown opens on hover */}
-                <div className="absolute top-0 left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
+                <div className="absolute top-0  ms-1 left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
                     <Link href="/charity-water"
                         className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                     >
