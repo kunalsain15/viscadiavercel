@@ -472,7 +472,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('About Viscadia')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative cursor-pointer inline-block py-8 text-base font-normal
       ${activeTab === 'About Viscadia'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -502,7 +502,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('Forecasting Expertise')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative cursor-pointer inline-block py-8 text-base font-normal
       ${activeTab === 'Forecasting Expertise'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -511,11 +511,11 @@ const CommonNavbar = () => {
                                     Forecasting Expertise
                                 </button>
                                 {activeDropdown === 'forecasting' && (
-                                    <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+                                    <div className="absolute cursor-pointer tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
                                         {/* Custom Forecasting Solutions */}
-                                        <div className="relative group/custom">
+                                        <div className="relative cursor-pointer group/custom">
                                             <Link href="#"
-                                                className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                                                className="block cursor-pointer px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                             >
                                                 Custom Forecasting Solutions
                                             </Link>
@@ -571,7 +571,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('Case Studies & White Papers')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative cursor-pointer inline-block py-8 text-base font-normal
       ${activeTab === 'Case Studies & White Papers'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -617,7 +617,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('Events & Webinars')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative cursor-pointer inline-block py-8 text-base font-normal
         ${activeTab === 'Events & Webinars'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -650,23 +650,22 @@ const CommonNavbar = () => {
                                         </div>
                                         {/* WEBINARS DROPDOWN */}
                                         <div className="relative group/custom">
-                                            <a
-                                                href="#"
+                                            <Link href="/webinars"
                                                 className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                             >
                                                 Webinars
-                                            </a>
+                                            </Link>
                                             {/* SUB-DROPDOWN for Webinars */}
                                             <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
 
-                                                <Link href="/webinars/unpacking-vaccine-forecasting" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Unpacking Vaccine Forecasting: Key Market</Link>
-                                                <Link href="/webinars/the-devil-in-details" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">The Devil is in the Details – A Checklist</Link>
-                                                <Link href="/webinars/strategies-developing-global" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Strategies for Developing Successful Global</Link>
-                                                <Link href="/webinars/forecasting-cervical-cancer" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting Cervical Cancer</Link>
-                                                <Link href="/webinars/incorporating-risk-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Incorporating Risk in Early-Stage Forecasts</Link>
-                                                <Link href="/webinars/begin-with-end" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Begin with the End in Mind</Link>
+                                                <Link href="/webinars/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Unpacking Vaccine Forecasting: Key Market</Link>
+                                                <Link href="/webinars/developing_successful_eu_pharma_and_medtech_forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">The Devil is in the Details – A Checklist</Link>
+                                                <Link href="/webinars/strategies-for-developing-successful-global-med-tech-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Strategies for Developing Successful Global</Link>
+                                                <Link href="/webinars/forecasting-cervical-cancer-treatment-trends-and-events" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting Cervical Cancer</Link>
+                                                <Link href="/webinars/incorporating-risk-in-early-stage-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Incorporating Risk in Early-Stage Forecasts</Link>
+                                                <Link href="/webinars/begin-with-the-end-in-mind" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Begin with the End in Mind</Link>
                                                 <Link href="/webinars/estimating-bolus-patients" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Estimating Bolus Patients</Link>
-                                                <Link href="/webinars/breast-cancer-forecasting" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Breast Cancer Forecasting</Link>
+                                                <Link href="/webinars/breastcancerwebinar" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Breast Cancer Forecasting</Link>
                                             </div>
                                         </div>
                                     </div>
@@ -680,7 +679,7 @@ const CommonNavbar = () => {
                             >
                                 <button
                                     onClick={() => handleTabClick('Join Viscadia')}
-                                    className={`relative inline-block py-8 text-base font-normal
+                                    className={`relative cursor-pointer inline-block py-8 text-base font-normal
       ${activeTab === 'Join Viscadia'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -701,8 +700,8 @@ const CommonNavbar = () => {
                             </div>
                         </div>
                         {/* Desktop Contact Us Button */}
-                        <Link href="/contactus">
-                            <div className="md:block hidden items-center">
+                        <Link href="/contactus" className='cursor-pointer'>
+                            <div className="md:block cursor-pointer hidden items-center">
                                 <button className="bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light">
                                     Contact Us
                                 </button>
