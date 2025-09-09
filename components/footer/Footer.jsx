@@ -73,7 +73,7 @@ const Footer = () => {
                                 <li><Link href="/about-us/" className="text-white hover:text-gray-300 text-[16px] font-light">About Us</Link></li>
                                 <li><Link href="/leadership/" className="text-white hover:text-gray-300 text-[16px] font-light">Leadership</Link></li>
                                 <li><Link href="/life-at-viscadia" className="text-white hover:text-gray-300 text-[16px] font-light">Life at Viscadia</Link></li>
-                                <li><Link href="/join-viscadia/careers/" className="text-white hover:text-gray-300 text-[16px] font-light">Careers</Link></li>
+                                <li><Link href="/careers/" className="text-white hover:text-gray-300 text-[16px] font-light">Careers</Link></li>
                             </ul>
                         </div>
                     </div>
