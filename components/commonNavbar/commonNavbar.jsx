@@ -500,7 +500,7 @@ const CommonNavbar = () => {
                                 onMouseEnter={() => handleMouseEnter('forecasting')}
                                 onMouseLeave={handleMouseLeave}
                             >
-                                <button
+                                <Link href={'/expertise'}
                                     onClick={() => handleTabClick('Forecasting Expertise')}
                                     className={`relative inline-block py-8 text-base font-normal
       ${activeTab === 'Forecasting Expertise'
@@ -509,12 +509,12 @@ const CommonNavbar = () => {
                                         }`}
                                 >
                                     Forecasting Expertise
-                                </button>
+                                </Link>
                                 {activeDropdown === 'forecasting' && (
                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
                                         {/* Custom Forecasting Solutions */}
                                         <div className="relative group/custom">
-                                            <Link href="#"
+                                            <Link href="/forecasting-solutions"
                                                 className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                             >
                                                 Custom Forecasting Solutions
@@ -523,24 +523,24 @@ const CommonNavbar = () => {
                                             <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                                                 {/* Market Research */}
                                                 <div className="relative group/market">
-                                                    <Link href="#"
+                                                    <Link href="/market-research"
                                                         className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                                     >
                                                         Market Research
                                                     </Link>
-                                                    <Link href="#"
+                                                    <Link href="/models-and-platforms"
                                                         className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                                     >
                                                         Models & Platform
                                                     </Link>
-                                                    <Link href="#"
+                                                    <Link href="/cycle-support"
                                                         className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                                     >
                                                         Cycle Support
                                                     </Link>
                                                     {/* Sub-sub-dropdown */}
                                                     <div className="absolute top-0 left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
-                                                        <Link href="#"
+                                                        <Link href="/demand-studies"
                                                             className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                                         >
                                                             Demand Studies
@@ -550,12 +550,12 @@ const CommonNavbar = () => {
                                             </div>
                                         </div>
                                         {/* Other menu items */}
-                                        <Link href="#"
+                                        <Link href="/therapeutic-areas"
                                             className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                         >
                                             Forecasting in Therapeutic Areas
                                         </Link>
-                                        <Link href="#"
+                                        <Link href="/who-we-serve"
                                             className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                                         >
                                             Who We Serve – Clients and Partners
@@ -731,17 +731,17 @@ const CommonNavbar = () => {
                                 </div>
                                 {/* Forecasting Expertise */}
                                 <div className="w-full">
-                                    <button
+                                    <Link href={'/expertise'}
                                         onClick={() => handleTabClick('Forecasting Expertise')}
                                         className={`w-full text-left py-2 text-base font-normal ${activeTab === 'Forecasting Expertise' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
                                     >
                                         Forecasting Expertise
-                                    </button>
+                                    </Link>
                                     {activeTab === 'Forecasting Expertise' && (
                                         <div className="pl-4">
-                                            <Link href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Custom Forecasting Solutions</Link>
-                                            <Link href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting in Therapeutic Areas</Link>
-                                            <Link href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Who We Serve – Clients and Partners</Link>
+                                            <Link href="/forecasting-solutions" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Custom Forecasting Solutions</Link>
+                                            <Link href="/therapeutic-areas" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting in Therapeutic Areas</Link>
+                                            <Link href="/who-we-serve" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Who We Serve – Clients and Partners</Link>
                                         </div>
                                     )}
                                 </div>

@@ -1,0 +1,118 @@
+import Link from "next/link";
+import React from "react";
+
+const SectionOne = () => {
+  return (
+    <div>
+      <div className="h-[430px] w-full bg-black relative text-white">
+        <img
+          className="h-full w-full object-cover opacity-60"
+          autoPlay
+          muted
+          src="./aboutAssets/vis_hero_interior_ABOUT.gif"
+        />
+        {/* overlay text  */}
+        <div className="h-full w-full absolute top-0 left-0 z-10">
+          <div className="2xl:max-w-[1400px] md:max-w-[85%] flex justify-end h-[70%] flex-col mx-auto">
+            <h2 className="md:text-[33px] font-extralight">
+              Forecasting Solutions
+            </h2>
+            <h3 className=" text-[52px] leading-14 font-[300]">
+              Accurate forecasting for <br /> critical business needs
+            </h3>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#F1F1F1]">
+        <div className="min-h-[430px] md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex flex-col justify-center items-center">
+          <h3 className="text-[42px] mainColor font-light leading-[39px] text-center">
+            Decades of pharmaceutical and biotechnology experience have taught
+            us that forecasting models expose risks and opportunities.
+          </h3>
+          <p className="text-[33px] leading-[34px] text-center mainColor font-light mt-8">
+            Our forecasting platforms are carefully calibrated to support
+            real-time scenario planning and "what-if" analyses by allowing
+            cross-functional stakeholders to confidently characterize, compare
+            and contrast scenarios based on variable inputs.
+          </p>
+        </div>
+      </div>
+      <div className="min-h-[500px] flex items-center  py-8 2xl:max-w-[1400px] md:max-w-[85%] mx-auto">
+        <div className="grid w-full grid-cols-3 gap-3 mt-7  mx-auto">
+          <div className="min-h-[300px] px-3 items-center flex flex-col justify-between">
+            <div className="flex justify-center items-center flex-col">
+              <img
+                className="h-[80px] w-[80px] object-cover"
+                src="./forecastingSolutions/Market-Research-Icon-01-2-1-1-1.webp"
+                alt=""
+              />
+              <p className="text-center text-[26px] font-light mt-3">
+                Market Research
+              </p>
+              <p className="text-center text-[18px] font-light mt-2">
+                Explore how customized and <br /> cross-functional
+              </p>
+              <p className="text-center text-[18px] font-light ">
+                market research drives confidence <br /> with stakeholders
+              </p>
+            </div>
+            <Link
+              href={"/market-research"}
+              className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+            >
+              LEARN MORE
+            </Link>
+          </div>
+          <div className="min-h-[300px] px-3 items-center flex flex-col justify-between">
+            <div className="flex justify-center items-center flex-col">
+              <img
+                className="h-[80px] w-[80px] object-cover"
+                src="./forecastingSolutions/Platform-and-Modeling-Icon-03-1-1.webp"
+                alt=""
+              />
+              <p className="text-center text-[26px] font-light mt-3">
+                Models and Platforms
+              </p>
+              <p className="text-center text-[18px] font-light mt-2">
+                Leverage precision forecast models and platforms to make
+                critical decisions quickly and effectively, to meet and exceed
+                your growth objectives
+              </p>
+            </div>
+            <Link
+              href={"/models-and-platforms"}
+              className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+            >
+              LEARN MORE
+            </Link>
+          </div>
+          <div className="min-h-[300px] px-3 items-center flex flex-col justify-between">
+            <div className="flex justify-center items-center flex-col">
+              <img
+                className="h-[80px] w-[80px] object-cover"
+                src="./forecastingSolutions/Cycle-Suppost-Icon-01-1-1.webp"
+                alt=""
+              />
+              <p className="text-center text-[26px] font-light mt-3">
+                Cycle Support
+              </p>
+              <p className="text-center text-[18px] font-light mt-2">
+                Optimize your decision-making with comprehensive cycle support -
+                ensuring effective actions and clarity throughout the
+                forecasting journey
+              </p>
+            </div>
+            <Link
+              href={"/cycle-support"}
+              className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+            >
+              LEARN MORE
+            </Link>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default SectionOne;
