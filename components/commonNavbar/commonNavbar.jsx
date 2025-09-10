@@ -495,7 +495,7 @@ ${activeTab === 'About Viscadia'
                     Social Impact
                 </Link>
                 {/* Sub-dropdown opens on hover */}
-                <div className="absolute top-0  ms-1 left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
+                <div className="absolute top-0  ms-[2px] left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
                     <Link href="/charity-water"
                         className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
                     >
@@ -543,7 +543,7 @@ ${activeTab === 'About Viscadia'
                                                 Custom Forecasting Solutions
                                             </Link>
                                             {/* Sub-dropdown -> only on hover */}
-                                            <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                                            <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                                                 {/* Market Research */}
                                                 <div className="relative group/market">
                                                     <Link href="/market-research"
@@ -604,10 +604,10 @@ ${activeTab === 'About Viscadia'
                                 </button>
                                 {activeDropdown === 'casestudies' && (
                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
-                                        <Link href="/case-studies" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                        <Link href="/case-studies#case-study" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
                                             Case Studies
                                         </Link>
-                                        <Link href="/case-studies" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                        <Link href="/case-studies#white-paper" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
                                             White Papers
                                         </Link>
                                     </div>
@@ -658,7 +658,7 @@ ${activeTab === 'About Viscadia'
                                                 Events
                                             </Link>
                                             {/* SUB-DROPDOWN for Events */}
-                                            <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                                            <div className="absolute top-0 ms-[2px] left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
 
                                                 <Link href="/events/intellus-institute-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">INTELLUS INSTITUTE 2025</Link>
                                                 <Link href="/events/fpw-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">FPW 2025</Link>
@@ -679,7 +679,7 @@ ${activeTab === 'About Viscadia'
                                                 Webinars
                                             </Link>
                                             {/* SUB-DROPDOWN for Webinars */}
-                                            <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                                            <div className="absolute top-0 ms-[2px] left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
 
                                                 <Link href="/webinars/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Unpacking Vaccine Forecasting: Key Market</Link>
                                                 <Link href="/webinars/developing_successful_eu_pharma_and_medtech_forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">The Devil is in the Details – A Checklist</Link>
@@ -760,7 +760,7 @@ ${activeTab === 'About Viscadia'
                                         Forecasting Expertise
                                     </Link>
                                     {activeTab === 'Forecasting Expertise' && (
-                                        <div className="pl-4">
+                                        <div className="pl-4 ">
                                             <Link href="/forecasting-solutions" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Custom Forecasting Solutions</Link>
                                             <Link href="/therapeutic-areas" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting in Therapeutic Areas</Link>
                                             <Link href="/who-we-serve" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Who We Serve – Clients and Partners</Link>
@@ -777,8 +777,8 @@ ${activeTab === 'About Viscadia'
                                     </Link>
                                     {activeTab === 'Case Studies & White Papers' && (
                                         <div className="pl-4">
-                                            <Link href="/case-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Case Studies</Link>
-                                            <Link href="/case-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">White Papers</Link>
+                                            <Link href="/case-studies#case-study" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Case Studies</Link>
+                                            <Link href="/case-studies#case-study" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">White Papers</Link>
                                         </div>
                                     )}
                                 </div>
