@@ -19,9 +19,9 @@ const CaseStudyCards = () => {
       {pdfLink && (
         <DownloadWhitePaper subTitle={subTitle} setPdfLink={setPdfLink} pdfLink={pdfLink} />
       )}
-      <div className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 flex flex-wrap gap-10">
+      <div className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 grid grid-cols-3 gap-10">
         {caseStudyCardsData?.map((el,index) => (
-          <div key={index} className="w-[31%] min-h-[600px] bg-white flex flex-col">
+          <div key={index} className=" min-h-[600px] bg-white flex flex-col">
             <Link href={`/case-studies/${makeSlug(el?.title)}`} className="h-[350px] w-full">
               <img
                 src={el?.img}

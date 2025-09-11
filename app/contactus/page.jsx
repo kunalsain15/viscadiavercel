@@ -17,7 +17,7 @@ const ContactPage = () => {
         });
     };
 
-
+    
     const offices = [
         {
             id: 1,
