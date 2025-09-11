@@ -30,9 +30,9 @@
 //                 <div className="mx-auto">
 //                     <div className="flex justify-between items-center">
 //                         <div className="flex items-center">
-//                             <div>
-//                                 <img src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg" className="w-full h-[40px] xl:h-[54px]" alt="Flowbite Logo" />
-//                             </div>
+//                             <Link href={'/'}>
+//                                 <img src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg" className="w-full cursor-pointer h-[40px] xl:h-[54px]" alt="Flowbite Logo" />
+//                             </Link>
 //                         </div>
 //                         {/* Mobile menu button */}
 //                         <button
@@ -53,103 +53,119 @@
 //                                 onMouseEnter={() => handleMouseEnter('about')}
 //                                 onMouseLeave={handleMouseLeave}
 //                             >
-//                                 <button
+//                                 <Link href={'/about-us'}
 //                                     onClick={() => handleTabClick('About Viscadia')}
 //                                     className={`relative inline-block py-8 text-base font-normal
-//       ${activeTab === 'About Viscadia'
+// ${activeTab === 'About Viscadia'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
 //                                         }`}
 //                                 >
 //                                     About Viscadia
-//                                 </button>
+//                                 </Link>
 //                                 {activeDropdown === 'about' && (
 //                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+//                                         {/* Core Values - no dropdown */}
 //                                         <Link href="/core-values" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
 //                                             Our Core Values
 //                                         </Link>
-//                                          <Link href="/social-impact" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
-//                                             Social Impact
-//                                         </Link>
+
+//                                         {/* Social Impact - now has sub-dropdown */}
+//                                         <div className="relative group/social">
+//                                             <Link href="/social-impact"
+//                                                 className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+//                                             >
+//                                                 Social Impact
+//                                             </Link>
+//                                             {/* Sub-dropdown opens on hover */}
+//                                             <div className="absolute top-0  ms-1 left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
+//                                                 <Link href="/charity-water"
+//                                                     className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+//                                                 >
+//                                                     Charity:water
+//                                                 </Link>
+//                                                 <Link href="/viscadia-volunteers"
+//                                                     className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+//                                                 >
+//                                                     Viscadia Volunteers
+//                                                 </Link>
+//                                             </div>
+//                                         </div>
+
+//                                         {/* Press Releases - regular link */}
 //                                         <Link href="/news-press-releases" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
 //                                             Latest News and Press Releases
 //                                         </Link>
 //                                     </div>
 //                                 )}
 //                             </div>
+
 //                             {/* Forecasting Expertise - Dropdown */}
 //                             <div
 //                                 className="relative group"
 //                                 onMouseEnter={() => handleMouseEnter('forecasting')}
 //                                 onMouseLeave={handleMouseLeave}
 //                             >
-//                                 <button
+//                                 <Link href={'/expertise'}
 //                                     onClick={() => handleTabClick('Forecasting Expertise')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative cursor-pointer inline-block py-8 text-base font-normal
 //       ${activeTab === 'Forecasting Expertise'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
 //                                         }`}
 //                                 >
 //                                     Forecasting Expertise
-//                                 </button>
+//                                 </Link>
 //                                 {activeDropdown === 'forecasting' && (
-//                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+//                                     <div className="absolute cursor-pointer tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
 //                                         {/* Custom Forecasting Solutions */}
 //                                         <div className="relative group/custom">
-//                                             <a
-//                                                 href="#"
+//                                             <Link href="/forecasting-solutions"
 //                                                 className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                             >
 //                                                 Custom Forecasting Solutions
-//                                             </a>
+//                                             </Link>
 //                                             {/* Sub-dropdown -> only on hover */}
 //                                             <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
 //                                                 {/* Market Research */}
 //                                                 <div className="relative group/market">
-//                                                     <a
-//                                                         href="#"
+//                                                     <Link href="/market-research"
 //                                                         className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                                     >
 //                                                         Market Research
-//                                                     </a>
-//                                                     <a
-//                                                         href="#"
+//                                                     </Link>
+//                                                     <Link href="/models-and-platforms"
 //                                                         className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                                     >
 //                                                         Models & Platform
-//                                                     </a>
-//                                                     <a
-//                                                         href="#"
+//                                                     </Link>
+//                                                     <Link href="/cycle-support"
 //                                                         className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                                     >
 //                                                         Cycle Support
-//                                                     </a>
+//                                                     </Link>
 //                                                     {/* Sub-sub-dropdown */}
 //                                                     <div className="absolute top-0 left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
-//                                                         <a
-//                                                             href="#"
+//                                                         <Link href="/demand-studies"
 //                                                             className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                                         >
 //                                                             Demand Studies
-//                                                         </a>
+//                                                         </Link>
 //                                                     </div>
 //                                                 </div>
 //                                             </div>
 //                                         </div>
 //                                         {/* Other menu items */}
-//                                         <a
-//                                             href="#"
+//                                         <Link href="/therapeutic-areas"
 //                                             className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                         >
 //                                             Forecasting in Therapeutic Areas
-//                                         </a>
-//                                         <a
-//                                             href="#"
+//                                         </Link>
+//                                         <Link href="/who-we-serve"
 //                                             className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                         >
 //                                             Who We Serve – Clients and Partners
-//                                         </a>
+//                                         </Link>
 //                                     </div>
 //                                 )}
 //                             </div>
@@ -161,7 +177,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Case Studies & White Papers')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative cursor-pointer inline-block py-8 text-base font-normal
 //       ${activeTab === 'Case Studies & White Papers'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -207,7 +223,7 @@
 //                             >
 //                                 <button
 //                                     onClick={() => handleTabClick('Events & Webinars')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative cursor-pointer inline-block py-8 text-base font-normal
 //         ${activeTab === 'Events & Webinars'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -219,42 +235,43 @@
 //                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
 //                                         {/* EVENTS DROPDOWN */}
 //                                         <div className="relative group/custom">
-//                                             <a
-//                                                 href="/events"
+//                                             <Link href="/events"
 //                                                 className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                             >
 //                                                 Events
-//                                             </a>
+//                                             </Link>
 //                                             {/* SUB-DROPDOWN for Events */}
 //                                             <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-//                                                 <a href="/events/intellus-institute-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">INTELLUS INSTITUTE 2025</a>
-//                                                 <a href="/events/fpw-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">FPW 2025</a>
-//                                                 <a href="/events/bio-international-convention-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">BIO 2025</a>
-//                                                 <a href="/events/pmsa-usa-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">PMSA USA 2025</a>
-//                                                 <a href="/events/pmrc-eu-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">PMRC EU 2025</a>
-//                                                 <a href="/events/intellus-summit-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">INTELLUS SUMMIT 2025</a>
-//                                                 <a href="/events/pmrc-usa-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">PMRC USA 2025</a>
-//                                                 <a href="/events/new-product-planning-summit" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">NPP 2024</a>
+
+//                                                 <Link href="/events/intellus-institute-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">INTELLUS INSTITUTE 2025</Link>
+//                                                 <Link href="/events/fpw-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">FPW 2025</Link>
+//                                                 <Link href="/events/bio-international-convention-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">BIO 2025</Link>
+//                                                 <Link href="/events/pmsa-usa-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">PMSA USA 2025</Link>
+//                                                 <Link href="/events/pmrc-eu-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">PMRC EU 2025</Link>
+//                                                 <Link href="/events/intellus-summit-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">INTELLUS SUMMIT 2025</Link>
+//                                                 <Link href="/events/pmrc-usa-2025" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">PMRC USA 2025</Link>
+//                                                 <Link href="/events/new-product-planning-summit" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">NPP 2024</Link>
+
 //                                             </div>
 //                                         </div>
 //                                         {/* WEBINARS DROPDOWN */}
 //                                         <div className="relative group/custom">
-//                                             <a
-//                                                 href="#"
+//                                             <Link href="/webinars"
 //                                                 className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
 //                                             >
 //                                                 Webinars
-//                                             </a>
+//                                             </Link>
 //                                             {/* SUB-DROPDOWN for Webinars */}
 //                                             <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-//                                                 <a href="/webinars/unpacking-vaccine-forecasting" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Unpacking Vaccine Forecasting: Key Market</a>
-//                                                 <a href="/webinars/the-devil-in-details" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">The Devil is in the Details – A Checklist</a>
-//                                                 <a href="/webinars/strategies-developing-global" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Strategies for Developing Successful Global</a>
-//                                                 <a href="/webinars/forecasting-cervical-cancer" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting Cervical Cancer</a>
-//                                                 <a href="/webinars/incorporating-risk-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Incorporating Risk in Early-Stage Forecasts</a>
-//                                                 <a href="/webinars/begin-with-end" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Begin with the End in Mind</a>
-//                                                 <a href="/webinars/estimating-bolus-patients" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Estimating Bolus Patients</a>
-//                                                 <a href="/webinars/breast-cancer-forecasting" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Breast Cancer Forecasting</a>
+
+//                                                 <Link href="/webinars/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Unpacking Vaccine Forecasting: Key Market</Link>
+//                                                 <Link href="/webinars/developing_successful_eu_pharma_and_medtech_forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">The Devil is in the Details – A Checklist</Link>
+//                                                 <Link href="/webinars/strategies-for-developing-successful-global-med-tech-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Strategies for Developing Successful Global</Link>
+//                                                 <Link href="/webinars/forecasting-cervical-cancer-treatment-trends-and-events" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting Cervical Cancer</Link>
+//                                                 <Link href="/webinars/incorporating-risk-in-early-stage-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Incorporating Risk in Early-Stage Forecasts</Link>
+//                                                 <Link href="/webinars/begin-with-the-end-in-mind" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Begin with the End in Mind</Link>
+//                                                 <Link href="/webinars/estimating-bolus-patients" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Estimating Bolus Patients</Link>
+//                                                 <Link href="/webinars/breastcancerwebinar" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Breast Cancer Forecasting</Link>
 //                                             </div>
 //                                         </div>
 //                                     </div>
@@ -266,16 +283,16 @@
 //                                 onMouseEnter={() => handleMouseEnter('join')}
 //                                 onMouseLeave={handleMouseLeave}
 //                             >
-//                                 <button
+//                                 <Link href={'/join-viscadia'}
 //                                     onClick={() => handleTabClick('Join Viscadia')}
-//                                     className={`relative inline-block py-8 text-base font-normal
+//                                     className={`relative cursor-pointer inline-block py-8 text-base font-normal
 //       ${activeTab === 'Join Viscadia'
 //                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
 //                                             : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
 //                                         }`}
 //                                 >
 //                                     Join Viscadia
-//                                 </button>
+//                                 </Link>
 //                                 {activeDropdown === 'join' && (
 //                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
 //                                         <Link href="/life-at-viscadia" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
@@ -289,8 +306,8 @@
 //                             </div>
 //                         </div>
 //                         {/* Desktop Contact Us Button */}
-//                         <Link href="/contactus">
-//                             <div className="md:block hidden items-center">
+//                         <Link href="/contactus" className='cursor-pointer'>
+//                             <div className="md:block cursor-pointer hidden items-center">
 //                                 <button className="bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light">
 //                                     Contact Us
 //                                 </button>
@@ -319,17 +336,17 @@
 //                                 </div>
 //                                 {/* Forecasting Expertise */}
 //                                 <div className="w-full">
-//                                     <button
+//                                     <Link href={'/expertise'}
 //                                         onClick={() => handleTabClick('Forecasting Expertise')}
 //                                         className={`w-full text-left py-2 text-base font-normal ${activeTab === 'Forecasting Expertise' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
 //                                     >
 //                                         Forecasting Expertise
-//                                     </button>
+//                                     </Link>
 //                                     {activeTab === 'Forecasting Expertise' && (
 //                                         <div className="pl-4">
-//                                             <a href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Custom Forecasting Solutions</a>
-//                                             <a href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting in Therapeutic Areas</a>
-//                                             <a href="#" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Who We Serve – Clients and Partners</a>
+//                                             <Link href="/forecasting-solutions" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Custom Forecasting Solutions</Link>
+//                                             <Link href="/therapeutic-areas" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting in Therapeutic Areas</Link>
+//                                             <Link href="/who-we-serve" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Who We Serve – Clients and Partners</Link>
 //                                         </div>
 //                                     )}
 //                                 </div>
@@ -367,8 +384,8 @@
 //                                     </button>
 //                                     {activeTab === 'Events & Webinars' && (
 //                                         <div className="pl-4">
-//                                             <a href="/events" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Events</a>
-//                                             <a href="/webinars" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Webinars</a>
+//                                             <Link href="/events" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Events</Link>
+//                                             <Link href="/webinars" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Webinars</Link>
 //                                         </div>
 //                                     )}
 //                                 </div>
@@ -416,6 +433,12 @@
 
 
 
+
+
+
+
+
+
 "use client"
 import Link from 'next/link';
 import React, { useState } from 'react';
@@ -424,6 +447,18 @@ const CommonNavbar = () => {
     const [activeDropdown, setActiveDropdown] = useState(null);
     const [activeTab, setActiveTab] = useState('');
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+    // Mobile specific states for nested menus
+    const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
+    const [mobileSocialOpen, setMobileSocialOpen] = useState(false);
+    const [mobileForecastingOpen, setMobileForecastingOpen] = useState(false);
+    const [mobileCustomOpen, setMobileCustomOpen] = useState(false);
+    const [mobileMarketOpen, setMobileMarketOpen] = useState(false);
+    const [mobileCaseStudiesOpen, setMobileCaseStudiesOpen] = useState(false);
+    const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] = useState(false);
+    const [mobileEventsOpen, setMobileEventsOpen] = useState(false);
+    const [mobileWebinarsOpen, setMobileWebinarsOpen] = useState(false);
+    const [mobileJoinOpen, setMobileJoinOpen] = useState(false);
 
     const handleMouseEnter = (dropdown) => {
         setActiveDropdown(dropdown);
@@ -442,13 +477,13 @@ const CommonNavbar = () => {
     };
 
     return (
-        <div className="relative px-5 xl:px-10 py-1">
-            <nav className="bg-white relative z-50">
+        <div className="relative px-5  xl:px-10 py-1">
+            <nav className="bg-white relative z-50 ">
                 <div className="mx-auto">
                     <div className="flex justify-between items-center">
                         <div className="flex items-center">
                             <Link href={'/'}>
-                                <img src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg" className="w-full cursor-pointer h-[40px] xl:h-[54px]" alt="Flowbite Logo" />
+                                <img src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg" className="w-full logonavbar cursor-pointer h-[30px] xl:h-[54px]" alt="Flowbite Logo" />
                             </Link>
                         </div>
                         {/* Mobile menu button */}
@@ -463,59 +498,59 @@ const CommonNavbar = () => {
                             </div>
                         </button>
                         {/* Desktop Menu */}
-                        <div className="gap-4 flex flex-wrap items-center">
+                        <div className="gap-4 desktopmenu flex items-center">
                             {/* About Viscadia - Dropdown */}
-                           <div
-    className="relative group"
-    onMouseEnter={() => handleMouseEnter('about')}
-    onMouseLeave={handleMouseLeave}
->
-    <Link href={'/about-us'}
-        onClick={() => handleTabClick('About Viscadia')}
-        className={`relative inline-block py-8 text-base font-normal
+                            <div
+                                className="relative group"
+                                onMouseEnter={() => handleMouseEnter('about')}
+                                onMouseLeave={handleMouseLeave}
+                            >
+                                <Link href={'/about-us'}
+                                    onClick={() => handleTabClick('About Viscadia')}
+                                    className={`relative inline-block py-8 text-base font-normal
 ${activeTab === 'About Viscadia'
-    ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-    : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-}`}
-    >
-        About Viscadia
-    </Link>
-    {activeDropdown === 'about' && (
-        <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
-            {/* Core Values - no dropdown */}
-            <Link href="/core-values" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
-                Our Core Values
-            </Link>
+                                            ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                                            : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                                        }`}
+                                >
+                                    About Viscadia
+                                </Link>
+                                {activeDropdown === 'about' && (
+                                    <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+                                        {/* Core Values - no dropdown */}
+                                        <Link href="/core-values" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                            Our Core Values
+                                        </Link>
 
-            {/* Social Impact - now has sub-dropdown */}
-            <div className="relative group/social">
-                <Link href="/social-impact"
-                    className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
-                >
-                    Social Impact
-                </Link>
-                {/* Sub-dropdown opens on hover */}
-                <div className="absolute top-0  ms-1 left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
-                    <Link href="/charity-water"
-                        className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
-                    >
-                        Charity:water
-                    </Link>
-                    <Link href="/viscadia-volunteers"
-                        className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
-                    >
-                        Viscadia Volunteers
-                    </Link>
-                </div>
-            </div>
+                                        {/* Social Impact - now has sub-dropdown */}
+                                        <div className="relative group/social">
+                                            <Link href="/social-impact"
+                                                className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                                            >
+                                                Social Impact
+                                            </Link>
+                                            {/* Sub-dropdown opens on hover */}
+                                            <div className="absolute top-0  ms-1 left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
+                                                <Link href="/charity-water"
+                                                    className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                                                >
+                                                    Charity:water
+                                                </Link>
+                                                <Link href="/viscadia-volunteers"
+                                                    className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                                                >
+                                                    Viscadia Volunteers
+                                                </Link>
+                                            </div>
+                                        </div>
 
-            {/* Press Releases - regular link */}
-            <Link href="/news-press-releases" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
-                Latest News and Press Releases
-            </Link>
-        </div>
-    )}
-</div>
+                                        {/* Press Releases - regular link */}
+                                        <Link href="/news-press-releases" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                            Latest News and Press Releases
+                                        </Link>
+                                    </div>
+                                )}
+                            </div>
 
                             {/* Forecasting Expertise - Dropdown */}
                             <div
@@ -551,16 +586,6 @@ ${activeTab === 'About Viscadia'
                                                     >
                                                         Market Research
                                                     </Link>
-                                                    <Link href="/models-and-platforms"
-                                                        className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
-                                                    >
-                                                        Models & Platform
-                                                    </Link>
-                                                    <Link href="/cycle-support"
-                                                        className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
-                                                    >
-                                                        Cycle Support
-                                                    </Link>
                                                     {/* Sub-sub-dropdown */}
                                                     <div className="absolute top-0 left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
                                                         <Link href="/demand-studies"
@@ -570,6 +595,16 @@ ${activeTab === 'About Viscadia'
                                                         </Link>
                                                     </div>
                                                 </div>
+                                                <Link href="/models-and-platforms"
+                                                    className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                                                >
+                                                    Models & Platform
+                                                </Link>
+                                                <Link href="/cycle-support"
+                                                    className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B] whitespace-nowrap"
+                                                >
+                                                    Cycle Support
+                                                </Link>
                                             </div>
                                         </div>
                                         {/* Other menu items */}
@@ -681,10 +716,10 @@ ${activeTab === 'About Viscadia'
                                             {/* SUB-DROPDOWN for Webinars */}
                                             <div className="absolute top-0 left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
 
-                                                <Link href="/webinars/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Unpacking Vaccine Forecasting: Key Market</Link>
-                                                <Link href="/webinars/developing_successful_eu_pharma_and_medtech_forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">The Devil is in the Details – A Checklist</Link>
-                                                <Link href="/webinars/strategies-for-developing-successful-global-med-tech-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Strategies for Developing Successful Global</Link>
-                                                <Link href="/webinars/forecasting-cervical-cancer-treatment-trends-and-events" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting Cervical Cancer</Link>
+                                                <Link href="/webinars/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Unpacking Vaccine Forecasting: Key Market Insights and Forecast Modeling Fundamentals</Link>
+                                                <Link href="/webinars/developing_successful_eu_pharma_and_medtech_forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">The Devil is in the Details – A Checklist for Developing Successful EU Pharma and MedTech Forecasts</Link>
+                                                <Link href="/webinars/strategies-for-developing-successful-global-med-tech-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Strategies for Developing Successful Global Med Tech Forecasts</Link>
+                                                <Link href="/webinars/forecasting-cervical-cancer-treatment-trends-and-events" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting Cervical Cancer Treatment Trends and Events</Link>
                                                 <Link href="/webinars/incorporating-risk-in-early-stage-forecasts" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Incorporating Risk in Early-Stage Forecasts</Link>
                                                 <Link href="/webinars/begin-with-the-end-in-mind" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Begin with the End in Mind</Link>
                                                 <Link href="/webinars/estimating-bolus-patients" className="block px-4 py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Estimating Bolus Patients</Link>
@@ -723,9 +758,9 @@ ${activeTab === 'About Viscadia'
                             </div>
                         </div>
                         {/* Desktop Contact Us Button */}
-                        <Link href="/contactus" className='cursor-pointer'>
-                            <div className="md:block cursor-pointer hidden items-center">
-                                <button className="bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light">
+                        <Link href="/contactus" className='cursor-pointer ContactUs'>
+                            <div className=" cursor-pointer items-center">
+                                <button className="bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-3 xl:px-5 py-1 text-base font-light">
                                     Contact Us
                                 </button>
                             </div>
@@ -737,111 +772,255 @@ ${activeTab === 'About Viscadia'
                             <div className="flex flex-col items-start p-4">
                                 {/* About Viscadia */}
                                 <div className="w-full">
-                                    <Link href={'/about-us'}
-                                        onClick={() => handleTabClick('About Viscadia')}
-                                        className={`w-full text-left py-2 text-base font-normal ${activeTab === 'About Viscadia' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
+                                    <button
+                                        onClick={() => setMobileAboutOpen(!mobileAboutOpen)}
+                                        className="w-full text-left py-2 text-base font-normal text-[#63666A] hover:text-[#BD302B]"
                                     >
                                         About Viscadia
-                                    </Link>
-                                    {activeTab === 'About Viscadia' && (
+                                    </button>
+                                    {mobileAboutOpen && (
                                         <div className="pl-4">
-                                            <Link href={'/core-values'} className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Our Core Values</Link>
-                                            <Link href={'/social-impact'} className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Social Impact</Link>
-                                            <Link href={'/news-press-releases'} className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Latest News and Press Releases</Link>
+                                            <Link href="/core-values" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                Our Core Values
+                                            </Link>
+                                            <div className="w-full">
+                                                <button
+                                                    onClick={() => setMobileSocialOpen(!mobileSocialOpen)}
+                                                    className="w-full text-left py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                                >
+                                                    Social Impact
+                                                </button>
+                                                {mobileSocialOpen && (
+                                                    <div className="pl-4">
+                                                        <Link href="/charity-water" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Charity:water
+                                                        </Link>
+                                                        <Link href="/viscadia-volunteers" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Viscadia Volunteers
+                                                        </Link>
+                                                    </div>
+                                                )}
+                                            </div>
+                                            <Link href="/news-press-releases" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                Latest News and Press Releases
+                                            </Link>
                                         </div>
                                     )}
                                 </div>
+
                                 {/* Forecasting Expertise */}
                                 <div className="w-full">
-                                    <Link href={'/expertise'}
-                                        onClick={() => handleTabClick('Forecasting Expertise')}
-                                        className={`w-full text-left py-2 text-base font-normal ${activeTab === 'Forecasting Expertise' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
+                                    <button
+                                        onClick={() => setMobileForecastingOpen(!mobileForecastingOpen)}
+                                        className="w-full text-left py-2 text-base font-normal text-[#63666A] hover:text-[#BD302B]"
                                     >
                                         Forecasting Expertise
-                                    </Link>
-                                    {activeTab === 'Forecasting Expertise' && (
+                                    </button>
+                                    {mobileForecastingOpen && (
                                         <div className="pl-4">
-                                            <Link href="/forecasting-solutions" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Custom Forecasting Solutions</Link>
-                                            <Link href="/therapeutic-areas" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Forecasting in Therapeutic Areas</Link>
-                                            <Link href="/who-we-serve" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Who We Serve – Clients and Partners</Link>
+                                            <div className="w-full">
+                                                <button
+                                                    onClick={() => setMobileCustomOpen(!mobileCustomOpen)}
+                                                    className="w-full text-left py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                                >
+                                                    Custom Forecasting Solutions
+                                                </button>
+                                                {mobileCustomOpen && (
+                                                    <div className="pl-4">
+                                                        <div className="w-full">
+                                                            <button
+                                                                onClick={() => setMobileMarketOpen(!mobileMarketOpen)}
+                                                                className="w-full text-left py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                                            >
+                                                                Market Research
+                                                            </button>
+                                                            {mobileMarketOpen && (
+                                                                <div className="pl-4">
+                                                                    <Link href="/demand-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                                        Demand Studies
+                                                                    </Link>
+                                                                </div>
+                                                            )}
+                                                        </div>
+                                                        <Link href="/models-and-platforms" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Models & Platform
+                                                        </Link>
+                                                        <Link href="/cycle-support" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Cycle Support
+                                                        </Link>
+                                                    </div>
+                                                )}
+                                            </div>
+                                            <Link href="/therapeutic-areas" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                Forecasting in Therapeutic Areas
+                                            </Link>
+                                            <Link href="/who-we-serve" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                Who We Serve – Clients and Partners
+                                            </Link>
                                         </div>
                                     )}
                                 </div>
+
                                 {/* Case Studies & White Papers */}
                                 <div className="w-full">
-                                    <Link href={'/case-studies'}
-                                        onClick={() => handleTabClick('Case Studies & White Papers')}
-                                        className={`w-full text-left py-2 text-base font-normal ${activeTab === 'Case Studies & White Papers' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
+                                    <button
+                                        onClick={() => setMobileCaseStudiesOpen(!mobileCaseStudiesOpen)}
+                                        className="w-full text-left py-2 text-base font-normal text-[#63666A] hover:text-[#BD302B]"
                                     >
                                         Case Studies & White Papers
-                                    </Link>
-                                    {activeTab === 'Case Studies & White Papers' && (
+                                    </button>
+                                    {mobileCaseStudiesOpen && (
                                         <div className="pl-4">
-                                            <Link href="/case-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Case Studies</Link>
-                                            <Link href="/case-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">White Papers</Link>
+                                            <Link href="/case-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                Case Studies
+                                            </Link>
+                                            <Link href="/case-studies" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                White Papers
+                                            </Link>
                                         </div>
                                     )}
                                 </div>
+
                                 {/* Leadership */}
-                                <Link href="/leadership/">
-                                    <span
-                                        onClick={() => handleTabClick('Leadership')}
-                                        className={`block py-2 text-base font-normal ${activeTab === 'Leadership' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
-                                    >
-                                        Leadership
-                                    </span>
+                                <Link href="/leadership/" className="py-2 text-base font-normal text-[#63666A] hover:text-[#BD302B]">
+                                    Leadership
                                 </Link>
+
                                 {/* Events & Webinars */}
                                 <div className="w-full">
                                     <button
-                                        onClick={() => handleTabClick('Events & Webinars')}
-                                        className={`w-full text-left py-2 text-base font-normal ${activeTab === 'Events & Webinars' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
+                                        onClick={() => setMobileEventsWebinarsOpen(!mobileEventsWebinarsOpen)}
+                                        className="w-full text-left py-2 text-base font-normal text-[#63666A] hover:text-[#BD302B]"
                                     >
                                         Events & Webinars
                                     </button>
-                                    {activeTab === 'Events & Webinars' && (
+                                    {mobileEventsWebinarsOpen && (
                                         <div className="pl-4">
-                                            <Link href="/events" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Events</Link>
-                                            <Link href="/webinars" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Webinars</Link>
+                                            {/* EVENTS */}
+                                            <div className="w-full">
+                                                <button
+                                                    onClick={() => setMobileEventsOpen(!mobileEventsOpen)}
+                                                    className="w-full text-left py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                                >
+                                                    Events
+                                                </button>
+                                                {mobileEventsOpen && (
+                                                    <div className="pl-4">
+                                                        <Link href="/events/intellus-institute-2025" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            INTELLUS INSTITUTE 2025
+                                                        </Link>
+                                                        <Link href="/events/fpw-2025" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            FPW 2025
+                                                        </Link>
+                                                        <Link href="/events/bio-international-convention-2025" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            BIO 2025
+                                                        </Link>
+                                                        <Link href="/events/pmsa-usa-2025" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            PMSA USA 2025
+                                                        </Link>
+                                                        <Link href="/events/pmrc-eu-2025" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            PMRC EU 2025
+                                                        </Link>
+                                                        <Link href="/events/intellus-summit-2025" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            INTELLUS SUMMIT 2025
+                                                        </Link>
+                                                        <Link href="/events/pmrc-usa-2025" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            PMRC USA 2025
+                                                        </Link>
+                                                        <Link href="/events/new-product-planning-summit" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            NPP 2024
+                                                        </Link>
+                                                    </div>
+                                                )}
+                                            </div>
+
+                                            {/* WEBINARS */}
+                                            <div className="w-full">
+                                                <button
+                                                    onClick={() => setMobileWebinarsOpen(!mobileWebinarsOpen)}
+                                                    className="w-full text-left py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                                >
+                                                    Webinars
+                                                </button>
+                                                {mobileWebinarsOpen && (
+                                                    <div className="pl-4">
+                                                        <Link href="/webinars/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Unpacking Vaccine Forecasting: Key Market Insights and Forecast Modeling Fundamentals
+                                                        </Link>
+                                                        <Link href="/webinars/developing_successful_eu_pharma_and_medtech_forecasts" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            The Devil is in the Details – A Checklist for Developing Successful EU Pharma and MedTech Forecasts
+                                                        </Link>
+                                                        <Link href="/webinars/strategies-for-developing-successful-global-med-tech-forecasts" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Strategies for Developing Successful Global Med Tech Forecasts
+                                                        </Link>
+                                                        <Link href="/webinars/forecasting-cervical-cancer-treatment-trends-and-events" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Forecasting Cervical Cancer Treatment Trends and Events
+                                                        </Link>
+                                                        <Link href="/webinars/incorporating-risk-in-early-stage-forecasts" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Incorporating Risk in Early-Stage Forecasts
+                                                        </Link>
+                                                        <Link href="/webinars/begin-with-the-end-in-mind" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Begin with the End in Mind
+                                                        </Link>
+                                                        <Link href="/webinars/estimating-bolus-patients" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Estimating Bolus Patients
+                                                        </Link>
+                                                        <Link href="/webinars/breastcancerwebinar" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                            Breast Cancer Forecasting
+                                                        </Link>
+                                                    </div>
+                                                )}
+                                            </div>
                                         </div>
                                     )}
                                 </div>
+
                                 {/* Join Viscadia */}
                                 <div className="w-full">
                                     <button
-                                        onClick={() => handleTabClick('Join Viscadia')}
-                                        className={`w-full text-left py-2 text-base font-normal ${activeTab === 'Join Viscadia' ? 'text-gray-900' : 'text-[#BD302B] hover:text-red-600'}`}
+                                        onClick={() => setMobileJoinOpen(!mobileJoinOpen)}
+                                        className="w-full text-left py-2 text-base font-normal text-[#63666A] hover:text-[#BD302B]"
                                     >
                                         Join Viscadia
                                     </button>
-                                    {activeTab === 'Join Viscadia' && (
+                                    {mobileJoinOpen && (
                                         <div className="pl-4">
-                                            <Link href="/life-at-viscadia" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Life at Viscadia</Link>
-                                            <Link href="/careers" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">Careers</Link>
+                                            <Link href="/life-at-viscadia" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                Life at Viscadia
+                                            </Link>
+                                            <Link href="/careers" className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]">
+                                                Careers
+                                            </Link>
                                         </div>
                                     )}
                                 </div>
+
                                 {/* Contact Us */}
-                                <Link href="/contactus ">
-                                    <button className="w-full  bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light mt-2">
+                                <Link href="/contactus">
+                                    <button className="w-full bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light mt-2">
                                         Contact Us
                                     </button>
                                 </Link>
                             </div>
                         </div>
                     )}
+
                 </div>
             </nav>
             <style jsx>{`
-                @media (max-width: 1185px) {
-                    .flex.flex-wrap {
-                        display: none;
-                    }
-                    .md\\:block.hidden {
-                        display: none;
-                    }
-                }
-            `}</style>
+                 @media (max-width: 1022px) {
+                     .flex.flex-wrap {
+                         display: none;
+                     }
+                     .md\\:block.hidden {
+                         display: none;
+                     }
+                 }
+             `}
+
+
+            </style>
+
         </div>
     );
 };

@@ -871,7 +871,7 @@ communication, and real-world evidence integration.`,
                 speaker: "Presenting Speaker",
 
                 imgone:
-                    "/events/anindyasight.webp",
+                    "/events/anindy.webp",
                 headerone: "Anindya Roy",
                 headertwo: "Principal, Viscadia",
                 headerthree:
@@ -1024,7 +1024,7 @@ communication, and real-world evidence integration.`,
                         <img
                             src={event.bgimageone}
                             alt="Background One"
-                            className="w-full h-full object-cover"
+                            className="w-full h-full "
                         />
                     ) : event.bgimagetwo ? (
                         // Second background with overlay badge
@@ -1032,7 +1032,7 @@ communication, and real-world evidence integration.`,
                             <img
                                 src={event.bgimagetwo}
                                 alt="Background Two"
-                                className="w-full h-full object-cover"
+                                className="w-full h-full "
                             />
                             {event.bookameeting && (
                                 <img

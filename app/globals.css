@@ -8,6 +8,14 @@
     font-family: "Roboto";
 }
 
+body {
+    overflow-x: hidden;
+    /* Horizontal scroll band */
+    overflow-y: auto;
+    /* Vertical scroll allow */
+}
+
+
 .RolesandResponsibilities {
     font-family: 'Open Sans', sans-serif;
     font-weight: 600;
@@ -24,9 +32,11 @@
 .mainColor {
     color: #BD302B;
 }
+
 .mainBg:hover {
     background-color: #a70d08;
 }
+
 .dflex {
     display: flex !important;
 }
@@ -84,14 +94,42 @@
     display: none;
 }
 
-@media (max-width: 1185px) {
+.logonavbar {
+    display: block;
+}
+
+@media (min-width: 1023px) and (max-width: 1143px) {
+    .logonavbar {
+        display: none;
+    }
+}
+
+
+.ContactUs {
+    display: block;
+}
+
+@media (max-width: 1023px) {
     .nav-menu {
         display: none;
-        /* normal menu hide */
     }
+
+    .ContactUs {
+        display: none;
+    }
+
+    .desktopmenu {
+        display: none;
+    }
+
 
     .hamburger {
         display: block;
         /* hamburger show */
     }
 }
+
+
+
+
+/**************************/

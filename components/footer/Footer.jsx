@@ -44,11 +44,11 @@ const Footer = () => {
                             </a>
                         </div>
                         <div className="mb-4 text-center md:text-left">
-                            <a href="/contactus" className="text-[14px] mt-10 inline-block px-4 py-2 text-sm font-medium text-white bg-[#BD302B] transition-all duration-300 border">
+                            <a href="/contactus" className="text-[14px] font-light mt-10 inline-block px-5 py-2 text-sm  text-white bg-[#BD302B] transition-all duration-300 border">
                                 Contact Us
                             </a>
                         </div>
-                        <p className="text-[14px] font-arial font-light">
+                        <p className="text-base font-arial font-light">
                             United States | Switzerland | India
                         </p>
                     </div>
@@ -61,7 +61,7 @@ const Footer = () => {
                             <ul className="space-y-2 text-center md:text-left">
                                 <li><Link href="/case-studies/" className="text-white hover:text-gray-300 text-[16px] font-light">Case Studies</Link></li>
                                 <li><Link href="/expertise/" className="text-white hover:text-gray-300 text-[16px] font-light">Our Expertise</Link></li>
-                                <li><Link href="/events" className="text-white hover:text-gray-300 text-[16px] font-light">Events</Link></li>
+                                <li><Link href="/view-2" className="text-white hover:text-gray-300 text-[16px] font-light">Events</Link></li>
                                 <li><Link href="/webinars/" className="text-white hover:text-gray-300 text-[16px] font-light">Webinars</Link></li>
                             </ul>
                         </div>

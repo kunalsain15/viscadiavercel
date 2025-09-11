@@ -40,7 +40,7 @@ const Page = ({ params = {} }) => {
             id: 5,
             title: "PMRC EU 2025",
             slug: "pmrc-eu-2025",
-            image: "/events/Tile-Banner-512x384.png",
+            image: "/events/Munich-Image.png",
             description:
                 "The Pharma Market Research Conference is the key to uncovering knowledge and developing new business relationships. All the major players in the pharmaceutical industry are very well-represented. However, we also take great measures to make sure this conference remains intimate and exclusive. For example, the limited exhibitor spots are available to only premier providers. This helps ensure a high-quality and productive event for everyone attending.",
         },
@@ -48,7 +48,7 @@ const Page = ({ params = {} }) => {
             id: 6,
             title: "Intellus Summit 2025",
             slug: "intellus-summit-2025",
-            image: "/events/fpw2025_tile.png",
+            image: "/events/Intellus-Summit.png",
             description:
                 "Insights and analytics professionals enable our health organizations to make informed decisions, solve complex problems, and navigate challenges effectively by leveraging a unified and coherent understanding of our business and customers. This requires in-depth analysis, contextual understanding, critical and strategic thinking, and synthesis of diverse sources.",
         },
@@ -56,15 +56,15 @@ const Page = ({ params = {} }) => {
             id: 7,
             title: "PMRC USA 2025",
             slug: "pmrc-usa-2025",
-            image: "/events/BIO_Boston.png",
+            image: "/events/New-Jersey-1-1.png",
             description:
                 "Explore the Pharma Market Research Conference with practical sessions led by seasoned professionals. In MasterClasses, presentations, panels, and roundtables, gain insights into pharmaceutical trends and market dynamics. Join discussions, collaborate in roundtables, and experience a conference that goes beyond the ordinary.",
         },
         {
             id: 8,
             title: "NPP 2024",
-            slug: "npp-2024",
-            image: "/events/Hollywood.png",
+            slug: "new-product-planning-summit",
+            image: "/events/boston.png",
             description:
                 "New Product Planning Summit is dedicated to shaping how new product planning and related functions make informed, value-based, data-driven decisions about products in the pipeline. Life science industry professionals gather here annually to learn how and when to leverage various resources and ask the right questions to ensure commercial success.",
         },
@@ -73,10 +73,12 @@ const Page = ({ params = {} }) => {
     const slugify = (text) =>
         text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)+/g, "");
 
+    // const { slug } = params;
+
+    // const event = events.find((e) => slugify(e.title) === slug);
     const { slug } = params;
 
-    const event = events.find((e) => slugify(e.title) === slug);
-
+    const event = events.find((e) => e.slug === slug);
     return (
         <>
             {/* Hero Section */}
@@ -109,8 +111,7 @@ const Page = ({ params = {} }) => {
                         <p className="text-black font-light text-sm leading-relaxed flex-grow">
                             {event.description}
                         </p>
-
-                        <Link href={`/events/${slugify(event.title)}`}>
+                        <Link href={`/events/${event.slug}`}>
                             <button
                                 className="frm_button_submit cursor-pointer bg-[#BD302B] text-white font-sans font-light text-base px-[23px] py-[7px] frm_final_submit w-fit"
                                 type="button"
@@ -118,6 +119,7 @@ const Page = ({ params = {} }) => {
                                 VIEW POINT
                             </button>
                         </Link>
+
                     </div>
                 ))}
             </div>

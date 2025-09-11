@@ -162,7 +162,7 @@ const webinars = [
     {
         id: 5,
         title: "Incorporating Risk in Early-Stage Forecasts",
-        slug: "pmrc-eu-2025",
+        slug: "begin-with-the-end-in-mind",
         image: "/webinars/businessman-analyzing-financial-data-computer-corporate-business-development-2.png",
         description:
             "This webinar highlights tools for quantifying and effectively communicating risk in early-stage forecasting.",
@@ -170,7 +170,7 @@ const webinars = [
     {
         id: 6,
         title: "Begin with the End in Mind Designing Demand Research to Drive the Forecast",
-        slug: "intellus-summit-2025",
+        slug: "estimating-bolus-patients",
         image: "/webinars/Group-836-2.webp",
         description:
             "This webinar focuses on aligning cutting-edge demand study research methods with forecasting to achieve greater clarity and confidence in forecasts.",
