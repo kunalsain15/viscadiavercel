@@ -41,7 +41,7 @@ const CommonNavbar = () => {
         <div className="relative px-5  xl:px-10 py-1">
             <nav className="bg-white relative  z-50 ">
                 <div className="mx-auto">
-                    <div className="flex justify-between items-center">
+                    <div className="flex justify-between cursor-pointer items-center">
                         <div className="flex items-center">
                             <Link href={'/'}>
                                 <img src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg" className="w-full logonavbar cursor-pointer h-[30px] xl:h-[54px]" alt="Flowbite Logo" />
@@ -319,13 +319,12 @@ ${activeTab === 'About Viscadia'
                             </div>
                         </div>
                         {/* Desktop Contact Us Button */}
-                        <Link href="/contactus" className='cursor-pointer ContactUs'>
-                            <div className=" cursor-pointer items-center">
-                                <button className="bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-3 xl:px-5 py-1 text-base font-light">
-                                    Contact Us
-                                </button>
-                            </div>
+                        <Link href="/contactus">
+                            <button className="cursor-pointer bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-3 xl:px-5 py-1 text-base font-light">
+                                Contact Us
+                            </button>
                         </Link>
+
                     </div>
                     {/* Mobile Menu with Smooth Transition */}
                     {isMobileMenuOpen && (
