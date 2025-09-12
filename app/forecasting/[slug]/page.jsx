@@ -27,7 +27,6 @@ const leaders = [
         paraten: "THERAPEUTIC EXPERTISED",
         imgtwo: "/casestudies/Therapuetic.png",
         paraeleven: "THERAPEUTIC EXPERTISE",
-        paratweleve: "Cardiology",
         imgthree: "/casestudies/Education.png",
         paratwnetyfour: "EDUCATION",
         paratwelve: "Great Leaks Institute of Management",
@@ -46,6 +45,7 @@ const leaders = [
         paratwentynineteen: "Washington University in St. Louis",
         paratwnetyseven: "BA in Economics",
         paratwentyeight: "Ramapo College of New Jersey",
+        parefourtyone: "Cardiology"
     },
     {
         id: 2,
@@ -79,17 +79,21 @@ const leaders = [
         paranineteen: "Women’s Health",
         paratwenty: "BA in Economics",
         paratwentyone: "Ramapo College of New Jersey",
-        paratwentytwo: "MBA, Olin Business School",
+        paratwentytwo: "Ph.D. in Economics (Econometrics, Finance)",
         paratwentythree: "Oncology",
         paratwentyfour: "MBA, Olin Business School",
-        paratwentynineteen: "Washington University in St. Louis",
-        paratwnetyseven: "BA in Economics",
+        paratwentynineteen: "University of Pennsylvania",
+        paratwnetyseven: "B.Comm. in Finance",
         paratwentyeight: "Ramapo College of New Jersey",
-        paratwentyeight: "Product Development and New Product Planning",
+        paratwentyeight: "University of Toronto",
         paratwentythiryone: "Rare Diseases",
-        parathirtysix: "Product Development and New Product Planning",
+        parathirtyfour: " University of Toronto",
+        parathirtysix: " Product Development and New Product Planning",
         parathiryfive: "Cardiovascular/Diabetes",
         parathirtyfourtyone: "Oncology",
+        parafourtytwo: "Rare Diseases",
+        parafifty: "M.A. in Economics",
+        parafiftyone: "University of Pennsylvania"
 
     },
     {
@@ -173,6 +177,10 @@ const leaders = [
         parathirtythree: "Cheskin",
         parathiryfive: "Immunology and Inflammation",
         parathiryseven: "Ogilvy Worldwide",
+        parathirtyeight: "Mergers & Acquisitions",
+        parathirtynine: "Market Research",
+        parafourty: "Forecast Modeling"
+
     },
     {
         id: 5,
@@ -451,6 +459,8 @@ const leaders = [
         parathirtyfourty: "Client Engagement Strategy",
         paraseven: "KPMG",
         parathirtyfourtytwo: "Rare Diseases",
+        parafifty: "B.Comm. in Finance",
+        parafiftyone: "University of Toronto"
     }
 ];
 
@@ -581,6 +591,7 @@ function Forecasting({ params }) {
                         <p className="text-base font-light">{leader.parathirtyseven}</p>
                         <p className="text-base font-light">{leader.parathirtyeight}</p>
                         <p className="text-base font-light">{leader.parathirtynine}</p>
+                        <p className="text-base font-light">{leader.parafourty}</p>
                     </div>
 
                     {/* Therapeutic Expertise */}
@@ -588,19 +599,25 @@ function Forecasting({ params }) {
                         <img src={leader.imgtwo} className="mx-auto" />
                         <img src={leader.imgfive} className="mx-auto rotate-270" />
                         <p className="text-xl font-light">{leader.paraten}</p>
+
+                        <p className="text-base font-light">{leader.parefourtyone}</p>
                         <p className="text-base font-light">{leader.paraeighteen}</p>
+                        <p className="text-base font-light">{leader.paranineteen}</p>
                         <p className="text-base font-light">{leader.parathiryfive}</p>
                         <p className="text-base font-light">{leader.parathirtyfourtyone}</p>
                         <p className="text-base font-light">{leader.parathirtyfourtytwo}</p>
+                        <p className="text-base font-light">{leader.parafourtytwo}</p>
+
                     </div>
                     {/* Education */}
-                    <div className="text-center space-y-5">
+                    <div className="text-center space-y-3">
                         <img src={leader.imgthree} className="mx-auto" />
                         <img src={leader.imgsix} className="mx-auto" />
                         <p className="text-xl font-light ">{leader.paratwnetyfour}</p>
-                        <p className="text-base text-[#000000] font-light ">{leader.paratwentytwo} <br /> <i className="text-[12px] font-light">{leader.paratwentynineteen}</i></p>
-                        <p className="text-base text-[#000000] font-light mt-10">{leader.paratwnetyseven} <br /> <i className="text-[12px] font-light">{leader.paratwentyeight}</i></p>
+                        <p className="text-base text-[#000000] font-light ">{leader.paratwentytwo} <br /> <i className="text-[12px] text-[#63666A] font-light">{leader.paratwentynineteen}</i></p>
+                        <p className="text-base text-[#000000] font-light mt-9">{leader.paratwnetyseven} <br /> <i className="text-[12px] text-[#63666A] font-light">{leader.paratwentyeight}</i></p>
                         <p className="text-base text-[#000000] font-light ">{leader.parathirtfour} <br /> <i className="text-[12px] font-light">{leader.parathirtyfive}</i></p>
+                        <p className="text-base text-[#000000] font-light ">{leader.parafifty} <br /> <i className="text-[12px] font-light">{leader.parafiftyone}</i></p>
                     </div>
                 </div>
             </section>

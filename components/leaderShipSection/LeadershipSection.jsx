@@ -42,7 +42,7 @@ const leaders = [
         id: 6,
         image: '/casestudies/anindya.webp',
         name: 'Anindya Roy',
-        role: 'Prinicple',
+        role: 'Principal',
         description: 'Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.',
 
     },
@@ -50,7 +50,7 @@ const leaders = [
         id: 7,
         image: '/casestudies/Vipul_DP.png',
         name: 'Vipul Vaid',
-        role: 'Associate Prinicple',
+        role: 'Associate Principal',
         description: 'Vipul is an Associate Principal at Viscadia’s Cambridge, MA office, with over a decade of consulting experience in the pharmaceutical and biotech industry, including seven years dedicated exclusively to forecasting. He has developed deep expertise in forecasting for oncology, rare diseases, and medical devices. Vipul has also played a pivotal role in advancing team and culture initiatives at Viscadia.',
 
     },
@@ -58,7 +58,7 @@ const leaders = [
         id: 8,
         image: '/casestudies/Rajat_DP.png',
         name: 'Rajat Parmar',
-        role: 'Associate Prinicple',
+        role: 'Associate Principal',
         description: 'Rajat leads Viscadia’s European office in Lucerne, Switzerland, bringing over 8 years of expertise in forecasting, market research, and financial modelling in the life sciences industry.',
 
     },
@@ -66,7 +66,7 @@ const leaders = [
         id: 9,
         image: '/casestudies/KT-Headshot.png',
         name: 'krittika Tokas',
-        role: 'Associate Prinicple',
+        role: 'Associate Principal',
         description: 'Krittika is an Associate Principal located in our Delhi, India office.  She has 9+ years of consulting experience, specializing in forecasting for the pharmaceutical industry.',
 
     }

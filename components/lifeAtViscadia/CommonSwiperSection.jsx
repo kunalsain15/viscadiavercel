@@ -1,25 +1,32 @@
 // "use client";
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination, Autoplay } from "swiper/modules"; // ✅ Import Autoplay
+import { Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
 
-const CommonSwiperSection = ({ slides, title, description, reverse = false }) => {
+const CommonSwiperSection = ({
+  slides,
+  title,
+  description,
+  reverse = false,
+}) => {
   return (
     <div
       className={`grid grid-cols-1 md:grid-cols-2 gap-6 max-w-[1130px] mx-auto py-16 px-6 items-center`}
     >
       {/* Image Swiper */}
-      <div className={`relative w-full ${reverse ? "md:order-2" : "md:order-1"}`}>
+      <div
+        className={`relative w-full ${reverse ? "md:order-2" : "md:order-1"}`}
+      >
         <Swiper
           spaceBetween={30}
           slidesPerView={1}
           loop={true}
-          modules={[Pagination, Autoplay]} // ✅ Add Autoplay
+          modules={[Pagination, Autoplay]}
           autoplay={{
-            delay: 3000, // 3 seconds
-            disableOnInteraction: false, // Keeps autoplay after user interaction
+            delay: 3000,
+            disableOnInteraction: false,
           }}
           pagination={{
             clickable: true,
@@ -44,8 +51,9 @@ const CommonSwiperSection = ({ slides, title, description, reverse = false }) =>
 
       {/* Text Section */}
       <div
-        className={`flex flex-col max-w-[490px] mx-auto justify-center ${reverse ? "md:order-1" : "md:order-2"
-          }`}
+        className={`flex flex-col max-w-[490px] mx-auto justify-center ${
+          reverse ? "md:order-1" : "md:order-2"
+        }`}
       >
         <h2 className="text-[28px] md:text-[38px] font-light text-black mb-4">
           {title}
