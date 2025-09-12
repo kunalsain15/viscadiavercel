@@ -82,7 +82,7 @@ const Footer = () => {
                     <p className="text-[12px] text-white font-arial font-light">
                         © 2025 Viscadia Inc. All Rights Reserved.{' '}
                         <a href="/privacy-policy" className="text-white hover:text-gray-300 text-[12px] font-light">Privacy Policy</a>{' '}
-                        <a href="https://viscadia.com/terms-of-use/" className="text-white hover:text-gray-300 text-[12px] font-light">Terms of Use</a>
+                        <a href="/terms-of-use" className="text-white hover:text-gray-300 text-[12px] font-light">Terms of Use</a>
                     </p>
                 </div>
             </div>
