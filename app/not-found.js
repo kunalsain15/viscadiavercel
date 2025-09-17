@@ -16,8 +16,8 @@ function notfound() {
                                 Page Not Found
                             </h2>
 
-                            <Link href="https://viscadia.com" className="mt-8 inline-block">
-                                <span className="nectar-button large regular-button accent-color has-icon bg-red-600 text-white px-6 py-3 rounded hover:bg-red-700 transition duration-300">
+                            <Link href="https://viscadia.com" className="mt-8 bg-[#BD302B] inline-block">
+                                <span className=" bg-[#BD302B] text-white px-6 py-3 rounded  transition duration-300">
                                     Back Home <i className="icon-button-arrow ml-2">→</i>
                                 </span>
                             </Link>

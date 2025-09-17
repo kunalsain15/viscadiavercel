@@ -66,7 +66,7 @@ const CommonNavbar = () => {
                                 onMouseEnter={() => handleMouseEnter('about')}
                                 onMouseLeave={handleMouseLeave}
                             >
-                                <Link href={'/about-us'}
+                                {/* <Link href={'/about-us'}
                                     onClick={() => handleTabClick('About Viscadia')}
                                     className={`relative inline-block py-8 text-base font-normal
 ${activeTab === 'About Viscadia'
@@ -75,7 +75,18 @@ ${activeTab === 'About Viscadia'
                                         }`}
                                 >
                                     About Viscadia
+                                </Link> */}
+                                <Link
+                                    href={'/about-us'}
+                                    onClick={() => handleTabClick('About Viscadia')}
+                                    className={`relative inline-block py-8 text-base font-normal ${activeTab === 'About Viscadia'
+                                        ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                                        : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                                        }`}
+                                >
+                                    About Viscadia
                                 </Link>
+
                                 {activeDropdown === 'about' && (
                                     <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
                                         {/* Core Values - no dropdown */}
@@ -124,7 +135,7 @@ ${activeTab === 'About Viscadia'
                                     className={`relative cursor-pointer inline-block py-8 text-base font-normal
       ${activeTab === 'Forecasting Expertise'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                                            : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                                         }`}
                                 >
                                     Forecasting Expertise
@@ -193,7 +204,7 @@ ${activeTab === 'About Viscadia'
                                     className={`relative cursor-pointer inline-block py-8 text-base font-normal
       ${activeTab === 'Case Studies & White Papers'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                                            : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                                         }`}
                                 >
                                     Case Studies & White Papers
@@ -221,7 +232,7 @@ ${activeTab === 'About Viscadia'
                                         className={`relative inline-block py-8 text-base font-normal
         ${activeTab === 'Leadership'
                                                 ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                                                : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                                                : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                                             }`}
                                     >
                                         Leadership
@@ -239,7 +250,7 @@ ${activeTab === 'About Viscadia'
                                     className={`relative cursor-pointer inline-block py-8 text-base font-normal
         ${activeTab === 'Events & Webinars'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                                            : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                                         }`}
                                 >
                                     Events & Webinars
@@ -301,7 +312,7 @@ ${activeTab === 'About Viscadia'
                                     className={`relative cursor-pointer inline-block py-8 text-base font-normal
       ${activeTab === 'Join Viscadia'
                                             ? 'text-gray-900 font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                                            : 'text-[#BD302B] group-hover:text-red-600 group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                                         }`}
                                 >
                                     Join Viscadia
