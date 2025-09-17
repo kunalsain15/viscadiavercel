@@ -37,8 +37,8 @@ const Page = () => {
             </div>
 
             <div className='bg-[#DfDfDf]'>
-                <div className="w-[1180px] mx-auto">
-                    <div className="grid grid-cols-1  lg:grid-cols-2 items-center justify-center mx-auto">
+                <div className="xl:w-[1180px] w-full mx-auto">
+                    <div className="grid grid-cols-1 px-6 lg:grid-cols-2 items-center justify-center mx-auto">
                         <div className="space-y-3 text-center lg:text-left">
                             <h2 className="text-[38px] text-black font-light">Who We Are</h2>
                             <p className="text-[#63666A] text-base font-light">
@@ -65,36 +65,38 @@ const Page = () => {
                     </div>
                 </div>
                 <div className='bg-white '>
-                    <div className="grid grid-cols-1 lg:grid-cols-2 items-center justify-center mx-auto">
-                        <div className="flex justify-center mb-9 sm:mb-30 px-6 lg:px-12">
-                            <Career
-                                className="w-full h-full"
-                                reverse={true}
-                                slides={[
-                                    { img: "/careers/Sathish_1800x.webp" },
-                                    { img: "/lifeAtViscadia/our-people-first-philosophy-outwards.webp" },
-                                    { img: "/lifeAtViscadia/our-people-first-philosophy.webp" },
-                                    { img: "/lifeAtViscadia/people-img2.webp" }
-                                ]}
-                            />
-                        </div>
-                        <div className="space-y-3 px-20 text-center lg:text-left">
-                            <h2 className="text-[38px] text-black font-light">What Drives Us</h2>
-                            <p className="text-[#63666A] text-base font-light">
-                                At Viscadia, our effectiveness is driven by a clear vision, results<br /> -oriented management, and highly self-driven employees.
-                            </p>
-                            <p className="text-[#63666A] text-base font-light">
-                                We are committed to building long-lasting relationships with our clients by delivering unique solutions to their most complex challenges. With our worldwide presence, Viscadia is adept at combining state-of-the-art forecasting advances with deep market insights to produce consistently superior outcomes.
-                            </p>
+                    <div className="xl:w-[1180px] w-full mx-auto">
+                        <div className="grid grid-cols-1 lg:grid-cols-2  items-center justify-center mx-auto">
+                            <div className="flex justify-center mb-9 sm:mb-30 ">
+                                <Career
+                                    className="w-full h-full px-9"
+                                    reverse={true}
+                                    slides={[
+                                        { img: "/careers/Sathish_1800x.webp" },
+                                        { img: "/lifeAtViscadia/our-people-first-philosophy-outwards.webp" },
+                                        { img: "/lifeAtViscadia/our-people-first-philosophy.webp" },
+                                        { img: "/lifeAtViscadia/people-img2.webp" }
+                                    ]}
+                                />
+                            </div>
+                            <div className="space-y-3 px-20 text-center lg:text-left">
+                                <h2 className="text-[38px] text-black font-light">What Drives Us</h2>
+                                <p className="text-[#63666A] text-base font-light">
+                                    At Viscadia, our effectiveness is driven by a clear vision, results<br /> -oriented management, and highly self-driven employees.
+                                </p>
+                                <p className="text-[#63666A] text-base font-light">
+                                    We are committed to building long-lasting relationships with our clients by delivering unique solutions to their most complex challenges. With our worldwide presence, Viscadia is adept at combining state-of-the-art forecasting advances with deep market insights to produce consistently superior outcomes.
+                                </p>
+                            </div>
                         </div>
                     </div>
-                    <div className='bg-[#EEEEEE]  py-16'>
-                        <div className=' w-[1180px] mx-auto'>
+                    <div className='bg-[#EEEEEE] xl:px-0 px-6  py-16'>
+                        <div className=' xl:w-[1180px] w-full   mx-auto'>
                             <h2 className='text-[32px] text-black font-light'>Career Opportunities</h2>
                             <p className='text-[#63666A] text-[18px] font-light'>We are looking for smart team workers with go-getter attitude to work in an intellectually stimulating <br /> ecosystem.
                                 Up for a challenge?</p>
                         </div>
-                        <div className='bg-[#EEEEEE] w-[1180px] mx-auto py-16'>
+                        <div className='bg-[#EEEEEE] xl:w-[1180px] w-full mx-auto py-16'>
 
                             <div className="mt-8 space-y-4">
                                 {jobs.map((job) => (
