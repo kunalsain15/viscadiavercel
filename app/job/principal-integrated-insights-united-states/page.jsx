@@ -4,7 +4,7 @@ import { Upload } from "lucide-react";
 import axios from "axios";
 import { API_ENDPOINTS } from "@/endpoint";
 
-const Page = () => {
+const page = () => {
   const [loading, setLoading] = useState(false);
   const [uploadingFile, setUploadingFile] = useState(false);
   const [captchaError, setCaptchaError] = useState(false);
@@ -604,4 +604,4 @@ const Page = () => {
   );
 };
 
-export default Page;
+export default page;
