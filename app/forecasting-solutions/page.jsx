@@ -1,4 +1,4 @@
-import SectionOne from '@/components/forecastingSolutions/SectionOne'
+import SectionOne from '@/forecastingSolutions/SectionOne'
 import React from 'react'
 
 const page = () => {
