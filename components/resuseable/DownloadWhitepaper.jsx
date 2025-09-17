@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
-export default function DownloadWhitePaper({ pdfLink, setPdfLink, title="White Paper",subTitle }) {
+export default function DownloadWhitePaper({request_type,document_id, pdfLink, setPdfLink, title="White Paper",subTitle }) {
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",

@@ -22,6 +22,8 @@ const page = () => {
   
     const data = caseStudyDetailsData.find((item) => makeSlug(item.urlTitle) === slug);
     const [pdfLink,setPdfLink] = useState(null)
+    const [request_type,setRequest_type] = useState("casestudy")
+    const [document_id,setDocument_id] = useState(0)
   return (
     <div>
       <DetailsSectionOne data={data}/>
@@ -32,10 +34,22 @@ const page = () => {
       <Challenge challenges={data?.challenges}/>
       <Approach approach={data?.approach}/>
       <Outcome outcome={data?.outcomes}/>
-      {pdfLink &&  <DownloadWhitePaper title={'Case Study'} pdfLink={pdfLink} setPdfLink={setPdfLink} subTitle={data?.urlTitle}/>}
+      {pdfLink &&  <DownloadWhitePaper
+       title={'Case Study'}
+       pdfLink={pdfLink}
+       setPdfLink={setPdfLink}
+       subTitle={data?.urlTitle}
+       request_type={request_type}
+       document_id={document_id}
+
+       />}
      
       <div className='h-[100px] bg-white w-full flex justify-center items-center'>
-        <button onClick={()=> setPdfLink(data?.pdf)} className='mainBg text-[17px] font-light px-4 py-2 flex justify-center items-center'>DOWNLOAD CASE STUDY</button>
+        <button onClick={()=> {
+          setPdfLink(data?.pdf)
+          setRequest_type("casestudy")
+          setDocument_id(data?.id)
+        }} className='mainBg text-[17px] font-light px-4 py-2 flex justify-center items-center'>DOWNLOAD CASE STUDY</button>
       </div>
     </div>
   )

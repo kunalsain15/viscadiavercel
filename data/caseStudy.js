@@ -1176,18 +1176,21 @@ export const caseStudyDetailsData = [
 
 export const whitePapersData = [
   {
+     id : 1,
     title: "PAYERS AND THE INFLATION REDUCTION ACT",
     text: "Initial Perspectives and Forecast Implications",
     img: "../caseStudiesAssets/whitePaper/Viscadia_whitepaper-cover-image_PAYERS-297x384.png",
     pdf: "./pdf/white-paper/Viscadia_White-Paper_Payers-and-the-Inflation-Reduction-Act_R2.pdf",
   },
   {
+     id : 2,
     title: "THE UPCOMING CROWDED PIPELINE CRISIS AND WHAT TO DO ABOUT IT",
     text: "A Forecaster’s Perspective",
     img: "../caseStudiesAssets/whitePaper/WP_Thumbnail-297x384.png",
     pdf: "./pdf/white-paper/Viscadia_WhitePaper_Upcoming-Crowded-Pipeline-Crisis.pdf",
   },
   {
+     id : 3,
     title:
       "OPTIMIZING EARLY-STAGE COMMERCIAL ASSESSMENTS FOR EMERGING BIOPHARMA",
     text: "",
