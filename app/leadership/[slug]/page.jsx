@@ -473,7 +473,7 @@ const slugify = (text) =>
 function Leadership({ params }) {
     const { slug } = React.use(params);
     const leader = leaders.find((person) => {
-        const nameSlug = `leadership-${slugify(person.name)}`;
+        const nameSlug = `${slugify(person.name)}`;
         return nameSlug === slug;
     });
     if (!leader) {
@@ -481,9 +481,6 @@ function Leadership({ params }) {
     }
     return (
         <>
-
-
-
             <section className="bg-white text-gray-900 py-12  min-h-screen">
                 <div className="max-w-[1028px] mx-auto">
                     <div className="mb-16 xl:px-0 px-2">
@@ -628,3 +625,32 @@ function Leadership({ params }) {
 }
 
 export default Leadership;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

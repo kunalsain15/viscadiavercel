@@ -1,5 +1,8 @@
 
+"use client";
 import React from 'react';
+// import CommonSwiperSection from "@/components/career/CommonSwiperSection";
+import Career from '@/components/career/career';
 import Link from 'next/link';
 const Page = () => {
     const jobs = [
@@ -24,7 +27,7 @@ const Page = () => {
                     </div>
                 </div>
 
-                <div className="absolute top-22 right-16 ">
+                <div className="absolute top-24 right-16 ">
                     <img
                         src="/careers/GPTW-25-1.png"
                         alt="Great Place to Work Certified"
@@ -35,7 +38,7 @@ const Page = () => {
 
             <div className='bg-[#DfDfDf]'>
                 <div className="w-[1180px] mx-auto">
-                    <div className="grid grid-cols-1 py-15 lg:grid-cols-2 items-center justify-center mx-auto">
+                    <div className="grid grid-cols-1  lg:grid-cols-2 items-center justify-center mx-auto">
                         <div className="space-y-3 text-center lg:text-left">
                             <h2 className="text-[38px] text-black font-light">Who We Are</h2>
                             <p className="text-[#63666A] text-base font-light">
@@ -47,22 +50,32 @@ const Page = () => {
                             </p>
                         </div>
 
-                        <div className="flex justify-center lg:justify-end">
-                            <img
-                                src="/lifeAtViscadia/serving_communities/serving_community.webp"
-                                className="w-[510px] h-[370px] object-cover"
-                                alt="Serving Community"
+                        <div className="flex justify-center mt-14 lg:justify-end">
+
+                            <Career className="w-full h-full "
+                                slides={[
+                                    { img: "/lifeAtViscadia/our-people-first-philosophy-outwards-four.webp" },
+                                    { img: "/lifeAtViscadia/our-people-first-philosophy-outwards.webp" },
+                                    { img: "/lifeAtViscadia/our-people-first-philosophy.webp" },
+                                    { img: "/lifeAtViscadia/people-img2.webp" }
+                                ]}
+
                             />
                         </div>
                     </div>
                 </div>
                 <div className='bg-white '>
-                    <div className="grid grid-cols-1 py-15 lg:grid-cols-2 items-center justify-center mx-auto">
-                        <div className="flex justify-center ">
-                            <img
-                                src="/careers/Sathish_1800x.webp"
-                                className="w-[510px] h-[370px] object-cover"
-                                alt="Serving Community"
+                    <div className="grid grid-cols-1 lg:grid-cols-2 items-center justify-center mx-auto">
+                        <div className="flex justify-center mb-9 sm:mb-30 px-6 lg:px-12">
+                            <Career
+                                className="w-full h-full"
+                                reverse={true}
+                                slides={[
+                                    { img: "/careers/Sathish_1800x.webp" },
+                                    { img: "/lifeAtViscadia/our-people-first-philosophy-outwards.webp" },
+                                    { img: "/lifeAtViscadia/our-people-first-philosophy.webp" },
+                                    { img: "/lifeAtViscadia/people-img2.webp" }
+                                ]}
                             />
                         </div>
                         <div className="space-y-3 px-20 text-center lg:text-left">

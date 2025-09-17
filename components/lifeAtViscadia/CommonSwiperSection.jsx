@@ -51,9 +51,8 @@ const CommonSwiperSection = ({
 
       {/* Text Section */}
       <div
-        className={`flex flex-col max-w-[490px] mx-auto justify-center ${
-          reverse ? "md:order-1" : "md:order-2"
-        }`}
+        className={`flex flex-col max-w-[490px] mx-auto justify-center ${reverse ? "md:order-1" : "md:order-2"
+          }`}
       >
         <h2 className="text-[28px] md:text-[38px] font-light text-black mb-4">
           {title}

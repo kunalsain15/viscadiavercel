@@ -2,14 +2,13 @@
 "use client";
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
-
+import { Pagination, Autoplay } from "swiper/modules";
 const Career = ({ slides, title, description, description2, reverse = false }) => {
     return (
         <div
-            className={`grid grid-cols-1 md:grid-cols-2 gap-6  justify-center mx-auto py-16 px-6 items-center`}
+            className={`grid grid-cols-1 md:grid-cols-1 gap-6  justify-center mx-auto  px-6 items-center`}
         >
             {/* Image Swiper */}
             <div className={`relative w-full flex justify-center ${reverse ? "md:order-2" : "md:order-1"}`}>
@@ -17,7 +16,12 @@ const Career = ({ slides, title, description, description2, reverse = false }) =
                     spaceBetween={30}
                     slidesPerView={1}
                     loop={true}
-                    modules={[Pagination]}
+
+                    modules={[Pagination, Autoplay]}
+                    autoplay={{
+                        delay: 2000,       // 3 seconds
+                        disableOnInteraction: false,
+                    }}
                     pagination={{
                         clickable: true,
                         dynamicBullets: false,
