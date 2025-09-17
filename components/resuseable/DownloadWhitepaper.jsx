@@ -1,9 +1,17 @@
 "use client";
+import axios from "axios";
 import React, { useState } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
-export default function DownloadWhitePaper({ pdfLink, setPdfLink, title="White Paper",subTitle }) {
+export default function DownloadWhitePaper({
+  request_type,
+  document_id,
+  pdfLink,
+  setPdfLink,
+  title = "White Paper",
+  subTitle,
+}) {
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -17,22 +25,42 @@ export default function DownloadWhitePaper({ pdfLink, setPdfLink, title="White P
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
+  const handleSubmit = async (e) => {
+      let t = toast.loading("submitting!")
+    try {
+      e.preventDefault();
+      const isValid = Object.values(formData).every(
+        (field) => field.trim() !== ""
+      );
+      if (!isValid) {
+        toast.error("Please fill all required fields.");
+        return;
+      }
 
-    const isValid = Object.values(formData).every(
-      (field) => field.trim() !== ""
-    );
-    if (!isValid) {
-      toast.error("Please fill all required fields.");
-      return;
+      await axios
+        .post("http://192.168.0.191:4005/api/forms/documnet-request", {
+          ...formData,
+          request_type,
+          document_id,
+        })
+        .then((res) => {
+          if (res.status) {
+            toast.dismiss(t)
+            toast.success("submitted successfully!");
+            setTimeout(() => {
+              toast.loading("Redirecting to download...");
+              window.open(pdfLink, "_blank");
+              setPdfLink(null);
+            }, 1000);
+          }else {
+             toast.error("Something Went Wrong!");
+          }
+        });
+    } catch (error) {
+      toast.dismiss(t)
+       toast.error("Something Went Wrong!");
+      console.log(error);
     }
-
-    toast.loading("Redirecting to download...");
-    setTimeout(() => {
-      window.open(pdfLink, "_blank");
-      setPdfLink(null);
-    }, 1000);
   };
 
   return (
@@ -50,7 +78,7 @@ export default function DownloadWhitePaper({ pdfLink, setPdfLink, title="White P
           Please submit this form to download the {title}:
         </p>
         <p className="italic text-gray-500 font-light text-[17px] mt-3 text-center mb-6">
-         {subTitle}
+          {subTitle}
         </p>
 
         {/* Form */}

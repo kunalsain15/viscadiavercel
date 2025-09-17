@@ -14,10 +14,12 @@ const CaseStudyCards = () => {
 
   const [pdfLink, setPdfLink] = useState(null);
   const [subTitle, setSubtitle] = useState("");
+  const [request_type,setRequest_type] = useState("casestudy")
+  const [document_id,setDocument_id] = useState(0)
   return (
     <div>
       {pdfLink && (
-        <DownloadWhitePaper subTitle={subTitle} setPdfLink={setPdfLink} pdfLink={pdfLink} />
+        <DownloadWhitePaper request_type={request_type} document_id={document_id} subTitle={subTitle} setPdfLink={setPdfLink} pdfLink={pdfLink} />
       )}
       <div id="case-study" className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 grid grid-cols-3 gap-10">
         {caseStudyCardsData?.map((el,index) => (
@@ -74,6 +76,8 @@ const CaseStudyCards = () => {
                 onClick={() => {
                   setPdfLink(el?.pdf)
                   setSubtitle(el?.title)
+                  setRequest_type("whitepaper")
+                  setDocument_id(el?.id)
                 }}
                 className="mt-8 cursor-pointer mainBg text-white text-[18px] font-light px-4 py-2 w-fit"
               >
