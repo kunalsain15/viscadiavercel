@@ -606,7 +606,6 @@
 
 // export default page;
 
-
 "use client";
 import React, { useState } from "react";
 import { Upload } from "lucide-react";
@@ -646,9 +645,13 @@ const page = () => {
     try {
       console.log("📤 Uploading file...");
 
-      const uploadResponse = await axios.post(API_ENDPOINTS.UPLOAD_SINGLE, data, {
-        headers: { "Content-Type": "multipart/form-data" },
-      });
+      const uploadResponse = await axios.post(
+        API_ENDPOINTS.UPLOAD_SINGLE,
+        data,
+        {
+          headers: { "Content-Type": "multipart/form-data" },
+        }
+      );
 
       const uploadedUrl = uploadResponse.data.data.url;
       console.log("✅ File uploaded, URL:", uploadedUrl);
@@ -705,7 +708,8 @@ const page = () => {
       });
     } catch (err) {
       console.error("❌ Error:", err);
-      const errorMessage = err.response?.data?.message || "Failed to submit application";
+      const errorMessage =
+        err.response?.data?.message || "Failed to submit application";
       alert(errorMessage);
     } finally {
       setLoading(false);
@@ -717,7 +721,9 @@ const page = () => {
       {/* Header */}
       <div className="relative w-full h-[290px] bg-[#BD3023] flex items-center">
         <div className="text-left px-6 sm:px-24 space-y-4">
-          <h2 className="text-white text-sm sm:text-3xl font-light tracking-wide">Careers</h2>
+          <h2 className="text-white text-sm sm:text-3xl font-light tracking-wide">
+            Careers
+          </h2>
           <p className="text-white font-light tracking-wide max-w-3xl text-2xl sm:text-4xl md:text-5xl">
             Working together toward shared success
           </p>
@@ -735,8 +741,10 @@ const page = () => {
                     CONTACT <br /> INFORMATION
                   </h1>
                   <p className="text-[#63666A] font-light text-[14px] leading-relaxed">
-                    If you think you are the right person for this job please <br />
-                    send us your name, contact information and a copy of <br /> your resumé.
+                    If you think you are the right person for this job please{" "}
+                    <br />
+                    send us your name, contact information and a copy of <br />{" "}
+                    your resumé.
                   </p>
                 </div>
 
@@ -800,24 +808,39 @@ const page = () => {
                         <label
                           htmlFor="resume-upload"
                           className={`w-full h-16 border-2 border-dashed ${
-                            isFile(formData.resume) ? "border-green-400 bg-green-50" : "border-[#717073] bg-white"
+                            isFile(formData.resume)
+                              ? "border-green-400 bg-green-50"
+                              : "border-[#717073] bg-white"
                           } rounded-[3px] flex flex-col items-center justify-center cursor-pointer`}
                         >
                           <div className="px-4 w-full">
                             <div
                               className={`flex flex-col pt-[6px] pb-[29px] pr-[19px] pl-[19px] mt-9 border border-dashed ${
-                                isFile(formData.resume) ? "border-green-400 bg-green-50" : "border-[#717073] bg-white"
+                                isFile(formData.resume)
+                                  ? "border-green-400 bg-green-50"
+                                  : "border-[#717073] bg-white"
                               } w-full items-center space-y-1`}
                             >
                               <span className="text-[10px] text-gray-300">
                                 {isFile(formData.resume)
                                   ? `Selected: ${formData.resume.name}`
                                   : "Upload Résumé"}{" "}
-                                <span className="text-blue-500 text-[10px]">*</span>
+                                <span className="text-blue-500 text-[10px]">
+                                  *
+                                </span>
                               </span>
-                              <Upload size={20} className={isFile(formData.resume) ? "text-green-500" : "text-gray-500"} />
+                              <Upload
+                                size={20}
+                                className={
+                                  isFile(formData.resume)
+                                    ? "text-green-500"
+                                    : "text-gray-500"
+                                }
+                              />
                               {isFile(formData.resume) && (
-                                <span className="text-[8px] text-green-600 mt-1">File ready to upload</span>
+                                <span className="text-[8px] text-green-600 mt-1">
+                                  File ready to upload
+                                </span>
                               )}
                             </div>
                           </div>
