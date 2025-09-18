@@ -75,8 +75,8 @@ const events = [
                 text: "Highlights of the Event",
                 imgone: "/events/Intellus3-Medium.png",
                 imgtwo: "/events/Intellus2-Medium.png",
-                linkone: "/events/intellus-3",   // 👈 yaha image1 ka link
-                linktwo: "/events/intellus-2",   // 👈 yaha image2 ka link
+                linkone: "/events/intellus-3",  
+                linktwo: "/events/intellus-2", 
             },
         ],
 

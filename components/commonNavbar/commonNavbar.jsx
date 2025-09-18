@@ -815,7 +815,8 @@ ${activeTab === 'About Viscadia'
                 onMouseEnter={() => handleMouseEnter("casestudies")}
                 onMouseLeave={handleMouseLeave}
               >
-                <Link href={'/case-studies'}
+                <Link
+                  href={"/case-studies"}
                   onClick={() => handleTabClick("Case Studies & White Papers")}
                   className={`relative cursor-pointer inline-block py-8 text-base font-normal
       ${
@@ -1387,7 +1388,7 @@ ${activeTab === 'About Viscadia'
                 </div>
 
                 {/* Contact Us */}
-                <Link href="/contactus">
+                <Link href="/contact-us">
                   <button className="w-full bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light mt-2">
                     Contact Us
                   </button>

@@ -244,7 +244,7 @@ const ContactPage = () => {
 
                   <div className="col-span-2 relative w-max">
                     <ReCAPTCHA
-                      sitekey="6LdoPMwrAAAAAEFunhMnfi4zs_428gNXrY8SpBum"
+                      sitekey="6Leqms0rAAAAAKc5hKFZnZO7jrJigdF2xQaAqFYk"
                       onChange={() => setVerified(true)}
                     />
                     {captchaError && (

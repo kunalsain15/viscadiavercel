@@ -70,7 +70,7 @@ const webinars = [
     },
 ];
 
-const Page = () => {
+const page = () => {
     return (
         <>
             {/* Hero Section */}
@@ -118,4 +118,4 @@ const Page = () => {
     );
 };
 
-export default Page;
+export default page;

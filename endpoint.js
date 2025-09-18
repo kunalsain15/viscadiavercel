@@ -6,3 +6,4 @@ export const API_ENDPOINTS = {
 CAREER_APPLICATION: `${BASE_URL}/api/forms/career-application`,
 UPLOAD_SINGLE: `${BASE_URL}/api/upload/single`,
 };
+

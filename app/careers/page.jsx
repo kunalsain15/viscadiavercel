@@ -4,7 +4,7 @@ import React from 'react';
 // import CommonSwiperSection from "@/components/career/CommonSwiperSection";
 import Career from '@/components/career/career';
 import Link from 'next/link';
-const Page = () => {
+const page = () => {
     const jobs = [
         { title: 'Principal, Integrated Insights, United States', location: 'United States', id: 1, link: "principal-integrated-insights-united-states" },
         { title: 'Associate, Gurgaon, India', location: 'Gurgaon, India', id: 2, link: "associate-gurgaon-india" },
@@ -121,6 +121,6 @@ const Page = () => {
     );
 };
 
-export default Page;
+export default page;
 
 
