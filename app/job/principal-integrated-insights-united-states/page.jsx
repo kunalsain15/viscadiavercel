@@ -40,14 +40,12 @@ const page = () => {
     data.append("file", selectedFile);
 
     try {
-      console.log("Uploading file...");
 
-      const uploadResponse = await axios.post(API_ROUTES.UPLOAD_SINGLE, data, {
+      const uploadResponse = await axios.post("http://54.219.242.41:4005/api/upload/single", data, {
         headers: { "Content-Type": "multipart/form-data" },
       });
 
       const uploadedUrl = uploadResponse.data.data.url;
-      console.log("File uploaded, URL:", uploadedUrl);
 
       // Store URL in a separate field, do NOT overwrite the file object
       setFormData((prev) => ({ ...prev, resumeUrl: uploadedUrl }));
@@ -107,7 +105,7 @@ const page = () => {
       console.log("Payload before submit:", payload);
 
       await axios.post(
-       API_ROUTES.CAREER_APPLICATION,
+       "http://54.219.242.41:4005/api/forms/career-application",
         payload,
         {
           headers: { "Content-Type": "application/json" },

@@ -49,7 +49,6 @@ const Page = () => {
             // Simulate API call (replace with actual API endpoint in the future)
             await new Promise((resolve) => setTimeout(resolve, 2000));
 
-            console.log('Form Data:', Object.fromEntries(submissionData));
             alert('Application submitted successfully!');
         } catch (error) {
             console.error('Submission error:', error);

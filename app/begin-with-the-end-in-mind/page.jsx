@@ -79,7 +79,7 @@ const page = () => {
     if (Object.values(errors).some((err) => err)) return;
 
     try {
-      const response = await axios.post(API_ENDPOINTS.WEBINAR_FORM, {
+      const response = await axios.post("http://54.219.242.41:4005/api/forms/common-form/webinar", {
         ...formData,
       });
 

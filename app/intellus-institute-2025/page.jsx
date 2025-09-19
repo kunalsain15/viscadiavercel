@@ -108,7 +108,6 @@ const page = () => {
         "http://54.219.242.41:4005/api/forms/common-form/events",
         payload
       );
-      console.log("Success:", response.data);
       setIsSubmitted(true);
       setTimeout(() => {
         setIsSubmitted(false);

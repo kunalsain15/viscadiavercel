@@ -53,7 +53,7 @@ const ContactPage = () => {
   //   }
 
   //   try {
-  //     await axios.post(API_ENDPOINTS.CONTACT_FORM, {
+  //     await axios.post("http://54.219.242.41:4005/api/forms/contact", {
   //       name: formData.name,
   //       email: formData.email,
   //       phone: formData.phone,
@@ -292,10 +292,10 @@ const ContactPage = () => {
                   </div>
 
                   <div className="col-span-2 relative w-max">
-                    <ReCAPTCHA
+                    {/* <ReCAPTCHA
                       sitekey="6LdPQM4rAAAAAEUTL_n_6rLyV_OiDkZolZh5FaXn"
                       onChange={() => setVerified(true)}
-                    />
+                    /> */}
                     {captchaError && (
                       <span className="absolute top-0 left-0 w-[304px] h-[78px] border border-[#BD3028] rounded-md pointer-events-none"></span>
                     )}
