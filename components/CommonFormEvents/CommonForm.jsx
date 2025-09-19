@@ -2,7 +2,7 @@
 import React, { useState, useRef } from "react";
 import axios from "axios";
 import { API_ENDPOINTS } from "@/endpoint";
-
+import { ToastContainer, toast } from "react-toastify";
 const CommonForm = () => {
   const [formData, setFormData] = useState({
     name: "",
@@ -16,24 +16,29 @@ const CommonForm = () => {
   const formRef = useRef(null);
 
   const scrollToForm = () => {
-    formRef.current?.scrollIntoView({ behavior: "smooth" }); // smooth scroll
+    formRef.current?.scrollIntoView({ behavior: "smooth" }); 
   };
 
-  // Handle input changes
+
   const handleChange = (e) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
     });
   };
-
-  // Handle submit
   const handleSubmit = async (e) => {
     e.preventDefault();
 
     const nameParts = formData.name.trim().split(" ");
     const firstName = nameParts[0] || "";
     const lastName = nameParts.slice(1).join(" ") || "";
+    if (formData.contact_number.length !== 10) {
+      toast.error("Contact number must be exactly 10 digits!", {
+        position: "top-right",
+        autoClose: 3000,
+      });
+      return;
+    }
 
     const payload = {
       firstName,
@@ -48,13 +53,13 @@ const CommonForm = () => {
       const response = await axios.post(API_ENDPOINTS.COMMON_FORM, payload);
       console.log("Success:", response.data);
       setIsSubmitted(true);
-
-      // Hide success message after 5 seconds
       setTimeout(() => {
         setIsSubmitted(false);
       }, 7000);
-
-      // Reset form
+      toast.success("Form submitted successfully!", {
+        position: "top-right",
+        autoClose: 2000,
+      });
       setFormData({
         name: "",
         company: "",
@@ -65,7 +70,10 @@ const CommonForm = () => {
       });
     } catch (error) {
       console.error("Error submitting form:", error);
-      alert("Failed to submit form. Please try again.");
+      toast.error("Failed to submit form. Please try again.", {
+        position: "top-right",
+        autoClose: 5000,
+      });
     }
   };
 
@@ -131,7 +139,7 @@ const CommonForm = () => {
 
           <div className="w-full">
             <input
-              type="number"
+              type="tel"
               name="contact_number"
               value={formData.contact_number}
               onChange={handleChange}
@@ -176,6 +184,7 @@ const CommonForm = () => {
           )}
         </form>
       </div>
+      <ToastContainer position="top-right" autoClose={2000} />
     </div>
   );
 };
