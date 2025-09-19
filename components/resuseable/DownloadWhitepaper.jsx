@@ -46,7 +46,7 @@ export default function DownloadWhitePaper({
       
 
       await axios
-        .post(`${API_ENDPOINTS?.DOWNLOAD_PDF}`, {
+        .post(`http://54.219.242.41:4005/api/forms/documnet-request`, {
           ...formData,
           request_type,
           document_id,
