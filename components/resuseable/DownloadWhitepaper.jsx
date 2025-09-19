@@ -20,25 +20,32 @@ export default function DownloadWhitePaper({
     title: "",
   });
 
+  const [isButtonEnable,setIsButtonEnable] = useState(true)
+
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
   const handleSubmit = async (e) => {
-      let t = toast.loading("submitting!")
-    try {
       e.preventDefault();
-      const isValid = Object.values(formData).every(
+
+    setIsButtonEnable(false)
+    const isValid = Object.values(formData).every(
         (field) => field.trim() !== ""
       );
       if (!isValid) {
         toast.error("Please fill all required fields.");
+        setIsButtonEnable(true)
         return;
       }
+      let t = toast.loading("submitting!")
+
+    try {
+      
 
       await axios
-        .post("http://192.168.0.191:4005/api/forms/documnet-request", {
+        .post("http://54.219.242.41:4005/api/forms/documnet-request", {
           ...formData,
           request_type,
           document_id,
@@ -47,19 +54,21 @@ export default function DownloadWhitePaper({
           if (res.status) {
             toast.dismiss(t)
             toast.success("submitted successfully!");
+              setIsButtonEnable(true)
             setTimeout(() => {
               toast.loading("Redirecting to download...");
               window.open(pdfLink, "_blank");
               setPdfLink(null);
             }, 1000);
           }else {
+            setIsButtonEnable(true)
              toast.error("Something Went Wrong!");
           }
         });
     } catch (error) {
       toast.dismiss(t)
        toast.error("Something Went Wrong!");
-      console.log(error);
+        setIsButtonEnable(true)
     }
   };
 
@@ -148,12 +157,12 @@ export default function DownloadWhitePaper({
           </div>
 
           <div className="pt-4">
-            <button
+            {isButtonEnable ? <button
               type="submit"
               className="mainBg text-white cursor-pointer px-6 py-2 rounded hover:bg-red-700 transition duration-300"
             >
               Submit
-            </button>
+            </button> : <div className="mainBg text-white cursor-pointer w-fit px-6 py-2 rounded hover:bg-red-700 transition duration-300">Submit</div>}
           </div>
         </form>
 

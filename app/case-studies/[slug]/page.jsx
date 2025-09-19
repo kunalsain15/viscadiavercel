@@ -11,7 +11,6 @@ import DownloadWhitePaper from '@/components/resuseable/DownloadWhitepaper';
 
 const page = () => {
      const { slug } = useParams();
-     console.log(slug);
      
     const makeSlug = (str) =>
       str

@@ -70,7 +70,6 @@ const page = () => {
     data.append("file", selectedFile);
 
     try {
-      console.log("Uploading file...");
 
       const uploadResponse = await axios.post(
         API_ENDPOINTS.UPLOAD_SINGLE,
@@ -81,7 +80,6 @@ const page = () => {
       );
 
       const uploadedUrl = uploadResponse.data.data.url;
-      console.log("File uploaded, URL:", uploadedUrl);
 
       // Store URL in a separate field, do NOT overwrite the file object
       setFormData((prev) => ({ ...prev, resumeUrl: uploadedUrl }));
@@ -94,7 +92,6 @@ const page = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log("Form submit triggered");
     setLoading(true);
     setError("");
     setSuccess("");

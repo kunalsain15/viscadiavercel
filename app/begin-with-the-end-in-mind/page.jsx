@@ -66,7 +66,6 @@ const page = () => {
     );
 
     if (!formData.firstName || !formData.lastName || !formData.email) {
-      console.log("Required fields missing");
       return;
     }
 
@@ -74,7 +73,7 @@ const page = () => {
 
     try {
       const response = await axios.post(
-        "http://192.168.0.191:4005/api/forms/common-form/webinar",
+        "http://54.219.242.41:4005/api/forms/common-form/webinar",
         {
           ...formData,
         }
