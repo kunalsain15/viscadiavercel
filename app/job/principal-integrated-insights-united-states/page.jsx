@@ -30,36 +30,6 @@ const page = () => {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  //   const handleFileChange = async (e) => {
-  //     if (e.target.files.length === 0) return;
-
-  //     const selectedFile = e.target.files[0];
-  //     setFormData((prev) => ({ ...prev, resume: selectedFile }));
-
-  //     const data = new FormData();
-  //     data.append("file", selectedFile);
-
-  //     try {
-  //       console.log("Uploading file...");
-
-  //       const uploadResponse = await axios.post(
-  //         API_ENDPOINTS.UPLOAD_SINGLE,
-  //         data,
-  //         {
-  //           headers: { "Content-Type": "multipart/form-data" },
-  //         }
-  //       );
-
-  //       const uploadedUrl = uploadResponse.data.data.url;
-  //       console.log("File uploaded, URL:", uploadedUrl);
-
-  //       setFormData((prev) => ({ ...prev, resume: uploadedUrl }));
-  //     } catch (error) {
-  //       console.error("File upload failed:", error);
-  //       setError("File upload failed. Please try again.");
-  //       setFormData((prev) => ({ ...prev, resume: "" }));
-  //     }
-  //   };
   const handleFileChange = async (e) => {
     if (e.target.files.length === 0) return;
 
@@ -72,13 +42,9 @@ const page = () => {
     try {
       console.log("Uploading file...");
 
-      const uploadResponse = await axios.post(
-        API_ENDPOINTS.UPLOAD_SINGLE,
-        data,
-        {
-          headers: { "Content-Type": "multipart/form-data" },
-        }
-      );
+      const uploadResponse = await axios.post(API_ROUTES.UPLOAD_SINGLE, data, {
+        headers: { "Content-Type": "multipart/form-data" },
+      });
 
       const uploadedUrl = uploadResponse.data.data.url;
       console.log("File uploaded, URL:", uploadedUrl);
@@ -94,7 +60,6 @@ const page = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log("Form submit triggered");
     setLoading(true);
     setError("");
     setSuccess("");
@@ -103,24 +68,56 @@ const page = () => {
     if (!verified) {
       setCaptchaError(true);
       setLoading(false);
+      return;
+    }
+
+    const requiredFields = [
+      "name",
+      "email",
+      "message",
+      "contactNumber",
+      "currentEmployer",
+      "school",
+      "graduation_year",
+      "resumeUrl",
+    ];
+
+    const emptyFields = requiredFields.filter(
+      (field) => !formData[field] || formData[field].toString().trim() === ""
+    );
+
+    if (emptyFields.length > 0) {
+      setError("Please fill in all required fields before submitting.");
+      setLoading(false);
+      return;
     }
 
     try {
-      if (!formData.resume) {
-        setError("Please upload your resume.");
-        setLoading(false);
-        return;
-      }
+      const payload = {
+        name: formData.name,
+        email: formData.email,
+        message: formData.message,
+        contactNumber: formData.contactNumber,
+        currentEmployer: formData.currentEmployer,
+        school: formData.school,
+        graduation_year: formData.graduation_year,
+        resume: formData.resumeUrl,
+      };
 
-      const payload = { ...formData }; // resume already URL hai
+      console.log("Payload before submit:", payload);
 
-      await axios.post(API_ENDPOINTS.CAREER_APPLICATION, payload, {
-        headers: { "Content-Type": "application/json" },
-      });
+      await axios.post(
+       API_ROUTES.CAREER_APPLICATION,
+        payload,
+        {
+          headers: { "Content-Type": "application/json" },
+        }
+      );
 
       setSuccess("Your responses were successfully submitted. Thank you!");
       setFormData({
         resume: "",
+        resumeUrl: "",
         name: "",
         email: "",
         message: "",
@@ -132,13 +129,11 @@ const page = () => {
       setVerified(false);
       setCaptchaError(false);
     } catch (err) {
-      console.error(err);
+      console.error("Submit failed:", err.response?.data || err.message);
 
       if (err.response?.data?.errors) {
-        // Agar server ne validation errors bheje
         setErrors(err.response.data.errors);
       } else if (err.response?.data?.error) {
-        // Agar server ne generic error bheja
         setError(err.response.data.error);
       } else {
         setError(
@@ -576,16 +571,12 @@ const page = () => {
                                 ? `Selected: ${formData.resume.name}`
                                 : "Upload Résumé"}
                             </span>
-                            {isFile(formData.resume) && (
-                              <span className="text-[10px] text-green-600 mt-1">
-                                File ready to upload
-                              </span>
-                            )}
+
                             {/* {error && (
-                              <p className="text-[#444444]  font-medium text-[12px]">
-                                Upload your resume
-                              </p>
-                            )} */}
+                                <p className="text-[#444444]  font-medium text-[12px]">
+                                  Upload your resume
+                                </p>
+                              )} */}
                           </div>
                         </label>
                       </div>
@@ -645,7 +636,7 @@ const page = () => {
                       }
                     >
                       <ReCAPTCHA
-                        sitekey="6Leqms0rAAAAAKc5hKFZnZO7jrJigdF2xQaAqFYk"
+                        sitekey="6LdPQM4rAAAAAEUTL_n_6rLyV_OiDkZolZh5FaXn"
                         onChange={() => {
                           setVerified(true);
                           setCaptchaError(false); // remove red border once ticked
@@ -680,45 +671,45 @@ const page = () => {
                           >
                             <path
                               d="M100 50.5908C100 78.2051 77.6142
-                100.591 50 100.591C22.3858 100.591
-                0 78.2051 0 50.5908C0 22.9766 22.3858
-                0.59082 50 0.59082C77.6142 0.59082
-                100 22.9766 100 50.5908ZM9.08144
-                50.5908C9.08144 73.1895 27.4013
-                91.5094 50 91.5094C72.5987 91.5094
-                90.9186 73.1895 90.9186
-                50.5908C90.9186 27.9921 72.5987
-                9.67226 50 9.67226C27.4013
-                9.67226 9.08144 27.9921 9.08144
-                50.5908Z"
+                  100.591 50 100.591C22.3858 100.591
+                  0 78.2051 0 50.5908C0 22.9766 22.3858
+                  0.59082 50 0.59082C77.6142 0.59082
+                  100 22.9766 100 50.5908ZM9.08144
+                  50.5908C9.08144 73.1895 27.4013
+                  91.5094 50 91.5094C72.5987 91.5094
+                  90.9186 73.1895 90.9186
+                  50.5908C90.9186 27.9921 72.5987
+                  9.67226 50 9.67226C27.4013
+                  9.67226 9.08144 27.9921 9.08144
+                  50.5908Z"
                               fill="transparent"
                             />
                             <path
                               d="M93.9676 39.0409C96.393
-                38.4038 97.8624 35.9116
-                97.0079 33.5539C95.2932
-                28.8227 92.871 24.3692
-                89.8167 20.348C85.8452
-                15.1192 80.8826 10.7238
-                75.2124 7.41289C69.5422
-                4.10194 63.2754 1.94025
-                56.7698 1.05124C51.7666
-                0.367541 46.6976 0.446843
-                41.7345 1.27873C39.2613
-                1.69328 37.813 4.19778
-                38.4501 6.62326C39.0873
-                9.04874 41.5694 10.4717
-                44.0505 10.1071C47.8511
-                9.54855 51.7191 9.52689
-                55.5402 10.0491C60.8642
-                10.7766 65.9928 12.5457
-                70.6331 15.2552C75.2735
-                17.9648 79.3347 21.5619
-                82.5849 25.841C84.9175
-                28.9121 86.7997 32.2913
-                88.1811 35.8758C89.083
-                38.2158 91.5421 39.6781
-                93.9676 39.0409Z"
+                  38.4038 97.8624 35.9116
+                  97.0079 33.5539C95.2932
+                  28.8227 92.871 24.3692
+                  89.8167 20.348C85.8452
+                  15.1192 80.8826 10.7238
+                  75.2124 7.41289C69.5422
+                  4.10194 63.2754 1.94025
+                  56.7698 1.05124C51.7666
+                  0.367541 46.6976 0.446843
+                  41.7345 1.27873C39.2613
+                  1.69328 37.813 4.19778
+                  38.4501 6.62326C39.0873
+                  9.04874 41.5694 10.4717
+                  44.0505 10.1071C47.8511
+                  9.54855 51.7191 9.52689
+                  55.5402 10.0491C60.8642
+                  10.7766 65.9928 12.5457
+                  70.6331 15.2552C75.2735
+                  17.9648 79.3347 21.5619
+                  82.5849 25.841C84.9175
+                  28.9121 86.7997 32.2913
+                  88.1811 35.8758C89.083
+                  38.2158 91.5421 39.6781
+                  93.9676 39.0409Z"
                               fill="white"
                             />
                           </svg>
