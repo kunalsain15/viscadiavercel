@@ -1,4 +1,5 @@
 "use client";
+import { API_ENDPOINTS } from "@/endpoint";
 import axios from "axios";
 import React, { useState, useRef } from "react";
 import Link from "next/link";
@@ -65,19 +66,22 @@ const page = () => {
       validateField(field, formData[field])
     );
 
-    if (!formData.firstName || !formData.lastName || !formData.email) {
+    if (
+      !formData.firstName ||
+      !formData.lastName ||
+      !formData.email ||
+      !formData.phoneNumber
+    ) {
+      console.log("Required fields missing");
       return;
     }
 
     if (Object.values(errors).some((err) => err)) return;
 
     try {
-      const response = await axios.post(
-        "http://54.219.242.41:4005/api/forms/common-form/webinar",
-        {
-          ...formData,
-        }
-      );
+      const response = await axios.post(API_ENDPOINTS.WEBINAR_FORM, {
+        ...formData,
+      });
 
       setAdd(response.data);
       toast.success("Form submitted successfully!");
@@ -234,7 +238,7 @@ const page = () => {
             {webinar.webinarVideo.image ? (
               <img
                 src={webinar.webinarVideo.image}
-                className="w-[681px] h-[481px] mx-auto cursor-pointer"
+                className="w-[731px] h-[481px] mx-auto cursor-pointer"
                 alt={webinar.webinarVideo.alt}
                 onClick={() => setIsOpen(true)}
               />

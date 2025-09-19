@@ -1,150 +1,196 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;900&display=swap");
 
 @import "tailwindcss";
 
 * {
-    font-family: "Roboto";
+  font-family: "Roboto";
 }
 
 body {
-    overflow-x: hidden;
-    /* Horizontal scroll band */
-    overflow-y: auto;
-    /* Vertical scroll allow */
+  overflow-x: hidden;
+  /* Horizontal scroll band */
+  overflow-y: auto;
+  /* Vertical scroll allow */
 }
-
 
 .RolesandResponsibilities {
-    font-family: 'Open Sans', sans-serif;
-    font-weight: 600;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
 }
 
-
 .mainBg {
-    color: #fff;
-    background-color: #BD302B;
-    cursor: pointer;
-
+  color: #fff;
+  background-color: #bd302b;
+  cursor: pointer;
 }
 
 .mainColor {
-    color: #BD302B;
+  color: #bd302b;
 }
 
 .mainBg:hover {
-    background-color: #a70d08;
+  background-color: #a70d08;
 }
 
 .dflex {
-    display: flex !important;
+  display: flex !important;
 }
-
 
 .swiper-pagination-bullet-active {
-    background: #BD302B !important;
-    opacity: 1;
+  background: #bd302b !important;
+  opacity: 1;
 }
 
-
 .elementor-hidden {
-    display: none;
+  display: none;
 }
 
 .dropdown-menu {
-    display: none;
-    transition: all 0.3s ease;
+  display: none;
+  transition: all 0.3s ease;
 }
 
 .dropdown:hover .dropdown-menu {
-    display: block;
+  display: block;
 }
 
 @media (max-width: 767px) {
-    .dropdown:hover .dropdown-menu {
-        display: none;
-    }
+  .dropdown:hover .dropdown-menu {
+    display: none;
+  }
 
-    .dropdown.active .dropdown-menu {
-        display: block;
-    }
-}
-
-
-
-
-.mobile-menu {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.3s ease-in-out;
+  .dropdown.active .dropdown-menu {
+    display: block;
+  }
 }
 
 .mobile-menu {
-    max-height: 500px;
-    /* Adjust this value based on your content height */
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.mobile-menu {
+  max-height: 500px;
+  /* Adjust this value based on your content height */
 }
 
 .navlinksClass {
-    font-size: 11px !important;
+  font-size: 11px !important;
 }
 
 /********hamburger***********/
 .hamburger {
-    display: none;
+  display: none;
 }
 
 .logonavbar {
-    display: block;
+  display: block;
 }
 
 @media (min-width: 1023px) and (max-width: 1143px) {
-    .logonavbar {
-        display: none;
-    }
+  .logonavbar {
+    display: none;
+  }
 }
 
-
 .ContactUs {
-    display: block;
+  display: block;
 }
 
 @media (max-width: 1023px) {
-    .nav-menu {
-        display: none;
-    }
+  .nav-menu {
+    display: none;
+  }
 
-    .ContactUs {
-        display: none;
-    }
+  .ContactUs {
+    display: none;
+  }
 
-    .desktopmenu {
-        display: none;
-    }
+  .desktopmenu {
+    display: none;
+  }
 
-
-    .hamburger {
-        display: block;
-        /* hamburger show */
-    }
+  .hamburger {
+    display: block;
+    /* hamburger show */
+  }
 }
-
-
-
 
 /*************  aniamte slow  *************/
 @keyframes spin-slow {
-    from {
-        transform: rotate(0deg);
-    }
+  from {
+    transform: rotate(0deg);
+  }
 
-    to {
-        transform: rotate(360deg);
-    }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .spin-slow {
-    animation: spin-slow 2s linear infinite;
+  animation: spin-slow 2s linear infinite;
+}
+
+/************desktop menu navbar*********/
+
+@media screen and (max-width: 3280px) and (min-width: 1025px) {
+  .topnavbar {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .desktopmenu {
+    gap: 16px;
+  }
+  .navbartext {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 1062px) and (min-width: 1024px) {
+  .topnavbar {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+  .desktopmenu {
+    gap: 16px;
+  }
+  .navbartext {
+    font-size: 14px;
+  }
+}
+@media screen and (max-width: 1023px) and (min-width: 280px) {
+  .topnavbar {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .navbartext {
+    font-size: 14px;
+  }
+  .desktopmenu {
+    gap: 16px;
+  }
+}
+
+@media screen and (max-width: 1280px) and (min-width: 1025px) {
+  .desktopmenu {
+    gap: 2rem !important; /* apne requirement ke hisaab se spacing adjust karein */
+  }
+
+  .desktopmenu a {
+    font-size: 14px; /* thoda chhota font taki sab ek line mai aa jaye */
+  }
+
+  nav img.logonavbar {
+    height: 40px !important; /* logo resize */
+  }
+
+  nav button {
+    padding: 0.25rem 0.5rem !important; /* Contact Us button compact */
+    font-size: 14px !important;
+  }
+    /* animation: spin-slow 2s linear infinite; */
 }
 
 @keyframes fadeInUp {

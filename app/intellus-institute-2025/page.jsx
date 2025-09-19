@@ -110,7 +110,7 @@ const page = () => {
       setIsSubmitted(true);
       setTimeout(() => {
         setIsSubmitted(false);
-      }, 3000);
+      }, 5000);
       setFormData({
         name: "",
         company: "",
@@ -142,7 +142,7 @@ const page = () => {
           <div className="relative w-full flex flex-col-reverse lg:flex-row">
             {/* Left Section with Content */}
             <div className="relative z-20 w-full md:w-[69%] h-[450px]">
-              <div className="absolute top-10 left-10 flex flex-col items-start text-left sm:ml-16">
+              <div className="absolute top-10 left-10 flex flex-col items-start text-left ml-0 xl:ml-16">
                 <img
                   src={event.logo}
                   alt="event logo"
@@ -401,14 +401,14 @@ const page = () => {
         </h2>
         <div className="flex justify-center w-full">
           <form className="w-full max-w-2xl space-y-4" onSubmit={handleSubmit}>
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-[9px]">
               <div className="w-full sm:w-1/2">
                 <input
                   type="text"
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
-                  className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                  className="w-full p-3 border border-[#6D6D6D] text-sm rounded-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
                   placeholder="Name*"
                   required
                 />
@@ -419,34 +419,36 @@ const page = () => {
                   name="company"
                   value={formData.company}
                   onChange={handleChange}
-                  className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                  className="w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
                   placeholder="Company*"
                   required
                 />
               </div>
             </div>
 
-            <div className="w-full">
-              <input
-                type="email"
-                name="email"
-                value={formData.email}
-                onChange={handleChange}
-                className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
-                placeholder="Email*"
-                required
-              />
-            </div>
-
-            <div className="w-full">
-              <input
-                type="text"
-                name="job_title"
-                value={formData.job_title}
-                onChange={handleChange}
-                className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
-                placeholder="Job Title"
-              />
+            <div className="flex flex-col sm:flex-row gap-[9px]">
+              <div className="w-full sm:w-1/2">
+                <input
+                  type="email"
+                  name="email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  className="w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                  placeholder="Email*"
+                  required
+                />
+              </div>
+              <div className="w-full sm:w-1/2">
+                <input
+                  type="text"
+                  name="job_title"
+                  value={formData.job_title}
+                  onChange={handleChange}
+                  className="w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                  placeholder="Job Title"
+                  required
+                />
+              </div>
             </div>
 
             <div className="w-full">
@@ -455,8 +457,9 @@ const page = () => {
                 name="contact_number"
                 value={formData.contact_number}
                 onChange={handleChange}
-                className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                className="w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Contact Number"
+                required
               />
             </div>
 
@@ -466,8 +469,9 @@ const page = () => {
                 rows="4"
                 value={formData.message}
                 onChange={handleChange}
-                className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                className="w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Message"
+                required
               ></textarea>
             </div>
 
