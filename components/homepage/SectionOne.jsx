@@ -1,16 +1,26 @@
-import React from 'react'
+import React from "react";
 
 const SectionOne = () => {
   return (
-    <div className='h-[430px] w-full bg-black relative text-white'>
-      <video className='h-full w-full object-cover opacity-40' autoPlay muted src="./homeAssets/Viscadia-Data-Flow.mp4"></video>
-      {/* overlay text  */}
-      <div className='h-full w-full absolute top-0 left-0 z-10 flex justify-center items-center flex-col'>
-        <h2 className='md:text-[52px] opacity-70 font-extralight'>Clear, Confident, Actionable</h2>
-        <h3 className='text-center text-[52px] leading-14 font-[300]'>Forecasting from Life Sciences <br /> Specialists</h3>
+    <div className="h-[430px] w-full bg-black relative text-white">
+      <video
+        className="h-full w-full object-cover opacity-40"
+        autoPlay
+        muted
+        src="./homeAssets/Viscadia-Data-Flow.mp4"
+      ></video>
+
+      {/* overlay text */}
+      <div className="h-full w-full absolute top-0 left-0 z-10 flex justify-center items-center flex-col">
+        <h2 className="fade-in-1 md:text-[52px] text-stone-400 font-extralight">
+          Clear, Confident, Actionable
+        </h2>
+        <h3 className="fade-in-2 text-center text-[52px] leading-[56px] font-[300]">
+          Forecasting from Life Sciences <br /> Specialists
+        </h3>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default SectionOne
+export default SectionOne;
