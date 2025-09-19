@@ -7,4 +7,5 @@ export const API_ENDPOINTS = {
   UPLOAD_SINGLE: `${BASE_URL}/api/upload/single`,
   COMMON_FORM: `${BASE_URL}/api/forms/common-form/events`,
   WEBINAR_FORM: `${BASE_URL}/api/forms/common-form/webinar`,
+  DOWNLOAD_PDF: `${BASE_URL}/api/forms/documnet-request`,
 };

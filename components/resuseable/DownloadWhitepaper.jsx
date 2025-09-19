@@ -1,4 +1,5 @@
 "use client";
+import { API_ENDPOINTS } from "@/endpoint";
 import axios from "axios";
 import React, { useState } from "react";
 import { ToastContainer, toast } from "react-toastify";
@@ -45,7 +46,7 @@ export default function DownloadWhitePaper({
       
 
       await axios
-        .post("http://54.219.242.41:4005/api/forms/documnet-request", {
+        .post(`${API_ENDPOINTS?.DOWNLOAD_PDF}`, {
           ...formData,
           request_type,
           document_id,
