@@ -3,9 +3,9 @@ import React from "react";
 const page = () => {
   return (
     <div>
-      <div className="h-[430px] w-full bg-black relative text-white">
+      <div className="h-[480px] w-full bg-black relative text-white">
         <img
-          className="h-full w-full object-cover opacity-60"
+          className="h-full w-full opacity-40"
           src="./termsPageBnner.png"
         />
         {/* overlay text  */}
