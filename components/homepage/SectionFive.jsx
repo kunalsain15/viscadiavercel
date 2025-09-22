@@ -37,8 +37,7 @@ const SectionFive = () => {
     <div className="bg-white pb-25">
       <div className="2xl:max-w-[1400px] md:max-w-[85%] mx-auto px-6">
         <h2 className="text-center text-[38px] leading-[45px] font-light mb-13">
-          Viscadia forecasting delivers value throughout each stage of the life
-          sciences product journey
+          Viscadia forecasting services empower life sciences companies with invaluable insight, revenue guidance, and confidence to make decisions.
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {stats.map((item, i) => (

@@ -2,11 +2,12 @@ import React from "react";
 
 const SectionOne = () => {
   return (
-    <div className="h-[430px] w-full bg-black relative text-white">
+    <div className="h-[470px] w-full bg-black relative text-white">
       <video
         className="h-full w-full object-cover opacity-40"
         autoPlay
         muted
+        loop
         src="./homeAssets/Viscadia-Data-Flow.mp4"
       ></video>
 
