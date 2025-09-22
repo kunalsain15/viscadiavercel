@@ -118,10 +118,11 @@
 // }
 
 // export default LeadershipSection;
+
 "use client";
 import React from "react";
 import Link from "next/link";
-
+import Head from "next/head";
 const leaders = [
   {
     id: 1,
@@ -209,34 +210,39 @@ const leaders = [
 
 const LeadershipSection = () => {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-20 mb-20 max-w-[1000px] mx-auto">
-      {leaders.map((person) => (
-        <Link key={person.id} href={person.link}>
-          <div className="flex flex-col items-center cursor-pointer hover:shadow-lg transition-shadow duration-300">
-            <div className="relative w-[310px] h-[290px] group overflow-hidden shadow-lg">
-              <img
-                src={person.image}
-                alt={person.name}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-              />
-              {/* Overlay */}
-              <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
-                <p className="text-[14px] leading-4">{person.description}</p>
-                <span className="mt-4 text-[14px]">
-                  Click to learn more &gt;
-                </span>
+    <>
+      {/* Page Content */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-20 mb-20 max-w-[1000px] mx-auto">
+        {leaders.map((person) => (
+          <Link key={person.id} href={person.link}>
+            <div className="flex flex-col items-center cursor-pointer hover:shadow-lg transition-shadow duration-300">
+              <div className="relative w-[310px] h-[290px] group overflow-hidden shadow-lg">
+                <img
+                  src={person.image}
+                  alt={person.name}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                {/* Overlay */}
+                <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                  <p className="text-[14px] leading-4">{person.description}</p>
+                  <span className="mt-4 text-[14px]">
+                    Click to learn more &gt;
+                  </span>
+                </div>
+              </div>
+              <div className="mt-2 text-center">
+                <h2 className="text-[#BD302B] text-[20px] font-normal">
+                  {person.name}
+                </h2>
+                <p className="text-black text-[14px] font-light">
+                  {person.role}
+                </p>
               </div>
             </div>
-            <div className="mt-2 text-center">
-              <h2 className="text-[#BD302B] text-[20px] font-normal">
-                {person.name}
-              </h2>
-              <p className="text-black text-[14px] font-light">{person.role}</p>
-            </div>
-          </div>
-        </Link>
-      ))}
-    </div>
+          </Link>
+        ))}
+      </div>
+    </>
   );
 };
 
