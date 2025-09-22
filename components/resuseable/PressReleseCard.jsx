@@ -15,13 +15,17 @@ const makeSlug = (str) =>
     <div className="grid grid-cols-1 md:grid-cols-3 py-14 gap-8 w-full md:max-w-[85%] mx-auto 2xl:max-w-[1400px]">
       {data?.map((item, indx) => {
           return (
-            <Link href={makeSlug(item?.title)} key={indx} className="min-h-[500px] mb-7 overflow-hidden">
-              <img
-                className="h-[240px] shadow-lg w-full object-cover  rounded-md "
-                src={item?.img}
+            <Link href={makeSlug(item?.title)} key={indx} className="min-h-[500px] mb-7 ">
+            <div className="h-[260px] relative">
+               <div className="h-full  w-full absolute top-0 hover:top-[-10px] transition-all duration-500 left-0">
+               <img
+                className="h-full w-full object-cover  rounded-md "
+                src={item?.thumbnail}
                 alt=""
               />
-              <div className="h-[calc(100%-240px)] w-full pt-3">
+             </div>
+            </div>
+              <div className="h-[calc(100%-200px)] w-full pt-0">
                 <p className="text-[14px] text-stone-700 mt-3">NEWS</p>
                 <h3 className="text-[23px] leading-[30px] font-light">
                  {item?.title}

@@ -19,8 +19,8 @@ const SectionSix = () => {
 
   return (
     <div className="bg-stone-200 py-16">
-      <div className="max-w-6xl mx-auto px-6">
-        <h2 className="text-center text-2xl md:text-3xl font-light mb-12">
+      <div className="md:max-w-[70%] max-w-[1000px] mx-auto px-6">
+        <h2 className="text-center text-2xl md:text-4xl font-light mb-12">
           Leadership & Accolades
         </h2>
 
