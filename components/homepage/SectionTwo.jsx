@@ -3,8 +3,8 @@ import React from 'react'
 
 const SectionTwo = () => {
   return (
-    <div className='min-h-[500px] bg-white py-8 2xl:max-w-[1400px] md:max-w-[85%] mx-auto'>
-      <div className='md:max-w-[85%] mx-auto'>
+    <div className='md:h-[550px] bg-white py-8 2xl:max-w-[1400px] md:max-w-[85%] mx-auto'>
+      <div className='md:max-w-[100%] mx-auto'>
       <h3 className='text-[38px] font-light text-center leading-[46px] mx-auto text-black'>Viscadia forecasting services empower life sciences companies with invaluable insight, revenue guidance, and confidence to make decisions.</h3>
       </div>
       <div className='flex flex-wrap justify-center gap-3 mt-7  mx-auto'>

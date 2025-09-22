@@ -2,8 +2,8 @@ import React from 'react'
 
 const SectionThree = () => {
   return (
-    <div className='2xl:max-w-[1400px] md:max-w-[85%] mx-auto min-h-[400px] flex md:flex-row flex-col mb-20'>
-      <div className='w-full h-full'>
+    <div className='2xl:max-w-[1400px] mt-20 md:max-w-[85%] mx-auto min-h-[400px] flex md:flex-row flex-col mb-20'>
+      <div className='md:w-[75%] h-full'>
         <h3 className='text-[40px] leading-[45px] font-light'>
             The Devil is in the Details - A Checklist for Developing Successful EU Pharma and MedTech Forecasts
         </h3>
