@@ -55,7 +55,7 @@ const Footer = () => {
             <div className="mb-4 text-center md:text-left">
               <a
                 href="/contact-us"
-                className="text-[14px] font-light mt-6 sm:mt-10 inline-block px-5 py-2 text-sm  text-white bg-[#BD302B] transition-all duration-300 border"
+                className="text-[14px] font-light mt-6 sm:mt-10 inline-block px-5 py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
               >
                 Contact Us
               </a>

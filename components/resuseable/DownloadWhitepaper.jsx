@@ -32,16 +32,7 @@ export default function DownloadWhitePaper({
       e.preventDefault();
 
     setIsButtonEnable(false)
-    const isValid = Object.values(formData).every(
-        (field) => field.trim() !== ""
-      );
-      if (!isValid) {
-        toast.error("Please fill all required fields.");
-        setIsButtonEnable(true)
-        return;
-      }
       let t = toast.loading("submitting!")
-
     try {
       
 
@@ -101,6 +92,7 @@ export default function DownloadWhitePaper({
               <input
                 type="text"
                 name="firstName"
+                required
                 placeholder="First Name"
                 value={formData.firstName}
                 onChange={handleChange}
@@ -124,6 +116,7 @@ export default function DownloadWhitePaper({
             <input
               type="email"
               name="email"
+              required
               value={formData.email}
               onChange={handleChange}
               className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
@@ -138,6 +131,7 @@ export default function DownloadWhitePaper({
               <input
                 type="text"
                 name="company"
+                required
                 value={formData.company}
                 onChange={handleChange}
                 className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
@@ -150,6 +144,7 @@ export default function DownloadWhitePaper({
               <input
                 type="text"
                 name="title"
+                required
                 value={formData.title}
                 onChange={handleChange}
                 className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
