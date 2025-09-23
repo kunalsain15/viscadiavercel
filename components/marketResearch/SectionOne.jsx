@@ -4,8 +4,8 @@ import React from 'react'
 const SectionOne = () => {
   return (
    <div>
-     <div className='h-[430px] w-full bg-black relative text-white'>
-        <img className='h-full w-full object-cover opacity-60' src="./aboutAssets/vis_hero_interior_ABOUT.gif"/>
+     <div className='h-[480px] w-full bg-black relative text-white'>
+        <img className='h-full w-full opacity-40' src="./aboutAssets/vis_hero_interior_ABOUT.gif"/>
         {/* overlay text  */}
         <div className='h-full w-full absolute top-0 left-0 z-10'>
            <div className='2xl:max-w-[1400px] md:max-w-[85%] flex justify-end h-[70%] flex-col mx-auto'>

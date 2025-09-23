@@ -16,9 +16,9 @@ const SectionOne = () => {
   return (
     <div>
       {/* Hero Section */}
-      <div className="h-[430px] w-full bg-black relative text-white">
+      <div className="h-[480px] w-full bg-black relative text-white">
         <img
-          className="h-full w-full object-cover opacity-60"
+          className="h-full w-full opacity-40"
           src="./aboutAssets/vis_hero_interior_ABOUT.gif"
           alt="Viscadia Volunteers Hero"
         />

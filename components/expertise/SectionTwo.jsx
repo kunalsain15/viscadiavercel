@@ -100,7 +100,7 @@ const SectionTwo = () => {
           Driving decisions one forecast at a time™.
         </h3>
           <Link
-                  href={"/contactus"}
+                  href={"/contact-us"}
                   className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center uppercase mt-8 font-light"
                 >
                   Contact us

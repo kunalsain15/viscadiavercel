@@ -61,7 +61,7 @@ const SectionTwo = () => {
               className="h-[200px] border-b flex justify-center items-center flex-col gap-2"
             >
               <img src={el.img} alt={el.title} />
-              <p className="text-[23px] font-light uppercase">{el.title}</p>
+              <p className="text-[23px] font-light uppercase text-center">{el.title}</p>
             </div>
           ))}
         </div>

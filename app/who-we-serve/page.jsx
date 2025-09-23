@@ -6,7 +6,7 @@ import { Pagination, Autoplay } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/pagination';
 import SectionOne from "@/components/whoWeServe/SectionOne";
-
+import Head from "next/head";
 
 const expertise = () => {
     const clients = [
@@ -184,7 +184,7 @@ const expertise = () => {
                                                 href={testimonial.videoLink}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="mt-4 mainBg border-0 text-[#163D66] text-sm font-medium uppercase border border-[#163D66] px-4 py-2 hover:bg-[#163D66] hover:text-white transition"
+                                                className="mt-4 mainBg text-[#163D66] text-sm font-medium uppercase border border-[#163D66] px-4 py-2 hover:bg-[#163D66] hover:text-white transition"
                                             >
                                                 Watch the Video
                                             </a>

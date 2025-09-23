@@ -1,6 +1,7 @@
 export const pressReeaseData = [
   {
-    img: "./pressReleseImages/Thumbnail-Card-530x384.png",
+    img: "./pressReleseImages//Thumbnail-Card-530x384.png",
+    thumbnail: "./pressReleseImages/thumbnail/Thumbnail-Card-530x384.png",
     title:
       "Aparajit Ghosh Joins Viscadia as Principal, Head of Consulting and India Operations",
     date: "June 9, 2025",
@@ -15,6 +16,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/In-Page-Thumbnail-.png",
+   thumbnail: "./pressReleseImages/thumbnail/Thumbnail-Tile-Card-530x384.png",
     title: "Pharmaceutical Management Science Association Conference USA 2025",
     date: "April 28, 2025",
     duration: "2-minute",
@@ -26,6 +28,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/PR-Inside_PMRC.png",
+    thumbnail: "./pressReleseImages/thumbnail/PR-Card_PMRC-530x384.png",
     title: "Pharma Market Research Conference Europe 2025",
     date: "April 4, 2025",
     duration: "3-minute read",
@@ -38,6 +41,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/ramu-ramalingam-pr-large.png",
+    thumbnail: "./pressReleseImages/thumbnail/ramu-ramalingam-pr-small-530x384.png",
     title: "Ramu Ramalingam Joins Viscadia as Principal",
     date: "March 3, 2025",
     duration: "2-minute read",
@@ -50,6 +54,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/jim-martin-pr-lg-image.png",
+    thumbnail: "./pressReleseImages/thumbnail/jim-martin-pr-thumbnail-530x384.png",
     title: "Jim Martin to Join Viscadia as Head of Client Development",
     date: "February 24, 2025",
     duration: "2-minute read",
@@ -62,6 +67,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/Viscadia-Named-a-Vault-Top-Consulting-Firm-2025-1536x803.png",
+    thumbnail: "./pressReleseImages/thumbnail/top-10-consulting-firms-small-530x384.png",
     title: "Viscadia Named a Vault Top Consulting Firm 2025",
     date: "February 12, 2025",
     duration: "3-minute read",
@@ -74,6 +80,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/Intellus-Worldwide-2025-Summit_-large-1536x803.png",
+    thumbnail: "./pressReleseImages/thumbnail/Intellus-Worldwide-2025-Summit_-small-530x384.png",
     title: "Intellus Worldwide 2025 Summit ",
     date: "February 17, 2025",
     duration: "3-minute read",
@@ -86,6 +93,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/PMRC_InBanner_Large-1536x803.png",
+    thumbnail: "./pressReleseImages/thumbnail/PMRC_PRBanner-556x384.png",
     title: "15th Annual Pharma Market Research Conference 2025",
     date: "January 20, 2025",
     duration: "3-minute read",
@@ -98,6 +106,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/Small-556x384.png",
+    thumbnail: "./pressReleseImages/thumbnail/Small-556x384.png",
     title: "Viscadia Named a Great Place to Work® in India for the Third Consecutive Year",
     date: "November 5, 2024",
     duration: "3-minute read",
@@ -110,6 +119,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/Swiss-Announcement-Thumbnail1-555x384.png",
+    thumbnail: "./pressReleseImages/thumbnail/Swiss-Announcement-Thumbnail1-555x384.png",
     title:"Viscadia Strengthens Its Global Presence with a European Office in Lucerne, Switzerland",
     date: "October 1, 2024",
     duration: "3-minute read",
@@ -124,6 +134,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/logo.svg",
+    thumbnail: "./pressReleseImages/thumbnail/New-Project-1-556x384.png",
     title: "Viscadia to Sponsor PMSA, May 5-8, 2024",
     date: "April 5, 2024",
     duration: " 2-minute read",
@@ -138,6 +149,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/Pharma-Market-Research-Conference-logo-Europe.gif",
+    thumbnail: "./pressReleseImages/thumbnail/New-Project-2-1536x1060.png",
     title: "Viscadia to Sponsor PMRC EU, April 16 -17, 2024",
     date: "March 19, 2024",
     duration: "2-minute read",
@@ -152,6 +164,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/Large-1536x803.png",
+    thumbnail: "./pressReleseImages/thumbnail/Small-1536x1060.png",
     title: "Viscadia Named Top APAC Consulting Firm by Vault",
     date: "February 26, 2024",
     duration: "2-minute read",
@@ -164,6 +177,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/WhatsApp-Image-2023-10-26-at-4.57.24-PM.webp",
+     thumbnail: "./pressReleseImages/thumbnail/WhatsApp-Image-2023-10-26-at-4.57.24-PM-1-556x384.webp",
     title: "Viscadia Honored with the 2023 Inc. Power Partner Award",
     date: "October 26, 2023",
     duration: "2-minute read",
@@ -181,6 +195,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/Inc-Best-In-Business-Small-2-1536x802.webp",
+     thumbnail: "./pressReleseImages/thumbnail/Inc-Best-In-Business-Large-2-1-556x384.webp",
     title:
       "Viscadia’s Named as Inc.’s 2023 Best in Business List in Management Consulting, Mid-Atlantic Region, and in Established Excellence Categories",
     date: "December 6, 2023",
@@ -197,6 +212,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/Best-in-Business-winner-new-900x604-1.webp",
+    thumbnail: "./pressReleseImages/thumbnail/Best-in-Business-winner-new-900x604-1-300x201.webp",
     title: "Viscadia Named Best in Business by Inc. Magazine",
     date: "--",
     duration: "--",
@@ -215,6 +231,7 @@ export const pressReeaseData = [
   },
   {
     img: "./pressReleseImages/WhatsApp-Image-2023-10-26-at-5.40.48-PM-681x383.webp",
+     thumbnail: "./pressReleseImages/thumbnail/WhatsApp-Image-2023-10-26-at-8.46.09-PM-557x384.webp",
     title: "Viscadia Appoints Douglas Willson as New Principal",
     date: "August 23, 2023 ",
     duration: "2-minute read",
