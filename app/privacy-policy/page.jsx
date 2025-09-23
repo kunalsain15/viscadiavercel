@@ -9,7 +9,6 @@ function page() {
                     <div className="absolute inset-0 bg-black/40 flex flex-col justify-center px-9 sm:px-18  space-y-4">
                         <p className="text-white text-4xl sm:text-6xl font-light tracking-wide">
                             Privacy Policy</p>
-
                     </div>
                 </div>
             </div>
@@ -96,7 +95,6 @@ function page() {
 
                 </div>
             </main>
-
         </>
     );
 }
