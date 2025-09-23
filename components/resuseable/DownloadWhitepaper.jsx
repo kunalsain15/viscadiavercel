@@ -65,8 +65,8 @@ export default function DownloadWhitePaper({
   };
 
   return (
-    <div className="h-full w-full fixed top-0 left-0 bg-[#00000027] z-50 flex justify-center items-center">
-      <div className="h-[550px] relative w-[650px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
+    <div onClick={() => setPdfLink(null)} className="h-full w-full fixed top-0 left-0 bg-[#00000027] z-50 flex justify-center items-center">
+      <div onClick={(e)=> e.stopPropagation()} className="h-[550px] relative w-[650px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
         <i
           onClick={() => setPdfLink(null)}
           className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] shadow-2xl m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
