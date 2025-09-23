@@ -89,34 +89,6 @@ const expertise = () => {
 
     return (
         <div className="font-arial">
-         <Head>
-        <title>Who We Serve - Clients and Partners | Viscadia</title>
-        <meta
-          name="description"
-          content="We serve pharmaceutical and biotechnology companies, emerging specialty firms, and financial and investment firms with our forecasting expertise."
-        />
-        <link rel="canonical" href="https://viscadia.com/who-we-serve/" />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="Who We Serve - Clients and Partners | Viscadia" />
-        <meta
-          property="og:description"
-          content="We serve pharmaceutical and biotechnology companies, emerging specialty firms, and financial and investment firms with our forecasting expertise."
-        />
-        <meta property="og:url" content="https://viscadia.com/who-we-serve/" />
-        <meta property="og:site_name" content="Viscadia" />
-        <meta property="og:type" content="article" />
-        <meta property="og:locale" content="en_US" />
-        <meta
-          property="og:image"
-          content="https://viscadia.com/wp-content/uploads/elementor/thumbs/image-47-qiw7zxf2pfrjrb0sw71j1khq4634k1x4prsm99mr5s.webp"
-        />
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:label1" content="Est. reading time" />
-        <meta name="twitter:data1" content="8 minutes" />
-      </Head>
             <SectionOne/>
             {/* Top Section */}
             <div className="bg-[#F1F1F1] h-[350px] pt-2 flex justify-center items-center">
