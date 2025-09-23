@@ -32,16 +32,7 @@ export default function DownloadWhitePaper({
       e.preventDefault();
 
     setIsButtonEnable(false)
-    const isValid = Object.values(formData).every(
-        (field) => field.trim() !== ""
-      );
-      if (!isValid) {
-        toast.error("Please fill all required fields.");
-        setIsButtonEnable(true)
-        return;
-      }
       let t = toast.loading("submitting!")
-
     try {
       
 
@@ -74,8 +65,8 @@ export default function DownloadWhitePaper({
   };
 
   return (
-    <div className="h-full w-full fixed top-0 left-0 bg-[#00000027] z-50 flex justify-center items-center">
-      <div className="h-[550px] relative w-[650px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
+    <div onClick={() => setPdfLink(null)} className="h-full w-full fixed top-0 left-0 bg-[#00000027] z-50 flex justify-center items-center">
+      <div onClick={(e)=> e.stopPropagation()} className="h-[550px] relative w-[650px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
         <i
           onClick={() => setPdfLink(null)}
           className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] shadow-2xl m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
@@ -101,6 +92,7 @@ export default function DownloadWhitePaper({
               <input
                 type="text"
                 name="firstName"
+                required
                 placeholder="First Name"
                 value={formData.firstName}
                 onChange={handleChange}
@@ -124,6 +116,7 @@ export default function DownloadWhitePaper({
             <input
               type="email"
               name="email"
+              required
               value={formData.email}
               onChange={handleChange}
               className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
@@ -138,6 +131,7 @@ export default function DownloadWhitePaper({
               <input
                 type="text"
                 name="company"
+                required
                 value={formData.company}
                 onChange={handleChange}
                 className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
@@ -150,6 +144,7 @@ export default function DownloadWhitePaper({
               <input
                 type="text"
                 name="title"
+                required
                 value={formData.title}
                 onChange={handleChange}
                 className="w-full border px-3 py-2 rounded-none mt-1 focus:outline-none border-stone-300 mb-4 focus:border-[#bd302b] focus:shadow shadow-[#bd302b3b]"
