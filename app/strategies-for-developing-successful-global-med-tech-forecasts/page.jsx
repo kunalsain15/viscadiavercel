@@ -61,8 +61,9 @@ const page = () => {
     if (Object.values(errors).some((err) => err)) return;
 
     try {
-       const response = await axios.post("http://54.219.242.41:4005/api/forms/common-form/webinar", {
-        
+      const response = await axios.post(
+        "http://54.219.242.41:4005/api/forms/common-form/webinar",
+        {
           ...formData,
         }
       );
@@ -134,7 +135,7 @@ const page = () => {
     <div>
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
-          <div className="flex flex-col md:flex-row bg-white overflow-hidden relative">
+          <div className="flex mt-20 flex-col md:flex-row bg-white overflow-hidden relative">
             {/* Text Content Section */}
             <div className="flex-1 p-8 md:p-20 max-w-[640px] text-black font-light">
               <h2 className="text-xl md:text-[28px] mb-4">{webinar.title}</h2>

@@ -86,7 +86,7 @@ const page = () => {
       {events.map((event) => (
         <div key={event.id}>
           {/* Hero Section */}
-          <div className="relative w-full flex flex-col-reverse lg:flex-row">
+          <div className="relative mt-20 w-full flex flex-col-reverse lg:flex-row">
             {/* Left Section with Content */}
             <div className="relative z-20 w-full md:w-[69%] h-[450px]">
               <div className="absolute top-10 left-10 flex flex-col items-start text-left ml-0 xl:ml-16">

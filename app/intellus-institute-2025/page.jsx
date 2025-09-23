@@ -78,13 +78,6 @@ const page = () => {
     message: "",
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
-  // Handle input changes
-  const handleChange = (e) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value,
-    });
-  };
 
   // Handle submit
   const handleSubmit = async (e) => {
@@ -140,28 +133,27 @@ const page = () => {
       {events.map((event) => (
         <div key={event.id}>
           {/* Hero Section */}
-          <div className="relative w-full flex flex-col-reverse lg:flex-row">
-            {/* Left Section with Content */}
-            <div className="relative z-20 w-full md:w-[69%] h-[450px]">
-              <div className="absolute top-10 left-10 flex flex-col items-start text-left ml-0 xl:ml-16">
+          <div className="relative 2xl:max-w-[1600px] mx-auto w-full  flex   flex-col-reverse lg:flex-row">
+            <div className="md:w-[69%] ">
+              <div className="sm:absolute sm:p-0 p-4 top-32  flex-col items-start text-left  eventsbanner">
                 <img
                   src={event.logo}
                   alt="event logo"
-                  className="w-60 h-60 mb-4"
+                  className="sm:w-60 sm:h-60 w-52 h-54 mb-4"
                 />
 
                 {/* Title */}
-                <h1 className="text-[#133D66] text-[25px] font-light">
+                <h1 className="text-[#133D66] text-[18px] sm:text-[28px] font-light">
                   {event.title}
                 </h1>
                 {event.titletwo && (
-                  <h2 className="text-[#133D66] text-[28px] font-light leading-none">
+                  <h2 className="text-[#133D66] text-[14px] sm:text-[28px] font-light leading-none">
                     {event.titletwo}
                   </h2>
                 )}
 
                 {/* Date & Location */}
-                <div className="sm:flex items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full overflow-x-auto">
+                <div className="xl:flex xl:space-y-0 space-y-2 items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full overflow-x-auto">
                   <span className="flex text-[14px] items-center gap-2">
                     <FaCalendar className="text-[22px]" /> {event.date}
                   </span>
@@ -173,12 +165,12 @@ const page = () => {
             </div>
 
             {/* Background Section */}
-            <div className="relative z-10 w-full ml-0 h-[450px]">
+            <div className="">
               {event.bgimageone ? (
                 <img
                   src={event.bgimageone}
                   alt="Background One"
-                  className="w-full h-full "
+                  className="h-[300px] sm:h-[540px] w-[2250px]"
                 />
               ) : null}
             </div>
@@ -222,7 +214,7 @@ const page = () => {
                         <img
                           src={event.speaker.imgone}
                           alt="Speaker 1"
-                          className="w-[195px] h-[185px] ml-0 md:ml-26 rounded-full object-cover"
+                          className="w-[195px] h-[185px] ml-0 xl:ml-26 rounded-full object-cover"
                         />
                       </a>
                     )}
@@ -291,7 +283,7 @@ const page = () => {
                   Our Forecasting Specialists at the Event
                 </h1>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-[20px] mb-[30px] gap-10 max-w-[1100px] mx-auto">
+              <div className="grid grid-cols-1 xl:p-0 p-4 sm:grid-cols-2 md:grid-cols-3 mt-[20px]  mb-[30px] gap-10 max-w-[1100px] mx-auto">
                 {event.forecasting.map((person) => (
                   <Link
                     key={person.id}

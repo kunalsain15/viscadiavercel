@@ -193,6 +193,16 @@ body {
   /* animation: spin-slow 2s linear infinite; */
 }
 
+.contactus {
+  display: block; /* default desktop view */
+}
+
+@media (max-width: 763px) {
+  .contactus {
+    display: none; /* 763px ke niche hide ho jayega */
+  }
+}
+
 @keyframes fadeInUp {
   0% {
     opacity: 0;
@@ -215,5 +225,30 @@ body {
   animation: fadeInUp 1s ease forwards;
   animation-delay: 1.2s;
 }
+.leadershiptext {
+  padding: 20px;
+  margin-left: 4px;
+}
+@media (min-width: 1281px) {
+  .leadershiptext {
+    max-width: 85%;
+    padding-left: 120px;
+    margin-top: 30px;
+  }
+}
 
-/************************************navbar**********************************/
+/************evens************/
+@media screen and (max-width: 3211px) and (min-width: 1281px) {
+  .eventsbanner {
+    margin-left: 69px !important;
+  }
+}
+
+@media screen and (max-width: 1280px) and (min-width: 568px) {
+  .eventsbanner {
+    margin-left: 30px !important;
+  }
+}
+.eventsbanner {
+  margin-left: 0px;
+}

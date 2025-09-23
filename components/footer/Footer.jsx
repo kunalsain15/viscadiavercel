@@ -9,18 +9,18 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-[90%]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="flex flex-col items-center md:items-start">
-            <h2 className="text-2xl md:text-[16px] font-light mb-4 font-arial">
+            <h2 className="text-[18px] md:text-[16px] font-light mb-5 sm:mb-4 font-arial">
               Driving decisions one forecast at a time™.
             </h2>
-            <div className="flex space-x-4 mb-4">
+            <div className="flex sm:space-x-4 mb-4">
               <a
                 href="https://www.linkedin.com/company/viscadia-inc-/"
-                className="inline-block w-8 h-8"
+                className="inline-block w-9 h-9 sm:w-10 sm:h-10" // ✅ equal size (40px)
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  width="32"
-                  height="32"
+                  width="40"
+                  height="40"
                   viewBox="0 0 229 229"
                   fill="none"
                 >
@@ -32,15 +32,16 @@ const Footer = () => {
                   />
                 </svg>
               </a>
+
               <a
                 href="https://twitter.com/#!/Viscadia"
-                className="inline-block w-8 h-8 md:hidden"
+                className="inline-block w-9 h-9 sm:w-10 sm:h-10 " // ✅ equal size (40px)
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 1668.56 1221.19"
-                  width="32"
-                  height="32"
+                  width="52"
+                  height="52"
                 >
                   <path
                     d="M283.94,167.31l386.39,516.64L281.5,1104h87.51l340.42-367.76L984.48,1104h297.8L874.15,558.3l361.92-390.99h-87.51l-313.51,338.7l-253.31-338.7H283.94z M412.63,231.77h136.81l604.13,807.76h-136.81L412.63,231.77z"
@@ -49,30 +50,12 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-              <a
-                href="https://www.facebook.com/Viscadia"
-                className="inline-block w-8 h-8 md:hidden sm:hidden"
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="32"
-                  height="32"
-                  viewBox="0 0 147 294"
-                  fill="none"
-                >
-                  <path
-                    fillRule="evenodd"
-                    clipRule="evenodd"
-                    d="M100.273 294V161.7H140.439L147 102.9H100.273V74.2608C100.273 59.1198 100.66 44.1 121.817 44.1H143.247V2.06001C143.247 1.42791 124.84 0 106.217 0C67.3259 0 42.974 24.3608 42.974 69.0929V102.9H0V161.7H42.974V294H100.273Z"
-                    fill="white"
-                  />
-                </svg>
-              </a>
             </div>
+
             <div className="mb-4 text-center md:text-left">
               <a
                 href="/contact-us"
-                className="text-[14px] font-light mt-10 inline-block px-5 py-2 text-sm  text-white bg-[#BD302B] transition-all duration-300 border"
+                className="text-[14px] font-light mt-6 sm:mt-10 inline-block px-5 py-2 text-sm  text-white bg-[#BD302B] transition-all duration-300 border"
               >
                 Contact Us
               </a>
@@ -82,7 +65,7 @@ const Footer = () => {
             </p>
           </div>
 
-          <div className="flex justify-center gap-30">
+          <div className="sm:flex sm:space-y-0 space-y-6 justify-center gap-30">
             <div className="flex flex-col items-center md:items-start">
               <h2 className="text-2xl md:text-[21px] font-light mb-4 font-arial">
                 Useful Links
