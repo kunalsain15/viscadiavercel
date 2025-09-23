@@ -1418,28 +1418,31 @@ const CommonNavbar = () => {
                   >
                     <button
                       onClick={() => handleTabClick("Events & Webinars")}
-                      className={`relative cursor-pointer inline-block py-8 text-base font-normal 
+                      className="relative cursor-pointer inline-block py-2 text-base font-normal text-[#BD302B] group-hover:text-black"
+                    >
+                      <span
+                        className={`relative inline-block
     ${
       isEventsWebinarsActive()
-        ? "text-[#BD302B]" // active tab text color red, no underline
-        : "text-[#BD302B] group-hover:text-black" // hover text black
-    } 
-    group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black`}
-                    >
-                      Events & Webinars
+        ? 'after:content-[""] after:absolute after:left-0 after:bottom-0 after:h-[3px] after:w-full after:bg-black'
+        : 'group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-[-6px] group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+    }`}
+                      >
+                        Events & Webinars
+                      </span>
                     </button>
 
                     {activeDropdown === "events" && (
-                      <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+                      <div className="absolute tracking-wide top- mt-0 left-0 w-max bg-white shadow-xl z-50">
                         {/* EVENTS DROPDOWN */}
                         <div className="relative group/custom">
                           <Link
                             href="/events"
-                            onClick={() => handleTabClick("Events")} // set active tab
+                            onClick={() => handleTabClick("Events")}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
                               isEventsActive()
-                                ? "text-[#B32028] font-normal" // active red
-                                : "text-[#63666A] hover:text-[#BD302B]" // default
+                                ? "text-[#B32028] font-normal"
+                                : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Events
@@ -1451,7 +1454,7 @@ const CommonNavbar = () => {
                               href="/intellus-institute-2025"
                               className={`block px-4 py-1 text-sm ${
                                 activeTab === "INTELLUS INSTITUTE 2025"
-                                  ? "text-[#BD302B]" // active: red
+                                  ? "text-[#BD302B]"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
                               onClick={() =>
@@ -1548,15 +1551,16 @@ const CommonNavbar = () => {
                             </Link>
                           </div>
                         </div>
+
                         {/* WEBINARS DROPDOWN */}
                         <div className="relative group/custom">
                           <Link
                             href="/webinars"
-                            onClick={() => handleTabClick("Webinars")} // set active tab
+                            onClick={() => handleTabClick("Webinars")}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
                               isWebinarsActive()
-                                ? "text-[#BD302B] font-normal" // active red
-                                : "text-[#63666A] hover:text-[#BD302B]" // default
+                                ? "text-[#B32028] font-normal"
+                                : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Webinars
@@ -1578,6 +1582,7 @@ const CommonNavbar = () => {
                               Unpacking Vaccine Forecasting: Key Market Insights
                               and Forecast Modeling Fundamentals
                             </Link>
+
                             <Link
                               href="/developing_successful_eu_pharma_and_medtech_forecasts"
                               className={`block px-4 py-1 text-sm ${
@@ -1686,6 +1691,7 @@ const CommonNavbar = () => {
                       </div>
                     )}
                   </div>
+
                   {/* Join Viscadia */}
                   <div
                     className="relative group"
