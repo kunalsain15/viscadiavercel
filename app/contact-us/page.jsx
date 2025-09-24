@@ -11,6 +11,7 @@ const ContactPage = () => {
   const [success, setSuccess] = useState("");
   const [captchaError, setCaptchaError] = useState(false);
   const [messageError, setMessageError] = useState("");
+  const [fieldErrors, setFieldErrors] = useState({});
   const [formData, setFormData] = useState({
     name: "",
     company: "",
@@ -27,77 +28,27 @@ const ContactPage = () => {
     setError("");
   };
 
-  // const handleSubmit = async (e) => {
-  //   e.preventDefault();
-  //   setLoading(true);
-  //   setError("");
-  //   setCaptchaError(false);
-  //   await new Promise((resolve) => setTimeout(resolve, 200));
-
-  //   if (
-  //     !formData.name ||
-  //     !formData.email ||
-  //     !formData.message ||
-  //     !formData.phone
-  //   ) {
-  //     setError("Please correct any issues noted below and resubmit the form.");
-  //     setCaptchaError(true);
-  //     setLoading(false);
-  //     return;
-  //   }
-  //   if (!verified) {
-  //     setError("Please complete the reCAPTCHA.");
-  //     setCaptchaError(true);
-  //     setLoading(false);
-  //     return;
-  //   }
-
-  //   try {
-  //     await axios.post("http://54.219.242.41:4005/api/forms/contact", {
-  //       name: formData.name,
-  //       email: formData.email,
-  //       phone: formData.phone,
-  //       company: formData.company,
-  //       message: formData.message,
-  //       file_urls: "null",
-  //     });
-
-  //     setSuccess("Your responses were successfully submitted. Thank you!");
-  //     setFormData({ name: "", company: "", email: "", phone: "", message: "" });
-  //     setVerified(false);
-  //   } catch (err) {
-  //     console.error(err);
-
-  //     if (err.response?.data?.errors) {
-  //       const errors = err.response.data.errors;
-
-  //       if (errors.message) {
-  //         setMessageError(errors.message[0]);
-  //         setTimeout(() => setMessageError(""), 3000);
-  //       } else {
-  //         const firstKey = Object.keys(errors)[0];
-  //         setError(errors[firstKey][0]);
-  //       }
-  //     }
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
-
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
     setError("");
+    setSuccess("");
     setCaptchaError(false);
+    setFieldErrors({});
+
     await new Promise((resolve) => setTimeout(resolve, 200));
 
-    if (
-      !formData.name ||
-      !formData.email ||
-      !formData.message ||
-      !formData.phone
-    ) {
+    let errors = {};
+
+    if (!formData.name) errors.name = "Please enter your name.";
+    if (!formData.email) errors.email = "Please enter your email.";
+    if (!formData.phone) errors.phone = "Please enter your phone number.";
+    if (!formData.message) errors.message = "Please enter your message.";
+    if (!verified) errors.captcha = "The captcha is missing from this form.";
+
+    if (Object.keys(errors).length > 0) {
       setError("Please correct any issues noted below and resubmit the form.");
+      setFieldErrors(errors);
       setLoading(false);
       return;
     }
@@ -114,19 +65,21 @@ const ContactPage = () => {
 
       setSuccess("Your responses were successfully submitted. Thank you!");
       setFormData({ name: "", company: "", email: "", phone: "", message: "" });
+      setVerified(false);
+      setFieldErrors({});
     } catch (err) {
-      console.error(err);
-
       if (err.response?.data?.errors) {
         const errors = err.response.data.errors;
 
-        if (errors.message) {
-          setMessageError(errors.message[0]);
-          setTimeout(() => setMessageError(""), 3000);
-        } else {
-          const firstKey = Object.keys(errors)[0];
-          setError(errors[firstKey][0]);
-        }
+        const newFieldErrors = {};
+        Object.keys(errors).forEach((key) => {
+          newFieldErrors[key] = errors[key][0]; // sirf field-specific message
+        });
+
+        setFieldErrors(newFieldErrors); // frontend me dynamic show
+        setError(
+          "Please correct any issues noted below and resubmit the form."
+        ); // generic top message
       }
     } finally {
       setLoading(false);
@@ -166,7 +119,7 @@ const ContactPage = () => {
 
   return (
     <>
-      <div className="grid grid-cols-12 xl:px-0 px-5 justify-center pt-[50px] sm:pt-[110px] pb-[50px] sm:pb-[110px] items-start max-w-[1200px] mx-auto gap-4 min-h-screen bg-white">
+      <div className="grid grid-cols-12 mx-auto xl:px-0 px-5 justify-center pt-[50px] sm:mt-[150px] pb-[50px] sm:mb-[60px] items-start max-w-[1100px]  gap-4  bg-white">
         {/* Left Side */}
         <div className="md:col-span-5 col-span-12">
           <div className="mb-8">
@@ -197,7 +150,7 @@ const ContactPage = () => {
         <div className="md:col-span-7 col-span-12">
           <div className="max-w-2xl">
             {success ? (
-              <p className=" text-[14px]text-[#63666A] mt-[5px] mb-[15px] bg-[#DFF0D8] rounded-[var(--border-radius)] pt-3 pb-10 p-5 font-light">
+              <p className=" text-[14px] text-[#63666A] mt-[5px] mb-[15px] bg-[#DFF0D8] rounded-[var(--border-radius)] pt-3 pb-10 p-5 font-light">
                 {success}
               </p>
             ) : (
@@ -208,7 +161,7 @@ const ContactPage = () => {
                   </p>
                 )}
 
-                <div className="grid grid-cols-2 gap-x-4 gap-y-5">
+                <div className="grid grid-cols-2 gap-x-3 gap-y-5">
                   {/* Name */}
                   <div className="col-span-1">
                     <input
@@ -217,11 +170,11 @@ const ContactPage = () => {
                       placeholder="Name*"
                       value={formData.name}
                       onChange={handleInputChange}
-                      className="w-full px-2 py-3 border focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] border-[#717073] focus:border-gray-600 focus:outline-none bg-white text-gray-800 placeholder-gray-500 text-[14px]"
+                      className="w-full px-2 py-3 border-2 focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] border-[#717073] focus:border-gray-600 focus:outline-none bg-white text-gray-800 placeholder-gray-500 text-[14px]"
                     />
                     {error && (
-                      <p className="text-[#444444] font-medium pt-3 text-[12px]">
-                        Enter your name.
+                      <p className="text-[#444444] font-medium pt-2 text-[12px]">
+                        {fieldErrors.name}
                       </p>
                     )}
                   </div>
@@ -233,7 +186,7 @@ const ContactPage = () => {
                       placeholder="Company"
                       value={formData.company}
                       onChange={handleInputChange}
-                      className="w-full px-2 py-3 border border-[#717073] focus:border-gray-600 focus:outline-none focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] bg-white text-gray-800 placeholder-gray-500 text-[14px]"
+                      className="w-full px-2 py-3 border-2 border-[#717073] focus:border-gray-600 focus:outline-none focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] bg-white text-gray-800 placeholder-gray-500 text-[14px]"
                     />
                   </div>
                   {/* Email */}
@@ -244,12 +197,12 @@ const ContactPage = () => {
                       placeholder="Email*"
                       value={formData.email}
                       onChange={handleInputChange}
-                      className="w-full px-2 py-3 border border-[#717073] focus:border-gray-600 focus:outline-none  bg-white text-gray-800 placeholder-gray-500 text-[14px]
+                      className="w-full px-2 py-3 border-2 border-[#717073] focus:border-gray-600 focus:outline-none  bg-white text-gray-800 placeholder-gray-500 text-[14px]
                focus:shadow-[0_0_5px_rgba(189,48,43,0.6)]"
                     />
                     {error && (
-                      <p className="text-[#444444] font-medium pt-3 text-[12px]">
-                        Enter your email address.
+                      <p className="text-[#444444] font-medium pt-2 text-[12px]">
+                        {fieldErrors.email}
                       </p>
                     )}
                   </div>
@@ -262,8 +215,13 @@ const ContactPage = () => {
                       placeholder="Contact Number"
                       value={formData.phone}
                       onChange={handleInputChange}
-                      className="w-full px-2 py-3 border border-[#717073] focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] focus:border-gray-600 focus:outline-none bg-white text-gray-800 placeholder-gray-500 text-[14px]"
+                      className="w-full px-2 py-3 border-2 border-[#717073] focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] focus:border-gray-600 focus:outline-none bg-white text-gray-800 placeholder-gray-500 text-[14px]"
                     />
+                    {fieldErrors.phone && (
+                      <p className="text-[#444444] font-medium pt-2 text-[12px]">
+                        {fieldErrors.phone}{" "}
+                      </p>
+                    )}
                   </div>
                   {/* Message */}
                   <div className="col-span-2">
@@ -272,21 +230,15 @@ const ContactPage = () => {
                       placeholder="Message"
                       value={formData.message}
                       onChange={handleInputChange}
-                      rows={8}
-                      className="w-full px-2 py-3 border focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] border-[#717073]
-                 focus:border-gray-600 focus:outline-none
-                 bg-white text-gray-800 placeholder-gray-500
-                 resize-none text-base"
+                      rows={5}
+                      className="w-full px-2 py-3 border-2 focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] border-[#717073]
+      focus:border-gray-600 focus:outline-none
+      bg-white text-gray-800 placeholder-gray-500
+      resize-none text-base"
                     />
-                    {messageError && (
-                      <p className="text-[#B94A48] font-light pt-2 text-[14px]">
-                        {messageError}
-                        Message Error
-                      </p>
-                    )}
-                    {error && (
-                      <p className="text-[#444444] font-medium pt-3 text-[12px]">
-                        Enter your message.
+                    {fieldErrors.message && (
+                      <p className="text-[#444444] font-medium pt-2 text-[12px]">
+                        {fieldErrors.message}{" "}
                       </p>
                     )}
                   </div>
@@ -296,8 +248,15 @@ const ContactPage = () => {
                       sitekey="6LdPQM4rAAAAAEUTL_n_6rLyV_OiDkZolZh5FaXn"
                       onChange={() => setVerified(true)}
                     /> */}
-                    {captchaError && (
-                      <span className="absolute top-0 left-0 w-[304px] h-[78px] border border-[#BD3028] rounded-md pointer-events-none"></span>
+
+                    <ReCAPTCHA
+                      sitekey="6LdLXdMrAAAAAIw8HM5bYM8w8bnvrvX-uNsLiPS5"
+                      onChange={(val) => setVerified(val)}
+                    />
+                    {fieldErrors.captcha && (
+                      <span className=" text-[#444444] font-medium pt-1 text-[12px] pointer-events-none">
+                        {fieldErrors.captcha}
+                      </span>
                     )}
                   </div>
                 </div>

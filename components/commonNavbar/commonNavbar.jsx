@@ -1044,6 +1044,15 @@ const CommonNavbar = () => {
   const [mobileCaseStudiesOpen, setMobileCaseStudiesOpen] = useState(false);
   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
     useState(false);
+  const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
+    useState(false);
+  const [isDropdownItemClickedviscadia, setIsDropdownItemClickedviscadia] =
+    useState(false);
+  const [isDropdownItemClicked, setIsDropdownItemClicked] = useState(false);
+  const [
+    isDropdownItemClickedforecasting,
+    setIsDropdownItemClickedforecasting,
+  ] = useState(false);
   const [mobileEventsOpen, setMobileEventsOpen] = useState(false);
   const [mobileWebinarsOpen, setMobileWebinarsOpen] = useState(false);
   const [mobileJoinOpen, setMobileJoinOpen] = useState(false);
@@ -1143,7 +1152,10 @@ const CommonNavbar = () => {
                     {/* Parent Tab */}
                     <Link
                       href={"/about-us"}
-                      onClick={() => handleTabClick("About Viscadia")}
+                      onClick={() => {
+                        handleTabClick("About Viscadia");
+                        setIsDropdownItemClicked(false); // Dropdown items ko normal kar denge
+                      }}
                       className={`relative inline-block py-8 text-base font-normal ${
                         activeTab === "About Viscadia"
                           ? 'text-black font-light  group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1158,9 +1170,9 @@ const CommonNavbar = () => {
                         {/* Core Values */}
                         <Link
                           href="/core-values"
-                          onClick={handleAnySubClick}
+                          onClick={() => setIsDropdownItemClicked(true)} // Koi bhi dropdown item click ho to sab black
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                            activeTab === "About Viscadia"
+                            isDropdownItemClicked // Agar koi dropdown item click hua hai
                               ? "text-black font-normal"
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
@@ -1172,9 +1184,9 @@ const CommonNavbar = () => {
                         <div className="relative group/social">
                           <Link
                             href="/social-impact"
-                            onClick={handleAnySubClick}
+                            onClick={() => setIsDropdownItemClicked(true)} // Koi bhi dropdown item click ho to sab black
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeTab === "About Viscadia"
+                              isDropdownItemClicked // Agar koi dropdown item click hua hai
                                 ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
@@ -1182,12 +1194,12 @@ const CommonNavbar = () => {
                             Social Impact
                           </Link>
 
-                          <div className="absolute top-0 ms-1 left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
+                          <div className="absolute top-0 ms-[2px] left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
                             <Link
                               href="/charity-water"
-                              onClick={handleAnySubClick}
+                              onClick={() => setIsDropdownItemClicked(true)} // Koi bhi dropdown item click ho to sab black
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeTab === "About Viscadia"
+                                isDropdownItemClicked // Agar koi dropdown item click hua hai
                                   ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
@@ -1196,9 +1208,9 @@ const CommonNavbar = () => {
                             </Link>
                             <Link
                               href="/viscadia-volunteers"
-                              onClick={handleAnySubClick}
+                              onClick={() => setIsDropdownItemClicked(true)} // Koi bhi dropdown item click ho to sab black
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeTab === "About Viscadia"
+                                isDropdownItemClicked // Agar koi dropdown item click hua hai
                                   ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
@@ -1211,9 +1223,9 @@ const CommonNavbar = () => {
                         {/* Press Releases */}
                         <Link
                           href="/news-press-releases"
-                          onClick={handleAnySubClick}
+                          onClick={() => setIsDropdownItemClicked(true)} // Koi bhi dropdown item click ho to sab black
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                            activeTab === "About Viscadia"
+                            isDropdownItemClicked // Agar koi dropdown item click hua hai
                               ? "text-black font-normal"
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
@@ -1230,30 +1242,31 @@ const CommonNavbar = () => {
                     onMouseEnter={() => handleMouseEnter("forecasting")}
                     onMouseLeave={handleMouseLeave}
                   >
-                    {/* Parent Tab */}
                     <Link
                       href={"/expertise"}
-                      onClick={() => handleTabClick("Forecasting Expertise")}
-                      className={`relative cursor-pointer inline-block py-8 text-base ${
+                      onClick={() => {
+                        handleTabClick("Forecasting Expertise");
+                        setIsDropdownItemClickedforecasting(false);
+                      }}
+                      className={`relative inline-block py-8 text-base font-normal ${
                         activeTab === "Forecasting Expertise"
-                          ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                          : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          ? 'text-black font-light group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                       }`}
                     >
                       Forecasting Expertise
                     </Link>
 
                     {activeDropdown === "forecasting" && (
-                      <div className="absolute cursor-pointer tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
-                        {/* Custom Forecasting Solutions */}
+                      <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
                         <div className="relative group/custom">
                           <Link
                             href="/forecasting-solutions"
                             onClick={() =>
-                              handleTabClick("Forecasting Expertise")
+                              setIsDropdownItemClickedforecasting(true)
                             }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeTab === "Forecasting Expertise"
+                              isDropdownItemClickedforecasting
                                 ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
@@ -1261,29 +1274,27 @@ const CommonNavbar = () => {
                             Custom Forecasting Solutions
                           </Link>
 
-                          {/* Sub-dropdown */}
-                          <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                          <div className="absolute top-0 ms-[2px] left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                             <Link
                               href="/market-research"
                               onClick={() =>
-                                handleTabClick("Forecasting Expertise")
+                                setIsDropdownItemClickedforecasting(true)
                               }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeTab === "Forecasting Expertise"
+                                isDropdownItemClickedforecasting
                                   ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
                             >
                               Market Research
                             </Link>
-
                             <Link
                               href="/models-and-platforms"
                               onClick={() =>
-                                handleTabClick("Forecasting Expertise")
+                                setIsDropdownItemClickedforecasting(true)
                               }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeTab === "Forecasting Expertise"
+                                isDropdownItemClickedforecasting
                                   ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
@@ -1293,10 +1304,10 @@ const CommonNavbar = () => {
                             <Link
                               href="/cycle-support"
                               onClick={() =>
-                                handleTabClick("Forecasting Expertise")
+                                setIsDropdownItemClickedforecasting(true)
                               }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeTab === "Forecasting Expertise"
+                                isDropdownItemClickedforecasting
                                   ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
@@ -1306,14 +1317,13 @@ const CommonNavbar = () => {
                           </div>
                         </div>
 
-                        {/* Other menu items */}
                         <Link
                           href="/therapeutic-areas"
                           onClick={() =>
-                            handleTabClick("Forecasting Expertise")
+                            setIsDropdownItemClickedforecasting(true)
                           }
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                            activeTab === "Forecasting Expertise"
+                            isDropdownItemClickedforecasting
                               ? "text-black font-normal"
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
@@ -1323,10 +1333,10 @@ const CommonNavbar = () => {
                         <Link
                           href="/who-we-serve"
                           onClick={() =>
-                            handleTabClick("Forecasting Expertise")
+                            setIsDropdownItemClickedforecasting(true)
                           }
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                            activeTab === "Forecasting Expertise"
+                            isDropdownItemClickedforecasting
                               ? "text-black font-normal"
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
@@ -1337,22 +1347,21 @@ const CommonNavbar = () => {
                     )}
                   </div>
 
-                  {/* Case Studies & White Papers - Dropdown */}
                   <div
                     className="relative group"
                     onMouseEnter={() => handleMouseEnter("casestudies")}
                     onMouseLeave={handleMouseLeave}
                   >
-                    {/* Parent Tab */}
                     <Link
                       href={"/case-studies"}
-                      onClick={() =>
-                        handleTabClick("Case Studies & White Papers")
-                      }
-                      className={`relative cursor-pointer inline-block py-8 text-base ${
+                      onClick={() => {
+                        handleTabClick("Case Studies & White Papers");
+                        setIsDropdownItemClickedcasestudy(false);
+                      }}
+                      className={`relative inline-block py-8 text-base font-normal ${
                         activeTab === "Case Studies & White Papers"
-                          ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                          : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          ? 'text-black font-light group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                       }`}
                     >
                       Case Studies & White Papers
@@ -1363,10 +1372,10 @@ const CommonNavbar = () => {
                         <Link
                           href="/case-studies#case-study"
                           onClick={() =>
-                            handleTabClick("Case Studies & White Papers")
+                            setIsDropdownItemClickedcasestudy(true)
                           }
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                            activeTab === "Case Studies & White Papers"
+                            isDropdownItemClickedcasestudy
                               ? "text-black font-normal"
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
@@ -1376,10 +1385,10 @@ const CommonNavbar = () => {
                         <Link
                           href="/case-studies#white-paper"
                           onClick={() =>
-                            handleTabClick("Case Studies & White Papers")
+                            setIsDropdownItemClickedcasestudy(true)
                           }
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                            activeTab === "Case Studies & White Papers"
+                            isDropdownItemClickedcasestudy
                               ? "text-black font-normal"
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
@@ -1410,279 +1419,158 @@ const CommonNavbar = () => {
                     </Link>
                   </div>
 
-                  {/* Events & Webinars */}
+                  {/* Events & Webinars - Dropdown */}
                   <div
                     className="relative group"
                     onMouseEnter={() => handleMouseEnter("events")}
                     onMouseLeave={handleMouseLeave}
                   >
-                    <button
-                      onClick={() => handleTabClick("Events & Webinars")}
-                      className="relative cursor-pointer inline-block py-2 text-base font-normal text-[#BD302B] group-hover:text-black"
+                    {/* Parent Tab */}
+                    <div
+                      className={`relative cursor-pointer inline-block py-8 text-base ${
+                        activeTab === "Events & Webinars"
+                          ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                          : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                      }`}
                     >
-                      <span
-                        className={`relative inline-block
-    ${
-      isEventsWebinarsActive()
-        ? 'after:content-[""] after:absolute after:left-0 after:bottom-0 after:h-[3px] after:w-full after:bg-black'
-        : 'group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-[-6px] group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-    }`}
-                      >
-                        Events & Webinars
-                      </span>
-                    </button>
+                      Events & Webinars
+                    </div>
 
                     {activeDropdown === "events" && (
-                      <div className="absolute tracking-wide top- mt-0 left-0 w-max bg-white shadow-xl z-50">
-                        {/* EVENTS DROPDOWN */}
+                      <div className="absolute cursor-pointer tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
+                        {/* Events Menu */}
                         <div className="relative group/custom">
                           <Link
                             href="/events"
-                            onClick={() => handleTabClick("Events")}
+                            onClick={() => handleTabClick("Events & Webinars")}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isEventsActive()
-                                ? "text-[#B32028] font-normal"
+                              activeTab === "Events & Webinars"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Events
                           </Link>
 
-                          {/* SUB-DROPDOWN for Events */}
-                          <div className="absolute top-0 ms-[2px] left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                          {/* Sub-dropdown for Events */}
+                          <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                             <Link
                               href="/intellus-institute-2025"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "INTELLUS INSTITUTE 2025"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("INTELLUS INSTITUTE 2025")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               INTELLUS INSTITUTE 2025
                             </Link>
-
                             <Link
                               href="/fpw-2025"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "FPW 2025"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() => handleTabClick("FPW 2025")}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               FPW 2025
                             </Link>
-
                             <Link
                               href="/bio-international-convention-2025"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "BIO 2025"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() => handleTabClick("BIO 2025")}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               BIO 2025
                             </Link>
-
                             <Link
                               href="/pmsa-usa-2025"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "PMSA USA 2025"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() => handleTabClick("PMSA USA 2025")}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               PMSA USA 2025
                             </Link>
-
                             <Link
                               href="/pmrc-eu-2025"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "PMRC EU 2025"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() => handleTabClick("PMRC EU 2025")}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               PMRC EU 2025
                             </Link>
-
                             <Link
                               href="/intellus-summit-2025"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "INTELLUS SUMMIT 2025"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("INTELLUS SUMMIT 2025")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               INTELLUS SUMMIT 2025
                             </Link>
-
                             <Link
                               href="/pmrc-usa-2025"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "PMRC USA 2025"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() => handleTabClick("PMRC USA 2025")}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               PMRC USA 2025
                             </Link>
-
                             <Link
                               href="/new-product-planning-summit"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "NPP 2024"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() => handleTabClick("NPP 2024")}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               NPP 2024
                             </Link>
                           </div>
                         </div>
 
-                        {/* WEBINARS DROPDOWN */}
+                        {/* Webinars Menu */}
                         <div className="relative group/custom">
                           <Link
                             href="/webinars"
-                            onClick={() => handleTabClick("Webinars")}
+                            onClick={() => handleTabClick("Events & Webinars")}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isWebinarsActive()
-                                ? "text-[#B32028] font-normal"
+                              activeTab === "Events & Webinars"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Webinars
                           </Link>
 
-                          {/* SUB-DROPDOWN for Webinars */}
-                          <div className="absolute top-0 ms-[2px] left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                          {/* Sub-dropdown for Webinars */}
+                          <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                             <Link
                               href="/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "Unpacking Vaccine Forecasting"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("Unpacking Vaccine Forecasting")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Unpacking Vaccine Forecasting: Key Market Insights
                               and Forecast Modeling Fundamentals
                             </Link>
-
                             <Link
                               href="/developing_successful_eu_pharma_and_medtech_forecasts"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "EU Pharma and MedTech Forecasts"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick(
-                                  "EU Pharma and MedTech Forecasts"
-                                )
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               The Devil is in the Details – A Checklist for
                               Developing Successful EU Pharma and MedTech
                               Forecasts
                             </Link>
-
                             <Link
                               href="/strategies-for-developing-successful-global-med-tech-forecasts"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "Global MedTech Forecasts"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("Global MedTech Forecasts")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Strategies for Developing Successful Global Med
                               Tech Forecasts
                             </Link>
-
                             <Link
                               href="/forecasting-cervical-cancer-treatment-trends-and-events"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "Cervical Cancer Forecasts"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("Cervical Cancer Forecasts")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Forecasting Cervical Cancer Treatment Trends and
                               Events
                             </Link>
-
                             <Link
                               href="/incorporating-risk-in-early-stage-forecasts"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "Early-Stage Risk Forecasts"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("Early-Stage Risk Forecasts")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Incorporating Risk in Early-Stage Forecasts
                             </Link>
-
                             <Link
                               href="/begin-with-the-end-in-mind"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "Begin With The End"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("Begin With The End")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Begin with the End in Mind
                             </Link>
-
                             <Link
                               href="/estimating-bolus-patients"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "Estimating Bolus Patients"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("Estimating Bolus Patients")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Estimating Bolus Patients
                             </Link>
-
                             <Link
                               href="/breastcancerwebinar"
-                              className={`block px-4 py-1 text-sm ${
-                                activeTab === "Breast Cancer Forecasting"
-                                  ? "text-[#BD302B]"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                              onClick={() =>
-                                handleTabClick("Breast Cancer Forecasting")
-                              }
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Breast Cancer Forecasting
                             </Link>
@@ -1692,20 +1580,21 @@ const CommonNavbar = () => {
                     )}
                   </div>
 
-                  {/* Join Viscadia */}
                   <div
                     className="relative group"
                     onMouseEnter={() => handleMouseEnter("join")}
                     onMouseLeave={handleMouseLeave}
                   >
-                    {/* Parent Tab */}
                     <Link
                       href={"/join-viscadia"}
-                      onClick={() => handleTabClick("Join Viscadia")}
-                      className={`relative cursor-pointer inline-block py-8 text-base ${
+                      onClick={() => {
+                        handleTabClick("Join Viscadia");
+                        setIsDropdownItemClickedviscadia(false);
+                      }}
+                      className={`relative inline-block py-8 text-base font-normal ${
                         activeTab === "Join Viscadia"
-                          ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                          : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          ? 'text-black font-light group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                       }`}
                     >
                       Join Viscadia
@@ -1715,9 +1604,9 @@ const CommonNavbar = () => {
                       <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
                         <Link
                           href="/life-at-viscadia"
-                          onClick={() => handleTabClick("Join Viscadia")}
+                          onClick={() => setIsDropdownItemClickedviscadia(true)}
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                            activeTab === "Join Viscadia"
+                            isDropdownItemClickedviscadia
                               ? "text-black font-normal"
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
@@ -1726,9 +1615,9 @@ const CommonNavbar = () => {
                         </Link>
                         <Link
                           href="/careers"
-                          onClick={() => handleTabClick("Join Viscadia")}
+                          onClick={() => setIsDropdownItemClickedviscadia(true)}
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                            activeTab === "Join Viscadia"
+                            isDropdownItemClickedviscadia
                               ? "text-black font-normal"
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
