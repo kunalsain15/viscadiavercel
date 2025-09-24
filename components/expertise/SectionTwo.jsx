@@ -42,7 +42,7 @@ const SectionTwo = () => {
                   </p>
                 </div>
                 <Link
-                  href={"/market-research"}
+                  href={"/forecasting-solutions"}
                   className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
                 >
                   LEARN MORE
