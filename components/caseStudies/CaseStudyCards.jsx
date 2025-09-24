@@ -82,6 +82,7 @@ const CaseStudyCards = () => {
                   setRequest_type("whitepaper")
                   setDocument_id(el?.id)
                   setisDownloadFomrOpen(true)
+                  setPdfLink(el?.pdf)
                 }}
                 className="mt-8 cursor-pointer mainBg text-white text-[18px] font-light px-4 py-2 w-fit"
               >
