@@ -61,9 +61,16 @@ const CaseStudyCards = () => {
           <div key={index} className="w-[31%] min-h-[600px] bg-white flex flex-col">
             <div className="h-[350px] w-full">
               <img
+               onClick={() => {
+                  setSubtitle(el?.title)
+                  setRequest_type("whitepaper")
+                  setDocument_id(el?.id)
+                  setisDownloadFomrOpen(true)
+                  setPdfLink(el?.pdf)
+                }}
                 src={el?.img}
                 alt={el?.title}
-                className="w-[80%] h-full object-contain hover:scale-[1.08] transition-transform duration-300 ease-in-out"
+                className="w-[80%] cursor-pointer h-full object-contain hover:scale-[1.08] transition-transform duration-300 ease-in-out"
               />
             </div>
 
