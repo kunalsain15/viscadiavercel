@@ -8,6 +8,7 @@ import { caseStudyDetailsData } from '@/data/caseStudy';
 import Approach from '@/components/caseStudies/Approach';
 import Outcome from '@/components/caseStudies/Outcomes';
 import DownloadWhitePaper from '@/components/resuseable/DownloadWhitepaper';
+import PreddownloadPopupCaseStudy from '@/components/resuseable/PreddownloadPopupCaseStudy';
 
 const page = () => {
      const { slug } = useParams();
@@ -21,6 +22,8 @@ const page = () => {
   
     const data = caseStudyDetailsData.find((item) => makeSlug(item.urlTitle) === slug);
     const [pdfLink,setPdfLink] = useState(null)
+    const [isDownloadFormOpen,setisDownloadFomrOpen] = useState(false)
+    const [isSubmited,setIsSubmited] = useState(false)
     const [request_type,setRequest_type] = useState("casestudy")
     const [document_id,setDocument_id] = useState(0)
   return (
@@ -33,21 +36,23 @@ const page = () => {
       <Challenge challenges={data?.challenges}/>
       <Approach approach={data?.approach}/>
       <Outcome outcome={data?.outcomes}/>
-      {pdfLink &&  <DownloadWhitePaper
+      {isDownloadFormOpen &&  <DownloadWhitePaper
        title={'Case Study'}
-       pdfLink={pdfLink}
-       setPdfLink={setPdfLink}
+       setisDownloadFomrOpen={setisDownloadFomrOpen}
+       setIsSubmited={setIsSubmited}
        subTitle={data?.urlTitle}
        request_type={request_type}
        document_id={document_id}
 
        />}
+       {isSubmited && <PreddownloadPopupCaseStudy setIsSubmited={setIsSubmited} link={pdfLink}/>}
      
       <div className='h-[100px] bg-white w-full flex justify-center items-center'>
         <button onClick={()=> {
           setPdfLink(data?.pdf)
           setRequest_type("casestudy")
           setDocument_id(data?.id)
+          setisDownloadFomrOpen(true)
         }} className='mainBg text-[17px] font-light px-4 py-2 flex justify-center items-center'>DOWNLOAD CASE STUDY</button>
       </div>
     </div>
