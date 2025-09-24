@@ -6,14 +6,14 @@ import React from 'react'
 export const metadata = {
   title: "Our Core Values | Viscadia",
   description:
-    "Discover the principles that guide our commitment to delivering innovative forecasting solutions for the life sciences industry.",
+    "Discover the principals that guide our commitment to delivering innovative forecasting solutions for the life sciences industry.",
   alternates: {
     canonical: "https://viscadia.com/core-values/",
   },
   openGraph: {
     title: "Our Core Values | Viscadia",
     description:
-      "Discover the principles that guide our commitment to delivering innovative forecasting solutions for the life sciences industry.",
+      "Discover the principals that guide our commitment to delivering innovative forecasting solutions for the life sciences industry.",
     url: "https://viscadia.com/core-values/",
     siteName: "Viscadia",
     type: "article",

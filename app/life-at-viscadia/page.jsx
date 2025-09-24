@@ -28,7 +28,7 @@ const PeopleFirstSection = () => {
                     { img: "/lifeAtViscadia/people-img2.webp" }
                 ]}
                 title="Our People First Philosophy"
-                description="Viscadia embraces a People First philosophy for all its processes and policies. This entails three core principles: empathy, genuine care and shared success. We believe that a positive employee experience spreads outwards."
+                description="Viscadia embraces a People First philosophy for all its processes and policies. This entails three core principals: empathy, genuine care and shared success. We believe that a positive employee experience spreads outwards."
             />
 
             {/* Section 2 → Image Right */}
@@ -69,7 +69,7 @@ const PeopleFirstSection = () => {
                         </button>
                       */}
                         <Link href="/core-values">
-                            <button className="font-light cursor-pointer tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
+                            <button className="font-light cursor-pointer hover:bg-[#a71d18] tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
                                 Learn More
                             </button>
                         </Link>
@@ -85,7 +85,7 @@ const PeopleFirstSection = () => {
                         </h2>
 
                         <Link href="/viscadia-volunteers">
-                            <button className="font-light cursor-pointer tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
+                            <button className="font-light cursor-pointer hover:bg-[#a71d18] tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
                                 Learn More
                             </button>
                         </Link>
@@ -96,7 +96,7 @@ const PeopleFirstSection = () => {
             <div className="text-center mt-14 mb-14">
                 <h2 className="text-[38px] font-light text-black mb-4">Do you fit in?</h2>
                 <Link href="/careers">
-                    <button className="font-light cursor-pointer tracking-wide text-white rounded-none px-6 py-3 bg-[#BD302B]">
+                    <button className="font-light  hover:bg-[#a71d18] cursor-pointer tracking-wide text-white rounded-none px-6 py-3 bg-[#BD302B]">
                         Apply Now
                     </button>
                 </Link>

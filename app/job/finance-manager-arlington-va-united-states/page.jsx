@@ -208,7 +208,7 @@ const page = () => {
 
                             <ul className="list-disc text-[#676767] font-light pl-5 text-base space-y-1">
                                 <li>Your voice matters here; you will have direct access to leadership and real influence on business outcomes.</li>
-                                <li>Viscadia embraces a People First philosophy for all its processes and policies. This entails three core principles: empathy, genuine care and shared success. We believe that a positive employee experience spreads outwards.</li>
+                                <li>Viscadia embraces a People First philosophy for all its processes and policies. This entails three core principals: empathy, genuine care and shared success. We believe that a positive employee experience spreads outwards.</li>
                             </ul>
                         </div>
 

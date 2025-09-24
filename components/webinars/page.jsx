@@ -75,14 +75,14 @@ const page = () => {
         <>
             {/* Hero Section */}
             <div
-                className="relative w-full h-[400px] bg-center bg-no-repeat bg-cover transition-all duration-300"
+                className="relative w-full h-[480px] bg-center bg-no-repeat bg-cover transition-all duration-300"
                 style={{
                     backgroundImage:
                         "url('/events/vis_hero_interior_EVENTS-WEBINARS2.gif')",
                 }}
             >
                 <div className="absolute inset-0 flex flex-col text-left items-start justify-center px-6 sm:px-28 space-y-4">
-                    <h2 className="text-white text-2xl sm:text-5xl font-light tracking-wide">
+                    <h2 className="text-white mt-20 text-2xl sm:text-5xl font-light tracking-wide">
                         Webinars
                     </h2>
                 </div>

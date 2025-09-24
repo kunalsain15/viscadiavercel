@@ -106,7 +106,7 @@ const page = () => {
         id: 1,
         image: "/casestudies/KT-Headshot.png",
         name: "krittika Tokas",
-        role: "Associate Prinicple",
+        role: "Associate principal",
         description:
           "Krittika is an Associate Principal located in our Delhi, India office.  She has 9+ years of consulting experience, specializing in forecasting for the pharmaceutical industry.",
         click: "Click to learn more >",
@@ -430,7 +430,7 @@ const page = () => {
                     </div>
                   </div>
                   <div className="mt-2 text-center">
-                    <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                    <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
                       {person.name}
                     </h2>
                     <p className="text-black text-[14px] px-1 font-light">
