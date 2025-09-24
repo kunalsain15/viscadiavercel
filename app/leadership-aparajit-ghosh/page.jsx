@@ -3,14 +3,12 @@ import React from "react";
 import Link from "next/link";
 
 const leaders = [
-<<<<<<< HEAD
   {
     id: 5,
     image: "/casestudies/Aparajit_1920x1080_Profile.png",
     name: "Aparajit Ghosh",
     role: "Principal Head of Consulting and Head Operations", // Fixed typo
-    description:
-      "Aparajit is a Principal at Viscadia and leads consulting function and India operations. He brings over 15 years of experience in forecasting, with a strong track record of helping global life sciences companies leverage commercial insights to drive business growth. Aparajit’s leadership spans practice development, client engagement, and the design of innovative analytically driven solutions. He is known for delivering high-impact forecasting and digital transformation strategies that enable clients to make data-driven decisions and optimize commercial performance.",
+    lay: "Aparajit is a Principal at Viscadia and leads consulting function and India operations. He brings over 15 years of experience in forecasting, with a strong track record of helping global life sciences companies leverage commercial insights to drive business growth. Aparajit’s leadership spans practice development, client engagement, and the design of innovative analytically driven solutions. He is known for delivering high-impact forecasting and digital transformation strategies that enable clients to make data-driven decisions and optimize commercial performance.",
     linkedIn: "https://www.linkedin.com/in/aparajitghosh/",
     paraone: "Experience",
     paratwo:
@@ -50,53 +48,6 @@ const leaders = [
     parathirtyfourtytwo: "Infectious Disease",
     parenineteen: "Client Engagement Strategy",
   },
-=======
-    {
-        id: 5,
-        image: "/casestudies/Aparajit_1920x1080_Profile.png",
-        name: "Aparajit Ghosh",
-        role: "Principal Head of Consulting and Head Operations", // Fixed typo
-        lay: "Aparajit is a Principal at Viscadia and leads consulting function and India operations. He brings over 15 years of experience in forecasting, with a strong track record of helping global life sciences companies leverage commercial insights to drive business growth. Aparajit’s leadership spans practice development, client engagement, and the design of innovative analytically driven solutions. He is known for delivering high-impact forecasting and digital transformation strategies that enable clients to make data-driven decisions and optimize commercial performance.",
-        linkedIn: "https://www.linkedin.com/in/aparajitghosh/",
-        paraone: "Experience",
-        paratwo: "Prior to joining Viscadia, Aparajit held consulting leadership roles at ZS Associates and HCL Technologies",
-        parafour: "Prior to founding Viscadia, Satish held a variety of roles at:",
-        imgone: "/casestudies/Expertise.png",
-        paranine: "BUSINESS EXPERTISE",
-        paraten: "THERAPEUTIC EXPERTISED",
-        imgtwo: "/casestudies/Therapuetic.png",
-        paraeleven: "THERAPEUTIC EXPERTISE",
-        paratweleve: "Cardiology",
-        imgthree: "/casestudies/Education.png",
-        paratwnetyfour: "EDUCATION",
-        paratwelve: "Great Leaks Institute of Management",
-        parathirteen: "Commercial Forecasting",
-        parafouteen: "Digital Transformation",
-        parafifteen: "Organizational Enablement",
-        parasixteen: "Forecasting",
-        paraseventteen: "Market Research",
-        paraeighteen: "Oncology",
-        paranineteen: "Women’s Health",
-        paratwenty: "BA in Economics",
-        paratwentyone: "Ramapo College of New Jersey",
-        paratwentytwo: "MBA, Marketing",
-        paratwentythree: "Women’s Health",
-        paratwentyfour: "MBA, Olin Business School",
-        paratwentynineteen: "Great Leaks Institute of Management",
-        paratwnetyseven: "BTech in Electronics and Communication",
-        paratwentyeight: "Jamia Milia Islamia",
-        parathirtyone: "ZS",
-        parathiryfive: "Immunology",
-        parathirtysix: "Product Development",
-        parathirtyseven: "Large-Scale Process Outsourcing",
-        parathirtyeight: "Resource Allocation",
-        parathirtyfourty: "Client Engagement Strategy",
-        parathirtyfourtyone: "Vaccines",
-        parathirtyfourtytwo: "Infectious Disease",
-        parenineteen: "Client Engagement Strategy"
-
-    },
->>>>>>> 1b96b1a745f016607aee3344aa1da2066c698391
 ];
 
 function Leadership() {
