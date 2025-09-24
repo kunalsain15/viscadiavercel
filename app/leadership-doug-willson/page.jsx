@@ -57,7 +57,7 @@ function Leadership() {
   const leader = leaders[0]; // pick first leader
 
   return (
-    <section className="bg-white text-gray-900 py-12 min-h-screen">
+    <section className="bg-white mt-20 text-gray-900 py-12 min-h-screen">
       <div className="max-w-[1028px] mx-auto">
         <div className="mb-16 xl:px-0 px-2">
           <Link href="/leadership" className="inline-block">
@@ -67,7 +67,7 @@ function Leadership() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-12 xl:px-0 px-5 gap-12 items-center">
+        <div className="grid grid-cols-12  xl:px-0 px-5 gap-12 items-center">
           {/* Left */}
           <div className="space-y-6 col-span-12 md:col-span-7 order-2 md:order-1">
             <div>

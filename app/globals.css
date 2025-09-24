@@ -253,14 +253,16 @@ body {
   margin-left: 0px;
 }
 
- .loader {
-      width: 60px;
-      height: 60px;
-      display: block;
-      margin: 100px auto;
-      animation: spin 1s linear infinite;
-    }
+.loader {
+  width: 60px;
+  height: 60px;
+  display: block;
+  margin: 100px auto;
+  animation: spin 1s linear infinite;
+}
 
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

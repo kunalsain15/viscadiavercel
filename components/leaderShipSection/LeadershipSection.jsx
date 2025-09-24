@@ -87,9 +87,9 @@ const LeadershipSection = () => {
     <>
       <div className="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-3 xl:mt-[170px]  xl:mb-[170px] gap-2 xl:gap-8 max-w-[1000px] mx-auto">
         {leaders.map((person) => {
-          const slug = `${slugify(person.name)}`;
+          const slug = `leadership-${slugify(person.name)}`;
           return (
-            <Link key={person.id} href={`/leadership/${slug}`}>
+            <Link key={person.id} href={`/${slug}`}>
               <div className="flex pb-3 xl:px-0 px-2 hover:shadow-[0_5px_15px_rgba(0,0,0,0.35)] flex-col items-center cursor-pointer">
                 <div className="relative w-[310px] h-[290px] xl:p-0 p-3 sm:w-[410px] sm:h-[310px] md:w-[310px] md:h-[290px] group overflow-hidden shadow-lg">
                   <img
