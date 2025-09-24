@@ -24,7 +24,7 @@ const PredownloadPopup = ({link,setIsSubmited,title}) => {
             Thank you for your submission.
           </div>
 
-          <a href={link} target='_blank' className="bg-[#bd302b] cursor-pointer text-white px-6 py-2 rounded hover:bg-[#a31c18] transition">
+          <a href={link} target='_blank' className="bg-[#bd302b] cursor-pointer text-white px-8 py-3 hover:bg-[#a31c18] transition">
             Click here to download the white paper
           </a>
           </div>
