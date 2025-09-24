@@ -9,7 +9,7 @@ const leaders = [
         image: "/casestudies/Aparajit_1920x1080_Profile.png",
         name: "Aparajit Ghosh",
         role: "Principal Head of Consulting and Head Operations", // Fixed typo
-        description: "Aparajit is a Principal at Viscadia and leads consulting function and India operations. He brings over 15 years of experience in forecasting, with a strong track record of helping global life sciences companies leverage commercial insights to drive business growth. Aparajit’s leadership spans practice development, client engagement, and the design of innovative analytically driven solutions. He is known for delivering high-impact forecasting and digital transformation strategies that enable clients to make data-driven decisions and optimize commercial performance.",
+        lay: "Aparajit is a Principal at Viscadia and leads consulting function and India operations. He brings over 15 years of experience in forecasting, with a strong track record of helping global life sciences companies leverage commercial insights to drive business growth. Aparajit’s leadership spans practice development, client engagement, and the design of innovative analytically driven solutions. He is known for delivering high-impact forecasting and digital transformation strategies that enable clients to make data-driven decisions and optimize commercial performance.",
         linkedIn: "https://www.linkedin.com/in/aparajitghosh/",
         paraone: "Experience",
         paratwo: "Prior to joining Viscadia, Aparajit held consulting leadership roles at ZS Associates and HCL Technologies",

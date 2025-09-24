@@ -63,7 +63,7 @@ const events = [
         id: 3,
         image: "/casestudies/anindya.webp",
         name: "Anindya Roy",
-        role: "Prinicple",
+        role: "principal",
         description:
           "Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.",
         click: "Click to learn more >",
@@ -263,7 +263,7 @@ const page = () => {
                         </div>
                       </div>
                       <div className="mt-2 text-center">
-                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
                           {person.name}
                         </h2>
                         <p className="text-black text-[14px] px-1 font-light">

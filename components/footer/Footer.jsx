@@ -31,24 +31,6 @@ const Footer = () => {
                   />
                 </svg>
               </a>
-
-              <a
-                href="https://twitter.com/#!/Viscadia"
-                className="inline-block w-9 h-9 sm:w-10 sm:h-10 " // ✅ equal size (40px)
-              >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 1668.56 1221.19"
-                  width="52"
-                  height="52"
-                >
-                  <path
-                    d="M283.94,167.31l386.39,516.64L281.5,1104h87.51l340.42-367.76L984.48,1104h297.8L874.15,558.3l361.92-390.99h-87.51l-313.51,338.7l-253.31-338.7H283.94z M412.63,231.77h136.81l604.13,807.76h-136.81L412.63,231.77z"
-                    transform="translate(52.39 -25.059)"
-                    fill="white"
-                  />
-                </svg>
-              </a>
             </div>
 
             <div className="mb-4 text-center md:text-left">
@@ -73,7 +55,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/case-studies/"
-                    className="text-white hover:text-gray-300 text-[16px] font-light"
+                    className="text-white text-[16px] font-light"
                   >
                     Case Studies
                   </Link>
@@ -81,7 +63,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/expertise/"
-                    className="text-white hover:text-gray-300 text-[16px] font-light"
+                    className="text-white text-[16px] font-light"
                   >
                     Our Expertise
                   </Link>
@@ -89,7 +71,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/view-2"
-                    className="text-white hover:text-gray-300 text-[16px] font-light"
+                    className="text-white text-[16px] font-light"
                   >
                     Events
                   </Link>
@@ -97,7 +79,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/webinars/"
-                    className="text-white hover:text-gray-300 text-[16px] font-light"
+                    className="text-white text-[16px] font-light"
                   >
                     Webinars
                   </Link>
@@ -112,7 +94,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/about-us/"
-                    className="text-white hover:text-gray-300 text-[16px] font-light"
+                    className="text-white text-[16px] font-light"
                   >
                     About Us
                   </Link>
@@ -120,7 +102,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/leadership/"
-                    className="text-white hover:text-gray-300 text-[16px] font-light"
+                    className="text-white text-[16px] font-light"
                   >
                     Leadership
                   </Link>
@@ -128,7 +110,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/life-at-viscadia"
-                    className="text-white hover:text-gray-300 text-[16px] font-light"
+                    className="text-white text-[16px] font-light"
                   >
                     Life at Viscadia
                   </Link>
@@ -136,7 +118,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/careers/"
-                    className="text-white hover:text-gray-300 text-[16px] font-light"
+                    className="text-white text-[16px] font-light"
                   >
                     Careers
                   </Link>
@@ -150,13 +132,13 @@ const Footer = () => {
             © 2025 Viscadia Inc. All Rights Reserved.{" "}
             <a
               href="/privacy-policy"
-              className="text-white hover:text-gray-300 text-[12px] font-light"
+              className="text-white text-[12px] font-light"
             >
               Privacy Policy
             </a>{" "}
             <a
               href="/terms-of-use"
-              className="text-white hover:text-gray-300 text-[12px] font-light"
+              className="text-white text-[12px] font-light"
             >
               Terms of Use
             </a>

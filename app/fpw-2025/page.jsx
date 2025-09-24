@@ -48,7 +48,7 @@
 //         id: 2,
 //         image: "/casestudies/anindya.webp",
 //         name: "Anindya Roy",
-//         role: "Prinicple",
+//         role: "principal",
 //         description:
 //           "Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.",
 //       },
@@ -258,7 +258,7 @@
 //                         </div>
 //                       </div>
 //                       <div className="mt-2 text-center">
-//                         <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+//                         <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
 //                           {person.name}
 //                         </h2>
 //                         <p className="text-black text-[14px] px-1 font-light">
@@ -350,6 +350,7 @@
 import React, { useRef } from "react";
 import Link from "next/link";
 import { FaCalendar, FaMapMarkerAlt } from "react-icons/fa";
+import CommonForm from "@/components/CommonFormEvents/CommonForm";
 
 const events = [
   {
@@ -398,7 +399,7 @@ const events = [
         id: 2,
         image: "/casestudies/anindya.webp",
         name: "Anindya Roy",
-        role: "Prinicple",
+        role: "principal",
         description:
           "Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.",
       },
@@ -607,7 +608,7 @@ const page = () => {
                         </div>
                       </div>
                       <div className="mt-2 text-center">
-                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
                           {person.name}
                         </h2>
                         <p className="text-black text-[14px] px-1 font-light">
@@ -687,79 +688,7 @@ const page = () => {
       ))}
 
       {/* Book a Meeting Form */}
-      <div
-        ref={formRef}
-        className="flex flex-col items-center bg-white py-10 px-4 sm:px-6 md:px-24"
-      >
-        <h2 className="text-center text-[19px] md:text-[38px] font-light text-black mb-5 font-['Open_Sans']">
-          Book a meeting with us
-        </h2>
-        <div className="flex justify-center w-full">
-          <form className="w-full max-w-2xl space-y-4">
-            <div className="flex flex-col sm:flex-row gap-4">
-              <div className="w-full sm:w-1/2">
-                <input
-                  type="text"
-                  name="name"
-                  className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
-                  placeholder="Name*"
-                  required
-                />
-              </div>
-              <div className="w-full sm:w-1/2">
-                <input
-                  type="text"
-                  name="company"
-                  className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
-                  placeholder="Company*"
-                  required
-                />
-              </div>
-            </div>
-            <div className="w-full">
-              <input
-                type="email"
-                name="email"
-                className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
-                placeholder="Email*"
-                required
-              />
-            </div>
-            <div className="w-full">
-              <input
-                type="text"
-                name="job_title"
-                className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
-                placeholder="Job Title"
-              />
-            </div>
-            <div className="w-full">
-              <input
-                type="tel"
-                name="contact_number"
-                className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
-                placeholder="Contact Number"
-              />
-            </div>
-            <div className="w-full">
-              <textarea
-                name="message"
-                rows="4"
-                className="w-full p-3 border border-[#6D6D6D] rounded-none text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
-                placeholder="Message"
-              ></textarea>
-            </div>
-            <div className="w-full">
-              <button
-                type="submit"
-                className="w-full bg-[#63666A] text-white text-base font-semibold py-2 px-4 hover:bg-[#F4D35E] hover:text-white transition-colors duration-300"
-              >
-                Submit
-              </button>
-            </div>
-          </form>
-        </div>
-      </div>
+      <CommonForm/>
     </div>
   );
 };

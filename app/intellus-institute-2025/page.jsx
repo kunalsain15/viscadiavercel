@@ -308,7 +308,7 @@ const page = () => {
                         </div>
                       </div>
                       <div className="mt-2 text-center">
-                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
                           {person.name}
                         </h2>
                         <p className="text-black text-[14px] px-1 font-light">

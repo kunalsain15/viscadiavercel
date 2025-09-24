@@ -53,7 +53,7 @@ const events = [
         id: 2,
         image: "/casestudies/Rajat_DP.png",
         name: "Rajat Parmar",
-        role: "Associate Prinicple",
+        role: "Associate principal",
         description:
           "Rajat leads Viscadia’s European office in Lucerne, Switzerland, bringing over 8 years of expertise in forecasting, market research, and financial modelling in the life sciences industry.",
         click: "Click to learn more >",
@@ -288,7 +288,7 @@ const page = () => {
                         </div>
                       </div>
                       <div className="mt-2 text-center">
-                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
                           {person.name}
                         </h2>
                         <p className="text-black text-[14px] px-1 font-light">

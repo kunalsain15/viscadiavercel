@@ -51,7 +51,7 @@ const events = [
         id: 3,
         image: "/casestudies/anindya.webp",
         name: "Anindya Roy",
-        role: "Prinicple",
+        role: "principal",
         description:
           "Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.",
         click: "Click to learn more >",
@@ -60,7 +60,7 @@ const events = [
         id: 3,
         image: "/casestudies/Vipul_DP.png",
         name: "Vipul Vaid",
-        role: "Associate Prinicple",
+        role: "Associate principal",
         description:
           "Vipul works as a Manager, Strategic Forecasting in our Cambridge office. He has more than 8 years of consulting experience in the pharmaceutical industry. ",
         click: "Click to learn more >",
@@ -334,9 +334,9 @@ const page = () => {
                     Our Forecasting Specialists at the Event
                   </h1>
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-[20px] mb-[30px] gap-10 max-w-[1100px] mx-auto">
+                <div className="flex mt-[20px] flex-wrap justify-center mb-[30px] gap-10 max-w-[1100px] mx-auto">
                   {event.forecasting.map((person, index) => (
-                    <Link
+                    <Link className="md:w-[48%] lg:w-[28%] w-[100%]"
                       key={`${person.id}-${index}`}
                       href={`/forecasting/${slugify(person.name)}`}
                     >
@@ -358,7 +358,7 @@ const page = () => {
                         </div>
                       </div>
                       <div className="mt-2 text-center">
-                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
                           {person.name}
                         </h2>
                         <p className="text-black text-[14px] px-1 font-light">

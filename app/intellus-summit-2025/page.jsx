@@ -52,7 +52,7 @@ const events = [
         id: 2,
         image: "/casestudies/anindya.webp",
         name: "Anindya Roy",
-        role: "Prinicple",
+        role: "principal",
         description:
           "Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.",
         click: "Click to learn more >",
@@ -325,7 +325,7 @@ const page = () => {
                           <img
                             src={person.image}
                             alt={person.name}
-                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                            className="w-full h-full object-cover transition-transform duration-500"
                           />
                           <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                             <p className="text-[14px] leading-4">
@@ -339,7 +339,7 @@ const page = () => {
                           </div>
                         </div>
                         <div className="mt-2 text-center">
-                          <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                          <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
                             {person.name}
                           </h2>
                           <p className="text-black text-[14px] px-1 font-light">
@@ -392,7 +392,7 @@ const page = () => {
                               <img
                                 src={highlight.imgone}
                                 alt="Event highlight 1"
-                                className="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
+                                className="w-full h-full object-cover transition-transform duration-500 ease-in-out"
                               />
                               <div className="absolute inset-0 cursor-pointer bg-black opacity-0 group-hover:opacity-40 transition-opacity duration-500 ease-in-out"></div>
                             </div>
@@ -410,7 +410,7 @@ const page = () => {
                               <img
                                 src={highlight.imgtwo}
                                 alt="Event highlight 2"
-                                className="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
+                                className="w-full h-full object-cover transition-transform duration-500 ease-in-out"
                               />
                               <div className="absolute cursor-pointer inset-0 bg-black opacity-0 group-hover:opacity-40 transition-opacity duration-500 ease-in-out"></div>
                             </div>
@@ -452,7 +452,7 @@ const page = () => {
                     }}
                     className="absolute left-4 z-60  bg-opacity-20 hover:bg-opacity-30 rounded-full p-3 transition-all duration-200 group"
                   >
-                    <ChevronLeft className="w-8 h-8 text-white group-hover:scale-110 transition-transform duration-200" />
+                    <ChevronLeft className="w-8 h-8 text-white transition-transform duration-200" />
                   </button>
                 )}
 
@@ -465,7 +465,7 @@ const page = () => {
                     }}
                     className="absolute right-4 z-60  bg-opacity-20 hover:bg-opacity-30 rounded-full p-3 transition-all duration-200 group"
                   >
-                    <ChevronRight className="w-8 h-8 text-white group-hover:scale-110 transition-transform duration-200" />
+                    <ChevronRight className="w-8 h-8 text-white transition-transform duration-200" />
                   </button>
                 )}
 

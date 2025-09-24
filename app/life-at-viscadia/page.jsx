@@ -28,7 +28,7 @@ const PeopleFirstSection = () => {
                     { img: "/lifeAtViscadia/people-img2.webp" }
                 ]}
                 title="Our People First Philosophy"
-                description="Viscadia embraces a People First philosophy for all its processes and policies. This entails three core principles: empathy, genuine care and shared success. We believe that a positive employee experience spreads outwards."
+                description="Viscadia embraces a People First philosophy for all its processes and policies. This entails three core principals: empathy, genuine care and shared success. We believe that a positive employee experience spreads outwards."
             />
 
             {/* Section 2 → Image Right */}
