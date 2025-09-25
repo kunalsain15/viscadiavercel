@@ -1030,8 +1030,8 @@
 
 "use client";
 import Link from "next/link";
-import React, { useState } from "react";
-
+import React, { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 const CommonNavbar = () => {
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [activeTab, setActiveTab] = useState("");
@@ -1042,6 +1042,7 @@ const CommonNavbar = () => {
   const [mobileCustomOpen, setMobileCustomOpen] = useState(false);
   const [mobileMarketOpen, setMobileMarketOpen] = useState(false);
   const [mobileCaseStudiesOpen, setMobileCaseStudiesOpen] = useState(false);
+  const [isBold, setIsBold] = useState(false);
   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
     useState(false);
   const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
@@ -1057,6 +1058,8 @@ const CommonNavbar = () => {
   const [mobileWebinarsOpen, setMobileWebinarsOpen] = useState(false);
   const [mobileJoinOpen, setMobileJoinOpen] = useState(false);
 
+  const pathname = usePathname();
+
   const handleMouseEnter = (dropdown) => {
     setActiveDropdown(dropdown);
   };
@@ -1064,6 +1067,29 @@ const CommonNavbar = () => {
   const handleMouseLeave = () => {
     setActiveDropdown(null);
   };
+  useEffect(() => {
+    if (pathname === "/expertise") {
+      setActiveTab("Forecasting Expertise");
+      setIsDropdownItemClickedforecasting(false);
+    } else if (pathname === "/case-studies") {
+      setActiveTab("Case Studies & White Papers");
+      setIsDropdownItemClickedcasestudy(false);
+    } else if (pathname === "/about-us") {
+      setActiveTab("About Viscadia");
+      setIsDropdownItemClickedcasestudy(false);
+    } else if (pathname === "/leadership") {
+      setActiveTab("Leadership");
+      setIsDropdownItemClickedcasestudy(false);
+    } else if (pathname === "/life-at-viscadia") {
+      setActiveTab("Join Viscadia");
+      setIsDropdownItemClickedviscadia(false);
+      setIsDropdownItemClickedcasestudy(false);
+    } else {
+      setActiveTab(""); // Reset activeTab if no matching path
+      setIsDropdownItemClickedforecasting(false);
+      setIsDropdownItemClickedcasestudy(false);
+    }
+  }, [pathname]);
 
   const handleTabClick = (tabName) => {
     setActiveTab(tabName);
@@ -1158,7 +1184,7 @@ const CommonNavbar = () => {
                       }}
                       className={`relative inline-block py-8 text-base font-normal ${
                         activeTab === "About Viscadia"
-                          ? 'text-black font-light  group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                           : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                       }`}
                     >
@@ -1250,7 +1276,7 @@ const CommonNavbar = () => {
                       }}
                       className={`relative inline-block py-8 text-base font-normal ${
                         activeTab === "Forecasting Expertise"
-                          ? 'text-black font-light group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                           : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                       }`}
                     >
@@ -1275,19 +1301,38 @@ const CommonNavbar = () => {
                           </Link>
 
                           <div className="absolute top-0 ms-[2px] left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                            <Link
-                              href="/market-research"
-                              onClick={() =>
-                                setIsDropdownItemClickedforecasting(true)
-                              }
-                              className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                isDropdownItemClickedforecasting
-                                  ? "text-black font-normal"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
-                            >
-                              Market Research
-                            </Link>
+                            <div className="relative group/market">
+                              <Link
+                                href="/market-research"
+                                onClick={() =>
+                                  setIsDropdownItemClickedforecasting(true)
+                                }
+                                className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                                  isDropdownItemClickedforecasting
+                                    ? "text-black font-normal"
+                                    : "text-[#63666A] hover:text-[#BD302B]"
+                                }`}
+                              >
+                                Market Research
+                              </Link>
+
+                              <div className="absolute top-0 ms-[2px] left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
+                                <Link
+                                  href="/demand-studies"
+                                  onClick={() =>
+                                    setIsDropdownItemClickedforecasting(true)
+                                  }
+                                  className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                                    isDropdownItemClickedforecasting
+                                      ? "text-black font-normal"
+                                      : "text-[#63666A] hover:text-[#BD302B]"
+                                  }`}
+                                >
+                                  Demand Studies
+                                </Link>
+                              </div>
+                            </div>
+
                             <Link
                               href="/models-and-platforms"
                               onClick={() =>
@@ -1352,19 +1397,20 @@ const CommonNavbar = () => {
                     onMouseEnter={() => handleMouseEnter("casestudies")}
                     onMouseLeave={handleMouseLeave}
                   >
-                    <Link
-                      href={"/case-studies"}
-                      onClick={() => {
-                        handleTabClick("Case Studies & White Papers");
-                        setIsDropdownItemClickedcasestudy(false);
-                      }}
-                      className={`relative inline-block py-8 text-base font-normal ${
-                        activeTab === "Case Studies & White Papers"
-                          ? 'text-black font-light group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-                          : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-                      }`}
-                    >
-                      Case Studies & White Papers
+                    <Link href="/case-studies">
+                      <span
+                        onClick={() => {
+                          handleTabClick("Case Studies & White Papers");
+                          setIsDropdownItemClickedcasestudy(false);
+                        }}
+                        className={`relative inline-block py-8 text-base font-normal ${
+                          activeTab === "Case Studies & White Papers"
+                            ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                        }`}
+                      >
+                        Case Studies & White Papers
+                      </span>
                     </Link>
 
                     {activeDropdown === "casestudies" && (
@@ -1426,7 +1472,8 @@ const CommonNavbar = () => {
                     onMouseLeave={handleMouseLeave}
                   >
                     {/* Parent Tab */}
-                    <div
+                    <span
+                      onClick={() => handleTabClick("Events & Webinars")}
                       className={`relative cursor-pointer inline-block py-8 text-base ${
                         activeTab === "Events & Webinars"
                           ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
@@ -1434,7 +1481,7 @@ const CommonNavbar = () => {
                       }`}
                     >
                       Events & Webinars
-                    </div>
+                    </span>
 
                     {activeDropdown === "events" && (
                       <div className="absolute cursor-pointer tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
@@ -1442,12 +1489,7 @@ const CommonNavbar = () => {
                         <div className="relative group/custom">
                           <Link
                             href="/events"
-                            onClick={() => handleTabClick("Events & Webinars")}
-                            className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeTab === "Events & Webinars"
-                                ? "text-black font-normal"
-                                : "text-[#63666A] hover:text-[#BD302B]"
-                            }`}
+                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             Events
                           </Link>
@@ -1509,12 +1551,7 @@ const CommonNavbar = () => {
                         <div className="relative group/custom">
                           <Link
                             href="/webinars"
-                            onClick={() => handleTabClick("Events & Webinars")}
-                            className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeTab === "Events & Webinars"
-                                ? "text-black font-normal"
-                                : "text-[#63666A] hover:text-[#BD302B]"
-                            }`}
+                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             Webinars
                           </Link>
@@ -1585,7 +1622,7 @@ const CommonNavbar = () => {
                     onMouseEnter={() => handleMouseEnter("join")}
                     onMouseLeave={handleMouseLeave}
                   >
-                    <Link
+                    {/* <Link
                       href={"/join-viscadia"}
                       onClick={() => {
                         handleTabClick("Join Viscadia");
@@ -1593,8 +1630,24 @@ const CommonNavbar = () => {
                       }}
                       className={`relative inline-block py-8 text-base font-normal ${
                         activeTab === "Join Viscadia"
-                          ? 'text-black font-light group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                          ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                           : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                      }`}
+                    >
+                      Join Viscadia
+                    </Link> */}
+                    <Link
+                      href={"/join-viscadia"}
+                      onClick={() => {
+                        handleTabClick("Join Viscadia");
+                        setIsDropdownItemClickedviscadia(false);
+                      }}
+                      className={`relative inline-block py-8 text-base ${
+                        activeTab === "Join Viscadia"
+                          ? `text-black ${
+                              isBold ? "font-bold" : "font-normal"
+                            } after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black`
+                          : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                       }`}
                     >
                       Join Viscadia
@@ -1618,7 +1671,7 @@ const CommonNavbar = () => {
                           onClick={() => setIsDropdownItemClickedviscadia(true)}
                           className={`block px-4 py-1 text-sm whitespace-nowrap ${
                             isDropdownItemClickedviscadia
-                              ? "text-black font-normal"
+                              ? "text-black font-normal "
                               : "text-[#63666A] hover:text-[#BD302B]"
                           }`}
                         >
