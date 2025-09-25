@@ -135,7 +135,7 @@ const CookieBox = () => {
         </div>
       )}
 
-      <CommonCookies triggerOpen={openCommonPopup} className="mt-[140px]" />
+      <CommonCookies triggerOpen={openCommonPopup} className="mt-[40px]" />
     </>
   );
 };

@@ -7,8 +7,6 @@ const SectionOne = () => {
       <div className="h-[480px] w-full bg-black relative text-white">
         <img
           className="h-full w-full opacity-40"
-          autoPlay
-          muted
           src="./aboutAssets/vis_hero_interior_ABOUT.gif"
         />
         {/* overlay text  */}

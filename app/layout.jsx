@@ -3,7 +3,7 @@ import "./globals.css";
 import Footer from "@/components/footer/Footer";
 import Commoncookies from "@/components/commoncookies/CommonCookies";
 import RecaptchaWidget from "@/components/recaptchawidget/page";
-import CookieBox from "@/components/CookieBox";
+import ZoomInfoScript from "@/components/ZoomInfoScript";
 export const metadata = {
   title: "Forecasting Expertise | Life Sciences - Viscadia",
   description:
@@ -27,9 +27,9 @@ export default function RootLayout({ children }) {
         />
 
         <div>
-          <CookieBox />
           <CommonNavbar />
           {children}
+          <ZoomInfoScript />
           <Commoncookies />
           <Footer />
 
