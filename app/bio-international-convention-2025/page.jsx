@@ -17,7 +17,7 @@ const events = [
     about: {
       title: "About BIO",
       description: `The BIO International Convention is the largest and most comprehensive event for biotechnology, representing the full ecosystem of biotech with over 20,000 industry leaders from across the globe. BIO is where you’ll make valuable connections and build relationships. Don't miss out on this important event, and be sure to connect with us at the conference.
-`,
+  `,
       image: "/events/BIO_About.png",
     },
 
@@ -83,14 +83,13 @@ const page = () => {
       {events.map((event) => (
         <div key={event.id}>
           {/* Hero Section */}
-          <div className="relative mt-20 w-full flex flex-col-reverse lg:flex-row">
-            {/* Left Section with Content */}
-            <div className="relative z-20 w-full md:w-[69%] h-[450px]">
-              <div className="absolute top-10 left-10 flex flex-col items-start text-left ml-0 xl:ml-16">
+          <div className="relative headevents mt-20 w-full flex flex-col-reverse sm:flex-row">
+            <div className="relative sm:px-0 px-3 w-full sm:w-[100px] lg:w-[500px] xl:w-[69%] h-[280px] sm:h-[420px]">
+              <div className="sm:absolute top-10 left-8 xl:left-10 flex flex-col items-start text-left logoeventsize">
                 <img
                   src={event.logosize}
                   alt="event logo"
-                  className="mb-4 mt-[90px] h-[80px] sm:h-full"
+                  className="mb-4 mt-[60px] sm:mt-[90px] h-[80px] sm:h-full"
                 />
 
                 {/* Title */}
@@ -104,7 +103,7 @@ const page = () => {
                 )}
 
                 {/* Date & Location */}
-                <div className="sm:flex items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full overflow-x-auto">
+                <div className="xl:flex xl:space-y-0 space-y-2 items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full overflow-x-auto">
                   <span className="flex text-[14px] items-center gap-2">
                     <FaCalendar className="text-[22px]" /> {event.date}
                   </span>
@@ -116,8 +115,8 @@ const page = () => {
             </div>
 
             {/* Background Section */}
-            <div className="relative z-10 w-full ml-0 h-[450px]">
-              <div className="relative w-full h-full">
+            <div className="w-full ml-0 h-[200px] sm:h-[420px]">
+              <div className="w-full h-full">
                 <img
                   src={event.bgimagetwo}
                   alt="Background Two"
@@ -137,14 +136,15 @@ const page = () => {
 
           {/* About Section */}
           {event.about && (
-            <div className="font-sans text-[#2e2e2e]">
+            <div className="font-sans sm:mt-0 mt-10 text-[#2e2e2e]">
+              <img src="/BIO_About.png" className="w-full block sm:hidden" />
               <section
-                className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
+                className="relative sm:min-h-[400px] bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
                 style={{ backgroundImage: `url(${event.about.image})` }}
               >
-                <div className="container mx-auto px-5 lg:px-8 py-12 md:py-16">
+                <div className="container mx-auto px-5 lg:px-8 py-10 sm:py-12 md:py-16">
                   <div className="max-w-xl ml-auto text-left">
-                    <h2 className="text-white text-[32px] font-light leading-tight">
+                    <h2 className="text-white text-xl sm:text-[32px] font-light leading-tight">
                       {event.about.title}
                     </h2>
                     <p className="mt-4 text-white font-light text-base leading-[1.1]">
@@ -247,8 +247,8 @@ const page = () => {
           {/* Forecasting Specialists */}
           {event.forecasting && event.forecasting.length > 0 && (
             <>
-              <div className="forcastingspeacialist mt-12 mb-5">
-                <h1 className="text-black md:text-[38px] text-[19px] text-center font-light">
+              <div className="forcastingspeacialist mt-4">
+                <h1 className="text-black md:text-[38px] sm:px-0 px-2 text-[28px] text-center font-light">
                   Our Forecasting Specialists at the Event
                 </h1>
               </div>

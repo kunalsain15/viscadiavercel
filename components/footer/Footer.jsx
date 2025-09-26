@@ -8,13 +8,13 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-[90%]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="flex flex-col items-center md:items-start">
-            <h2 className="text-[18px] md:text-[16px] font-light mb-5 sm:mb-4 font-arial">
+            <h2 className="text-[16px] font-light mb-5 sm:mb-4 font-arial">
               Driving decisions one forecast at a time™.
             </h2>
-            <div className="flex sm:space-x-4 mb-4">
+            <div className="flex sm:space-x-4 sm:mb-4 mb-0">
               <a
                 href="https://www.linkedin.com/company/viscadia-inc-/"
-                className="inline-block w-9 h-9 sm:w-10 sm:h-10" // ✅ equal size (40px)
+                className="inline-block w-10 h-10 sm:w-10 sm:h-10" // ✅ equal size (40px)
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -36,7 +36,7 @@ const Footer = () => {
             <div className="mb-4 text-center md:text-left">
               <Link
                 href="/contact-us"
-                className="text-[14px] font-light mt-6 sm:mt-10 inline-block px-5 py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
+                className="text-[14px] font-light mt-6 sm:mt-10 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
               >
                 Contact Us
               </Link>
@@ -46,7 +46,7 @@ const Footer = () => {
             </p>
           </div>
 
-          <div className="sm:flex sm:space-y-0 space-y-6 justify-center gap-30">
+          <div className="flex sm:space-y-0 space-y-6 justify-center gap-9 sm:gap-30">
             <div className="flex flex-col items-center md:items-start">
               <h2 className="text-2xl md:text-[21px] font-light mb-4 font-arial">
                 Useful Links
@@ -128,17 +128,18 @@ const Footer = () => {
           </div>
         </div>
         <div className="mt-8 text-center">
-          <p className="text-[12px] text-white font-arial font-light">
-            © 2025 Viscadia Inc. All Rights Reserved.{" "}
+          <p className="text-[12px] text-white font-arial font-light leading-relaxed">
+            © 2025 Viscadia Inc. All Rights Reserved.
+            <br className="block sm:hidden" /> {/* Line break only on mobile */}
             <a
               href="/privacy-policy"
-              className="text-white text-[12px] font-light"
+              className="text-white  underline sm:no-underline text-[12px] font-light ml-2"
             >
               Privacy Policy
             </a>{" "}
             <a
               href="/terms-of-use"
-              className="text-white text-[12px] font-light"
+              className="text-white  underline sm:no-underline text-[12px] font-light ml-2"
             >
               Terms of Use
             </a>

@@ -33,7 +33,7 @@ const page = () => {
           </div>
         </div>
 
-        <div className="absolute top-24 right-16 ">
+        <div className="absolute top-22 right-16 ">
           <img
             src="/careers/GPTW-25-1.png"
             alt="Great Place to Work Certified"

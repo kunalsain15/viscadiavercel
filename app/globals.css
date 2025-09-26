@@ -7,7 +7,9 @@
 * {
   font-family: "Roboto";
 }
-
+.headevents {
+  font-family: "Roboto";
+}
 body {
   overflow-x: hidden;
   /* Horizontal scroll band */
@@ -96,16 +98,8 @@ body {
   }
 }
 
-.ContactUs {
-  display: block;
-}
-
 @media (max-width: 1023px) {
   .nav-menu {
-    display: none;
-  }
-
-  .ContactUs {
     display: none;
   }
 
@@ -136,6 +130,9 @@ body {
 
 /************desktop menu navbar*********/
 
+.therapeutictheraputic {
+  width: 100% !important;
+}
 @media screen and (max-width: 3280px) and (min-width: 1025px) {
   .topnavbar {
     padding-left: 20px !important;
@@ -197,9 +194,9 @@ body {
   display: block; /* default desktop view */
 }
 
-@media (max-width: 763px) {
+@media (max-width: 769px) {
   .contactus {
-    display: none; /* 763px ke niche hide ho jayega */
+    display: none;
   }
 }
 
@@ -229,6 +226,10 @@ body {
   padding: 20px;
   margin-left: 4px;
 }
+.eventshomepage > * {
+  margin-bottom: 1rem;
+}
+
 @media (min-width: 1281px) {
   .leadershiptext {
     max-width: 85%;
@@ -242,6 +243,24 @@ body {
   .eventsbanner {
     margin-left: 69px !important;
   }
+  .leaderhsipsection {
+    margin: 100px auto !important;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .eventshomepage {
+    margin-top: 90px !important;
+    margin-bottom: 50px !important;
+  }
+  .eventshomepage > * {
+    margin-bottom: 3.4rem;
+  }
+  .leaderhsipcommonbanner {
+    height: 450px !important;
+  }
+  .logoeventsize {
+    margin-left: 64px !important;
+  }
 }
 
 @media screen and (max-width: 1280px) and (min-width: 568px) {
@@ -252,7 +271,15 @@ body {
 .eventsbanner {
   margin-left: 0px;
 }
-
+.leaderhsipcommonbanner {
+  height: 400px;
+}
+.therapeutictheraputic {
+  width: 66%;
+}
+.leadershiptext {
+  margin-top: 30px;
+}
 .loader {
   width: 60px;
   height: 60px;
