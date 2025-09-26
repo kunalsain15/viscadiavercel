@@ -1144,8 +1144,8 @@ const CommonNavbar = () => {
   };
 
   return (
-    <div className="fixed top-0 left-0 right-0 bg-white z-50">
-      <div className="container max-w-[1600px] mx-auto px-6 items-center justify-center">
+    <div className="fixed sm:pt-0 pt-3 top-0 left-0 right-0 bg-white z-50">
+      <div className="container max-w-[1600px] mx-auto px-3 sm:px-6 items-center justify-center">
         <div className="relative ">
           <nav className="bg-white relative  z-50 ">
             <div className="mx-auto">
@@ -1154,7 +1154,7 @@ const CommonNavbar = () => {
                   <Link href={"/"}>
                     <img
                       src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg"
-                      className="w-full logonavbar cursor-pointer h-[30px] xl:h-[54px]"
+                      className="w-full logonavbar cursor-pointer h-[35px] sm:h-[30px] xl:h-[54px]"
                       alt="Flowbite Logo"
                     />
                   </Link>

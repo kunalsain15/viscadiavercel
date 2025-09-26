@@ -2,6 +2,7 @@ import CommonNavbar from "@/components/commonNavbar/commonNavbar";
 import "./globals.css";
 import Footer from "@/components/footer/Footer";
 import Commoncookies from "@/components/commoncookies/CommonCookies";
+import CookieBox from "@/components/CookieBox";
 import RecaptchaWidget from "@/components/recaptchawidget/page";
 import ZoomInfoScript from "@/components/ZoomInfoScript";
 export const metadata = {
@@ -27,6 +28,7 @@ export default function RootLayout({ children }) {
         />
 
         <div>
+          <CookieBox />
           <CommonNavbar />
           {children}
           <ZoomInfoScript />

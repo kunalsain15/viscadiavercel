@@ -71,13 +71,14 @@ const CommonForm = () => {
   return (
     <div
       ref={formRef}
-      className="flex flex-col items-center bg-white py-10 px-4 sm:px-6 md:px-24"
+      // className="flex flex-col items-center bg-white py-10 px-4 sm:px-6 md:px-24 "
+      className="flex flex-col items-center sm:px-0 px-4 sm:mb-0 mb-7 bg-white sm:py-10 w-full max-w-full"
     >
-      <h2 className="text-center text-[19px] md:text-[38px] font-light text-black mb-5 font-['Open_Sans']">
+      <h2 className="text-center text-[28px] md:text-[38px] font-light text-black mb-5 font-['Open_Sans']">
         Book a meeting with us
       </h2>
       <div className="flex justify-center w-full">
-        <form className="w-full max-w-2xl space-y-4" onSubmit={handleSubmit}>
+        <form className="w-full max-w-2xl space-y-3" onSubmit={handleSubmit}>
           {/* inputs */}
           <div className="flex flex-col sm:flex-row gap-[9px]">
             <div className="w-full sm:w-1/2">
@@ -86,7 +87,7 @@ const CommonForm = () => {
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] text-sm rounded-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] text-sm rounded-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Name*"
                 required
               />
@@ -97,7 +98,7 @@ const CommonForm = () => {
                 name="company"
                 value={formData.company}
                 onChange={handleChange}
-                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Company*"
                 required
               />
@@ -111,7 +112,7 @@ const CommonForm = () => {
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Email*"
                 required
               />
@@ -122,7 +123,7 @@ const CommonForm = () => {
                 name="job_title"
                 value={formData.job_title}
                 onChange={handleChange}
-                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Job Title"
                 required
               />
@@ -135,7 +136,7 @@ const CommonForm = () => {
               name="contact_number"
               value={formData.contact_number}
               onChange={handleChange}
-              className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+              className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
               placeholder="Contact Number"
               required
             />
@@ -161,25 +162,24 @@ const CommonForm = () => {
               className="w-full hover:bg-[#BD3028] font-light bg-[#63666A] text-white text-base py-2 px-4 hover:text-white transition-colors duration-300 flex items-center justify-center gap-2"
             >
               {loading ? (
-                
                 <>
-                Submit
-                <svg
-                  className="animate-spin w-6 h-6"
-                  viewBox="0 0 100 100"
-                  fill="#fff"
-                >
-                  <circle cx="50" cy="20" r="7" />
-                  <circle cx="71" cy="25" r="7" />
-                  <circle cx="85" cy="40" r="7" />
-                  <circle cx="90" cy="60" r="7" />
-                  <circle cx="85" cy="80" r="7" />
-                  <circle cx="71" cy="95" r="7" />
-                  <circle cx="50" cy="100" r="7" />
-                  {/* skip some dots for gap */}
-                  <circle cx="15" cy="40" r="7" />
-                  <circle cx="29" cy="25" r="7" />
-                </svg>
+                  Submit
+                  <svg
+                    className="animate-spin w-6 h-6"
+                    viewBox="0 0 100 100"
+                    fill="#fff"
+                  >
+                    <circle cx="50" cy="20" r="7" />
+                    <circle cx="71" cy="25" r="7" />
+                    <circle cx="85" cy="40" r="7" />
+                    <circle cx="90" cy="60" r="7" />
+                    <circle cx="85" cy="80" r="7" />
+                    <circle cx="71" cy="95" r="7" />
+                    <circle cx="50" cy="100" r="7" />
+                    {/* skip some dots for gap */}
+                    <circle cx="15" cy="40" r="7" />
+                    <circle cx="29" cy="25" r="7" />
+                  </svg>
                 </>
               ) : (
                 "Submit"

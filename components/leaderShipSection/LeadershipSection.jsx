@@ -85,17 +85,17 @@ const slugify = (text) =>
 const LeadershipSection = () => {
   return (
     <>
-      <div className="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-3 xl:mt-[170px]  xl:mb-[170px] gap-2 xl:gap-8 max-w-[1000px] mx-auto">
+      <div className="max-w-6xl mx-auto  leaderhsipsection  py-10 px-5 lg:py-20 lg:px-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 2xl:grid-cols-3 gap-10 justify-items-center">
         {leaders.map((person) => {
           const slug = `leadership-${slugify(person.name)}`;
           return (
             <Link key={person.id} href={`/${slug}`}>
               <div className="flex pb-3 xl:px-0 px-2 hover:shadow-[0_5px_15px_rgba(0,0,0,0.35)] flex-col items-center cursor-pointer">
-                <div className="relative w-[310px] h-[290px] xl:p-0 p-3 sm:w-[410px] sm:h-[310px] md:w-[310px] md:h-[290px] group overflow-hidden shadow-lg">
+                <div className="relative  group overflow-hidden shadow-lg">
                   <img
                     src={person.image}
                     alt={person.name}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    className="w-full h-[260px] object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                     <p className="text-[14px] leading-4">

@@ -133,7 +133,7 @@ const page = () => {
       {events.map((event) => (
         <div key={event.id}>
           {/* Hero Section */}
-          <div className="relative 2xl:max-w-[1600px] mx-auto w-full  flex   flex-col-reverse lg:flex-row">
+          <div className="relative sm:mb-0 mb-3 2xl:max-w-[1600px] mx-auto w-full  flex   flex-col-reverse lg:flex-row">
             <div className="md:w-[69%] ">
               <div className="sm:absolute sm:p-0 p-4 top-32  flex-col items-start text-left  eventsbanner">
                 <img
@@ -170,7 +170,7 @@ const page = () => {
                 <img
                   src={event.bgimageone}
                   alt="Background One"
-                  className="h-[300px] sm:h-[540px] w-[2250px]"
+                  className="h-[200px] sm:h-[540px] w-[2250px]"
                 />
               ) : null}
             </div>
@@ -179,13 +179,15 @@ const page = () => {
           {/* About Section */}
           {event.about && (
             <div className="font-sans text-[#2e2e2e]">
+              <img src="/BIO_About.png" className="w-full block sm:hidden" />
+
               <section
-                className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
+                className="relative sm:min-h-[400px] bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
                 style={{ backgroundImage: `url(${event.about.image})` }}
               >
-                <div className="container mx-auto px-5 lg:px-8 py-12 md:py-16">
+                <div className="container mx-auto px-5 lg:px-8 py-10 sm:py-12 md:py-16">
                   <div className="max-w-xl ml-auto text-left">
-                    <h2 className="text-white text-[32px] font-light leading-tight">
+                    <h2 className="text-white text-xl sm:text-[32px] font-light leading-tight">
                       {event.about.title}
                     </h2>
                     <p className="mt-4 text-white font-light text-base leading-[1.1]">
@@ -208,13 +210,13 @@ const page = () => {
 
               <div className="flex flex-col mx-auto md:flex-row items-center justify-center gap-8">
                 {(event.speaker.imgone || event.speaker.imgtwo) && (
-                  <div className="flex gap-4">
+                  <div className="sm:flex gap-4">
                     {event.speaker.imgone && (
                       <a href={event.speaker.linkone || "#"}>
                         <img
                           src={event.speaker.imgone}
                           alt="Speaker 1"
-                          className="w-[195px] h-[185px] ml-0 xl:ml-26 rounded-full object-cover"
+                          className="lg:w-[185px] lg:h-[185px] w-[150px] h-[150px]  rounded-full object-cover"
                         />
                       </a>
                     )}
@@ -223,7 +225,7 @@ const page = () => {
                         <img
                           src={event.speaker.imgtwo}
                           alt="Speaker 2"
-                          className="w-[185px] h-[185px] object-cover rounded-full"
+                          className="lg:w-[185px] lg:h-[185px] w-[150px] h-[150px]   object-cover rounded-full"
                         />
                       </a>
                     )}
@@ -279,11 +281,11 @@ const page = () => {
           {event.forecasting && event.forecasting.length > 0 && (
             <>
               <div className="forcastingspeacialist mt-4">
-                <h1 className="text-black md:text-[38px] text-[19px] text-center font-light">
+                <h1 className="text-black md:text-[38px] sm:px-0 px-2 text-[28px] text-center font-light">
                   Our Forecasting Specialists at the Event
                 </h1>
               </div>
-              <div className="grid grid-cols-1 xl:p-0 p-4 sm:grid-cols-2 md:grid-cols-3 mt-[20px]  mb-[30px] gap-10 max-w-[1100px] mx-auto">
+              <div className="grid grid-cols-1 xl:p-0 p-4 sm:grid-cols-2 md:grid-cols-3 mt-[20px]  sm:mb-[30px] mb-[20px] gap-10 max-w-[1100px] mx-auto">
                 {event.forecasting.map((person) => (
                   <Link
                     key={person.id}
