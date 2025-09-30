@@ -102,7 +102,7 @@ const page = () => {
         "IDENTIFY KEY DRIVERS INFLUENCING VACCINE DEMAND INCLUDING VACCINE TYPES, RECOMMENDATION SCHEDULES, AND VACCINATION UPTAKE/HESITANCY",
         "LEARN THE MODELLING FUNDAMENTALS ESSENTIAL FOR SUCCESSFUL VACCINE DEMAND FORECASTING",
       ],
-      image: "/webinars/Pharmacy.png",
+      image: "/webinars/pharmacysite.png",
     },
     forecasting: [
       { header: "Speaker" },
@@ -137,11 +137,16 @@ const page = () => {
 
   return (
     <div>
-      <div className="flex mt-20 flex-col md:flex-row bg-white overflow-hidden relative">
-        <div className="flex-1 p-8 md:p-20 max-w-[640px] text-black font-light">
-          <h2 className="text-xl md:text-[28px] mb-4">{webinars.title}</h2>
-          <p className="text-xl md:text-[28px] mb-4">{webinars.titletwo}</p>
-          <p className="text-base text-[#63666A] leading-tight">
+      <div className="flex 2xl:max-w-[2100px] mx-auto flex-col-reverse sm:flex-row mt-20">
+        <div className="p-6 xl:mb-0 mb-3 xl:p-20 unpakingwebinar lg:p-12  max-w-[640px] ">
+          <h2 className="text-xl md:text-[28px] font-light leading-8 lg:leading-9 mb-4">
+            Unpacking Vaccine Forecasting: Key Market Insights and Forecast
+            Modelling Fundamentals
+          </h2>
+          <p className="text-xl md:text-[28px] font-light text-[#63666A] mb-4">
+            {webinars.titletwo}
+          </p>
+          <p className="text-base text-[#63666A] font-light leading-tight">
             {webinars.titlethree}
           </p>
           <p className="text-base text-[#63666A] mt-3 leading-tight">
@@ -163,38 +168,39 @@ const page = () => {
             </a>
           )}
         </div>
-        <div className="flex-1 relative">
+        <div>
           <img
             src={webinars.bgimageone}
             alt={webinars.title}
-            className="w-full h-full "
+            className="w-full h-full sm:border-none border-2 border-gray-200 "
           />
         </div>
       </div>
 
       <div className="font-sans text-[#2e2e2e]">
+        <img src="/BIO_About.png" className="w-full block sm:hidden" />
         <section
           key={webinars.id}
-          className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
+          className="relative sm:min-h-[350px] h-[280px]  bg-white bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
           style={{ backgroundImage: `url(${webinars.about.image})` }}
         >
-          <div className="container mx-auto py-12 md:py-16">
+          <div className="container p-2 mx-auto py-8 md:py-16 ">
             <div className="max-w-2xl ml-auto text-left">
-              <h2 className="text-white text-[32px] font-light leading-tight">
+              <h2 className="text-white text-2xl sm:text-[32px] font-light leading-tight">
                 {webinars.about.title}
               </h2>
-              <ul className="mt-6 space-y-5">
+              <ul className="mt-6 space-y-5 px-6 sm:px-0">
                 {webinars.about.points.map((point, idx) => (
                   <li
                     key={idx}
-                    className="flex items-center text-white font-light text-base leading-snug"
+                    className="flex items-center  text-white font-light text-base leading-snug"
                   >
                     <img
                       src="/webinars/check-removebg-preview.png"
-                      className="w-10 h-10 mr-3"
+                      className=" w-10 h-10 mr-3 sm:block hidden"
                       alt="check"
                     />
-                    <span className="text-[14px]">{point}</span>
+                    <span className="text-[12px] sm:text-[14px]">{point}</span>
                   </li>
                 ))}
               </ul>
@@ -204,7 +210,7 @@ const page = () => {
       </div>
 
       <div ref={formRef} className="webinarvideo mt-15 mb-15 text-center">
-        <h2 className="text-black text-[18px] sm:text-[34px] font-light">
+        <h2 className="text-black text-[24px] sm:text-[34px] font-light">
           {webinars.webinarVideo.text}
         </h2>
         <h2 className="text-[#133D65] pb-6 text-[18px] sm:text-[34px] font-light">
@@ -213,7 +219,7 @@ const page = () => {
         {webinars.webinarVideo.image && (
           <img
             src={webinars.webinarVideo.image}
-            className="w-[731px] h-[481px] mx-auto cursor-pointer"
+            className="w-[731px] sm:h-[481px] px-3 h-[200px] mx-auto cursor-pointer"
             alt={webinars.webinarVideo.alt}
             onClick={() => setIsOpen(true)}
           />
@@ -412,7 +418,6 @@ const page = () => {
                         viewBox="0 0 100 101"
                         xmlns="http://www.w3.org/2000/svg"
                       >
-                        {/* Outer circle transparent */}
                         <path
                           d="M100 50.5908C100 78.2051 77.6142
                                          100.591 50 100.591C22.3858 100.591
@@ -471,12 +476,12 @@ const page = () => {
         )}
       </div>
 
-      <div className="mt-[20px] mb-[30px] max-w-[1100px] mx-auto">
-        <h2 className="text-black text-[18px] text-center sm:text-[34px] font-light mb-6">
+      <div className="mt-[20px] mb-[20px] max-w-[1100px] mx-auto">
+        <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
           {webinars.forecasting[0].header}
         </h2>
 
-        <div className="flex flex-wrap justify-center gap-10 mb-24 sm:mb-48">
+        <div className="flex flex-wrap px-3 sm:px-0 justify-center gap-10 mb-2 sm:mb-48">
           {webinars.forecasting
             ?.filter((person) => person.id)
             .map((person) => (

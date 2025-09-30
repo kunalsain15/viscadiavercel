@@ -18,7 +18,7 @@ const events = [
     about: {
       title: "ABOUT PMRC",
       description: `Explore the Pharma Market Research Conference with practical sessions led by seasoned professionals. In MasterClasses, presentations, panels, and roundtables, gain insights into pharmaceutical trends and market dynamics. Join discussions, collaborate in roundtables, and experience a conference that goes beyond the ordinary. This event is your gateway to shaping the future of pharmaceutical market research, offering straightforward insights. Join us for an industry immersion that's genuine and enlightening. Your path to understanding begins here.
-`,
+  `,
       image: "/events/BIO_About.png",
     },
 
@@ -78,32 +78,30 @@ const page = () => {
       .toString()
       .toLowerCase()
       .trim()
-      .replace(/\s+/g, "-") // spaces → -
-      .replace(/[^\w\-]+/g, "") // remove non-word chars
-      .replace(/\-\-+/g, "-"); // collapse multiple -
+      .replace(/\s+/g, "-")
+      .replace(/[^\w\-]+/g, "")
+      .replace(/\-\-+/g, "-");
   return (
     <div>
       {events.map((event) => (
         <div key={event.id}>
           {/* Hero Section */}
-          <div className="relative mt-20 w-full flex flex-col-reverse lg:flex-row">
-            {/* Left Section with Content */}
-            <div className="relative z-20 w-full md:w-[69%] h-[450px]">
-              <div className="absolute top-10 left-10 flex flex-col items-start text-left ml-0 xl:ml-16">
+          <div className="relative headevents mt-20 w-full flex flex-col-reverse sm:flex-row">
+            <div className="relative sm:px-0 px-3 w-full sm:w-[100px] lg:w-[500px] xl:w-[69%] h-[220px] sm:h-[370px]">
+              <div className="sm:absolute z-20  top-10 left-8 xl:left-10 flex flex-col items-start text-left logoeventsize">
                 <img
                   src={event.logosizefour}
                   alt="event logo"
-                  className=" mt-[40px]"
+                  className=" mt-4 xl:mt-[40px]"
                 />
-
                 {/* Title */}
-                <h1 className="text-[#133D66] text-[25px] mt-3 mb-3 font-light">
+                <h1 className="text-[#133D66] text-[18px] sm:text-[28px] mt-3 mb-3 font-light">
                   {event.title}
                 </h1>
-                <h2 className="text-[#133D66] text-[28px]  font-light leading-none">
+                <h2 className="text-[#133D66]  w-66 sm:w-sm text-[18px] sm:text-[28px]  font-light leading-7">
                   {event.titletwo}
                 </h2>
-                <div className="sm:flex items-center gap-6 mt-5 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full overflow-x-auto">
+                <div className="flex sm:space-y-0 space-y-3 items-center gap-6 mt-6 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full ">
                   <span className="flex text-[14px] items-center gap-2">
                     <FaCalendar className="text-[22px]" /> {event.date}
                   </span>
@@ -115,20 +113,21 @@ const page = () => {
             </div>
 
             {/* Background Section */}
-            <div className="relative z-10 w-full ml-0 h-[450px]">
+            <div className="relative z-10 w-full  h-[200px] sm:h-[390px] xl:h-[430px]">
               <div className="relative w-full h-full">
                 <img
                   src={event.bgimagethree}
                   alt="Background Two"
-                  className="w-full h-full "
+                  className="w-full h-full border border-gray-300 sm:border-none"
                 />
               </div>
             </div>
           </div>
 
-          <div className="font-sans text-[#2e2e2e]">
+          <div className="font-sans sm:mt-0 mt-18 text-[#2e2e2e]">
+            <img src="/BIO_About.png" className="w-full block sm:hidden" />
             <section
-              className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
+              className="relative sm:min-h-[400px] bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
               style={{ backgroundImage: `url(${event.about.image})` }}
             >
               <div className="container mx-auto px-5 lg:px-8 py-12 md:py-16">
@@ -238,7 +237,7 @@ const page = () => {
                   Our Forecasting Specialists at the Event
                 </h1>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-[20px] mb-[30px] gap-10 max-w-[1100px] mx-auto">
+              <div className="grid grid-cols-1 px-5 md:grid-cols-2 lg:grid-cols-4 mt-[20px] mb-[30px] gap-10 max-w-[1100px] mx-auto">
                 {event.forecasting.map((person) => (
                   <Link
                     key={person.id}

@@ -8,9 +8,8 @@ const events = [
     id: 5,
     title: "PMRC EC 2025",
     slug: "pmrc-eu-2025",
-    bgimagethree: "/events/PMRC-EUROPE-2025.png", // right side background image
-    //  image: "/events/Intellus-WHB.png",
-    logosizethree: "/events/PMRC-EU-Logo-1536x391.png", // left side logo
+    bgimagethree: "/events/PMRC-EUROPE-2025.png",
+    logosizethree: "/events/PMRC-EU-Logo-1536x391.png",
 
     date: "April 23-24, 2025",
     location: "Munich, Germany",
@@ -34,7 +33,7 @@ const events = [
       button: "Agenda",
       headersix:
         "Survey-based demand studies for pipeline products rarely provide good estimates of timing and order-of-entry effects as they arise mostly as a consequence of real-world prescribing experience. Forecasters often rely on secondary data analogs to model the effects of timing and order-of- entry, but these estimates often fail to capture the unique characteristics and market situation for pipeline products. This presentation shares new tools for modeling timing and order-of-entry that combine methods based on secondary data with new metrics from survey-based demand research. Accuracy of the methodology is demonstrated with several case studies.",
-      linkone: "/forecasting/rajat-parmar", // dynamic slug link
+      linkone: "/forecasting/rajat-parmar",
       linktwo: "/forecasting/doug-willson",
       buttonLink: "http://pharmamarketresearchconference.com/usa/agenda/",
     },
@@ -86,22 +85,22 @@ const page = () => {
       .toString()
       .toLowerCase()
       .trim()
-      .replace(/\s+/g, "-") // space → -
-      .replace(/[^\w\-]+/g, "") // non-word chars hatao
+      .replace(/\s+/g, "-")
+      .replace(/[^\w\-]+/g, "")
       .replace(/\-\-+/g, "-");
   return (
     <div>
       {events.map((event) => (
         <div key={event.id}>
           {/* Hero Section */}
-          <div className="relative mt-20 w-full flex flex-col-reverse lg:flex-row">
+          <div className="relative headevents mt-20 w-full flex flex-col-reverse sm:flex-row">
             {/* Left Section with Content */}
-            <div className="relative z-20 w-full md:w-[69%] h-[450px]">
-              <div className="absolute top-10 left-10 flex flex-col items-start text-left sm:ml-16">
+            <div className="relative z-20 w-full md:w-[69%] h-[260px] sm:h-[340px]  lg:h-[370px]">
+              <div className="sm:absolute z-20  top-10 left-8 xl:left-10 flex flex-col items-start text-left logoeventsize">
                 <img
                   src={event.logosizethree}
                   alt="event logo"
-                  className="mb-4 mt-[60px] sm:mt-[90px] "
+                  className="mb-4  h-[100px] mt-[30px] "
                 />
 
                 {/* Title */}
@@ -115,7 +114,7 @@ const page = () => {
                 )}
 
                 {/* Date & Location */}
-                <div className="sm:flex items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full overflow-x-auto">
+                <div className="flex sm:space-y-0 space-y-3 items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full ">
                   <span className="flex text-[14px] items-center gap-2">
                     <FaCalendar className="text-[22px]" /> {event.date}
                   </span>
@@ -127,21 +126,13 @@ const page = () => {
             </div>
 
             {/* Background Section */}
-            <div className="relative z-10 w-full ml-0 h-[450px]">
-              <div className="relative w-full h-full">
+            <div className="relative z-10 w-full h-[200px] sm:h-[340px]  lg:h-[370px]">
+              <div className="w-full h-full">
                 <img
                   src={event.bgimagethree}
                   alt="Background Two"
                   className="w-full h-full "
                 />
-                {event.bookameeting && (
-                  <img
-                    src={event.bookameeting}
-                    onClick={scrollToForm}
-                    alt="Book a Meeting"
-                    className="fixed top-22 cursor-pointer right-10 w-[130px] h-auto z-[9999] "
-                  />
-                )}
               </div>
             </div>
           </div>

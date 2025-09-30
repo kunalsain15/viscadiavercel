@@ -293,3 +293,57 @@ body {
     transform: rotate(360deg);
   }
 }
+
+/* /* Default: show as flex */
+.headevents {
+  display: flex;
+}
+
+/* Hide for 640px–1279px */
+@media (min-width: 640px) and (max-width: 1279px) {
+  .headevents {
+    display: none;
+  }
+}
+
+/* Show again for >=1280px */
+@media (min-width: 1280px) {
+  .headevents {
+    display: flex;
+  }
+}
+
+.unpakingwebinar {
+  padding: 1.5rem;
+  margin-top: 10px;
+}
+
+@media (min-width: 541px) and (max-width: 1280px) {
+  .unpakingwebinar {
+    padding: 1.5rem;
+    margin-top: 40px;
+  }
+  .stragety {
+    margin-left: 22px;
+  }
+}
+
+@media (min-width: 1281px) {
+  .unpakingwebinar {
+    padding: 80px;
+    margin-top: 0px;
+  }
+  .strategiesdeveloping {
+    margin-top: 0px;
+  }
+  .stragety {
+    margin-left: 72px;
+  }
+}
+
+@media (min-width: 1300px) {
+  .unpakingwebinar {
+    padding: 80px !important;
+    margin-top: 0px;
+  }
+}

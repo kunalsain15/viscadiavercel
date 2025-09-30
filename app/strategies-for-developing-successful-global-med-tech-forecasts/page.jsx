@@ -141,11 +141,12 @@ const page = () => {
     <div>
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
-          <div className="flex mt-20 flex-col md:flex-row bg-white overflow-hidden relative">
-            {/* Text Content Section */}
-            <div className="flex-1 p-8 md:p-20 max-w-[640px] text-black font-light">
-              <h2 className="text-xl md:text-[28px] mb-4">{webinar.title}</h2>
-              <p className="text-base text-[#63666A] leading-tight">
+          <div className="flex 2xl:max-w-[2100px] mx-auto flex-col-reverse sm:flex-row mt-20">
+            <div className=" xl:mb-0 mb-3 sm:h-[430px]  pt-16 stragety  md:max-w-[525px]  xl:max-w-[520px] ">
+              <h2 className="text-xl md:text-[24px] lg:text-[40px] font-light leading-8 lg:leading-12 mb-4">
+                {webinar.title}
+              </h2>
+              <p className="text-base text-[#63666A] font-light leading-tight">
                 {webinar.titlethree}
               </p>
 
@@ -159,11 +160,11 @@ const page = () => {
             </div>
 
             {/* Image Section */}
-            <div className="flex-1 relative">
+            <div>
               <img
                 src={webinar.image || webinar.bgimageone}
                 alt={webinar.title}
-                className="w-full h-full "
+                className="w-full sm:h-[430px] sm:border-none border-2 border-gray-200 "
               />
             </div>
           </div>
