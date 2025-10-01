@@ -490,12 +490,12 @@ const page = () => {
                     key={person.id}
                     href={`/forecasting/${slugify(person.name)}`}
                   >
-                    <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                    <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)]  flex-col items-center cursor-pointer">
                       <div className="relative w-full h-[260px] group overflow-hidden">
                         <img
                           src={person.image}
                           alt={person.name}
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                          className="w-full  h-full object-cover transition-transform duration-500 group-hover:scale-110"
                         />
                         <div className="absolute inset-0 bg-gradient-to-b from-[#163D66C9]/60 to-[#163D66C9]/30 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                           <p className="text-[14px] leading-4">

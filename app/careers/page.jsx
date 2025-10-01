@@ -16,24 +16,24 @@ const page = () => {
   return (
     <>
       <div>
-        <div
-          className="relative w-full h-[400px] bg-cover bg-center"
-          style={{
-            backgroundImage:
-              "url('/lifeAtViscadia/vis_hero_interior_JOIN.gif')",
-          }}
-        >
-          <div className="absolute inset-0 bg-black/40 flex flex-col justify-center px-6 sm:px-28 space-y-4">
-            <h2 className="text-white text-sm sm:text-3xl font-light tracking-wide">
-              Careers
-            </h2>
-            <p className="text-white font-light tracking-wide text-2xl sm:text-4xl md:text-5xl ">
-              At Viscadia, our people are our brand
-            </p>
+        <div className="sm:h-[480px] h-[390px]  w-full bg-black relative text-white">
+          <img
+            className="h-full bg-cover bg-center w-full opacity-40"
+            src="/lifeAtViscadia/vis_hero_interior_JOIN.gif"
+          />
+
+          <div className="h-full w-full md:px-0 px-4 absolute top-0 left-0 z-10">
+            <div className="2xl:max-w-[1400px] space-y-3  md:max-w-[80%] flex justify-end h-[70%] sm:h-[80%] flex-col mx-auto">
+              <h2 className="sm:text-[33px] text-[22px] font-extralight">
+                Careers
+              </h2>
+              <h3 className=" sm:text-[52px] text-[29px] sm:leading-14 leading-9 font-[300]">
+                At Viscadia, our people are <br /> our brand
+              </h3>
+            </div>
           </div>
         </div>
-
-        <div className="absolute top-22 right-16 ">
+        <div className="absolute sm:block hidden top-22 right-16 ">
           <img
             src="/careers/GPTW-25-1.png"
             alt="Great Place to Work Certified"
@@ -43,34 +43,40 @@ const page = () => {
       </div>
 
       <div className="bg-[#DfDfDf]">
-        <div className="xl:w-[1180px] w-full mx-auto">
-          <div className="grid grid-cols-1 px-6 lg:grid-cols-2 items-center justify-center mx-auto">
-            <div className="space-y-3 text-center lg:text-left">
-              <h2 className="text-[38px] text-black font-light">Who We Are</h2>
-              <p className="text-[#63666A] text-base font-light">
-                At Viscadia, we are passionate about delivering excellence at
-                <br /> whatever we do.
-              </p>
-              <p className="text-[#63666A] text-base font-light">
-                We are resolute to work through challenges and create
-                opportunities <br /> to learn and grow. As visionary leaders, we
-                celebrate our past, <br /> embrace present, and are fueled by
-                future.
-              </p>
+        <div className="xl:w-[1180px] w-full mx-auto px-4 sm:px-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-0 lg:gap-12 items-center">
+            {/* Text Content - Left Side */}
+            <div className="space-y-6 md:pb-0 pb-7 order-2 lg:order-1">
+              <h2 className="text-2xl  lg:text-[48px] text-black font-light leading-tight">
+                Who We Are
+              </h2>
+              <div className="space-y-4">
+                <p className="text-[#63666A] text-base font-light leading-relaxed">
+                  At Viscadia, we are passionate about delivering excellence at
+                  whatever we do.
+                </p>
+                <p className="text-[#63666A] text-base font-light leading-relaxed">
+                  We are resolute to work through challenges and create
+                  opportunities to learn and grow. As visionary leaders, we
+                  celebrate our past, embrace present, and are fueled by future.
+                </p>
+              </div>
             </div>
 
-            <div className="flex justify-center mt-14 lg:justify-end">
+            {/* Image - Right Side */}
+            <div className="order-1 lg:order-2">
               <Career
-                className="w-full h-full "
+                className="w-full h-full rounded-lg"
                 slides={[
                   {
-                    img: "/lifeAtViscadia/our-people-first-philosophy-outwards-four.webp",
+                    img: "/careers/HRC09366.webp",
                   },
                   {
-                    img: "/lifeAtViscadia/our-people-first-philosophy-outwards.webp",
+                    img: "/careers/HRC09187.webp",
                   },
-                  { img: "/lifeAtViscadia/our-people-first-philosophy.webp" },
-                  { img: "/lifeAtViscadia/people-img2.webp" },
+                  {
+                    img: "/careers/HRC09366.webp",
+                  },
                 ]}
               />
             </div>
@@ -79,22 +85,21 @@ const page = () => {
         <div className="bg-white ">
           <div className="xl:w-[1180px] w-full mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2  items-center justify-center mx-auto">
-              <div className="flex justify-center mb-9 sm:mb-30 ">
+              <div className="flex text-left justify-center mb-0 xl:mb-30 ">
                 <Career
                   className="w-full h-full px-9"
                   reverse={true}
                   slides={[
                     { img: "/careers/Sathish_1800x.webp" },
                     {
-                      img: "/lifeAtViscadia/our-people-first-philosophy-outwards.webp",
+                      img: "/careers/HRC09260.webp",
                     },
-                    { img: "/lifeAtViscadia/our-people-first-philosophy.webp" },
-                    { img: "/lifeAtViscadia/people-img2.webp" },
+                    { img: "/careers/HRC09011.webp" },
                   ]}
                 />
               </div>
-              <div className="space-y-3 px-20 text-center lg:text-left">
-                <h2 className="text-[38px] text-black font-light">
+              <div className="space-y-3 md:pb-0 pb-7 px-6 xl:px-16 text-left">
+                <h2 className="text-2xl  lg:text-[48px] text-black font-light">
                   What Drives Us
                 </h2>
                 <p className="text-[#63666A] text-base font-light">

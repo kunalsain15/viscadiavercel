@@ -151,9 +151,9 @@ const page = () => {
     <div>
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
-          <div className="flex mt-20 flex-col md:flex-row bg-white overflow-hidden relative">
+          <div className="flex mt-20  mx-auto flex-col justify-center md:flex-row">
             {/* Text Content Section */}
-            <div className="flex-1 p-5 xl:p-14 max-w-[640px] text-black font-light">
+            <div className="forecastingwebinar max-w-[640px] text-black font-light">
               <h2 className="text-xl md:text-[40px] mb-4 leading-none text-black">
                 {webinar.titleone}
               </h2>
@@ -173,9 +173,9 @@ const page = () => {
             </div>
 
             {/* Image Section */}
-            <div className="flex-1 relative ">
+            <div>
               <img
-                src={webinar.image || webinar.bgimageone}
+                src="webinars/webinar-incoporating.png"
                 alt={webinar.titlefour}
                 className="w-full h-full "
               />
@@ -188,7 +188,7 @@ const page = () => {
               className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
               style={{ backgroundImage: `url(${webinar.about?.image})` }}
             >
-              <div className="container mx-auto py-12 md:py-16">
+              <div className="container mx-auto sm:px-0 px-3 py-12 md:py-16">
                 <div className="max-w-2xl ml-auto text-left">
                   <h2 className="text-white text-[32px] font-light leading-tight">
                     {webinar.about?.title}
@@ -220,7 +220,7 @@ const page = () => {
             {webinar.webinarVideo.image ? (
               <img
                 src={webinar.webinarVideo.image}
-                className="w-[731px] h-[481px] mx-auto cursor-pointer"
+                className="w-[731px] sm:px-0 px-10 h-[200px] sm:h-[481px] mx-auto cursor-pointer"
                 alt={webinar.webinarVideo.alt}
                 onClick={() => setIsOpen(true)}
               />
@@ -488,12 +488,12 @@ const page = () => {
             )}
           </div>
 
-          <div className="mt-[20px] mb-[30px] max-w-[1100px] mx-auto">
+          <div className="mt-[20px] mb-[30px] sm::px-0 px-5 max-w-[1100px] mx-auto">
             <h2 className="text-black text-[18px] text-center sm:text-[34px] font-light mb-6">
               {webinar.forecasting[0].header}
             </h2>
 
-            <div className="flex flex-wrap justify-center gap-10 mb-24 sm:mb-48">
+            <div className="flex flex-wrap justify-center gap-10 mb-8 sm:mb-48">
               {webinar.forecasting
                 ?.filter((person) => person.id)
                 .map((person) => (

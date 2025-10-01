@@ -126,14 +126,14 @@ const ContactPage = () => {
             <img
               src="/contact/VIS-map.png"
               alt="World Map"
-              className="w-full h-auto"
+              className="w-full lg:px-0 px-12 h-auto"
             />
           </div>
           <div className="mt-8 sm:text-left text-center">
-            <h1 className="text-2xl sm:text-4xl lg:text-[34px] font-light text-black mb-6">
+            <h1 className="sm:text-2xl text-xl md:text-left text-center md:text-[34px] font-light text-black mb-3 lg:mb-6">
               Contact Viscadia today!
             </h1>
-            <p className="text-[#63666A] text-[14px] leading-relaxed">
+            <p className="text-[#63666A] md:text-left text-center font-light text-[14px] leading-relaxed">
               To contact us, please complete this form or send an email to{" "}
               <a
                 href="mailto:info@viscadia.com"

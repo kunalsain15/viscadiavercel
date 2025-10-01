@@ -91,7 +91,7 @@ const page = () => {
       id: 5,
       title: "ESTIMATING BOLUS PATIENTS",
       slug: "estimating-bolus-patients",
-      bgimageone: "/events/Frame-24-1.webp",
+      bgimageone: "/webinars/estimating.png",
       titleone: "FORECASTING IN ONCOLOGY",
       titlethree:
         "Bolus demand in the pharmaceutical industry represents a sudden and substantial increase in demand that occurs during the drug’s launch. This surge is primarily driven by physicians prescribing the therapy to a group of patients who have eagerly anticipated the drug’s availability",
@@ -152,27 +152,29 @@ const page = () => {
     <div>
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
-          <div className="flex mt-20 flex-col md:flex-row bg-white overflow-hidden relative">
+          <div className="flex mt-20 h-[450px] flex-col-reverse  md:flex-row relative">
             {/* Text Content Section */}
-            <div className="flex-1 p-8 lg:pl-20 max-w-[640px] text-black font-light">
-              <h3 className="text-xl md:text-[40px] text-black font-light mb-4 leading-none">
+            <div className="flex-1 p-4 sm:p-8 lg:pl-20 max-w-[640px] text-black font-light">
+              <h3 className="text-2xl pt-4 sm:pt-16 md:text-[40px] text-black font-light sm:mb-4 mb-3 leading-none">
                 {webinar.title}
               </h3>
-              <h3 className="text-xl md:text-[28px] text-black font-light leading-8 mb-4">
+              <h3 className="text-xl md:text-[28px] text-black font-light leading-8 mb-3 sm:mb-4">
                 {webinar.titleone}
               </h3>
-              <p className="text-base text-[#63666A] font-light leading-tight">
+              <p className="text-base text-[#63666A] font-light leading-tighter sm:leading-tight">
                 {webinar.titlethree}
               </p>
 
               {webinar.buttonview && (
-                <button
-                  onClick={scrollToForm}
-                  className="mt-8 cursor-pointer bg-[#BD302B] text-white font-sans font-light text-[18px] px-[23px] py-[7px]"
-                  type="button"
-                >
-                  {webinar.buttonview}
-                </button>
+                <div className="flex justify-center sm:justify-start">
+                  <button
+                    onClick={scrollToForm}
+                    className="mt-3 sm:mt-8 cursor-pointer bg-[#BD302B] text-white font-sans font-light text-base sm:text-[18px] px-[23px] py-[7px]"
+                    type="button"
+                  >
+                    {webinar.buttonview}
+                  </button>
+                </div>
               )}
             </div>
 
@@ -187,17 +189,21 @@ const page = () => {
           </div>
 
           <div className="font-sans text-[#2e2e2e]">
+            <img
+              src="/events/Frame-13-5.webp"
+              className="w-full block sm:hidden h-[180px]"
+            />
             <section
               key={webinar.id}
-              className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
+              className="relative h-[250px] md:min-h-[400px] bg-white bg-cover bg-no-repeat bg-right-top flex items-center"
               style={{ backgroundImage: `url(${webinar.about?.image})` }}
             >
-              <div className="container mx-auto py-12 md:py-16">
-                <div className="max-w-2xl ml-auto text-left">
-                  <h2 className="text-white text-[32px] font-light leading-tight">
+              <div className="container mx-auto py-0 md:py-16">
+                <div className="max-w-2xl ml-auto sm:p-0 p-2 text-left">
+                  <h2 className="text-white text-[18px] sm:text-[32px] font-light leading-tight">
                     {webinar.about?.title}
                   </h2>
-                  <ul className="mt-6 space-y-5">
+                  <ul className="sm:mt-6 mt-2 space-y-4 sm:space-y-5">
                     {webinar.about?.points?.map((point, idx) => (
                       <li
                         key={idx}
@@ -227,7 +233,7 @@ const page = () => {
             {webinar.webinarVideo.image ? (
               <img
                 src={webinar.webinarVideo.image}
-                className="w-[681px] h-[481px] mx-auto cursor-pointer"
+                className="sm:w-[731px] w-[690px] sm:px-0 px-13 h-[250px] sm:h-[481px] mx-auto cursor-pointer"
                 alt={webinar.webinarVideo.alt}
                 onClick={() => setIsOpen(true)}
               />
@@ -496,11 +502,11 @@ const page = () => {
           </div>
 
           <div className="mt-[20px] mb-[30px] max-w-[1100px] mx-auto">
-            <h2 className="text-black text-[18px] text-center sm:text-[34px] font-light mb-6">
+            <h2 className="text-black text-2xl text-center sm:text-[34px] font-light mb-6">
               {webinar.forecasting[0].header}
             </h2>
 
-            <div className="flex flex-wrap justify-center gap-10 mb-24 sm:mb-48">
+            <div className="grid grid-cols-1  md:grid-cols-2 px-10 sm:px-20 justify-center gap-10 mb-4 xl:mb-48">
               {webinar.forecasting
                 ?.filter((person) => person.id)
                 .map((person) => (

@@ -237,6 +237,29 @@ body {
     margin-top: 30px;
   }
 }
+.forecastingwebinar {
+  padding-left: 20px;
+  margin-top: 0px;
+  margin-bottom: 35px;
+}
+
+@media (min-width: 768px) {
+  .forecastingwebinar {
+    margin-top: 30px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .forecastingwebinar {
+    margin-top: 80px;
+  }
+}
+
+@media (min-width: 1281px) {
+  .forecastingwebinar {
+    padding-left: 80px;
+  }
+}
 
 /************evens************/
 @media screen and (max-width: 3211px) and (min-width: 1281px) {
@@ -293,3 +316,5 @@ body {
     transform: rotate(360deg);
   }
 }
+
+
