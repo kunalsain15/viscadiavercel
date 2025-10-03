@@ -1186,27 +1186,52 @@ const CommonNavbar = () => {
                               <div className="pl-4">
                                 <Link
                                   href="/events/intellus-institute-2025"
-                                  onClick={() => setActiveMenu("intellus")}
-                                  className={`block py-1 text-sm ${
-                                    activeMenu === "intellus"
-                                      ? "text-[#BD302B]"
-                                      : "text-[#63666A]"
-                                  } hover:text-[#BD302B]`}
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   INTELLUS INSTITUTE 2025
                                 </Link>
                                 <Link
                                   href="/events/fpw-2025"
-                                  onClick={() => setActiveMenu("fpw")}
-                                  className={`block py-1 text-sm ${
-                                    activeMenu === "fpw"
-                                      ? "text-[#BD302B]"
-                                      : "text-[#63666A]"
-                                  } hover:text-[#BD302B]`}
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   FPW 2025
                                 </Link>
-                                {/* baaki links bhi isi tarah hi activeMenu ke saath likhne hai */}
+                                <Link
+                                  href="/events/bio-international-convention-2025"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  BIO 2025
+                                </Link>
+                                <Link
+                                  href="/events/pmsa-usa-2025"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  PMSA USA 2025
+                                </Link>
+                                <Link
+                                  href="/events/pmrc-eu-2025"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  PMRC EU 2025
+                                </Link>
+                                <Link
+                                  href="/events/intellus-summit-2025"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  INTELLUS SUMMIT 2025
+                                </Link>
+                                <Link
+                                  href="/events/pmrc-usa-2025"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  PMRC USA 2025
+                                </Link>
+                                <Link
+                                  href="/events/new-product-planning-summit"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  NPP 2024
+                                </Link>
                               </div>
                             )}
                           </div>
@@ -1231,18 +1256,57 @@ const CommonNavbar = () => {
                               <div className="pl-4">
                                 <Link
                                   href="/webinars/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals"
-                                  onClick={() =>
-                                    setActiveMenu("vaccineForecasting")
-                                  }
-                                  className={`block py-1 text-sm ${
-                                    activeMenu === "vaccineForecasting"
-                                      ? "text-[#BD302B]"
-                                      : "text-[#63666A]"
-                                  } hover:text-[#BD302B]`}
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
-                                  Unpacking Vaccine Forecasting
+                                  Unpacking Vaccine Forecasting: Key Market
+                                  Insights and Forecast Modeling Fundamentals
                                 </Link>
-                                {/* baaki webinars bhi isi pattern se */}
+                                <Link
+                                  href="/webinars/developing_successful_eu_pharma_and_medtech_forecasts"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  The Devil is in the Details – A Checklist for
+                                  Developing Successful EU Pharma and MedTech
+                                  Forecasts
+                                </Link>
+                                <Link
+                                  href="/webinars/strategies-for-developing-successful-global-med-tech-forecasts"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  Strategies for Developing Successful Global
+                                  Med Tech Forecasts
+                                </Link>
+                                <Link
+                                  href="/webinars/forecasting-cervical-cancer-treatment-trends-and-events"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  Forecasting Cervical Cancer Treatment Trends
+                                  and Events
+                                </Link>
+                                <Link
+                                  href="/webinars/incorporating-risk-in-early-stage-forecasts"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  Incorporating Risk in Early-Stage Forecasts
+                                </Link>
+                                <Link
+                                  href="/webinars/begin-with-the-end-in-mind"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  Begin with the End in Mind
+                                </Link>
+                                <Link
+                                  href="/webinars/estimating-bolus-patients"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  Estimating Bolus Patients
+                                </Link>
+                                <Link
+                                  href="/webinars/breastcancerwebinar"
+                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  Breast Cancer Forecasting
+                                </Link>
                               </div>
                             )}
                           </div>

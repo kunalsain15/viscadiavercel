@@ -181,24 +181,23 @@ const page = () => {
         return (
           <div key={event.id}>
             {/* Hero Section */}
-            <div className="relative mt-20 w-full flex flex-col-reverse lg:flex-row">
-              {/* Left Section with Content */}
-              <div className="relative z-20 w-full md:w-[69%] h-[450px]">
-                <div className="absolute top-10 left-10 flex flex-col items-start text-left sm:ml-16">
+            <div className="headevents relative mt-20 w-full flex flex-col-reverse sm:flex-row">
+              <div className="relative sm:px-0 px-3 w-full sm:w-[100px] lg:w-[500px] xl:w-[69%] h-[330px] sm:h-[370px]">
+                <div className="sm:absolute z-20 top-10 left-8 xl:left-10 flex flex-col items-start text-left logoeventsize">
                   <img
                     src={event.logosizefour}
                     alt="event logo"
-                    className="mb-4 w-full h-56 mt-7 "
+                    className="mb-4 w-full h-56 mt-7"
                   />
 
                   {/* Title */}
-                  <h1 className="text-[#133D66] text-[25px] font-light">
+                  <h1 className="text-[#133D66] text-[18px] sm:text-[28px] font-light">
                     {event.title}
                   </h1>
-                  <h2 className="text-[#133D66] text-[28px]  font-light leading-none">
+                  <h2 className="text-[#133D66] text-[18px] sm:text-[28px] font-light leading-none">
                     {event.titletwo}
                   </h2>
-                  <div className="sm:flex items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full overflow-x-auto">
+                  <div className="sm:flex sm:space-y-0 space-y-3 items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light w-full">
                     <span className="flex text-[14px] items-center gap-2">
                       <FaCalendar className="text-[22px]" /> {event.date}
                     </span>
@@ -210,9 +209,8 @@ const page = () => {
                 </div>
               </div>
 
-              {/* Background Section */}
-              <div className="relative z-10 w-full ml-0 h-[450px]">
-                <div className="relative w-full h-full">
+              <div className="relative hidden xl:block z-10 w-full h-[250px] sm:h-[390px] xl:h-[430px]">
+                <div className="w-full h-full">
                   <img
                     src={event.bgimagethree}
                     alt="Background Two"
@@ -222,9 +220,10 @@ const page = () => {
               </div>
             </div>
 
-            <div className="font-sans text-[#2e2e2e]">
+            <div className="font-sans sm:mt-0 mt-18 text-[#2e2e2e]">
+              <img src="/BIO_About.png" className="w-full block sm:hidden" />
               <section
-                className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
+                className="relative sm:min-h-[400px] bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
                 style={{ backgroundImage: `url(${event.about.image})` }}
               >
                 <div className="container mx-auto px-5 lg:px-8 py-12 md:py-16">
@@ -334,9 +333,10 @@ const page = () => {
                     Our Forecasting Specialists at the Event
                   </h1>
                 </div>
-                <div className="flex mt-[20px] flex-wrap justify-center mb-[30px] gap-10 max-w-[1100px] mx-auto">
+                <div className="flex mt-[20px] px-5 flex-wrap justify-center mb-[30px] gap-10 max-w-[1100px] mx-auto">
                   {event.forecasting.map((person, index) => (
-                    <Link className="md:w-[48%] lg:w-[28%] w-[100%]"
+                    <Link
+                      className="md:w-[48%] lg:w-[28%] w-[100%]"
                       key={`${person.id}-${index}`}
                       href={`/forecasting/${slugify(person.name)}`}
                     >

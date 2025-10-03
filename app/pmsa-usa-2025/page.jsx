@@ -100,7 +100,7 @@ const page = () => {
                 )}
 
                 {/* Date & Location */}
-                <div className="flex sm:space-y-0 space-y-3 items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full overflow-x-auto">
+                <div className="flex sm:space-y-0 space-y-3 items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full ">
                   <span className="flex text-[14px] items-center gap-2">
                     <FaCalendar className="text-[22px]" /> {event.date}
                   </span>
@@ -112,7 +112,7 @@ const page = () => {
             </div>
 
             {/* Background Section */}
-            <div className="relative z-10 w-full ml-0 h-[200px] sm:h-[370px]">
+            <div className="relative z-10 w-full  h-[200px] sm:h-[370px]">
               <div className="relative w-full h-full">
                 <img
                   src={event.bgimagetwo}
