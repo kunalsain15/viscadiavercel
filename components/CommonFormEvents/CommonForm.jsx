@@ -41,6 +41,7 @@ const CommonForm = () => {
       company: formData.company,
       jobtitle: formData.job_title,
       phoneNumber: formData.contact_number,
+      message: formData.message,
     };
 
     try {

@@ -91,20 +91,28 @@ body {
 .logonavbar {
   display: block;
 }
-
-@media (min-width: 1023px) and (max-width: 1143px) {
-  .logonavbar {
+.contactusdesktop {
+  display: none;
+}
+@media screen and (min-width: 1401px) {
+  .contactus {
     display: none;
+  }
+  .contactusdesktop {
+    display: block;
   }
 }
 
 @media (max-width: 1023px) {
+  .eventsrepsonsivelg {
+    display: none !important;
+  }
   .nav-menu {
     display: none;
   }
 
-  .desktopmenu {
-    display: none;
+  .desktophead {
+    display: none !important;
   }
 
   .hamburger {
@@ -130,17 +138,79 @@ body {
 
 /************desktop menu navbar*********/
 
-.therapeutictheraputic {
-  width: 100% !important;
+.navbarmain {
+  padding-left: 2px;
+  padding-right: 2px;
 }
+@media (min-width: 500px) and (max-width: 1280px) {
+  .navbarmain {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+@media (min-width: 1300px) and (max-width: 3500px) {
+  .navbarmain {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+.logonavbar {
+  height: 35px;
+}
+@media (min-width: 1300px) and (max-width: 3250px) {
+  .logonavbar {
+    height: 80px !important;
+    width: 230px;
+    padding-left: 2px;
+    padding-right: 2px;
+  }
+}
+@media (min-width: 1281px) and (max-width: 1299px) {
+  .logonavbar {
+    height: 72px !important;
+    width: 233px;
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+}
+@media (min-width: 641px) and (max-width: 1280px) {
+  .logonavbar {
+    height: 77px !important;
+    width: 233px;
+  }
+}
+/* Default hidden */
+.eventsrepsonsivelg,
+.eventsrepsonsive {
+  display: none;
+}
+.contactus {
+  display: none;
+}
+
+@media screen and (min-width: 700px) and (max-width: 1400px) {
+  .contactus {
+    display: block;
+    margin-left: 10px;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 32500px) {
+  .eventsrepsonsive {
+    display: block !important;
+  }
+}
+
 @media screen and (max-width: 3280px) and (min-width: 1025px) {
   .topnavbar {
     padding-left: 20px !important;
     padding-right: 20px !important;
   }
   .desktopmenu {
-    gap: 16px;
+    gap: 20px;
   }
+
   .navbartext {
     font-size: 16px;
   }
@@ -162,6 +232,9 @@ body {
     padding-left: 20px !important;
     padding-right: 20px !important;
   }
+  .contactus {
+    display: none !important;
+  }
   .navbartext {
     font-size: 16px;
   }
@@ -172,15 +245,13 @@ body {
 
 @media screen and (max-width: 1280px) and (min-width: 1025px) {
   .desktopmenu {
-    gap: 2rem !important;
+    gap: 1rem !important;
   }
-
+  .contactus {
+    margin-left: 18px;
+  }
   .desktopmenu a {
-    font-size: 14px;
-  }
-
-  nav img.logonavbar {
-    height: 40px !important; /* logo resize */
+    font-size: 16px;
   }
 
   nav button {
@@ -190,13 +261,9 @@ body {
   /* animation: spin-slow 2s linear infinite; */
 }
 
-.contactus {
-  display: block; /* default desktop view */
-}
-
-@media (max-width: 769px) {
+@media screen and (max-width: 1024px) and (min-width: 768px) {
   .contactus {
-    display: none;
+    margin-left: 24px;
   }
 }
 
@@ -286,6 +353,13 @@ body {
   }
 }
 
+@media screen and (max-width: 430px) and (min-width: 280px) {
+  .navbarsight {
+    margin-left: 6px;
+    margin-right: 6px;
+    margin-bottom: 8px;
+  }
+}
 @media screen and (max-width: 1280px) and (min-width: 568px) {
   .eventsbanner {
     margin-left: 30px !important;
@@ -297,9 +371,7 @@ body {
 .leaderhsipcommonbanner {
   height: 400px;
 }
-.therapeutictheraputic {
-  width: 66%;
-}
+
 .leadershiptext {
   margin-top: 30px;
 }
@@ -316,5 +388,3 @@ body {
     transform: rotate(360deg);
   }
 }
-
-

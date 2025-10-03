@@ -45,10 +45,9 @@ function Leadership() {
 
   return (
     <section className="bg-white mt-[60px]   md:mt-[80px] text-gray-900  md:py-12">
-      <div className="max-w-[1028px]   mx-auto">
-        {/* Back Link */}
-        <div className=" xl:px-0 pb-5 pt-5 sm:pt-0 sm:pb-16 px-3 md:px-2">
-          <Link href="/leadership" className="inline-block">
+      <div className="max-w-[1028px] mx-auto">
+        <div className=" xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16  px-3 md:px-2">
+          <Link href="/leadership" className="inline-block ">
             <p className="text-[18px] md:text-base font-light text-[#676767] hover:text-black cursor-pointer transition-colors">
               &lt; Back
             </p>
@@ -56,9 +55,9 @@ function Leadership() {
         </div>
 
         <div className="grid grid-cols-12  xl:px-0 px-3 md:px-5 gap-8 md:gap-12 items-center">
-          <div className="space-y-6 col-span-12 md:col-span-7 order-2 md:order-1">
+          <div className="space-y-6 satishk pt-8 sm:pt-0 col-span-12 md:col-span-7  order-2 md:order-1">
             <div>
-              <h1 className="text-2xl sm:text-3xl lg:text-6xl font-light text-black mb-2 md:mb-3 leading-snug md:leading-tight">
+              <h1 className="text-3xl lg:text-6xl font-light text-black mb-2 md:mb-3 leading-snug md:leading-tight">
                 {leader.name}
               </h1>
               <h2 className="text-lg sm:text-xl lg:text-2xl font-light text-black mb-4 md:mb-6">
@@ -89,7 +88,7 @@ function Leadership() {
               <img
                 src={leader.image}
                 alt={leader.name}
-                className="w-full max-w-[280px] sm:max-w-[430px] h-auto object-cover"
+                className="w-full max-w-full sm:px-0 px-2 sm:max-w-[430px] h-auto object-cover"
               />
             </div>
           </div>
@@ -97,7 +96,7 @@ function Leadership() {
       </div>
 
       {/* Experience */}
-      <div className="bg-[#ECECEC] pt-10 pb-10 md:pt-17 md:pb-17 px-4 md:px-5 mt-10 md:mt-14">
+      <div className="bg-[#ECECEC] pt-10 pb-10 experienceleaderhsip  px-4 md:px-5 mt-10 md:mt-14">
         <div className="max-w-[1028px] mx-auto">
           <h2 className="text-2xl sm:text-[34px] font-light text-black">
             {leader.paraone}
@@ -143,7 +142,6 @@ function Leadership() {
 
       {/* Expertise */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 sm:gap-0 xl:px-0 px-4 md:px-5 mt-12 md:mt-15 mb-9 sm:max-w-[1028px] justify-center mx-auto">
-        {/* Business Expertise */}
         <div className="text-center space-y-3 md:space-y-5">
           <img
             src={leader.imgone}

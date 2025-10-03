@@ -71,7 +71,6 @@ const page = () => {
 
   return (
     <>
-      {/* Hero Section */}
       <div
         className="relative w-full h-[400px] sm:h-[480px] bg-center bg-no-repeat bg-cover transition-all duration-300"
         style={{

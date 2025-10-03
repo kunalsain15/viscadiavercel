@@ -11,6 +11,8 @@ const leaders = [
     lay: "Aparajit is a Principal at Viscadia and leads consulting function and India operations. He brings over 15 years of experience in forecasting, with a strong track record of helping global life sciences companies leverage commercial insights to drive business growth. Aparajit’s leadership spans practice development, client engagement, and the design of innovative analytically driven solutions. He is known for delivering high-impact forecasting and digital transformation strategies that enable clients to make data-driven decisions and optimize commercial performance.",
     linkedIn: "https://www.linkedin.com/in/aparajitghosh/",
     paraone: "Experience",
+    description:
+      "Aparajit is a Principal at Viscadia and leads consulting function and India operations. He brings over 15 years of experience in forecasting, with a strong track record of helping global life sciences companies leverage commercial insights to drive business growth. Aparajit’s leadership spans practice development, client engagement, and the design of innovative analytically driven solutions. He is known for delivering high-impact forecasting and digital transformation strategies that enable clients to make data-driven decisions and optimize commercial performance.",
     paratwo:
       "Prior to joining Viscadia, Aparajit held consulting leadership roles at ZS Associates and HCL Technologies",
     parafour: "Prior to founding Viscadia, Satish held a variety of roles at:",
@@ -54,9 +56,9 @@ function Leadership() {
   const leader = leaders[0]; // pick first leader
 
   return (
-    <section className="bg-white mt-[80px] text-gray-900 py-12 min-h-screen">
+    <section className="bg-white mt-[60px]   md:mt-[80px] text-gray-900  md:py-12">
       <div className="max-w-[1028px] mx-auto">
-        <div className="mb-16 xl:px-0 px-2">
+        <div className=" xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16  px-3 md:px-2">
           <Link href="/leadership" className="inline-block">
             <p className="text-base text-[#13D66] font-light hover:text-black cursor-pointer transition-colors">
               &lt; Back
@@ -64,9 +66,8 @@ function Leadership() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-12 xl:px-0 px-5 gap-12 items-center">
-          {/* Left */}
-          <div className="space-y-6 col-span-12 md:col-span-7 order-2 md:order-1">
+        <div className="grid grid-cols-12  xl:px-0 px-3 md:px-5 gap-8 md:gap-12 items-center">
+          <div className="space-y-6 satishk pt-8 sm:pt-0 col-span-12 md:col-span-7  order-2 md:order-1">
             <div>
               <h1 className="text-4xl lg:text-6xl font-light text-black mb-3 leading-tight">
                 {leader.name}
@@ -108,7 +109,7 @@ function Leadership() {
       </div>
 
       {/* Experience */}
-      <div className="bg-[#ECECEC] pt-17 pb-17 pl-5 pr-5 mt-14">
+      <div className="bg-[#ECECEC] pt-10 pb-10 experienceleaderhsip  px-4 md:px-5 mt-10 md:mt-14">
         <div className="max-w-[1028px] mx-auto">
           {/* Heading */}
           <h2 className="text-[34px] font-light text-black">
