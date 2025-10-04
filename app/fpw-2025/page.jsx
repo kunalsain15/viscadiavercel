@@ -129,7 +129,7 @@ const page = () => {
                     src={event.bookameeting}
                     onClick={scrollToForm}
                     alt="Book a Meeting"
-                    className="fixed top-20 sm:top-22 cursor-pointer right-5 sm:right-10 w-[100px] sm:w-[130px] h-auto z-[9999] "
+                    className="fixed top-20 sm:top-22  cursor-pointer right-5 sm:right-10 w-[100px] sm:w-[130px] h-auto z-10 "
                   />
                 )}
               </div>

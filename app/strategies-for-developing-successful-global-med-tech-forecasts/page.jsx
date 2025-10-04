@@ -142,7 +142,7 @@ const page = () => {
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
           <div className="flex 2xl:max-w-[2100px] mx-auto flex-col-reverse sm:flex-row mt-20">
-            <div className=" xl:mb-0 mb-3 sm:h-[430px]  pt-16 stragety  md:max-w-[525px]  xl:max-w-[520px] ">
+            <div className=" xl:mb-0 mb-3 unpakingwebinar md:max-w-[330px] lg:max-w-[525px]  xl:max-w-[680px] ">
               <h2 className="text-xl md:text-[24px] lg:text-[40px] font-light leading-8 lg:leading-12 mb-4">
                 {webinar.title}
               </h2>
@@ -164,18 +164,22 @@ const page = () => {
               <img
                 src={webinar.image || webinar.bgimageone}
                 alt={webinar.title}
-                className="w-full sm:h-[430px] sm:border-none border-2 border-gray-200 "
+                className="w-full sm:h-[474px] sm:border-none border-2 border-gray-200 "
               />
             </div>
           </div>
 
           <div className="font-sans text-[#2e2e2e]">
+            <img
+              src="/webinars/new-webinar2.png"
+              className="w-full block sm:hidden"
+            />
             <section
               key={webinar.id}
-              className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
+              className="relative sm:min-h-[350px] h-[280px] bg-white bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
               style={{ backgroundImage: `url(${webinar.about?.image})` }}
             >
-              <div className="container mx-auto py-12 md:py-16">
+              <div className="container mx-auto px-6 sm:px-0 py-12 md:py-16">
                 <div className="max-w-2xl ml-auto text-left">
                   <h2 className="text-white text-[32px] font-light leading-tight">
                     {webinar.about?.title}
@@ -210,7 +214,7 @@ const page = () => {
             {webinar.webinarVideo.image ? (
               <img
                 src={webinar.webinarVideo.image}
-                className="w-[731px] h-[481px] mx-auto cursor-pointer"
+                className="w-[731px] sm:h-[481px] px-3 h-[200px] mx-auto cursor-pointer"
                 alt={webinar.webinarVideo.alt}
                 onClick={() => setIsOpen(true)}
               />
@@ -478,12 +482,12 @@ const page = () => {
             )}
           </div>
 
-          <div className="mt-[20px] mb-[30px] max-w-[1100px] mx-auto">
+          <div className="mt-[20px] mb-[30px] px-3 sm:px-0 max-w-[1100px] mx-auto">
             <h2 className="text-black text-[18px] text-center sm:text-[34px] font-light mb-6">
               {webinar.forecasting[0].header}
             </h2>
 
-            <div className="flex flex-wrap justify-center gap-10 mb-24 sm:mb-48">
+            <div className="flex flex-wrap px-3 sm:px-0 justify-center gap-10 mb-2 sm:mb-48">
               {webinar.forecasting
                 ?.filter((person) => person.id)
                 .map((person) => (

@@ -88,7 +88,7 @@ const page = () => {
     title:
       "Unpacking Vaccine Forecasting: Key Market Insights and Forecast Modelling Fundamentals",
     slug: "unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals",
-    bgimageone: "/webinars/VIS_Q4_webinarPage_Thumbnail.png",
+    bgimageone: "/webinars/vaccine.png",
     titlethree:
       "Join us for an in-depth webinar where we’ll explore the dynamic landscape of vaccine forecasting. We will examine the current and future market trends, share insights into the complexities of predicting vaccine demand, and break down the essential fundamentals of developing effective vaccine forecasting models. Don’t miss out on this opportunity to deepen your understanding of vaccine forecasts.",
     titletwo: "",

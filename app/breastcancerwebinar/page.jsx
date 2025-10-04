@@ -203,9 +203,13 @@ const page = () => {
           </div>
 
           <div className="font-sans text-[#2e2e2e]">
+            <img
+              src="/webinars/section2.png"
+              className="w-full block sm:hidden"
+            />
             <section
               key={webinar.id}
-              className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-left-top flex items-center"
+              className="relative min-h-[400px] bg-white bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
               style={{ backgroundImage: `url(${webinar.about?.image})` }}
             >
               <div className="container mx-auto py-12 md:py-16">

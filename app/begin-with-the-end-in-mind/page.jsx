@@ -187,7 +187,7 @@ const page = () => {
             {/* Image Section */}
             <div>
               <img
-                src="/webinars/webinar-begin-in-the-end.png"
+                src="/webinars/Frame-47.webp"
                 alt={webinar.title}
                 className="w-full h-full "
               />
@@ -196,7 +196,7 @@ const page = () => {
 
           <div className="font-sans text-[#2e2e2e]">
             <img
-              src="http://localhost:3000/webinars/Frame-13-9-1536x415.png"
+              src="/webinars/Frame-13-9-1536x415.png"
               className="w-full block sm:hidden h-[180px]"
             />
             <section

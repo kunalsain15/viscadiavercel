@@ -175,7 +175,7 @@ const page = () => {
             {/* Image Section */}
             <div>
               <img
-                src="webinars/webinar-incoporating.png"
+                src="/events/Frame-17-6.webp"
                 alt={webinar.titlefour}
                 className="w-full h-full "
               />

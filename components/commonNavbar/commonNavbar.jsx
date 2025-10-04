@@ -58,7 +58,7 @@ const CommonNavbar = () => {
       setIsDropdownItemClickedviscadia(false);
       setIsDropdownItemClickedcasestudy(false);
     } else {
-      setActiveTab(""); // Reset activeTab if no matching path
+      setActiveTab("");
       setIsDropdownItemClickedforecasting(false);
       setIsDropdownItemClickedcasestudy(false);
     }
@@ -68,15 +68,10 @@ const CommonNavbar = () => {
     setActiveTab(tabName);
   };
 
-  const handleAnySubClick = () => {
-    setActiveTab("About Viscadia");
-  };
-
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
   };
 
-  // Helper functions for Events & Webinars active states
   const eventsItems = [
     "Events",
     "INTELLUS INSTITUTE 2025",
@@ -99,22 +94,6 @@ const CommonNavbar = () => {
     "Estimating Bolus Patients",
     "Breast Cancer Forecasting",
   ];
-
-  const isEventsWebinarsActive = () => {
-    return (
-      activeTab === "Events & Webinars" ||
-      eventsItems.includes(activeTab) ||
-      webinarsItems.includes(activeTab)
-    );
-  };
-
-  const isEventsActive = () => {
-    return eventsItems.includes(activeTab);
-  };
-
-  const isWebinarsActive = () => {
-    return webinarsItems.includes(activeTab);
-  };
 
   return (
     <div className="fixed sm:pt-0 pt-3  top-0 left-0 right-0 bg-white z-50">
@@ -184,7 +163,7 @@ const CommonNavbar = () => {
                           handleTabClick("About Viscadia");
                           setIsDropdownItemClicked(false);
                         }}
-                        className={`relative inline-block py-8 tracking-wide text-base font-normal ${
+                        className={`relative inline-block py-8 tracking-normal text-base font-normal ${
                           activeTab === "About Viscadia"
                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -194,7 +173,7 @@ const CommonNavbar = () => {
                       </Link>
 
                       {activeDropdown === "about" && (
-                        <div className="absolute  tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+                        <div className="absolute  tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           {/* Core Values */}
                           <Link
                             href="/core-values"
@@ -412,7 +391,7 @@ const CommonNavbar = () => {
                       </Link>
 
                       {activeDropdown === "casestudies" && (
-                        <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+                        <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/case-studies#case-study"
                             onClick={() =>
@@ -477,7 +456,7 @@ const CommonNavbar = () => {
                         Events & Webinars
                       </span>
                       {activeDropdown === "events" && (
-                        <div className="absolute cursor-pointer tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
+                        <div className="absolute cursor-pointer tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
                           <div className="relative group/custom">
                             <Link
                               href="/events"
@@ -536,7 +515,7 @@ const CommonNavbar = () => {
                               </Link>
                             </div>
                           </div>
-                          <div className="relative group/custom">
+                          <div className="relative z-[9999] group/custom">
                             <Link
                               href="/webinars"
                               className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
@@ -625,7 +604,7 @@ const CommonNavbar = () => {
                       </Link>
 
                       {activeDropdown === "join" && (
-                        <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+                        <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/life-at-viscadia"
                             onClick={() =>
@@ -1185,49 +1164,49 @@ const CommonNavbar = () => {
                             {mobileEventsOpen && (
                               <div className="pl-4">
                                 <Link
-                                  href="/events/intellus-institute-2025"
+                                  href="/intellus-institute-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   INTELLUS INSTITUTE 2025
                                 </Link>
                                 <Link
-                                  href="/events/fpw-2025"
+                                  href="/fpw-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   FPW 2025
                                 </Link>
                                 <Link
-                                  href="/events/bio-international-convention-2025"
+                                  href="/bio-international-convention-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   BIO 2025
                                 </Link>
                                 <Link
-                                  href="/events/pmsa-usa-2025"
+                                  href="/pmsa-usa-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   PMSA USA 2025
                                 </Link>
                                 <Link
-                                  href="/events/pmrc-eu-2025"
+                                  href="/pmrc-eu-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   PMRC EU 2025
                                 </Link>
                                 <Link
-                                  href="/events/intellus-summit-2025"
+                                  href="/intellus-summit-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   INTELLUS SUMMIT 2025
                                 </Link>
                                 <Link
-                                  href="/events/pmrc-usa-2025"
+                                  href="/pmrc-usa-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   PMRC USA 2025
                                 </Link>
                                 <Link
-                                  href="/events/new-product-planning-summit"
+                                  href="/new-product-planning-summit"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   NPP 2024
@@ -1255,14 +1234,14 @@ const CommonNavbar = () => {
                             {mobileWebinarsOpen && (
                               <div className="pl-4">
                                 <Link
-                                  href="/webinars/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals"
+                                  href="/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   Unpacking Vaccine Forecasting: Key Market
                                   Insights and Forecast Modeling Fundamentals
                                 </Link>
                                 <Link
-                                  href="/webinars/developing_successful_eu_pharma_and_medtech_forecasts"
+                                  href="/developing_successful_eu_pharma_and_medtech_forecasts"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   The Devil is in the Details – A Checklist for
@@ -1270,39 +1249,39 @@ const CommonNavbar = () => {
                                   Forecasts
                                 </Link>
                                 <Link
-                                  href="/webinars/strategies-for-developing-successful-global-med-tech-forecasts"
+                                  href="/strategies-for-developing-successful-global-med-tech-forecasts"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   Strategies for Developing Successful Global
                                   Med Tech Forecasts
                                 </Link>
                                 <Link
-                                  href="/webinars/forecasting-cervical-cancer-treatment-trends-and-events"
+                                  href="/forecasting-cervical-cancer-treatment-trends-and-events"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   Forecasting Cervical Cancer Treatment Trends
                                   and Events
                                 </Link>
                                 <Link
-                                  href="/webinars/incorporating-risk-in-early-stage-forecasts"
+                                  href="/incorporating-risk-in-early-stage-forecasts"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   Incorporating Risk in Early-Stage Forecasts
                                 </Link>
                                 <Link
-                                  href="/webinars/begin-with-the-end-in-mind"
+                                  href="/begin-with-the-end-in-mind"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   Begin with the End in Mind
                                 </Link>
                                 <Link
-                                  href="/webinars/estimating-bolus-patients"
+                                  href="/estimating-bolus-patients"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   Estimating Bolus Patients
                                 </Link>
                                 <Link
-                                  href="/webinars/breastcancerwebinar"
+                                  href="/breastcancerwebinar"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   Breast Cancer Forecasting
