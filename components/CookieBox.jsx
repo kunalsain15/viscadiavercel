@@ -1,4 +1,3 @@
-
 "use client";
 import React, { useEffect, useState } from "react";
 import CommonCookies from "./commoncookies/CommonCookies";
@@ -34,7 +33,7 @@ const CookieBox = () => {
   return (
     <>
       {showCookieModel && (
-        <div className="fixed bottom-4 m-3 left-4 z-50 bg-white p-5 rounded-lg shadow-lg w-[440px] h-[230px] flex flex-col justify-evenly">
+        <div className="fixed bottom-4 left-4 right-4 sm:left-4 sm:right-auto z-50 bg-white p-4 sm:p-5 rounded-lg shadow-lg w-auto sm:w-[440px] h-auto sm:h-[230px] flex flex-col justify-evenly">
           <h2 className="text-[20px] font-light mb-10 text-gray-600">
             We value your privacy.
           </h2>
@@ -58,7 +57,7 @@ const CookieBox = () => {
             </button>
             <button
               onClick={handleAcceptAll}
-              className="px-3 py-1 flex-1 cursor-pointer font-medium border-[#aa201b] bg-[#aa201b] text-white hover:bg-[#BD302B]"
+              className="px-3 py-2 flex-1 cursor-pointer text-white bg-[#aa201b] border-2 font-medium border-[#aa201b] text-sm transition-colors "
             >
               Accept All
             </button>
