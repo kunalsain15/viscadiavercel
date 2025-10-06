@@ -117,6 +117,7 @@ const page = () => {
           description:
             "Satish guides Viscadia’s teams in corporate development and strategy, new product planning, and forecasting from our Washington, DC office. He has more than 25 years of experience working at and with large, mid-size, and specialty pharmaceutical companies.",
           click: "Click to learn more >",
+          link: "/leadership-satish-k-kauta",
         },
         {
           id: 2,
@@ -126,6 +127,7 @@ const page = () => {
           description:
             "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
           click: "Click to learn more >",
+          link: "/leadership-doug-willson",
         },
       ],
       webinarVideo: {
@@ -493,34 +495,54 @@ const page = () => {
               {webinar.forecasting[0].header}
             </h2>
 
-            <div className="flex flex-wrap justify-center gap-10 mb-8 sm:mb-48">
+            <div className="flex flex-wrap px-3 sm:px-0 justify-center gap-10 mb-2 sm:mb-48">
               {webinar.forecasting
                 ?.filter((person) => person.id)
-                .map((person) => (
-                  <Link
-                    key={person.id}
-                    href={`/forecasting/${slugify(person.name)}`}
-                  >
-                    <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                .map((person) =>
+                  person.link ? (
+                    <Link key={person.id} href={person.link}>
+                      <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                        <div className="relative w-full h-[260px] group overflow-hidden">
+                          <img
+                            src={person.image}
+                            alt={person.name}
+                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                          />
+                          <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                            <p className="text-[14px] leading-4">
+                              {person.description}
+                            </p>
+                            {person.click && (
+                              <span className="mt-4 text-[14px]">
+                                {person.click}
+                              </span>
+                            )}
+                          </div>
+                        </div>
+                        <div className="mt-2 text-center">
+                          <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
+                            {person.name}
+                          </h2>
+                          <p className="text-black text-[14px] px-1 font-light">
+                            {person.role}
+                          </p>
+                        </div>
+                      </div>
+                    </Link>
+                  ) : (
+                    <div
+                      key={person.id}
+                      className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-default"
+                    >
                       <div className="relative w-full h-[260px] group overflow-hidden">
                         <img
                           src={person.image}
                           alt={person.name}
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                          className="w-full h-full object-cover"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-b from-[#163D66C9]/60 to-[#163D66C9]/30 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
-                          <p className="text-[14px] leading-4">
-                            {person.description}
-                          </p>
-                          {person.click && (
-                            <span className="mt-4 text-[14px]">
-                              {person.click}
-                            </span>
-                          )}
-                        </div>
                       </div>
                       <div className="mt-2 text-center">
-                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
+                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
                           {person.name}
                         </h2>
                         <p className="text-black text-[14px] px-1 font-light">
@@ -528,8 +550,8 @@ const page = () => {
                         </p>
                       </div>
                     </div>
-                  </Link>
-                ))}
+                  )
+                )}
             </div>
           </div>
         </div>

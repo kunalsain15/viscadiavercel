@@ -11,7 +11,7 @@ export default function DownloadWhitePaper({
   title = "White Paper",
   subTitle,
   setisDownloadFomrOpen,
-  setIsSubmited
+  setIsSubmited,
 }) {
   const [formData, setFormData] = useState({
     firstName: "",
@@ -21,9 +21,8 @@ export default function DownloadWhitePaper({
     title: "",
   });
 
-  const [isButtonEnable,setIsButtonEnable] = useState(true)
-  const [isSubmiting,setIsSubmiting] = useState(false)
-
+  const [isButtonEnable, setIsButtonEnable] = useState(true);
+  const [isSubmiting, setIsSubmiting] = useState(false);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -31,11 +30,11 @@ export default function DownloadWhitePaper({
   };
 
   const handleSubmit = async (e) => {
-      e.preventDefault();
+    e.preventDefault();
 
-    setIsButtonEnable(false)
+    setIsButtonEnable(false);
     try {
-      setIsSubmiting(true)
+      setIsSubmiting(true);
 
       await axios
         .post(`http://54.219.242.41:4005/api/forms/documnet-request`, {
@@ -45,27 +44,33 @@ export default function DownloadWhitePaper({
         })
         .then((res) => {
           if (res.status) {
-             setIsButtonEnable(true)
-            setIsSubmited(true)
-            setisDownloadFomrOpen(false)
-            setIsSubmiting(false)
-          }else {
-            setIsButtonEnable(true)
-            setIsSubmiting(false)
-             toast.error("Something Went Wrong!");
+            setIsButtonEnable(true);
+            setIsSubmited(true);
+            setisDownloadFomrOpen(false);
+            setIsSubmiting(false);
+          } else {
+            setIsButtonEnable(true);
+            setIsSubmiting(false);
+            toast.error("Something Went Wrong!");
           }
         });
     } catch (error) {
       console.log(error);
-      setIsSubmiting(false)
-       toast.error("Something Went Wrong!");
-        setIsButtonEnable(true)
+      setIsSubmiting(false);
+      toast.error("Something Went Wrong!");
+      setIsButtonEnable(true);
     }
   };
 
   return (
-    <div onClick={() => setisDownloadFomrOpen(false)} className="h-full w-full fixed top-0 left-0 bg-[#00000027] z-50 flex justify-center items-center">
-      <div onClick={(e)=> e.stopPropagation()} className="h-[550px] relative w-[650px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
+    <div
+      onClick={() => setisDownloadFomrOpen(false)}
+      className="h-full w-full fixed top-0 left-0 bg-[#00000027] z-50 flex justify-center items-center"
+    >
+      <div
+        onClick={(e) => e.stopPropagation()}
+        className="h-[550px] relative w-[650px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center"
+      >
         <i
           onClick={() => setisDownloadFomrOpen(false)}
           className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] shadow-2xl m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
@@ -153,19 +158,19 @@ export default function DownloadWhitePaper({
 
           <div className="pt-4">
             {isSubmiting ? (
-                      <div
-                        role="status"
-                        className="flex  items-center justify-center mainBg text-white cursor-pointer w-fit px-6 py-2 rounded hover:bg-red-700 transition duration-300"
-                      >
-                        <svg
-                          aria-hidden="true"
-                          className="w-6 h-6 spin-slow"
-                          viewBox="0 0 100 101"
-                          xmlns="http://www.w3.org/2000/svg"
-                        >
-                          {/* Outer circle transparent */}
-                          <path
-                            d="M100 50.5908C100 78.2051 77.6142
+              <div
+                role="status"
+                className="flex  items-center justify-center mainBg text-white cursor-pointer w-fit px-6 py-2 rounded hover:bg-red-700 transition duration-300"
+              >
+                <svg
+                  aria-hidden="true"
+                  className="w-6 h-6 spin-slow"
+                  viewBox="0 0 100 101"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  {/* Outer circle transparent */}
+                  <path
+                    d="M100 50.5908C100 78.2051 77.6142
                    100.591 50 100.591C22.3858 100.591
                    0 78.2051 0 50.5908C0 22.9766 22.3858
                    0.59082 50 0.59082C77.6142 0.59082
@@ -177,11 +182,11 @@ export default function DownloadWhitePaper({
                    9.67226 50 9.67226C27.4013
                    9.67226 9.08144 27.9921 9.08144
                    50.5908Z"
-                            fill="transparent"
-                          />
-                          {/* Spinning part white */}
-                          <path
-                            d="M93.9676 39.0409C96.393
+                    fill="transparent"
+                  />
+                  {/* Spinning part white */}
+                  <path
+                    d="M93.9676 39.0409C96.393
                    38.4038 97.8624 35.9116
                    97.0079 33.5539C95.2932
                    28.8227 92.871 24.3692
@@ -206,13 +211,15 @@ export default function DownloadWhitePaper({
                    88.1811 35.8758C89.083
                    38.2158 91.5421 39.6781
                    93.9676 39.0409Z"
-                            fill="white"
-                          />
-                        </svg>
-                      </div>
-                    ) : (
-                      <button className="mainBg text-white cursor-pointer w-fit px-6 py-2 rounded hover:bg-red-700 transition duration-300">Submit</button>
-                    )}
+                    fill="white"
+                  />
+                </svg>
+              </div>
+            ) : (
+              <button className="mainBg text-white cursor-pointer w-fit px-6 py-2 rounded hover:bg-red-700 transition duration-300">
+                Submit
+              </button>
+            )}
           </div>
         </form>
 

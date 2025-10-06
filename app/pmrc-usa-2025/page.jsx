@@ -35,7 +35,7 @@ const events = [
       button: "Agenda",
       headersix:
         "Survey-based demand studies for pipeline products rarely provide good estimates of timing and order-of-entry effects as they arise mostly as a consequence of real-world prescribing experience. Forecasters often rely on secondary data analogs to model the effects of timing and order-of- entry but these estimates often fail to capture the unique characteristics and market situations for pipeline products. This presentation shares new tools for modeling timing and order-of-entry that combine models based on secondary data with new metrics from survey-based demand research. Accuracy of the methodology is demonstrated with several case studies.",
-      linkone: "/forecasting/doug-willson", // dynamic slug link
+      linkone: "/leadership-doug-willson",
       linktwo: "/forecasting/doug-willson",
       buttonLink: "https://www.intellus.org/Events-Webinars/Institute-2025",
     },
@@ -49,6 +49,7 @@ const events = [
         description:
           "Satish guides Viscadia’s teams in corporate development and strategy, new product planning, and forecasting from our Washington, DC office. He has more than 25 years of experience working at and with large, mid-size, and specialty pharmaceutical companies.",
         click: "Click to learn more >",
+        link: "/leadership-satish-k-kauta",
       },
       {
         id: 2,
@@ -58,6 +59,7 @@ const events = [
         description:
           "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
         click: "Click to learn more >",
+        link: "/leadership-doug-wilson",
       },
       {
         id: 3,
@@ -67,6 +69,7 @@ const events = [
         description:
           "Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.",
         click: "Click to learn more >",
+        link: "/leadership-anindya-roy",
       },
     ],
   },
@@ -156,30 +159,22 @@ const page = () => {
                 {(event.speaker.imgone || event.speaker.imgtwo) && (
                   <div className="flex gap-4">
                     {event.speaker.imgone && (
-                      <a
-                        href={event.speaker.linkone || "#"}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
+                      <Link href={event.speaker.linkone || "#"}>
                         <img
                           src={event.speaker.imgone}
                           alt="Speaker 1"
-                          className="w-[195px] h-[185px] ml-0 md:ml-26 rounded-full object-cover"
+                          className="w-[195px] h-[185px] ml-0 md:ml-26 rounded-full object-cover cursor-pointer"
                         />
-                      </a>
+                      </Link>
                     )}
                     {event.speaker.imgtwo && (
-                      <a
-                        href={event.speaker.linktwo || "#"}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
+                      <Link href={event.speaker.linktwo || "#"}>
                         <img
                           src={event.speaker.imgtwo}
                           alt="Speaker 2"
-                          className="w-[185px] h-[185px] object-cover rounded-full"
+                          className="w-[185px] h-[185px] object-cover rounded-full cursor-pointer"
                         />
-                      </a>
+                      </Link>
                     )}
                   </div>
                 )}
@@ -237,32 +232,52 @@ const page = () => {
                   Our Forecasting Specialists at the Event
                 </h1>
               </div>
-              <div className="grid grid-cols-1 px-5 md:grid-cols-2 lg:grid-cols-4 mt-[20px] mb-[30px] gap-10 max-w-[1100px] mx-auto">
-                {event.forecasting.map((person) => (
-                  <Link
-                    key={person.id}
-                    href={`/forecasting/${slugify(person.name)}`}
-                  >
-                    <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+              <div className="grid grid-cols-1 xl:p-0 p-4 sm:grid-cols-2 md:grid-cols-3 mt-[20px] sm:mb-[30px] mb-[20px] gap-10 max-w-[1100px] mx-auto">
+                {event.forecasting.map((person) =>
+                  person.link ? (
+                    <Link key={person.id} href={person.link}>
+                      <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                        <div className="relative w-full h-[260px] group overflow-hidden">
+                          <img
+                            src={person.image}
+                            alt={person.name}
+                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                          />
+                          <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                            <p className="text-[14px] leading-4">
+                              {person.description}
+                            </p>
+                            {person.click && (
+                              <span className="mt-4 text-[14px]">
+                                {person.click}
+                              </span>
+                            )}
+                          </div>
+                        </div>
+                        <div className="mt-2 text-center">
+                          <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
+                            {person.name}
+                          </h2>
+                          <p className="text-black text-[14px] px-1 font-light">
+                            {person.role}
+                          </p>
+                        </div>
+                      </div>
+                    </Link>
+                  ) : (
+                    <div
+                      key={person.id}
+                      className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-default"
+                    >
                       <div className="relative w-full h-[260px] group overflow-hidden">
                         <img
                           src={person.image}
                           alt={person.name}
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                          className="w-full h-full object-cover"
                         />
-                        <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
-                          <p className="text-[14px] leading-4">
-                            {person.description}
-                          </p>
-                          {person.click && (
-                            <span className="mt-4 text-[14px]">
-                              {person.click}
-                            </span>
-                          )}
-                        </div>
                       </div>
                       <div className="mt-2 text-center">
-                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
+                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
                           {person.name}
                         </h2>
                         <p className="text-black text-[14px] px-1 font-light">
@@ -270,8 +285,8 @@ const page = () => {
                         </p>
                       </div>
                     </div>
-                  </Link>
-                ))}
+                  )
+                )}
 
                 {event.agendaforecasting?.map((item, index) => (
                   <div

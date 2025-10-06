@@ -443,7 +443,7 @@ const leaders = [
     id: 10,
     image: "/events/himanshu.webp",
     name: "Himanshu Gurnani",
-    role: "Manager, Strategic Forecasting", // Fixed typo
+    role: "Manager, Strategic Forecasting",
     description:
       "Himanshu works as a Manager, Strategic Forecasting in our Cambridge office. He has more than 8 years of consulting experience in the pharmaceutical industry.",
     linkedIn: "https://www.linkedin.com/in/himanshugurnani/",

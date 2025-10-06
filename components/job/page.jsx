@@ -1,17 +1,47 @@
 import React from "react";
 import Link from "next/link";
 const page = () => {
-  // const jobs = [
-  //     { title: 'Principal, Integrated Insights, United States', location: 'United States', id: 1, link: "principal-integrated-insights-united-states" },
-  //     { title: 'Associate, Gurgaon, India', location: 'Gurgaon, India', id: 2, link: "associate-gurgaon-india" },
-  //     { title: 'Associate Consultant, Gurgaon, India', location: 'Gurgaon, India', id: 3, link: "associate-consultant-gurgaon-india" },
-  //     { title: 'Marketing Director, Arlington, VA, United States', location: 'Arlington, VA, United States', id: 4, link: "marketing-director-arlington-va-united-states" },
-  //     { title: 'Finance Manager, Arlington, VA, United States', location: 'Arlington, VA, United States', id: 5, link: "finance-manager-arlington-va-united-states" },
-  //     { title: 'HR & Admin Specialist, Gurgaon, India', location: 'Gurgaon, India', id: 6, link: "hr-admin-specialist" },
-  // ];
+  const jobs = [
+    {
+      title: "Principal, Integrated Insights, United States",
+      location: "United States",
+      id: 1,
+      link: "principal-integrated-insights-united-states",
+    },
+    {
+      title: "Associate, Gurgaon, India",
+      location: "Gurgaon, India",
+      id: 2,
+      link: "associate-gurgaon-india",
+    },
+    {
+      title: "Associate Consultant, Gurgaon, India",
+      location: "Gurgaon, India",
+      id: 3,
+      link: "associate-consultant-gurgaon-india",
+    },
+    {
+      title: "Marketing Director, Arlington, VA, United States",
+      location: "Arlington, VA, United States",
+      id: 4,
+      link: "marketing-director-arlington-va-united-states",
+    },
+    {
+      title: "Finance Manager, Arlington, VA, United States",
+      location: "Arlington, VA, United States",
+      id: 5,
+      link: "finance-manager-arlington-va-united-states",
+    },
+    {
+      title: "HR & Admin Specialist, Gurgaon, India",
+      location: "Gurgaon, India",
+      id: 6,
+      link: "hr-admin-specialist",
+    },
+  ];
   return (
     <>
-      <div>
+      <div className="pt-40">
         <div
           className="relative w-full h-[400px] bg-cover bg-center"
           style={{
@@ -91,31 +121,37 @@ const page = () => {
               </p>
             </div>
           </div>
-          {/* <div className='bg-[#EEEEEE]  py-16'>
-                        <div className=' w-[1180px] mx-auto'>
-                            <h2 className='text-[32px] text-black font-light'>Career Opportunities</h2>
-                            <p className='text-[#63666A] text-[18px] font-light'>We are looking for smart team workers with go-getter attitude to work in an intellectually stimulating <br /> ecosystem.
-                                Up for a challenge?</p>
-                        </div>
-                        <div className='bg-[#EEEEEE] w-[1180px] mx-auto py-16'>
-
-                            <div className="mt-8 space-y-4">
-                                {jobs.map((job) => (
-                                    <div
-                                        key={job.id}
-                                        className="flex items-center justify-between border-b pb-6 border-gray-300 "
-                                    >
-                                        <span className="text-[#BD302B] text-[18px] font-light">{job.title}</span>
-                                        <Link href={`/careers/${job.link}`}>
-                                            <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[12px] font-light px-7 py-[10px]">
-                                                APPLY NOW
-                                            </button>
-                                        </Link>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-                    </div> */}
+          <div className="bg-[#EEEEEE]  py-16">
+            <div className=" w-[1180px] mx-auto">
+              <h2 className="text-[32px] text-black font-light">
+                Career Opportunities
+              </h2>
+              <p className="text-[#63666A] text-[18px] font-light">
+                We are looking for smart team workers with go-getter attitude to
+                work in an intellectually stimulating <br /> ecosystem. Up for a
+                challenge?
+              </p>
+            </div>
+            <div className="bg-[#EEEEEE] w-[1180px] mx-auto py-16">
+              <div className="mt-8 space-y-4">
+                {jobs.map((job) => (
+                  <div
+                    key={job.id}
+                    className="flex items-center justify-between border-b pb-6 border-gray-300 "
+                  >
+                    <span className="text-[#BD302B] text-[18px] font-light">
+                      {job.title}
+                    </span>
+                    <Link href={`/careers/${job.link}`}>
+                      <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[12px] font-light px-7 py-[10px]">
+                        APPLY NOW
+                      </button>
+                    </Link>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </>
