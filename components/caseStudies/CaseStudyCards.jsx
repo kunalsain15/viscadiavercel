@@ -135,7 +135,7 @@ const CaseStudyCards = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          "http://192.168.0.193:4005/api/v1/whitepaper"
+          "http://54.219.242.41:4005/api/v1/whitepaper"
         );
         setWhitePapers(response.data.data);
       } catch (err) {
@@ -254,7 +254,7 @@ const CaseStudyCards = () => {
       {/* ************** dynamic ************************* */}
       <div
         id="white-paper"
-        className="md:max-w-[90%] py-15 2xl:max-w-[1400px] mx-auto min-h-[500px]  flex flex-wrap gap-10"
+        className="md:max-w-[90%] py-6 2xl:max-w-[1400px] mx-auto min-h-[300px]  flex flex-wrap gap-10"
       >
         {loading ? (
           <p className="text-center w-full">Loading white papers...</p>

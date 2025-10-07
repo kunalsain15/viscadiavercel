@@ -326,6 +326,10 @@ body {
 }
 
 /************evens************/
+.leaderhsipsection {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
 @media screen and (max-width: 3211px) and (min-width: 1281px) {
   .eventsbanner {
     margin-left: 69px !important;
@@ -333,6 +337,8 @@ body {
   .leaderhsipsection {
     margin: 100px auto !important;
     display: grid;
+    margin-top: 176px;
+    margin-bottom: 176px;
     grid-template-columns: repeat(3, 1fr);
   }
 
