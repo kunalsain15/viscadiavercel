@@ -98,17 +98,18 @@ const page = () => {
   return (
     <>
       {/* Hero Section */}
-      <div
-        className="relative w-full h-[480px] bg-center bg-no-repeat bg-cover transition-all duration-300"
-        style={{
-          backgroundImage:
-            "url('/events/vis_hero_interior_EVENTS-WEBINARS2.gif')",
-        }}
-      >
-        <div className="absolute inset-0 flex flex-col text-left items-start justify-center px-6 sm:px-28 space-y-4">
-          <h2 className="text-white mt-20 text-2xl sm:text-5xl font-light tracking-wide">
-            Webinars
-          </h2>
+      <div className="sm:h-[480px] h-[400px] w-full  relative text-white">
+        <img
+          className="h-full w-full "
+          src="/events/vis_hero_interior_EVENTS-WEBINARS2.gif"
+        />
+        {/* overlay text  */}
+        <div className="h-full w-full absolute top-0 left-0 z-10">
+          <div className="2xl:max-w-[1400px] sm:px-0 px-4 md:max-w-[85%] flex justify-end h-[65%] flex-col mx-auto">
+            <h2 className="text-white text-[32px] sm:text-5xl font-light tracking-wide">
+              Webinars
+            </h2>
+          </div>
         </div>
       </div>
       <div className="">
@@ -122,7 +123,7 @@ const page = () => {
           </div>
         ) : (
           <>
-            <div className="grid grid-cols-1  sm:grid-cols-2 lg:grid-cols-3 gap-9 pt-10 pb-6 2xl:max-w-[1400px] md:max-w-[85%] mx-auto">
+            <div className="grid grid-cols-1  eventshomepage sm:grid-cols-2 lg:grid-cols-3 gap-9 pt-10 pb-6 2xl:max-w-[1400px] md:max-w-[85%] mx-auto">
               {showwebinar.map((webinar) => (
                 <div key={webinar.id} className="flex flex-col space-y-6">
                   <img

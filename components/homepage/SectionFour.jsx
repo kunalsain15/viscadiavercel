@@ -45,7 +45,7 @@ const SectionFour = () => {
   ];
 
   return (
-    <div className="mb-20 bg-[#EEEEEE]">
+    <div className="mb-20 mt-15 sm:px-0 px-6 bg-[#EEEEEE]">
       <div className="2xl:max-w-[1400px] md:max-w-[85%] mx-auto pt-15">
         <Swiper
           spaceBetween={30}
@@ -60,7 +60,7 @@ const SectionFour = () => {
               key={index}
               className="h-full w-full dflex flex-col gap-6 justify-center items-center"
             >
-              <i className="text-[17px] font-[300] text-center mainColor ">
+              <i className="text-[18px]  font-[300] text-center mainColor ">
                 {person.description}
               </i>
               <img

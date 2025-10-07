@@ -144,11 +144,11 @@ const page = () => {
             <div className="font-sans sm:mt-0 mt-20 text-[#2e2e2e]">
               <img src="/BIO_About.png" className="w-full block sm:hidden" />
               <section
-                className="relative sm:min-h-[350px] h-[280px] bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
+                className="relative sm:min-h-[400px] h-[320px]  bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
                 style={{ backgroundImage: `url(${event.about.image})` }}
               >
                 <div className="container mx-auto px-5 lg:px-8 py-10 sm:py-12 md:py-16">
-                  <div className="max-w-xl ml-auto text-left">
+                  <div className="max-w-[570px] ml-auto text-left">
                     <h2 className="text-white text-xl sm:text-[32px] font-light leading-tight">
                       {event.about.title}
                     </h2>
@@ -163,7 +163,7 @@ const page = () => {
 
           {/* Speaker Section */}
           {event.speaker && (
-            <div className="bg-white py-10 px-4 sm:px-6 lg:px-24">
+            <div className="bg-white py-10  flex mx-auto flex-col max-w-[1100px] px-4 ">
               {event.speaker.speaker && (
                 <h2 className="text-center text-black text-3xl sm:text-4xl font-light mb-8">
                   {event.speaker.speaker}

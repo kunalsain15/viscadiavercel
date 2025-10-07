@@ -335,10 +335,9 @@ body {
     margin-left: 69px !important;
   }
   .leaderhsipsection {
-    margin: 100px auto !important;
     display: grid;
-    margin-top: 176px;
-    margin-bottom: 176px;
+    margin-top: 36px;
+    margin-bottom: 106px;
     grid-template-columns: repeat(3, 1fr);
   }
 

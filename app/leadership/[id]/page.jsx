@@ -13,7 +13,7 @@ const Page = () => {
     const fetchLeader = async () => {
       try {
         const res = await axios.get(
-          `http://54.219.242.41:3000/api/v1/leadership/${id}`
+          `http://54.219.242.41:4005/api/v1/leadership/${id}`
         );
         if (res.data.success) {
           setLeader(res.data.data);

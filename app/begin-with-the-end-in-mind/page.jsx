@@ -163,7 +163,6 @@ const page = () => {
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
           <div className="flex mt-20 flex-col-reverse justify-center mx-auto  md:flex-row">
-            {/* Text Content Section */}
             <div className="forecastingwebinar xl:pt-0 pt-8 md:max-w-[40%] xl:max-w-[46%] text-black font-light">
               <h3 className="text-2xl xl:text-[40px] text-black font-light mb-4">
                 {webinar.title}

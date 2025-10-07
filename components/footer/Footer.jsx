@@ -11,7 +11,7 @@ const Footer = () => {
             <h2 className="text-[16px] font-light mb-5 sm:mb-4 font-arial">
               Driving decisions one forecast at a time™.
             </h2>
-            <div className="flex sm:space-x-4 sm:mb-4 mb-0">
+            <div className="flex sm:space-x-4">
               <a
                 href="https://www.linkedin.com/company/viscadia-inc-/"
                 className="inline-block w-10 h-10 sm:w-10 sm:h-10" // ✅ equal size (40px)
@@ -36,7 +36,7 @@ const Footer = () => {
             <div className="mb-4 text-center md:text-left">
               <Link
                 href="/contact-us"
-                className="text-[14px] font-light mt-6 sm:mt-10 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
+                className="text-[14px] font-light mt-6 sm:mt-6 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
               >
                 Contact Us
               </Link>
@@ -51,7 +51,7 @@ const Footer = () => {
               <h2 className="text-2xl md:text-[21px] font-light mb-4 font-arial">
                 Useful Links
               </h2>
-              <ul className="space-y-2 text-center md:text-left">
+              <ul className="space-y-3 text-center md:text-left">
                 <li>
                   <Link
                     href="/case-studies/"
@@ -90,7 +90,7 @@ const Footer = () => {
               <h2 className="text-2xl md:text-[21px] font-light mb-4 font-arial">
                 Company
               </h2>
-              <ul className="space-y-2 text-center md:text-left">
+              <ul className="space-y-4 text-center md:text-left">
                 <li>
                   <Link
                     href="/about-us/"

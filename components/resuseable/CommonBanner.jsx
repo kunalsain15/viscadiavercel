@@ -5,14 +5,14 @@ const CommonBanner = () => {
   return (
     <div>
       <div
-        className="leaderhsipcommonbanner w-full bg-black relative text-white bg-cover bg-no-repeat bg-center"
+        className="leaderhsipcommonbanner sm:h-[480px] h-[400px] w-full bg-black relative text-white bg-cover bg-no-repeat bg-center"
         style={{
           backgroundImage: 'url("./casestudies/test.png")',
           backgroundPosition: "center",
         }}
       >
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] leadershiptext flex justify-center items-start h-full flex-col mx-auto px-6">
+          <div className="2xl:max-w-[1400px]  flex mt-8 justify-center md:max-w-[85%] items-start h-full flex-col mx-auto px-6">
             <h2 className="text-2xl md:text-[33px] font-extralight">
               Leadership
             </h2>

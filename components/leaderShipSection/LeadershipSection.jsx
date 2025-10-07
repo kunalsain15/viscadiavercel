@@ -217,7 +217,7 @@ const LeadershipSection = () => {
     const leaderdetail = async () => {
       try {
         const response = await axios.get(
-          "http://54.219.242.41:4005/api/v1/leadership"
+          "http://54.219.242.41:4005/api/v1/leadership?page=1&limit=1000"
         );
         const data = response.data.data;
         if (Array.isArray(data)) {
@@ -241,11 +241,6 @@ const LeadershipSection = () => {
             <Link key={person.id} href={`/leadership/${person.id}`}>
               <div className="flex pb-3 xl:px-0 px-2 hover:shadow-[0_5px_15px_rgba(0,0,0,0.35)] flex-col items-center cursor-pointer">
                 <div className="relative  group overflow-hidden shadow-lg">
-                  {/* <img
-                    src={person.banner_image || "/casestudies/KT-Headshot.png"}
-                    alt={person.banner_heading || "Leadership member"}
-                    className="w-full h-[260px] object-cover transition-transform duration-500 group-hover:scale-110"
-                  /> */}
                   <img
                     src={person.banner_image || "/casestudies/KT-Headshot.png"}
                     alt={person.banner_heading || "Leadership member"}

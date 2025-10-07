@@ -92,17 +92,18 @@ const page = () => {
 
   return (
     <>
-      <div
-        className="relative w-full h-[400px] sm:h-[480px] bg-center bg-no-repeat bg-cover transition-all duration-300"
-        style={{
-          backgroundImage:
-            "url('/events/vis_hero_interior_EVENTS-WEBINARS2.gif')",
-        }}
-      >
-        <div className="absolute inset-0 flex flex-col text-left items-start mt-20 justify-center px-6 sm:px-22 space-y-4">
-          <h2 className="text-white text-[32px] sm:text-5xl font-light tracking-wide">
-            Events
-          </h2>
+      <div className="sm:h-[480px] h-[400px] w-full  relative text-white">
+        <img
+          className="h-full w-full "
+          src="/events/vis_hero_interior_EVENTS-WEBINARS2.gif"
+        />
+
+        <div className="h-full w-full absolute top-0 left-0 z-10">
+          <div className="2xl:max-w-[1400px] sm:px-0 px-4 md:max-w-[85%] flex justify-end h-[65%] flex-col mx-auto">
+            <h2 className="text-white text-[32px] sm:text-5xl font-light tracking-wide">
+              Events
+            </h2>
+          </div>
         </div>
       </div>
       <div className="sm:mt-24 mt-6 mb-6 sm:mb-24">

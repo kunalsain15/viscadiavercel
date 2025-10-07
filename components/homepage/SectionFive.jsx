@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
 import CountUp from "react-countup";
@@ -11,7 +11,7 @@ const SectionFive = () => {
       label: "DAYS",
       description: "Rapidly delivered an in-depth commercial assessment",
       btn: "READ MORE",
-      link: "/case-studies"
+      link: "/case-studies",
     },
     {
       value: 15,
@@ -20,7 +20,7 @@ const SectionFive = () => {
       description:
         "Designed and built a global forecasting model for a complex oncology condition, cutting costs and timelines",
       btn: "SEE HOW",
-      link: "/case-studies"
+      link: "/case-studies",
     },
     {
       value: 50,
@@ -29,7 +29,7 @@ const SectionFive = () => {
       description:
         "Innovative forecasting models for an on-market product cut MAPE (Mean Absolute Percentage Error) in half",
       btn: "LEARN MORE",
-      link: "/case-studies"
+      link: "/case-studies",
     },
   ];
 
@@ -46,7 +46,7 @@ const SectionFive = () => {
           }
         });
       },
-      { threshold: 0.3 } 
+      { threshold: 0.3 }
     );
 
     if (ref.current) observer.observe(ref.current);
@@ -60,18 +60,15 @@ const SectionFive = () => {
     <div className="bg-white pb-25">
       <div className="2xl:max-w-[1400px] md:max-w-[85%] mx-auto px-6">
         <h2 className="text-center text-[38px] leading-[45px] font-light mb-13">
-          Viscadia forecasting delivers value throughout each stage of the life sciences product journey
+          Viscadia forecasting delivers value throughout each stage of the life
+          sciences product journey
         </h2>
         <div ref={ref} className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {statsData.map((item, i) => (
             <div key={i} className="flex flex-col">
               {/* Animated number */}
               <h3 className="text-[85px] font-[100] mainColor leading-[83px]">
-                {startCount ? (
-                  <CountUp end={item.value} duration={3} />
-                ) : (
-                  0
-                )}
+                {startCount ? <CountUp end={item.value} duration={3} /> : 0}
                 {item.suffix}
               </h3>
               <p className="uppercase text-[26px] font-light text-gray-700">
@@ -81,7 +78,10 @@ const SectionFive = () => {
               <p className="text-[15px] text-gray-600 min-h-[80px] max-w-[90%] text-start">
                 {item.description}
               </p>
-              <Link href={item.link} className="mt-4 mainBg text-white w-[fit-content] text-sm px-5 py-2">
+              <Link
+                href={item.link}
+                className="mt-4 mainBg font-light text-white w-[fit-content] text-sm px-5 py-2"
+              >
                 {item.btn}
               </Link>
             </div>

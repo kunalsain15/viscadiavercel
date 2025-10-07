@@ -34,7 +34,7 @@ const page = () => {
             src="/lifeAtViscadia/vis_hero_interior_JOIN.gif"
           />
           <div className="h-full w-full md:px-0 px-4 absolute top-0 left-0 z-10">
-            <div className="2xl:max-w-[1400px] space-y-3 md:max-w-[80%] flex justify-end h-[70%] sm:h-[80%] flex-col mx-auto">
+            <div className="2xl:max-w-[1400px] sm:px-0 px-4 md:max-w-[85%] flex justify-end h-[65%] flex-col mx-auto">
               <h2 className="sm:text-[33px] text-[22px] font-extralight">
                 Careers
               </h2>
@@ -45,7 +45,7 @@ const page = () => {
           </div>
         </div>
 
-        <div className="absolute sm:block hidden top-22 right-16">
+        <div className="absolute  sm:block hidden top-22 right-16">
           <img
             src="/careers/GPTW-25-1.png"
             alt="Great Place to Work Certified"
