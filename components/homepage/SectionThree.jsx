@@ -9,7 +9,7 @@ const SectionThree = () => {
     const showdata = async () => {
       try {
         const showAllevents = await axios.get(
-          "http://54.219.242.41:4005/api/v1/events"
+          "http://192.168.0.193:4005/api/v1/events"
         );
         setShowEvents(showAllevents?.data?.data || []);
         console.log(showAllevents?.data?.data || []);
@@ -25,7 +25,7 @@ const SectionThree = () => {
   }, []);
   return (
     <div>
-      <div className="2xl:max-w-[1400px] mt-[520px] sm:px-0 px-6 sm:mt-20 md:max-w-[85%] mx-auto min-h-[400px] flex md:flex-row flex-col mb-16">
+      <div className="2xl:max-w-[1400px] mt-[520px] md:px-0 px-6 sm:mt-[350px] lg:mt-[156px] md:max-w-[85%] mx-auto min-h-[380px] flex md:flex-row flex-col mb-16">
         <div className="md:w-[70%] h-full">
           <h3 className="text-[37px]  md:text-[40px] leading-[1.1] sm:leading-[45px] font-light">
             The Devil is in the Details - A Checklist for Developing Successful
@@ -49,9 +49,9 @@ const SectionThree = () => {
             </button>
           </Link>
         </div>
-        <div className="md:w-[25%] h-full flex sm:mt-0 mt-8 justify-start sm:justify-end">
+        <div className="md:w-[25%] h-full flex mt-8 lg:mt-0 sm:mt-10 justify-start lg:justify-end">
           <img
-            className="w-[90%]"
+            className="lg:w-[90%] sm:w-[50%]"
             src="./homeAssets/Viscadia-Opens-European-Offices.png"
             alt=""
           />

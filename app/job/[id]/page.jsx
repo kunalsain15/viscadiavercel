@@ -31,7 +31,7 @@ const page = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          `http://54.219.242.41:4005/api/v1/career/${id}`
+          `http://192.168.0.193:4005/api/v1/career/${id}`
         );
         setPrincipal(response.data.data);
       } catch (err) {
@@ -58,7 +58,7 @@ const page = () => {
 
     try {
       const uploadResponse = await axios.post(
-        "http://54.219.242.41:4005/api/upload/single",
+        "http://192.168.0.193:4005/api/upload/single",
         data,
         { headers: { "Content-Type": "multipart/form-data" } }
       );
@@ -120,7 +120,7 @@ const page = () => {
       };
 
       await axios.post(
-        "http://54.219.242.41:4005/api/forms/career-application",
+        "http://192.168.0.193:4005/api/forms/career-application",
         payload,
         { headers: { "Content-Type": "application/json" } }
       );

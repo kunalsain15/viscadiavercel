@@ -48,11 +48,12 @@ const SectionThree = () => {
       </div>
 
       <div className="w-full bg-stone-200">
-        <div className="md:max-w-[85%] 2xl:max-w-[1400px] min-h-[400px] py-18 mx-auto">
-          <h3 className="text-[41px] font-light text-center mainColor">
-            “At Viscadia our core values drive the success of our clients,
-            colleagues, and community. This integrated and overarching approach
-            ensures that we are always aligned in our shared vision of success.”
+        <div className="md:max-w-[85%] 2xl:max-w-[1400px] md:h-[250px] py-4 sm:py-18 mx-auto">
+          <h3 className="text-xl sm:px-0 px-4 sm:text-[40px] font-light text-center mainColor">
+            “Clean drinking water is something many of us take for granted, but
+            over half a billion people spend hours every day collecting unsafe
+            water for themselves and their families. We work with charity: water
+            to build wells that improve communities and save lives.”
           </h3>
 
           <h5 className="text-[22px] mt-10 text-center font-medium">
@@ -61,7 +62,7 @@ const SectionThree = () => {
         </div>
       </div>
 
-      <div className="md:h-[450px] md:max-w-[85%] my-20 flex justify-between 2xl:max-w-[1400px] mx-auto">
+      <div className="md:h-[450px] sm:px-0 px-4 md:max-w-[85%] my-6 sm:my-20 sm:flex justify-between 2xl:max-w-[1400px] mx-auto">
         <div className="md:h-full md:w-[50%] flex  items-center">
           <img
             className="h-[450px] object-cover"
@@ -69,41 +70,57 @@ const SectionThree = () => {
             alt={"Charity-Water-Funded-Projects.webp"}
           />
         </div>
-        <div className="md:h-full md:w-[50%] flex flex-col">
+        <div className="md:h-full sm:mt-0 mt-4 md:w-[50%] flex flex-col">
           <h3 className="text-[25px] font-light">Funded Projects</h3>
           <p className="text-[17px] mt-5 font-light text-stone-500">
             BANTEAY KRANG, CAMBODIA
           </p>
-          <p className="text-[17px] font-light mt-8 opacity-80">
+          <p className="text-[17px] font-light mt-6 sm:mt-8 opacity-80">
             Clean water changes everything. Viscadia is proud to partner with
             charity: water to help provide clean and safe drinking water to
             people in developing nations.
           </p>
-          <a href="https://www.charitywater.org/projects/104-20" target="_blank" className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2">
-            LEARN MORE
+          <a
+            href="https://www.charitywater.org/projects/104-20"
+            target="_blank"
+            className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
+          >
+            View Project
           </a>
         </div>
       </div>
 
-      <div className="md:h-[450px] md:max-w-[85%] my-20 flex 2xl:max-w-[1400px] mx-auto">
-        <div className="w-[50%] h-full bg-[#C2C2C2] flex flex-col justify-center items-center">
-          <p className="text-[30px] font-light text-center">
+      <div className="md:h-[450px] sm:px-0 px-4 md:max-w-[85%] sm:my-20 sm:flex 2xl:max-w-[1400px] mx-auto">
+        <div className="sm:w-[50%] h-[382px] sm:h-full bg-[#C2C2C2] flex flex-col justify-center items-center">
+          <p className="text-2xl sm:text-[30px] font-light text-center">
             Dirty Water Impacts <br />
             Millions <br />
             of People Around the <br />
             World
           </p>
-          <a href="https://vimeo.com/157474326" target="_blank" className="mt-4 mainBg uppercase text-white w-[fit-content] font-light text-sm px-5 py-2">
-           GET INVOLVED
+          <a
+            href="https://vimeo.com/157474326"
+            target="_blank"
+            className="mt-4 mainBg uppercase text-white w-[fit-content] font-light text-sm px-5 py-2"
+          >
+            WATCH THE VIDEO
           </a>
         </div>
-        <div className="w-[50%] h-full bg-[#F1F1F1] flex flex-col justify-center items-center">
-            <img className="w-[200px]" src="./charityWater/charity_water-1.webp" alt="charity_water" />
-          <p className="text-[30px] font-light text-center">
-           Make a Difference <br /> Today
+        <div className="sm:w-[50%] sm:py-0 py-12 h-[382px] sm:h-full bg-[#F1F1F1] flex flex-col justify-center items-center">
+          <img
+            className="w-[200px]"
+            src="./charityWater/charity_water-1.webp"
+            alt="charity_water"
+          />
+          <p className="text-2xl sm:text-[30px] font-light text-center">
+            Make a Difference <br /> Today
           </p>
-           <a href="https://www.charitywater.org/donate" target="_blank" className="mt-4 mainBg uppercase text-white w-[fit-content] font-light text-sm px-5 py-2">
-           GET INVOLVED
+          <a
+            href="https://www.charitywater.org/donate"
+            target="_blank"
+            className="mt-4 mainBg uppercase text-white w-[fit-content] font-light text-sm px-5 py-2"
+          >
+            GET INVOLVED
           </a>
         </div>
       </div>

@@ -163,7 +163,7 @@ const CommonNavbar = () => {
                           handleTabClick("About Viscadia");
                           setIsDropdownItemClicked(false);
                         }}
-                        className={`relative inline-block py-8 tracking-normal text-base font-normal ${
+                        className={`relative inline-block headevents py-8 tracking-normal text-base font-normal ${
                           activeTab === "About Viscadia"
                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -181,7 +181,7 @@ const CommonNavbar = () => {
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
                               isDropdownItemClicked
                                 ? "text-black font-normal"
-                                : "text-[#63666A] hover:text-[#BD302B]"
+                                : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
                           >
                             Our Core Values
@@ -193,7 +193,7 @@ const CommonNavbar = () => {
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                 isDropdownItemClicked
                                   ? "text-black font-normal"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
+                                  : "text-[#63666A] font-normal hover:text-[#BD302B]"
                               }`}
                             >
                               Social Impact
@@ -206,7 +206,7 @@ const CommonNavbar = () => {
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                   isDropdownItemClicked
                                     ? "text-black font-normal"
-                                    : "text-[#63666A] hover:text-[#BD302B]"
+                                    : "text-[#63666A] font-normal hover:text-[#BD302B]"
                                 }`}
                               >
                                 Charity:water
@@ -217,7 +217,7 @@ const CommonNavbar = () => {
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                   isDropdownItemClicked
                                     ? "text-black font-normal"
-                                    : "text-[#63666A] hover:text-[#BD302B]"
+                                    : "text-[#63666A] font-normal hover:text-[#BD302B]"
                                 }`}
                               >
                                 Viscadia Volunteers
@@ -231,7 +231,7 @@ const CommonNavbar = () => {
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
                               isDropdownItemClicked
                                 ? "text-black font-normal"
-                                : "text-[#63666A] hover:text-[#BD302B]"
+                                : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
                           >
                             Latest News and Press Releases
@@ -253,7 +253,7 @@ const CommonNavbar = () => {
                         }}
                         className={`relative inline-block py-8 text-base font-normal ${
                           activeTab === "Forecasting Expertise"
-                            ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                            ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
@@ -270,7 +270,7 @@ const CommonNavbar = () => {
                               }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                 isDropdownItemClickedforecasting
-                                  ? "text-black font-normal"
+                                  ? "text-black font-light"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
                             >
@@ -286,7 +286,7 @@ const CommonNavbar = () => {
                                   }
                                   className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                     isDropdownItemClickedforecasting
-                                      ? "text-black font-normal"
+                                      ? "text-black font-light"
                                       : "text-[#63666A] hover:text-[#BD302B]"
                                   }`}
                                 >
@@ -301,7 +301,7 @@ const CommonNavbar = () => {
                                     }
                                     className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                       isDropdownItemClickedforecasting
-                                        ? "text-black font-normal"
+                                        ? "text-black font-light"
                                         : "text-[#63666A] hover:text-[#BD302B]"
                                     }`}
                                   >
@@ -317,7 +317,7 @@ const CommonNavbar = () => {
                                 }
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                   isDropdownItemClickedforecasting
-                                    ? "text-black font-normal"
+                                    ? "text-black font-light"
                                     : "text-[#63666A] hover:text-[#BD302B]"
                                 }`}
                               >
@@ -330,7 +330,7 @@ const CommonNavbar = () => {
                                 }
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                   isDropdownItemClickedforecasting
-                                    ? "text-black font-normal"
+                                    ? "text-black font-light"
                                     : "text-[#63666A] hover:text-[#BD302B]"
                                 }`}
                               >
@@ -346,7 +346,7 @@ const CommonNavbar = () => {
                             }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
                               isDropdownItemClickedforecasting
-                                ? "text-black font-normal"
+                                ? "text-black font-light"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -359,7 +359,7 @@ const CommonNavbar = () => {
                             }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
                               isDropdownItemClickedforecasting
-                                ? "text-black font-normal"
+                                ? "text-black font-light"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -399,7 +399,7 @@ const CommonNavbar = () => {
                             }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
                               isDropdownItemClickedcasestudy
-                                ? "text-black font-normal"
+                                ? "text-black font-light"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -412,7 +412,7 @@ const CommonNavbar = () => {
                             }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
                               isDropdownItemClickedcasestudy
-                                ? "text-black font-normal"
+                                ? "text-black font-light"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -432,7 +432,7 @@ const CommonNavbar = () => {
                           onClick={() => handleTabClick("Leadership")}
                           className={`relative inline-block py-8 text-base ${
                             activeTab === "Leadership"
-                              ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                              ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                               : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                           }`}
                         >

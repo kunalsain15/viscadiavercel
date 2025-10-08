@@ -217,7 +217,7 @@ const LeadershipSection = () => {
     const leaderdetail = async () => {
       try {
         const response = await axios.get(
-          "http://54.219.242.41:4005/api/v1/leadership?page=1&limit=1000"
+          "http://192.168.0.193:4005/api/v1/leadership?page=1&limit=1000"
         );
         const data = response.data.data;
         if (Array.isArray(data)) {

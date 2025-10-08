@@ -37,7 +37,7 @@ export default function DownloadWhitePaper({
       setIsSubmiting(true);
 
       await axios
-        .post(`http://54.219.242.41:4005/api/forms/documnet-request`, {
+        .post(`http://192.168.0.193:4005/api/forms/documnet-request`, {
           ...formData,
           request_type,
           document_id,
