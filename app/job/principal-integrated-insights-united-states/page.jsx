@@ -29,7 +29,7 @@
 // //     const principal = async () => {
 // //       try {
 // //         const response = await axios.get(
-// //           "http://192.168.0.193:4005/api/v1/career"
+// //           "http://54.219.242.41:4005/api/v1/career"
 // //         );
 // //         setPrincipal(response.data.data);
 // //         console.log(response.data.data);
@@ -56,7 +56,7 @@
 
 // //     try {
 // //       const uploadResponse = await axios.post(
-// //         "http://192.168.0.193:4005/api/upload/single",
+// //         "http://54.219.242.41:4005/api/upload/single",
 // //         data,
 // //         {
 // //           headers: { "Content-Type": "multipart/form-data" },
@@ -122,7 +122,7 @@
 // //       console.log("Payload before submit:", payload);
 
 // //       await axios.post(
-// //         "http://192.168.0.193:4005/api/forms/career-application",
+// //         "http://54.219.242.41:4005/api/forms/career-application",
 // //         payload,
 // //         {
 // //           headers: { "Content-Type": "application/json" },
@@ -791,7 +791,7 @@
 //   //   const fetchData = async () => {
 //   //     try {
 //   //       const response = await axios.get(
-//   //         "http://192.168.0.193:4005/api/v1/career"
+//   //         "http://54.219.242.41:4005/api/v1/career"
 //   //       );
 //   //       setPrincipal(response.data.data[0]);
 //   //     } catch (err) {
@@ -805,7 +805,7 @@
 //     const fetchData = async () => {
 //       try {
 //         const response = await axios.get(
-//           `http://192.168.0.193:4005/api/v1/career/${id}`
+//           `http://54.219.242.41:4005/api/v1/career/${id}`
 //         );
 //         setPrincipal(response.data.data);
 //       } catch (err) {
@@ -830,7 +830,7 @@
 
 //     try {
 //       const uploadResponse = await axios.post(
-//         "http://192.168.0.193:4005/api/upload/single",
+//         "http://54.219.242.41:4005/api/upload/single",
 //         data,
 //         { headers: { "Content-Type": "multipart/form-data" } }
 //       );
@@ -892,7 +892,7 @@
 //       };
 
 //       await axios.post(
-//         "http://192.168.0.193:4005/api/forms/career-application",
+//         "http://54.219.242.41:4005/api/forms/career-application",
 //         payload,
 //         { headers: { "Content-Type": "application/json" } }
 //       );
@@ -1315,14 +1315,12 @@
 // export default page;
 
 "use client";
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { Upload } from "lucide-react";
 import axios from "axios";
-import { API_ENDPOINTS } from "@/endpoint";
 import ReCAPTCHA from "react-google-recaptcha";
-
 const isFile = (val) => typeof File !== "undefined" && val instanceof File;
-
+import { useParams } from "next/navigation";
 const page = () => {
   const [loading, setLoading] = useState(false);
   const [captchaError, setCaptchaError] = useState(false);
@@ -1330,6 +1328,8 @@ const page = () => {
   const [success, setSuccess] = useState("");
   const [verified, setVerified] = useState(false);
   const [errors, setErrors] = useState("");
+  const [principal, setPrincipal] = useState(null);
+  const { id } = useParams();
   const [formData, setFormData] = useState({
     resume: "",
     name: "",
@@ -1341,17 +1341,44 @@ const page = () => {
     graduation_year: "",
   });
 
+  // useEffect(() => {
+  //   const fetchData = async () => {
+  //     try {
+  //       const response = await axios.get(
+  //         "http://54.219.242.41:4005/api/v1/career"
+  //       );
+  //       setPrincipal(response.data.data[0]);
+  //     } catch (err) {
+  //       console.log(err);
+  //     }
+  //   };
+  //   fetchData();
+  // }, []);
+
+  useEffect(() => {
+    const fetchData = async () => {
+      try {
+        const response = await axios.get(
+          `http://54.219.242.41:4005/api/v1/career/${id}`
+        );
+        setPrincipal(response.data.data);
+      } catch (err) {
+        console.log("Error fetching career data:", err);
+      }
+    };
+
+    if (id) fetchData();
+  }, [id]);
+
   const handleInputChange = (e) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
   const handleFileChange = async (e) => {
-    if (e.target.files.length === 0) return;
-
+    if (!e.target.files.length) return;
     const selectedFile = e.target.files[0];
-    setFormData((prev) => ({ ...prev, resume: selectedFile })); // keep file object to show name
-
+    setFormData((prev) => ({ ...prev, resume: selectedFile }));
     const data = new FormData();
     data.append("file", selectedFile);
 
@@ -1359,15 +1386,12 @@ const page = () => {
       const uploadResponse = await axios.post(
         "http://54.219.242.41:4005/api/upload/single",
         data,
-        {
-          headers: { "Content-Type": "multipart/form-data" },
-        }
+        { headers: { "Content-Type": "multipart/form-data" } }
       );
-
-      const uploadedUrl = uploadResponse.data.data.url;
-
-      // Store URL in a separate field, do NOT overwrite the file object
-      setFormData((prev) => ({ ...prev, resumeUrl: uploadedUrl }));
+      setFormData((prev) => ({
+        ...prev,
+        resumeUrl: uploadResponse.data.data.url,
+      }));
     } catch (error) {
       console.error("File upload failed:", error);
       setError("File upload failed. Please try again.");
@@ -1421,14 +1445,10 @@ const page = () => {
         resume: formData.resumeUrl,
       };
 
-      console.log("Payload before submit:", payload);
-
       await axios.post(
         "http://54.219.242.41:4005/api/forms/career-application",
         payload,
-        {
-          headers: { "Content-Type": "application/json" },
-        }
+        { headers: { "Content-Type": "application/json" } }
       );
 
       setSuccess("Your responses were successfully submitted. Thank you!");
@@ -1447,7 +1467,6 @@ const page = () => {
       setCaptchaError(false);
     } catch (err) {
       console.error("Submit failed:", err.response?.data || err.message);
-
       if (err.response?.data?.errors) {
         setErrors(err.response.data.errors);
       } else if (err.response?.data?.error) {
