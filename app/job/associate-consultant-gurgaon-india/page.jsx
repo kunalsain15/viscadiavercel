@@ -56,9 +56,9 @@ const page = () => {
 
   return (
     <>
-      <div className="relative w-full   h-[290px] bg-[#BD3023] flex items-center">
+      <div className="mt-[80px] w-full h-[307px] bg-[#BD3023] flex items-center">
         <div className="text-left px-6  sm:px-24 space-y-4">
-          <h2 className="text-white text-sm sm:text-3xl font-light tracking-wide">
+          <h2 className="text-[#C9C9C9] sm:text-white text-2xl sm:text-3xl font-normal sm:font-light tracking-wide">
             Careers
           </h2>
           <p className="text-white font-light tracking-wide max-w-3xl text-2xl sm:text-4xl md:text-5xl">
