@@ -64,7 +64,7 @@ const page = () => {
     setLoading(true);
     try {
       const response = await axios.post(
-        "http://54.219.242.41:4005/api/forms/common-form/webinar",
+        "http://192.168.0.193:4005/api/forms/common-form/webinar",
         {
           ...formData,
         }
@@ -109,7 +109,7 @@ const page = () => {
       {
         id: 1,
         image: "/casestudies/KT-Headshot.png",
-        name: "krittika Tokas",
+        name: "Krittika Tokas",
         role: "Associate principal",
         description:
           "Krittika is an Associate Principal located in our Delhi, India office.  She has 9+ years of consulting experience, specializing in forecasting for the pharmaceutical industry.",

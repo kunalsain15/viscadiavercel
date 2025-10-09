@@ -163,9 +163,9 @@ body {
 }
 @media (min-width: 1300px) and (max-width: 3250px) {
   .logonavbar {
-    height: 80px !important;
+    height: 77px !important;
     width: 232px;
-    padding-left: 5px;
+    padding-left: 6px;
     padding-right: 2px;
   }
 }
@@ -195,7 +195,7 @@ body {
 @media screen and (min-width: 700px) and (max-width: 1400px) {
   .contactus {
     display: block;
-    margin-left: 10px;
+    margin-left: 9px;
   }
 }
 

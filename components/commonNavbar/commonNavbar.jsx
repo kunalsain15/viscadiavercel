@@ -96,7 +96,7 @@ const CommonNavbar = () => {
   ];
 
   return (
-    <div className="fixed sm:pt-0 pt-3  top-0 left-0 right-0 bg-white z-50">
+    <div className="fixed  top-0 left-0 right-0 bg-white z-50">
       <div className="container max-w-[1600px] mx-auto navbarmain items-center justify-center">
         <div className="relative ">
           <nav className="bg-white navbarsight relative  z-50 ">
@@ -151,7 +151,7 @@ const CommonNavbar = () => {
 
                 {/* Desktop Menu */}
                 <div className="desktophead mx-auto flex items-center ">
-                  <div className="desktopmenu ml-5 mx-auto flex items-center">
+                  <div className="desktopmenu ml-6 mx-auto flex items-center">
                     <div
                       className="relative group"
                       onMouseEnter={() => handleMouseEnter("about")}
@@ -163,7 +163,7 @@ const CommonNavbar = () => {
                           handleTabClick("About Viscadia");
                           setIsDropdownItemClicked(false);
                         }}
-                        className={`relative inline-block headevents py-8 tracking-normal text-base font-normal ${
+                        className={`relative inline-block headevents [word-spacing:1px]  py-8 tracking-normal text-base font-normal ${
                           activeTab === "About Viscadia"
                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -178,7 +178,7 @@ const CommonNavbar = () => {
                           <Link
                             href="/core-values"
                             onClick={() => setIsDropdownItemClicked(true)}
-                            className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                            className={`block px-4  py-1 text-sm whitespace-nowrap ${
                               isDropdownItemClicked
                                 ? "text-black font-normal"
                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
@@ -251,7 +251,7 @@ const CommonNavbar = () => {
                           handleTabClick("Forecasting Expertise");
                           setIsDropdownItemClickedforecasting(false);
                         }}
-                        className={`relative inline-block py-8 text-base font-normal ${
+                        className={`relative  inline-block [word-spacing:1px] py-8 text-base font-normal ${
                           activeTab === "Forecasting Expertise"
                             ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -380,7 +380,7 @@ const CommonNavbar = () => {
                             handleTabClick("Case Studies & White Papers");
                             setIsDropdownItemClickedcasestudy(false);
                           }}
-                          className={`relative inline-block py-8 text-base font-normal ${
+                          className={`relative [word-spacing:1px] inline-block py-8 text-base font-normal ${
                             activeTab === "Case Studies & White Papers"
                               ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                               : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -430,7 +430,7 @@ const CommonNavbar = () => {
                       <Link href="/leadership/">
                         <span
                           onClick={() => handleTabClick("Leadership")}
-                          className={`relative inline-block py-8 text-base ${
+                          className={`relative [word-spacing:1px] inline-block py-8 text-base ${
                             activeTab === "Leadership"
                               ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                               : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -447,7 +447,7 @@ const CommonNavbar = () => {
                     >
                       <span
                         onClick={() => handleTabClick("Events & Webinars")}
-                        className={`relative cursor-pointer inline-block py-8 text-base ${
+                        className={`relative [word-spacing:1px] cursor-pointer inline-block py-8 text-base ${
                           activeTab === "Events & Webinars"
                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -592,7 +592,7 @@ const CommonNavbar = () => {
                           handleTabClick("Join Viscadia");
                           setIsDropdownItemClickedviscadia(false);
                         }}
-                        className={`relative inline-block py-8 text-base ${
+                        className={`relative [word-spacing:1px] inline-block py-8 text-base ${
                           activeTab === "Join Viscadia"
                             ? `text-black ${
                                 isBold ? "font-bold" : "font-normal"

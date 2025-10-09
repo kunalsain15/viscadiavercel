@@ -2,7 +2,7 @@ import React from "react";
 
 const SectionOne = () => {
   return (
-    <div className="h-[520px] w-full bg-black relative text-white">
+    <div className="h-[500px] w-full bg-black relative text-white">
       <video
         className="h-full w-full object-cover opacity-40"
         autoPlay

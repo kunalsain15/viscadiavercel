@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
@@ -10,7 +10,7 @@ const SectionOne = () => {
     "./viscadiaVolunteersAssets/imageone.webp",
     "./viscadiaVolunteersAssets/Pulkit-Group.webp",
     "./viscadiaVolunteersAssets/IMG-20200705-WA0040.webp",
-    "./viscadiaVolunteersAssets/WhatsApp-Image.webp"
+    "./viscadiaVolunteersAssets/WhatsApp-Image.webp",
   ];
 
   return (
@@ -23,10 +23,13 @@ const SectionOne = () => {
           alt="Viscadia Volunteers Hero"
         />
         {/* Overlay text */}
-        <div className="h-full w-full absolute top-0 left-0 z-10">
+
+        <div className="h-full md:px-0 space-y-2 px-4 w-full absolute top-0 left-0 z-10">
           <div className="2xl:max-w-[1400px] md:max-w-[85%] flex justify-end h-[70%] flex-col mx-auto">
-            <h2 className="md:text-[33px] font-extralight">Social Impact</h2>
-            <h3 className=" text-[52px] leading-14 font-[300]">
+            <h2 className="text-[24px] md:text-[30px] font-light">
+              Social Impact
+            </h2>
+            <h3 className=" text-[32px] md:text-[50px] leading-14 font-[300] ">
               Viscadia Volunteers
             </h3>
           </div>
@@ -34,12 +37,12 @@ const SectionOne = () => {
       </div>
 
       {/* Statement Section */}
-      <div className="md:h-[250px] py-18 bg-stone-100 text-center mx-auto">
-        <h3 className="text-[29px] leading-[32px] mainColor font-light text-center">
+      <div className="md:h-[280px] py-23 bg-[#f1f1f1] text-center mx-auto">
+        <h3 className="text-[30px] leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-[35px] mt-3 mainColor font-light text-center">
+        <h3 className="text-[38px] mt-3 mainColor font-light text-center">
           our communities need our support.
         </h3>
       </div>
@@ -72,9 +75,11 @@ const SectionOne = () => {
           {/* Text */}
           <div className="md:h-full md:w-[45%] flex flex-col justify-center pt-10">
             <h3 className="text-[40px] font-light">Giving Back</h3>
-            <p className="text-[24px] font-light">
-              Our colleagues donate their time and energy to a number of worthwhile causes.
+            <p className="text-[24px] font-light leading-relaxed max-w-[470px] w-full">
+              Our colleagues donate their time and energy to a number of
+              worthwhile causes.
             </p>
+
             <p className="text-[17px] font-light mt-8 opacity-80">
               Viscadia team members are committed to helping our communities.
             </p>
@@ -99,7 +104,6 @@ const SectionOne = () => {
           height: 10px !important;
           width: 10px !important;
         }
-       
       `}</style>
     </div>
   );

@@ -73,30 +73,33 @@ const SectionThree = () => {
         </Swiper>
       </div>
 
-     <div className="bg-stone-200">
-       <Swiper
-        spaceBetween={100}
-        slidesPerView={1}
-        loop={true}
-        modules={[Pagination]}
-        pagination={{ clickable: true }}
-        className="pb-10 min-h-[320px] 2xl:max-w-[1400px] md:max-w-[85%] mx-auto mt-10"
-      >
-        {volunteersData?.map((el, index) => (
-          <SwiperSlide
-            key={index}
-            className="flex flex-col justify-center text-center pt-10"
-          >
-            <p className="text-[21px] leading-8 mainColor font-light mt-3">
-              {el.text}
-            </p>
-            <h3 className="text-[21px] leading-6 text-black mt-3">
-              {el.name}
-            </h3>
-          </SwiperSlide>
-        ))}
-      </Swiper>
-     </div>
+      <div className="bg-[#E6E7E8]">
+        <Swiper
+          spaceBetween={100}
+          slidesPerView={1}
+          loop={true}
+          modules={[Pagination]}
+          pagination={{ clickable: true }}
+          className="pb-10 min-h-[320px] 2xl:max-w-[1400px] md:max-w-[85%] mx-auto mt-10"
+        >
+          {volunteersData?.map((el, index) => (
+            <SwiperSlide
+              key={index}
+              className="flex flex-col justify-center text-center pt-10"
+            >
+              <div className="flex justify-center">
+                <p className="text-[22px] max-w-[980px] w-full leading-6 mainColor font-light mt-3 text-center">
+                  {el.text}
+                </p>
+              </div>
+
+              <h3 className="text-[18px] font-medium  text-black mt-8">
+                {el.name}
+              </h3>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
     </div>
   );
 };

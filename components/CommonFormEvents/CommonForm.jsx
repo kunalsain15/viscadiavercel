@@ -46,7 +46,7 @@ const CommonForm = () => {
 
     try {
       const response = await axios.post(
-        "http://54.219.242.41:4005/api/forms/common-form/events",
+        "http://192.168.0.193:4005/api/forms/common-form/events",
         payload
       );
       console.log("Success:", response.data);

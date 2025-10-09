@@ -12,7 +12,7 @@ const page = () => {
     const fetchJobs = async () => {
       try {
         const response = await axios.get(
-          "http://54.219.242.41:4005/api/v1/career"
+          "http://192.168.0.193:4005/api/v1/career"
         );
         setJobList(response.data.data);
         console.log("Fetched jobs:", response.data.data);
@@ -147,7 +147,7 @@ const page = () => {
                       className="flex items-center justify-between border-b pb-6 border-gray-300"
                     >
                       <span className="text-[#BD302B] text-[18px] font-light">
-                        {job.heading}
+                        {job.sub_heading}
                       </span>
                       <Link href={`/job/${job.id}`}>
                         <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[12px] font-light px-7 py-[10px]">
