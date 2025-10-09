@@ -250,7 +250,7 @@ const ContactPage = () => {
                     /> */}
 
                     <ReCAPTCHA
-                      sitekey="6LdLXdMrAAAAAIw8HM5bYM8w8bnvrvX-uNsLiPS5"
+                      sitekey="6LdPQM4rAAAAAEUTL_n_6rLyV_OiDkZolZh5FaXn"
                       onChange={(val) => setVerified(val)}
                     />
                     {fieldErrors.captcha && (
