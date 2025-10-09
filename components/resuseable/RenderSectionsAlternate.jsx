@@ -75,7 +75,7 @@ const RenderSectionsAlternate = () => {
             <p className="text-[24px] font-light">
               663 million people around the world live without clean water.
             </p>
-            <p className="text-[17px] text-[#63666A] font-light mt-7 ">
+            <p className="text-[17px]  text-[#63666A] font-light mt-7 ">
               Clean water changes everything. Viscadia is proud to partner with
               charity: water to help provide clean and safe drinking water to
               people in developing nations.

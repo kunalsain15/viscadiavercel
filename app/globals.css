@@ -10,6 +10,9 @@
 .headevents {
   font-family: "Roboto";
 }
+.head {
+  font-family: inherit;
+}
 body {
   overflow-x: hidden;
   /* Horizontal scroll band */

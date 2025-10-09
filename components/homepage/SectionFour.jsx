@@ -1,4 +1,3 @@
-
 "use client";
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -8,7 +7,7 @@ import "swiper/css/pagination";
 
 const SectionFour = () => {
   return (
-    <div className="mb-20 mt-15 sm:px-0 px-6 bg-[#EEEEEE]">
+    <div className="mb-8 sm:mb-20 mt-15 sm:px-0 px-6 bg-[#EEEEEE]">
       <div className="2xl:max-w-[1400px] md:max-w-[87%] mx-auto pt-15">
         <Swiper
           spaceBetween={30}

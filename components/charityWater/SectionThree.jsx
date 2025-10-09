@@ -25,7 +25,7 @@ const SectionThree = () => {
   ];
   return (
     <div className="">
-      <div className="py-5 md:max-w-[85%] 2xl:max-w-[1400px] mx-auto">
+      <div className="sm:py-5 min-h-[346px] sm:mb-0 mb-10 md:max-w-[85%] 2xl:max-w-[1400px] mx-auto">
         <div className="max-w-6xl mx-auto px-6">
           {/* Text under */}
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
@@ -35,10 +35,10 @@ const SectionThree = () => {
                 className="flex flex-col justify-start items-center"
               >
                 <img className="h-[50px]" src={award.img} alt={award.img} />
-                <h4 className="text-[24px] max-w-[100px] text-center flex justify-center font-light uppercase mt-3">
+                <h4 className="text-[24px] max-w-[300px] text-center flex justify-center font-light uppercase mt-3">
                   {award.title}
                 </h4>
-                <p className="text-[16px] leading-6 text-gray-700 font-light mt-3">
+                <p className="text-base  leading-6 text-[#63666A] font-light mt-3">
                   {award.text}
                 </p>
               </div>
@@ -47,9 +47,9 @@ const SectionThree = () => {
         </div>
       </div>
 
-      <div className="w-full bg-stone-200">
-        <div className="md:max-w-[85%] 2xl:max-w-[1400px] md:h-[250px] py-4 sm:py-18 mx-auto">
-          <h3 className="text-xl sm:px-0 px-4 sm:text-[40px] font-light text-center mainColor">
+      <div className="w-full bg-[#EEEEEE]">
+        <div className="md:max-w-[79%] 2xl:max-w-[1400px] py-6 sm:py-18 mx-auto">
+          <h3 className="text-xl sm:px-0 leading-12 px-4 sm:text-[40px] font-light text-center mainColor">
             “Clean drinking water is something many of us take for granted, but
             over half a billion people spend hours every day collecting unsafe
             water for themselves and their families. We work with charity: water

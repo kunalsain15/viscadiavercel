@@ -27,7 +27,7 @@ const SectionThree = () => {
     <div>
       <div className="2xl:max-w-[1400px] mt-[520px] md:px-0 px-6 sm:mt-[350px] lg:mt-[156px] md:max-w-[85%] mx-auto min-h-[380px] flex md:flex-row flex-col mb-16">
         <div className="md:w-[70%] h-full">
-          <h3 className="text-[37px]  md:text-[40px] leading-[1.1] sm:leading-[45px] font-light">
+          <h3 className="text-[24px]  md:text-[40px] leading-[1.1] sm:leading-[45px] font-light">
             The Devil is in the Details - A Checklist for Developing Successful
             EU Pharma and MedTech Forecasts
           </h3>
@@ -44,12 +44,12 @@ const SectionThree = () => {
             forecasting excellence across the European life sciences sector.
           </p>
           <Link href="/">
-            <button className="mainBg border-0 w-[220px] font-light mt-10 h-[40px] flex justify-center items-center">
+            <button className="mainBg border-0 w-[220px] font-light mt-8 h-[40px] flex justify-center items-center">
               WATCH WEBINAR NOW
             </button>
           </Link>
         </div>
-        <div className="md:w-[25%] h-full flex mt-8 lg:mt-0 sm:mt-10 justify-start lg:justify-end">
+        <div className="md:w-[25%] h-full flex mt-10 lg:mt-0 sm:mt-10 justify-start lg:justify-end">
           <img
             className="lg:w-[90%] sm:w-[50%]"
             src="./homeAssets/Viscadia-Opens-European-Offices.png"
