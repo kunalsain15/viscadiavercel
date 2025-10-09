@@ -75,7 +75,7 @@ const SectionThree = () => {
           <p className="text-[17px] mt-5 font-light text-stone-500">
             BANTEAY KRANG, CAMBODIA
           </p>
-          <p className="text-[17px] font-light mt-6 sm:mt-8 opacity-80">
+          <p className="text-[17px] text-[#63666A] font-light mt-6 sm:mt-8 ">
             Clean water changes everything. Viscadia is proud to partner with
             charity: water to help provide clean and safe drinking water to
             people in developing nations.
