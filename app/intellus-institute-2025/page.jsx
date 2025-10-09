@@ -100,7 +100,7 @@ const page = () => {
 
     try {
       const response = await axios.post(
-        "http://192.168.0.193:4005/api/forms/common-form/events",
+        "http://54.219.242.41:4005/api/forms/common-form/events",
         payload
       );
       setIsSubmitted(true);

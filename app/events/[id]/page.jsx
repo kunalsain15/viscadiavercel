@@ -14,7 +14,7 @@ const page = () => {
     const fetchEvent = async () => {
       try {
         const res = await axios.get(
-          `http://192.168.0.193:4005/api/v1/events/${id}`
+          `http://54.219.242.41:4005/api/v1/events/${id}`
         );
 
         if (res.data.success) setEvent(res.data.data);
