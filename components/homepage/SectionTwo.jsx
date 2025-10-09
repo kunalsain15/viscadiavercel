@@ -6,7 +6,7 @@ const SectionTwo = () => {
     <div>
       <div className="sm:h-[360px] h-[430px] bg-white py-8 2xl:max-w-[1400px] md:max-w-[98%] mx-auto">
         <div className="md:max-w-[100%] mx-auto">
-          <h3 className="text-xl sm:text-[38px] px-2 font-light text-center max-w-[100%] leading-[46px] mx-auto text-black">
+          <h3 className="text-xl sm:text-[38px] px-2 font-light text-center max-w-[100%] sm:leading-[46px] mx-auto text-black">
             Viscadia forecasting services empower life sciences companies with{" "}
             <br />
             invaluable insight, revenue guidance, and confidence to make
