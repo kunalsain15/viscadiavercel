@@ -7,7 +7,7 @@ const RendererCardDesingTwo = ({data}) => {
       {data?.map((item)=>(
         <div className="min-h-[220px] shadow-[0px_7px_14px_0px_#D3DAE2] border-[#E0E6ED] border-2 rounded-[12px] flex  items-center flex-col p-8">
         <h2 className="text-[24px] font-light mainColor text-center">{item?.title}</h2>
-        <p className="text-[16px] font-light text-center mt-2 text-stone-600">{item?.text}</p>
+        <p className="text-[16px] font-light  mt-2 text-stone-600 text-center">{item?.text}</p>
       </div>
       ))}
     </div>

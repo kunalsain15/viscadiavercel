@@ -22,12 +22,12 @@ const SectionOne = () => {
         </div>
       </div>
       <div className="bg-[#F1F1F1]">
-        <div className="min-h-[430px] md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex flex-col justify-center items-center">
-          <h3 className="text-[42px] mainColor font-light leading-[39px] text-center">
+        <div className="min-h-[430px] md:max-w-[85%] mx-auto 2xl:max-w-[1300px] flex flex-col justify-center items-center">
+          <h3 className="text-[39px] mainColor font-light leading-[39px] text-center">
             Decades of pharmaceutical and biotechnology experience have taught
             us that forecasting models expose risks and opportunities.
           </h3>
-          <p className="text-[33px] leading-[34px] text-center mainColor font-light mt-8">
+          <p className="text-[33px] leading-[34px] text-center mainColor font-light mt-10">
             Our forecasting platforms are carefully calibrated to support
             real-time scenario planning and "what-if" analyses by allowing
             cross-functional stakeholders to confidently characterize, compare
@@ -35,23 +35,27 @@ const SectionOne = () => {
           </p>
         </div>
       </div>
-      <div className="min-h-[500px] flex items-center  py-8 2xl:max-w-[1400px] md:max-w-[85%] mx-auto">
+
+        <h3 className="text-[37px] font-light text-center mt-25">Forecasting specialists for the life sciences industry</h3>
+        <p className="text-[16px] font-light text-center mt-3">Providing critical overarching expertise across your cross-functional areas of need:</p>
+
+      <div className="min-h-[500px] flex items-center  py-8 2xl:max-w-[1440px] md:max-w-[85%] mx-auto">
         <div className="grid w-full grid-cols-3 gap-3 mt-7  mx-auto">
           <div className="min-h-[300px] px-3 items-center flex flex-col justify-between">
             <div className="flex justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="./forecastingSolutions/Market-Research-Icon-01-2-1-1-1.webp"
+                src="/two.png"
                 alt=""
               />
               <p className="text-center text-[26px] font-light mt-3">
                 Market Research
               </p>
               <p className="text-center text-[18px] font-light mt-2">
-                Explore how customized and <br /> cross-functional
+                Explore how customized and cross-functional
               </p>
               <p className="text-center text-[18px] font-light ">
-                market research drives confidence <br /> with stakeholders
+                market research drives confidence with stakeholders
               </p>
             </div>
             <Link
@@ -65,7 +69,7 @@ const SectionOne = () => {
             <div className="flex justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="./forecastingSolutions/Platform-and-Modeling-Icon-03-1-1.webp"
+                src="/forecastingimgone.png"
                 alt=""
               />
               <p className="text-center text-[26px] font-light mt-3">
@@ -88,7 +92,7 @@ const SectionOne = () => {
             <div className="flex justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="./forecastingSolutions/Cycle-Suppost-Icon-01-1-1.webp"
+                src="/Group 3467224.png"
                 alt=""
               />
               <p className="text-center text-[26px] font-light mt-3">

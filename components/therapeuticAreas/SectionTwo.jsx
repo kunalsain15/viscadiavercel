@@ -60,7 +60,7 @@ const SectionTwo = () => {
               key={index}
               className="h-[200px] border-b flex justify-center items-center flex-col gap-2"
             >
-              <img src={el.img} alt={el.title} />
+              <img src={el.img} alt={el.title} className="h-[55px]" />
               <p className="text-[23px] font-light uppercase text-center">{el.title}</p>
             </div>
           ))}
@@ -77,7 +77,7 @@ const SectionTwo = () => {
           </div>
           <div className="w-[60%]">
             <h2 className="text-[22px] font-light">Mira Aubuchon, MD, FACOG</h2>
-            <p className="text-[19px] font-light mt-5">
+            <p className="text-[17px] font-light mt-5">
               Patient preference, efficacy, side effects and affordability
               influence a physician’s treatment choice across a wide spectrum of
               women’s health issues. Accurately forecasting demand requires much
@@ -101,17 +101,8 @@ const SectionTwo = () => {
           </div>
           <div className="w-[60%]">
             <h2 className="text-[22px] font-light">Sapan K. Polepalle, MD</h2>
-            <p className="text-[19px] font-light mt-5">
-              Patient preference, efficacy, side effects and affordability
-              influence a physician’s treatment choice across a wide spectrum of
-              women’s health issues. Accurately forecasting demand requires much
-              more than just understanding various physicians’ perceptions of
-              the drug. Identifying the appropriate patient epidemiology,
-              incorporating payer-access nuances and simulating different
-              channel dynamics are also important to consider when constructing
-              a comprehensive forecast. With our expertise at the intersection
-              of business and medicine, Viscadia can help you build agile,
-              data-driven models to cater to different cross-functional needs.
+            <p className="text-[17px] font-light mt-5">
+            Men’s health has evolved rapidly in the last decade, bringing men’s sexual, physical, endocrine, and mental issues to the forefront. Several factors influence the choice of treatment and providing effective health care often requires a multi-disciplinary approach to treatment. Forecasting demand in these therapy areas not only requires a comprehensive forecast methodology, but also a deep understanding of patient and physician preference. Viscadia puts our deep therapeutic expertise and decades of forecasting experience for products with complex patient journeys to work for you — helping you achieve greater confidence and clarity in your forecasts.
             </p>
           </div>
         </div>

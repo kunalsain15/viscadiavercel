@@ -47,9 +47,9 @@ const leaders = [
     parathiryfive: "Immunology",
     parathirtysix: "Forecast Modeling",
     parafive: "Market Research",
-    paraone: "Experience",
+    paraone: "MBA, Finance",
     paratwo:
-      "Prior to Viscadia, Mr. Ramalingam served as Vice President of Business Development at ACL Digital, where he was responsible for building commercial operations capabilities to secure new clients as well as grow existing relationships. Prior to ACL Digital, he was Vice President at Ontada, where he built strategic commercial plans to acquire new business for their real-world data solutions and Senior Vice President of US Sales at WNS Global Services. Mr. Ramalingam has also held data analytics, insights and forecasting leadership roles at Indegene and Schering Plough (now Merck). He holds a PhD in genetic engineering from Madurai Kamaraj University, an MS in Industrial Microbiology from the University of Madras, and an MBA in Finance from Rutgers University. ",
+      "Rutgers University.",
   },
 ];
 
