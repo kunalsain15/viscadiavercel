@@ -20,7 +20,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
 
   return (
     <div>
-      <main className="mx-auto 2xl:max-w-[1400px] md:max-w-[85%] md:py-12">
+      <main className="mx-auto mt-[80px] 2xl:max-w-[1400px] md:max-w-[85%] md:py-12">
         {/* Title */}
         <Link
           href="/news-press-releases"
@@ -30,8 +30,9 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           Press Releases
         </Link>
         <h1 className="text-3xl md:text-4xl font-light leading-tight">
-          {data?.title}
+          {data?.titletwo}
         </h1>
+
         {/* Meta */}
         <div className="mt-3 flex flex-wrap items-center gap-1 text-[17px] font-light text-neutral-600">
           <span>{data?.date}</span>
@@ -51,29 +52,24 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
         </div>
 
         <article className="prose prose-neutral max-w-none md:prose-lg mt-8">
-          {data?.content.map((item, index) => {
+          {data?.contenttwo.map((item, index) => {
             return (
               <div
                 key={index}
                 dangerouslySetInnerHTML={{ __html: item }}
-                className="mb-4 text-[16px] text-stone-700 font-light"
+                className="mb-4 text-[16px] text-[#63666A] font-light"
               />
             );
           })}
         </article>
 
-          <div className="mt-8">
-            <h2 className="text-[25px] font-light mb-4">About Viscadia</h2>
-            <p className="mb-4 text-[16px] text-stone-600 font-light">
-              Viscadia is a leading consulting firm that empowers the life
-              sciences industry with clarity and confidence through forecasting.
-              With a team of forecasting, analytics, and strategy experts across
-              the US and India, Viscadia helps organizations navigate market
-              uncertainties, optimize portfolios, and make better, faster
-              decisions. We partner with clients at every stage of the product
-              lifecycle.
-            </p>
-          </div>
+        <div className="mt-8">
+          <h2 className="text-[25px] font-light mb-4">About Viscadia</h2>
+          <p
+            className="mb-4 text-[16px] text-stone-600 font-light"
+            dangerouslySetInnerHTML={{ __html: data?.about }}
+          ></p>
+        </div>
 
         {/* Footer contact panel */}
         <section
@@ -81,7 +77,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           className="mt-30 grid gap-4 border-t-2 bg-white py-6  md:grid-cols-2"
         >
           <div>
-            <p className="text-stone-700">
+            <p className="text-[#63666A] font-light">
               For more information, please contact our media relations team.
             </p>
           </div>
@@ -95,7 +91,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
                     href="mailto:media@viscadia.com"
                     className=" text-blue-700 font-light"
                   >
-                    media@viscadia.com
+                    info@viscadia.com
                   </a>
                 </p>
               </div>
@@ -104,7 +100,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
               </h3>
               <div className="mt-3 space-y-1 text-sm text-neutral-700">
                 <p className="text-[16px] text-stone-700">
-                  Visit us on social media:
+                  Visit us on LinkedIn:
                 </p>
                 <p>
                   <a href="#" className="text-blue-700">

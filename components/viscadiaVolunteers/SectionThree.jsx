@@ -41,9 +41,11 @@ const SectionThree = () => {
 
   return (
     <div>
-      <div className="min-h-[580px] 2xl:max-w-[1400px] md:max-w-[85%] mx-auto ">
-        <h2 className="text-4xl font-light text-center">Employee Supported</h2>
-        <p className="text-[23px] text-center my-4 font-light">
+      <div className="sm:min-h-[580px] min-h-full 2xl:max-w-[1400px] md:max-w-[75%] mx-auto ">
+        <h2 className="text-2xl sm:text-4xl font-light text-center">
+          Employee Supported
+        </h2>
+        <p className="sm:text-[23px] text-[18px] text-center my-4 font-light">
           Our employees go above and beyond to support organizations they care
           about in their local communities.
         </p>
@@ -54,18 +56,28 @@ const SectionThree = () => {
           loop={true}
           modules={[Pagination]}
           pagination={{ clickable: true }}
-          className="pb-10 min-h-[430px] mt-10"
+          className="sm:pb-10 pb-5 sm:min-h-[430px] mt-0 sm:mt-10"
+          breakpoints={{
+            0: {
+              slidesPerView: 1,
+              spaceBetween: 20,
+            },
+            768: {
+              slidesPerView: 3,
+              spaceBetween: 100,
+            },
+          }}
         >
           {awards.map((award, index) => (
             <SwiperSlide
               key={index}
-              className="flex flex-col justify-start items-center"
+              className="flex flex-col sm:px-0 px-4 justify-start items-center"
             >
               <img className="h-[150px]" src={award.img} alt={award.img} />
-              <h3 className="text-[26px] leading-6 text-gray-700 font-light mt-3">
+              <h3 className="sm:text-[26px] text-xl sm:leading-6 text-gray-700 font-light sm:mt-3">
                 {award.title}
               </h3>
-              <p className="text-[16px] leading-6 text-gray-700 font-light mt-3">
+              <p className="text-[16px]  mt-3 leading-6 text-gray-700 font-light ">
                 {award.text}
               </p>
             </SwiperSlide>
@@ -73,22 +85,22 @@ const SectionThree = () => {
         </Swiper>
       </div>
 
-      <div className="bg-[#E6E7E8]">
+      <div className="bg-[#E6E7E8] sm:px-0 px-4 ">
         <Swiper
           spaceBetween={100}
           slidesPerView={1}
           loop={true}
           modules={[Pagination]}
           pagination={{ clickable: true }}
-          className="pb-10 min-h-[320px] 2xl:max-w-[1400px] md:max-w-[85%] mx-auto mt-10"
+          className="pb-10 min-h-[320px] sm:px-0 px-4  2xl:max-w-[1400px] md:max-w-[85%] mx-auto mt-5 sm:mt-10"
         >
           {volunteersData?.map((el, index) => (
             <SwiperSlide
               key={index}
-              className="flex flex-col justify-center text-center pt-10"
+              className="flex  sm:pb-0 pb-7 flex-col justify-center text-center pt-6 sm:pt-10"
             >
-              <div className="flex justify-center">
-                <p className="text-[22px] max-w-[980px] w-full leading-6 mainColor font-light mt-3 text-center">
+              <div className="flex  justify-center">
+                <p className="text-[22px] sm:max-w-[1050px] w-full leading-6 mainColor font-light mt-3 text-center">
                   {el.text}
                 </p>
               </div>

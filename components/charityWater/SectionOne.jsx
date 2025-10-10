@@ -3,7 +3,7 @@ import React from "react";
 const SectionOne = () => {
   return (
     <div>
-      <div className="h-[480px] w-full bg-black relative text-white">
+      <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white">
         <img
           className="h-full w-full opacity-40"
           src="./aboutAssets/vis_hero_interior_ABOUT.gif"

@@ -16,7 +16,7 @@ const SectionOne = () => {
   return (
     <div>
       {/* Hero Section */}
-      <div className="h-[480px] w-full bg-black relative text-white">
+      <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white">
         <img
           className="h-full w-full opacity-40"
           src="./aboutAssets/vis_hero_interior_ABOUT.gif"
@@ -37,21 +37,21 @@ const SectionOne = () => {
       </div>
 
       {/* Statement Section */}
-      <div className="md:h-[280px] py-23 bg-[#f1f1f1] text-center mx-auto">
-        <h3 className="text-[30px] leading-[30px] mainColor font-light text-center">
+      <div className="md:h-[280px] h-full py-7 sm:py-23 bg-[#f1f1f1] text-center mx-auto">
+        <h3 className="text-[18px] sm:text-[30px] sm:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-[38px] mt-3 mainColor font-light text-center">
+        <h3 className="text-xl sm:text-[38px] mt-3 mainColor font-light text-center">
           our communities need our support.
         </h3>
       </div>
 
       {/* Swiper & Text Section */}
-      <div className="mx-auto md:max-w-[85%] 2xl:max-w-[1400px] py-20">
-        <div className="md:min-h-[450px] flex justify-between">
+      <div className="mx-auto md:max-w-[80%] 2xl:max-w-[1400px] py-16 sm:py-20">
+        <div className="md:min-h-[450px] sm:flex justify-between">
           {/* Swiper */}
-          <div className="w-[50%]">
+          <div className="sm:w-[50%] w-full sm:px-0 px-4">
             <Swiper
               spaceBetween={30}
               slidesPerView={1}
@@ -63,7 +63,7 @@ const SectionOne = () => {
               {data.map((el) => (
                 <SwiperSlide key={el}>
                   <img
-                    className="h-[350px] object-cover w-full"
+                    className="h-[360px] w-full object-cover "
                     src={el}
                     alt="Viscadia Volunteers"
                   />
@@ -73,14 +73,16 @@ const SectionOne = () => {
           </div>
 
           {/* Text */}
-          <div className="md:h-full md:w-[45%] flex flex-col justify-center pt-10">
-            <h3 className="text-[40px] font-light">Giving Back</h3>
-            <p className="text-[24px] font-light leading-relaxed max-w-[470px] w-full">
+          <div className="md:h-full md:w-[45%] space-y-4 sm:space-y-2 flex flex-col justify-center pt-10">
+            <h3 className="text-2xl sm:text-left text-center sm:text-[40px] font-light">
+              Giving Back
+            </h3>
+            <p className="text-center sm:leading-8 sm:text-left sm:text-[24px] font-light  max-w-[470px] w-full">
               Our colleagues donate their time and energy to a number of
               worthwhile causes.
             </p>
 
-            <p className="text-[17px] font-light mt-8 opacity-80">
+            <p className="text-[17px] sm:px-0 text-[#63666A] px-4 sm:text-left text-center font-light mt-0 sm:mt-5 ">
               Viscadia team members are committed to helping our communities.
             </p>
           </div>
