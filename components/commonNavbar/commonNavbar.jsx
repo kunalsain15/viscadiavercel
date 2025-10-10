@@ -430,7 +430,7 @@ const CommonNavbar = () => {
                       <Link href="/leadership/">
                         <span
                           onClick={() => handleTabClick("Leadership")}
-                          className={`relative [word-spacing:1px] inline-block py-8 text-base ${
+                          className={`relative [word-spacing:1px] font-normal inline-block py-8 text-base ${
                             activeTab === "Leadership"
                               ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                               : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'

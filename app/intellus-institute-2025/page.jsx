@@ -55,6 +55,8 @@ const events = [
         role: "Manager, Strategic Forecasting",
         description:
           "Shivangi Dhir works as Manager, Strategic Forecasting at our Washington D.C. office in US. She has over 7+ years of consulting experience in the pharmaceutical industry.",
+        click: "Click to learn more >",
+        link: "/shivangi-dhir",
       },
       {
         id: 3,

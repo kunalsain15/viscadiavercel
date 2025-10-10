@@ -50,14 +50,16 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
             className="h-auto w-full object-cover"
           />
         </div>
-
-        <article className="prose prose-neutral max-w-none md:prose-lg mt-8">
+        <h1 className="text-[26px] text-[#3452FF] font-light mt-4 leading-tight">
+          {data?.titlethree}
+        </h1>
+        <article className="prose prose-neutral max-w-none md:prose-lg mt-3">
           {data?.contenttwo.map((item, index) => {
             return (
               <div
                 key={index}
                 dangerouslySetInnerHTML={{ __html: item }}
-                className="mb-4 text-[16px] text-[#63666A] font-light"
+                className="mb-4 text-[14px] text-[#63666A] font-light"
               />
             );
           })}
@@ -70,11 +72,17 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
             dangerouslySetInnerHTML={{ __html: data?.about }}
           ></p>
         </div>
-
+        <p className="text-[#63666A] font-light text-sm">{data?.para}</p>
+        <p className="text-[#63666A] mt-3 font-light text-sm">
+          {data?.paraone}
+        </p>
+        <h2 className="text-[24px] mb-8 mt-24 text-[#000000] font-light">
+          {data?.mediacontact}
+        </h2>
         {/* Footer contact panel */}
         <section
           id="contact"
-          className="mt-30 grid gap-4 border-t-2 bg-white py-6  md:grid-cols-2"
+          className="mt-4 grid gap-4 border-t-2 bg-white py-6  md:grid-cols-2"
         >
           <div>
             <p className="text-[#63666A] font-light">
