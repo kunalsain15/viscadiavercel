@@ -42,7 +42,7 @@ const page = () => {
       <SectionThree />
       <SectionFour />
       <SectionFive />
-      <SectionSix />
+      {/* <SectionSix /> */}
     </div>
   );
 };
