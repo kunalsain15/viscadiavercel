@@ -210,7 +210,7 @@
 //         <div className="max-w-[1200px] mx-auto py-12 px-6">
 //           <div className="text-center mb-10">
 //             <img
-//               src="/careers/roles.png"
+//               src="/careers/Roles.png"
 //               alt="Roles Icon"
 //               className="mx-auto mb-4"
 //             />
@@ -807,7 +807,7 @@ const page = () => {
         <div className="max-w-[1200px] mx-auto py-12 px-6">
           <div className="text-center mb-10">
             <img
-              src="/careers/roles.png"
+              src="/careers/Roles.png"
               alt="Roles Icon"
               className="mx-auto mb-4"
             />
