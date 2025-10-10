@@ -204,7 +204,7 @@ export const pressReeaseData = [
     duration: "3-minute read",
     content: [
       `<p><span data-contrast="auto">
-						Viscadia, a leading consulting firm specializing in forecasting and market research for the life sciences industry, is pleased to announce its expansion with the opening of a new office in Lucerne, Switzerland.</p>`,
+              Viscadia, a leading consulting firm specializing in forecasting and market research for the life sciences industry, is pleased to announce its expansion with the opening of a new office in Lucerne, Switzerland.</p>`,
       "<h3>Strengthening Global Reach </h3>",
       "<p>The new Swiss office will serve as the hub for Viscadia’s European operations. Lucerne’s central location, close to major pharmaceutical and biotechnology companies, combined with a highly educated and skilled workforce, makes it an ideal location for Viscadia’s continued expansion.</p>",
       `<p><span data-contrast="auto">“Our expansion into Switzerland reflects our global commitment to our clients by establishing operations in Europe’s leading life sciences market,” said Satish Kauta, Founder and CEO of Viscadia. “Our Lucerne office will allow us to grow our European client base, tap into local talent, and further strengthen our expertise in the European market.”</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:278}">&nbsp;</span></p>`,
@@ -229,7 +229,7 @@ export const pressReeaseData = [
     titletwo: "Viscadia to Sponsor PMSA, May 5-8, 2024",
     content: [
       `<p>
-		Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation…</p>`,
+      Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation…</p>`,
       `<p>On May 6, a poster entitled, “Risk Modeling in Early-Stage Forecasts – A Machine Learning Approach” will be on display during the Welcome Reception and will be available for viewing throughout the conference. The poster was developed by Anindya Roy, a Principal with Viscadia.  Anindya has 15 years of experience in forecasting and analytics for the life sciences industry.</p>`,
       "<p>Commenting on this poster presentation, Anindya remarked, “Understanding risks and the range of potential outcomes is crucial for decision-making predicated on early-stage forecasts. The primary source of uncertainty in these forecasts is clinical uncertainty. Risk varies significantly by therapeutic categories, and the risk landscape at the product levels has also changed significantly over time. A novel, machine learning based approach that incorporates clinical risk objectively into these early-stage forecasts will go a long way towards making them more effective and actionable”.</p>",
       " <p>Viscadia will also host a booth (Booth 106-108) on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the life sciences forecasting ecosystem”.</p>",
@@ -237,7 +237,7 @@ export const pressReeaseData = [
     ],
     contenttwo: [
       `<p>
-		Washington, D.C., April 5, 2024—Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharmaceutical Management Science Association Conference taking place in Denver, CO from May 5-8.   Viscadia is a Gold Sponsor of the conference.</p>`,
+      Washington, D.C., April 5, 2024—Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharmaceutical Management Science Association Conference taking place in Denver, CO from May 5-8.   Viscadia is a Gold Sponsor of the conference.</p>`,
       `<p>On May 6, a poster entitled, “Risk Modeling in Early-Stage Forecasts – A Machine Learning Approach” will be on display during the Welcome Reception and will be available for viewing throughout the conference. The poster was developed by Anindya Roy, a Principal with Viscadia.  Anindya has 15 years of experience in forecasting and analytics for the life sciences industry.</p>`,
       "<p>Commenting on this poster presentation, Anindya remarked, “Understanding risks and the range of potential outcomes is crucial for decision-making predicated on early-stage forecasts. The primary source of uncertainty in these forecasts is clinical uncertainty. Risk varies significantly by therapeutic categories, and the risk landscape at the product levels has also changed significantly over time. A novel, machine learning based approach that incorporates clinical risk objectively into these early-stage forecasts will go a long way towards making them more effective and actionable”.</p>",
       " <p>Viscadia will also host a booth (Booth 106-108) on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the life sciences forecasting ecosystem”.</p>",
@@ -257,17 +257,17 @@ export const pressReeaseData = [
 
     content: [
       `<p>
-		Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through…<p>`,
+      Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through…<p>`,
       `<p>
-        On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
+          On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
       `<p>Commenting on this presentation, Dr. Willson remarked, “Today’s life sciences markets are increasingly competitive, and pipelines in many therapeutic areas are crowded with new products.  In these complex environments it is critical now more than ever to have robust demand assumptions driving product revenue forecasts.  We will discuss the different elements of demand research and forecasting in crowded markets”.</p>`,
       `<p>Viscadia will also host a booth on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia globally.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the European life sciences ecosystem”.</p>`,
     ],
     contenttwo: [
       `<p>
-		Washington, D.C., March 19, 2024—Viscadia, a premier global forecasting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharma Market Research Conference taking place in Munich, Germany from April 16-17.  Viscadia is a Gold Sponsor of the conference.<p>`,
+      Washington, D.C., March 19, 2024—Viscadia, a premier global forecasting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharma Market Research Conference taking place in Munich, Germany from April 16-17.  Viscadia is a Gold Sponsor of the conference.<p>`,
       `<p>
-        On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
+          On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
       `<p>Commenting on this presentation, Dr. Willson remarked, “Today’s life sciences markets are increasingly competitive, and pipelines in many therapeutic areas are crowded with new products.  In these complex environments it is critical now more than ever to have robust demand assumptions driving product revenue forecasts.  We will discuss the different elements of demand research and forecasting in crowded markets”.</p>`,
       `<p>Viscadia will also host a booth on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia globally.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the European life sciences ecosystem”.</p>`,
     ],
@@ -289,7 +289,7 @@ export const pressReeaseData = [
     ],
     contenttwo: [
       `<p>
-		Washington, D.C., February 26, 2024 – Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its recognition as a Vault Top Consulting Firm in the Asia Pacific Region for the year 2024.<p>`,
+      Washington, D.C., February 26, 2024 – Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its recognition as a Vault Top Consulting Firm in the Asia Pacific Region for the year 2024.<p>`,
       `<p>Vault, a leading authority in industry insights and intelligence, conducts surveys tailored to specific sectors, companies, and professions to provide comprehensive rankings and reviews. These reviews are essential for lateral hires and prospective graduates and leverage exclusive insider information from verified employees within the consulting industry. Vault’s annual surveys assess thousands of consulting professionals on key factors such as prestige, quality of life, and overall workplace satisfaction across diverse categories.</p>`,
       `<p>Viscadia has secured a prominent position as the 16th top firm on the prestigious list of leading consulting firms in the APAC region. It notably ranks 6th in the category of Best Consulting Firms in Asia-Pacific for Health & Wellness, 10th for Relationships with Supervisors, and 11th for Work/Life Balance.</p>`,
       `<p>Commenting on this recognition, Satish K. Kauta, Founder & CEO of Viscadia, shared his satisfaction, affirming, “Being recognized as a Vault Top Consulting Firm in the Asia Pacific Region for 2024 is a testament to our relentless pursuit of excellence in forecasting for the life sciences industry as well as being an employer of choice. This acknowledgment reinforces our commitment to providing exceptional value to our clients and our colleagues globally.”</p>`,
@@ -358,7 +358,7 @@ export const pressReeaseData = [
       "Viscadia is a leading global forecasting firm that empowers the life sciences industry by providing the optimal ingredients to achieve forecasting confidence. With a team of forecasting specialists and a commitment to excellence, we leverage our deep forecasting expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize your decision making through ongoing comprehensive cycle support. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
-    img: "./pressReleseImages/thumbnail/Best-in-Business-winner-new-900x604-1-300x201.webp",
+    img: "https://viscadia.com/wp-content/uploads/2023/04/Best-in-Business-winner-new-900x604-1.webp",
     thumbnail:
       "./pressReleseImages/thumbnail/Best-in-Business-winner-new-900x604-1-300x201.webp",
     title: "Viscadia Named Best in Business by Inc. Magazines",
@@ -390,7 +390,7 @@ export const pressReeaseData = [
       `<p>The world’s most trusted business-media brand, Inc. offers entrepreneurs the knowledge, tools, connections, and community they need to build great companies. Its award-winning multiplatform content reaches more than 50 million people each month across a variety of channels including websites, newsletters, social media, podcasts, and print. Its prestigious Inc. 5000 list, produced every year since 1982, analyzes company data to recognize the fastest-growing privately held businesses in the United States. The global recognition that comes with inclusion in the 5000 gives the founders of the best businesses an opportunity to engage with an exclusive community of their peers; and the credibility that helps them drive sales and recruit talent. The associated Inc. 5000 Conference is part of a highly acclaimed portfolio of bespoke events produced by Inc.</p>`,
     ],
     para: "For more information, Inc.",
-    paraone:"Source : VISCADIA",
+    paraone: "Source : VISCADIA",
     mediacontact: "Media Contact:",
   },
 ];

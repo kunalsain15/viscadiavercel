@@ -36,7 +36,7 @@ const events = [
         name: "Ramu Ramalingam",
         role: "Principal",
         description:
-          "His career spans over 20 years as a life sciences business development leader with experience in pharma R&D, clinical research and commercial operations. He is passionate about establishing and maintaining strong relationships with clients and delivering solutions that help them make critical strategic decisions.  ",
+          "Ramu joined Viscadia as Principal in March 2025. His career spans over 20 years as a life sciences business development leader with experience in pharma R&amp;D, clinical research and commercial operations. He is passionate about establishing and maintaining strong relationships with clients and delivering solutions that help them make critical strategic decisions.",
         click: "Click to learn more >",
         link: "/leadership-ramu-ramalingam",
       },
@@ -135,12 +135,12 @@ const page = () => {
                 className="relative sm:min-h-[400px] bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
                 style={{ backgroundImage: `url(${event.about.image})` }}
               >
-                <div className="container mx-auto px-5 lg:px-8 py-10 sm:py-12 md:py-16">
+                <div className="container mx-auto px-5 lg:px-6 py-10 sm:py-12 md:py-16">
                   <div className="max-w-xl ml-auto text-left">
                     <h2 className="text-white text-xl sm:text-[32px] font-light leading-tight">
                       {event.about.title}
                     </h2>
-                    <p className="mt-4 text-white font-light text-base leading-[1.1]">
+                    <p className="mt-4 text-white font-light text-[15px] leading-[1.1]">
                       {event.about.description}
                     </p>
                   </div>
@@ -256,7 +256,7 @@ const page = () => {
                             alt={person.name}
                             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                           />
-                          <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                          <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                             <p className="text-[14px] leading-4">
                               {person.description}
                             </p>

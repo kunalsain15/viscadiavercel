@@ -115,7 +115,7 @@ const page = () => {
           name: "Satish K. Kauta",
           role: "Founder & CEO",
           description:
-            "Satish guides Viscadia’s teams in corporate development and strategy, new product planning, and forecasting from our Washington, DC office. He has more than 25 years of experience working at and with large, mid-size, and specialty pharmaceutical companies.",
+            "Satish is the Founder and CEO of Viscadia, with a career spanning more than 25 years in the life sciences industry. Having held forecasting leadership roles in global life science companies such as Pfizer and Abbvie, Satish also has deep experience in market research, new product planning, and business development.",
           click: "Click to learn more >",
           link: "/leadership-satish-k-kauta",
         },
