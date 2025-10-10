@@ -29,6 +29,7 @@ const PressReleseCard = () => {
                 />
               </div>
             </div>
+
             <div className="h-[calc(100%-200px)] w-full pt-0">
               <p className="text-[14px] text-stone-700 mt-3">NEWS</p>
               <h3 className="text-[23px] leading-[30px] font-light">

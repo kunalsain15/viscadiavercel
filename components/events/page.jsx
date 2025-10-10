@@ -34,7 +34,7 @@ const page = () => {
     },
     {
       id: 2,
-      title: "fpw-2025",
+      title: "Fierce Pharma Week 2025",
       link: "/fpw-2025",
       image: "/events/fpw2025_tile.png",
       description:
