@@ -178,12 +178,22 @@ export const pressReeaseData = [
       "Viscadia Named a Great Place to Work® in India for the Third Consecutive Year",
     date: "November 5, 2024",
     duration: "3-minute read",
+    titletwo:
+      "Viscadia Named a Great Place to Work® in India for the Third Consecutive Year",
     content: [
       "<p>Viscadia, a global leader in forecasting solutions for the life sciences industry, announces its certification as one of India’s Great Places to Work® for the third consecutive year. This accolade reflects Viscadia’s ongoing commitment to creating an empowering, inclusive, and growth-oriented environment for its employees. Viscadia continues to expand its presence worldwide, with offices in Delhi, Switzerland, Boston, and Washington, D.C.</p>",
       `<p>“At Viscadia, we believe that a strong, supportive workplace culture is key to delivering the best results for our clients,” said Satish Kauta, CEO and Founder of Viscadia. “Receiving this recognition for the third year in a row is a testament to our team’s dedication and the exceptional culture we have built together. We’re incredibly grateful to our employees for their commitment, and we will continue to invest in creating an environment where Viscadians can grow, collaborate, and succeed.”</p>`,
       `<p>Viscadia’s ethos of shared success between their team and clients has been instrumental in its growth and success over the past fourteen years. As a leader in life sciences forecasting, Viscadia’s global teams drive innovation, helping some of the world’s largest life sciences companies make informed, data-driven decisions. The company provides professional development programs, promotes a culture of continuous improvement, gives back meaningfully to the communities where they are located and encourages open communication across the organization.</p>`,
       `<p>Great Place To Work® is the global authority on workplace culture, employee experience, and the leadership behaviors proven to deliver market-leading revenue, employee retention and increased innovation.&nbsp; The methodology used by Great Place To Work® relies primarily on employee feedback and is supplemented by organizational feedback.</p>`,
     ],
+    contenttwo: [
+      "<p>Delhi, India – November 5, 2024 – Viscadia, a global leader in forecasting solutions for the life sciences industry, announces its certification as one of India’s Great Places to Work® for the third consecutive year. This accolade reflects Viscadia’s ongoing commitment to creating an empowering, inclusive, and growth-oriented environment for its employees. Viscadia continues to expand its presence worldwide, with offices in Delhi, Switzerland, Boston, and Washington, D.C</p>",
+      `<p>“At Viscadia, we believe that a strong, supportive workplace culture is key to delivering the best results for our clients,” said Satish Kauta, CEO and Founder of Viscadia. “Receiving this recognition for the third year in a row is a testament to our team’s dedication and the exceptional culture we have built together. We’re incredibly grateful to our employees for their commitment, and we will continue to invest in creating an environment where Viscadians can grow, collaborate, and succeed.”</p>`,
+      `<p>Viscadia’s ethos of shared success between their team and clients has been instrumental in its growth and success over the past fourteen years. As a leader in life sciences forecasting, Viscadia’s global teams drive innovation, helping some of the world’s largest life sciences companies make informed, data-driven decisions. The company provides professional development programs, promotes a culture of continuous improvement, gives back meaningfully to the communities where they are located and encourages open communication across the organization.</p>`,
+      `<p>Great Place To Work® is the global authority on workplace culture, employee experience, and the leadership behaviors proven to deliver market-leading revenue, employee retention and increased innovation.  The methodology used by Great Place To Work® relies primarily on employee feedback and is supplemented by organizational feedback.</p>`,
+    ],
+    about:
+      "Founded in 2010, Viscadia is a global consulting firm that empowers life sciences companies with clarity and confidence through forecasting. Headquartered in Washington, DC, with additional offices in Boston, Delhi, and now Lucerne, Switzerland, Viscadia’s forecasting specialists design and build custom models, execute market research and optimize-decision making through ongoing comprehensive cycle support for some of the world’s leading pharmaceutical and biotechnology companies. .",
   },
   {
     img: "./pressReleseImages/Swiss-Announcement-Thumbnail1-555x384.png",
@@ -201,6 +211,14 @@ export const pressReeaseData = [
       `<h3 >Leadership in Switzerland </h3>`,
       `<p>Rajat Parmar, Manager at Viscadia, will lead the new Lucerne office. Rajat brings extensive experience in forecasting and market insights, and his leadership will be instrumental in driving the firm’s growth in the region. His deep understanding of the life sciences industry and strong client focus will ensure the Swiss office upholds Viscadia’s high standards of service excellence.</p>`,
     ],
+    contenttwo: [
+      "<p>Washington, D.C., January 20, 2025 — Viscadia, a premier global forecasting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharma Market Research Conference taking place February 5-6 in Newark, New Jersey. Viscadia is a Lead Sponsor of the conference.</p>",
+      "<p>On February 5, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “New Tools for Modeling Timing and Order of Entry Effects” scheduled for 3:40 pm EST. Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>",
+      "<p>Commenting on this presentation, Dr. Willson remarked, “Survey-based demand studies for pipeline products rarely provide good estimates of timing and order-of-entry effects. During this presentation, we will share new tools for modeling timing and order-of-entry that combine models based on secondary data with new metrics from survey-based demand research.”</p>",
+      "<p>Viscadia will also host a booth on the exhibit floor. Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference. We look forward to welcoming colleagues to our booth to discuss how demand studies can inform forecast assumptions and drive better decision making.”</p>",
+    ],
+    about:
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/logo.svg",
