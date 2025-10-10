@@ -9,7 +9,7 @@
 //     const showdata = async () => {
 //       try {
 //         const showAllevents = await axios.get(
-//           "http://54.219.242.41:4005/api/v1/events"
+//           "https://api.viscadia.com/api/v1/events"
 //         );
 //         setShowEvents(showAllevents?.data?.data || []);
 //         console.log(showAllevents?.data?.data || []);
@@ -113,7 +113,7 @@ const SectionThree = () => {
     const showdata = async () => {
       try {
         const showAllevents = await axios.get(
-          "http://54.219.242.41:4005/api/v1/events"
+          "https://api.viscadia.com/api/v1/events"
         );
         setShowEvents(showAllevents?.data?.data || []);
         console.log(showAllevents?.data?.data || []);

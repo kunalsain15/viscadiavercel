@@ -14,7 +14,7 @@ const page = () => {
     const fetchEvent = async () => {
       try {
         const res = await axios.get(
-          `http://54.219.242.41:4005/api/v1/events/${id}`
+          `https://api.viscadia.com/api/v1/events/${id}`
         );
 
         if (res.data.success) setEvent(res.data.data);

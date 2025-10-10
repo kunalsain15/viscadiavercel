@@ -28,7 +28,7 @@
 //       setLoading(true);
 //       try {
 //         const response = await axios.get(
-//           "http://54.219.242.41:4005/api/v1/whitepaper"
+//           "https://api.viscadia.com/api/v1/whitepaper"
 //         );
 //         setWhitePapers(response.data.data);
 //       } catch (err) {
@@ -240,7 +240,7 @@ const CaseStudyCards = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          "http://54.219.242.41:4005/api/v1/whitepaper"
+          "https://api.viscadia.com/api/v1/whitepaper"
         );
         setWhitePapers(response.data.data);
       } catch (err) {

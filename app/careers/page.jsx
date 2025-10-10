@@ -12,7 +12,7 @@ const page = () => {
     const fetchJobs = async () => {
       try {
         const response = await axios.get(
-          "http://54.219.242.41:4005/api/v1/career"
+          "https://api.viscadia.com/api/v1/career"
         );
         setJobList(response.data.data);
         console.log("Fetched jobs:", response.data.data);

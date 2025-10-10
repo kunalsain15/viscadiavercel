@@ -31,7 +31,7 @@
 //       setLoading(true);
 //       try {
 //         const response = await axios.get(
-//           `http://54.219.242.41:4005/api/v1/career/${id}`
+//           `https://api.viscadia.com/api/v1/career/${id}`
 //         );
 //         let data = response?.data.data;
 //         setPrincipal({
@@ -62,7 +62,7 @@
 
 //     try {
 //       const uploadResponse = await axios.post(
-//         "http://54.219.242.41:4005/api/upload/single",
+//         "https://api.viscadia.com/api/upload/single",
 //         data,
 //         { headers: { "Content-Type": "multipart/form-data" } }
 //       );
@@ -124,7 +124,7 @@
 //       };
 
 //       await axios.post(
-//         "http://54.219.242.41:4005/api/forms/career-application",
+//         "https://api.viscadia.com/api/forms/career-application",
 //         payload,
 //         { headers: { "Content-Type": "application/json" } }
 //       );
@@ -628,7 +628,7 @@ const page = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          `http://54.219.242.41:4005/api/v1/career/${id}`
+          `https://api.viscadia.com/api/v1/career/${id}`
         );
         let data = response?.data.data;
         setPrincipal({
@@ -659,7 +659,7 @@ const page = () => {
 
     try {
       const uploadResponse = await axios.post(
-        "http://54.219.242.41:4005/api/upload/single",
+        "https://api.viscadia.com/api/upload/single",
         data,
         { headers: { "Content-Type": "multipart/form-data" } }
       );
@@ -721,7 +721,7 @@ const page = () => {
       };
 
       await axios.post(
-        "http://54.219.242.41:4005/api/forms/career-application",
+        "https://api.viscadia.com/api/forms/career-application",
         payload,
         { headers: { "Content-Type": "application/json" } }
       );
