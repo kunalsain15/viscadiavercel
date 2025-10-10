@@ -18,17 +18,20 @@ const SectionSix = () => {
   ];
 
   return (
-    <div className="bg-stone-200 py-16">
+    <div className="bg-[#EEEEEE] py-16">
       <div className="md:max-w-[70%] max-w-[1000px] mx-auto px-6">
         <h2 className="text-center text-2xl md:text-4xl font-light mb-12">
           Leadership & Accolades
         </h2>
 
         {/* Text under */}
-        <div className="grid grid-cols-1 md:grid-cols-3 items-center gap-8 text-center">
+        <div className="flex flex-wrap max-w-[1440px] justify-center mx-auto items-start gap-8 text-center">
           {awards?.map((award, i) => (
-            <div key={i}>
-              <img src={award.img} alt="" className="w-full h-42" />
+            <div
+              key={i}
+              className="flex flex-col items-start justify-start w-[250px] h-[300px] text-center"
+            >
+              <img src={award.img} alt="" className="w-full h-[50%]" />
               <p
                 key={i}
                 className="text-[15px] leading-6 text-gray-700 font-light mt-3"

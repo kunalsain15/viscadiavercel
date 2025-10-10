@@ -201,6 +201,8 @@ export const pressReeaseData = [
       "./pressReleseImages/thumbnail/Swiss-Announcement-Thumbnail1-555x384.png",
     title:
       "Viscadia Strengthens Its Global Presence with a European Office in Lucerne, Switzerland",
+    titletwo:
+      "Viscadia Strengthens Its Global Presence with a European Office in Lucerne, Switzerland",
     date: "October 1, 2024",
     duration: "3-minute read",
     content: [
@@ -212,13 +214,12 @@ export const pressReeaseData = [
       `<p>Rajat Parmar, Manager at Viscadia, will lead the new Lucerne office. Rajat brings extensive experience in forecasting and market insights, and his leadership will be instrumental in driving the firm’s growth in the region. His deep understanding of the life sciences industry and strong client focus will ensure the Swiss office upholds Viscadia’s high standards of service excellence.</p>`,
     ],
     contenttwo: [
-      "<p>Washington, D.C., January 20, 2025 — Viscadia, a premier global forecasting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharma Market Research Conference taking place February 5-6 in Newark, New Jersey. Viscadia is a Lead Sponsor of the conference.</p>",
-      "<p>On February 5, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “New Tools for Modeling Timing and Order of Entry Effects” scheduled for 3:40 pm EST. Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>",
-      "<p>Commenting on this presentation, Dr. Willson remarked, “Survey-based demand studies for pipeline products rarely provide good estimates of timing and order-of-entry effects. During this presentation, we will share new tools for modeling timing and order-of-entry that combine models based on secondary data with new metrics from survey-based demand research.”</p>",
-      "<p>Viscadia will also host a booth on the exhibit floor. Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference. We look forward to welcoming colleagues to our booth to discuss how demand studies can inform forecast assumptions and drive better decision making.”</p>",
+      "<p>Washington, D.C. – October 1, 2024 – Viscadia, a global consulting firm specializing in forecasting and market research for the life sciences industry, is pleased to announce its expansion with the opening of a new office in Lucerne, Switzerland. This move marks a significant milestone in Viscadia’s growth and underscores its commitment to providing world-class forecasting solutions to life sciences companies across major markets. </p>",
+      "<p>Strengthening Global Reach.<br/> <br/> The new Swiss office will serve as the hub for Viscadia’s European operations. Lucerne’s central location, close to major pharmaceutical and biotechnology companies, combined with a highly educated and skilled workforce, makes it an ideal location for Viscadia’s continued expansion.<br/> <br/>“Our expansion into Switzerland reflects our global commitment to our clients by establishing operations in Europe’s leading life sciences market,” said Satish Kauta, Founder and CEO of Viscadia. “Our Lucerne office will allow us to grow our European client base, tap into local talent, and further strengthen our expertise in the European market.” </p>",
+      "<p>Leadership in Switzerland, <br/> <br/> Rajat Parmar, Manager at Viscadia, will lead the new Lucerne office. Rajat brings extensive experience in forecasting and market insights, and his leadership will be instrumental in driving the firm’s growth in the region. His deep understanding of the life sciences industry and strong client focus will ensure the Swiss office upholds Viscadia’s high standards of service excellence. </p>",
     ],
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Founded in 2010, Viscadia is a global consulting firm that empowers life sciences companies with clarity and confidence through forecasting. Headquartered in Washington, DC, with additional offices in Boston, Delhi, and now Lucerne, Switzerland, Viscadia’s forecasting specialists design and build custom models, execute market research and optimize-decision making through ongoing comprehensive cycle support for some of the world’s leading pharmaceutical and biotechnology companies. ",
   },
   {
     img: "./pressReleseImages/logo.svg",
@@ -320,21 +321,5 @@ export const pressReeaseData = [
       `<p>The world’s most trusted business-media brand, Inc. offers entrepreneurs the knowledge, tools, connections, and community they need to build great companies. Its award-winning multiplatform content reaches more than 50 million people each month across a variety of channels including websites, newsletters, social media, podcasts, and print. Its prestigious Inc. 5000 list, produced every year since 1982, analyzes company data to recognize the fastest-growing privately held businesses in the United States. The global recognition that comes with inclusion in the 5000 gives the founders of the best businesses an opportunity to engage with an exclusive community of their peers; and the credibility that helps them drive sales and recruit talent. The associated Inc. 5000 Conference is part of a highly acclaimed portfolio of bespoke events produced by Inc.</p>`,
     ],
   },
-  {
-    img: "./pressReleseImages/WhatsApp-Image-2023-10-26-at-5.40.48-PM-681x383.webp",
-    thumbnail:
-      "./pressReleseImages/thumbnail/WhatsApp-Image-2023-10-26-at-8.46.09-PM-557x384.webp",
-    title: "Viscadia Appoints Douglas Willson as New Principal",
-    date: "August 23, 2023 ",
-    duration: "2-minute read",
-    content: [
-      `<p>
-		[Washington, D.C., August 23, 2023] – Viscadia, a leading life sciences forecasting firm, is pleased to announce the appointment of Douglas H. Willson, Ph.D. as Principal, contributing to the continuous enhancement of the company’s leading capabilities in forecasting for the life sciences industry.</p>`,
-      `<p>With a career spanning over 20 years, Willson brings extensive experience and expertise in life sciences forecasting, <span style="text-decoration: underline;"><a href="https://viscadia.com/market-research/">market research</a></span>, and strategic planning to Viscadia. His appointment reflects Viscadia’s commitment to providing clients with cutting-edge solutions to navigate the complexities of the pharmaceutical landscape.</p>`,
-      `<p>Willson has held senior leadership positions at global organizations such as Ipsos Healthcare Advisory Services, Cello Health Advantage, ZS Associates, A+A Bell Falla/Bell Falla and Associates, GfK Healthcare, and National Analysts Inc. (now Naxion). Throughout his career, he has led forecasting practices, driven innovation in market research methodologies, and spearheaded numerous successful forecasting engagements for pharmaceuticals, biologics, medical devices, and diagnostics.</p>`,
-      `<p>“We are thrilled to welcome Doug to Viscadia,” said <span style="text-decoration: underline;"><a href="https://viscadia.com/leadership/satish-k-kauta/">Satish K. Kauta</a></span>, Founder and CEO of Viscadia. “Building on his extensive knowledge, we aim to solidify our position as a premier life sciences forecasting firm.”</p>`,
-      `<p>“I am excited to join Viscadia and contribute to their mission of empowering clients with confidence in forecasting,” said Willson. “Viscadia’s commitment to excellence, innovation, and client-centric focus align perfectly with my own professional values. I look forward to collaborating with the exceptional team at Viscadia and delivering outstanding forecasting solutions to our clients.”</p>`,
-      `<p>With the appointment of Douglas H. Willson, Ph.D., Viscadia solidifies its standing as a leading provider of forecasting solutions in the life sciences industry. Through a combination of cutting-edge technologies, and a team of seasoned professionals, Viscadia continues to set new standards in delivering clear and dynamic forecasts to drive informed decision-making.</p>`,
-    ],
-  },
+
 ];
