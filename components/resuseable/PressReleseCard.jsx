@@ -23,7 +23,7 @@ const PressReleseCard = () => {
             <div className="h-[260px] relative">
               <div className="h-full  w-full absolute top-0 hover:top-[-10px] transition-all duration-500 left-0">
                 <img
-                  className="h-full w-full object-cover  rounded-md "
+                  className="h-full w-full   rounded-md "
                   src={item?.thumbnail}
                   alt=""
                 />
