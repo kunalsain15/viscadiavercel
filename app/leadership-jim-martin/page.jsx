@@ -48,6 +48,7 @@ const leaders = [
     parathirtyseven: "Market Research",
     parathirtysix: "Mergers & Acquisitions",
     parathirtyeight: "Forecast Modeling",
+    parathirtynine: "Infectious Disease",
   },
 ];
 
@@ -165,6 +166,12 @@ function Leadership() {
           </p>
           <p className="text-base text-black font-light">
             {leader.parathirtysix}
+          </p>
+          <p className="text-base text-black font-light">
+            {leader.paraseventteen}
+          </p>
+          <p className="text-base text-black font-light">
+            {leader.parathirtyeight}
           </p>
         </div>
 

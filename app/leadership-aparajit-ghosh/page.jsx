@@ -139,6 +139,7 @@ function Leadership() {
                 <p className="text-base font-light text-black">
                   {leader.parathirtythree}
                 </p>
+                
               </div>
             </div>
           </div>
@@ -168,6 +169,7 @@ function Leadership() {
           <p className="text-base font-light">{leader.paraeighteen}</p>
           <p className="text-base font-light">{leader.parathiryfive}</p>
           <p className="text-base font-light">{leader.parathirtyfourtyone}</p>
+          <p className="text-base font-light">{leader.parathirtyfourtytwo}</p>
         </div>
 
         {/* Education */}

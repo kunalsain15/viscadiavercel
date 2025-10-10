@@ -67,7 +67,7 @@ const PeopleFirstSection = () => {
           <div className="flex flex-col items-center">
             {/* Icon */}
             <div className="text-[#BD302B] text-4xl mb-4">
-              <img src="/lifeAtViscadia/logo/Viscadia-Volunteers.png" />
+                 <img src="/lifeAtViscadia/logo/learn_about.png" />
             </div>
             <h2 className="text-[24px] font-light mb-4">
               Learn more about our core values
@@ -85,7 +85,8 @@ const PeopleFirstSection = () => {
 
           <div className="flex flex-col items-center">
             <div className="text-[#BD302B] text-4xl mb-4">
-              <img src="/lifeAtViscadia/logo/learn_about.png" />
+              <img src="/lifeAtViscadia/logo/Viscadia-Volunteers.png" />
+           
             </div>
             <h2 className="text-[24px] font-light mb-4">
               Learn more about Viscadia Volunteers

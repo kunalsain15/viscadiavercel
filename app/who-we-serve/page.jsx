@@ -217,7 +217,7 @@ const expertise = () => {
       </div>
 
       {/* Forecasting Solutions, Therapeutic Areas, Who We Serve */}
-      <div className="max-w-6xl  mx-auto sm:px-6 mt-20 lg:px-8 container">
+      <div className="max-w-6xl  mx-auto sm:px-6 mt-20 lg:px-8 pb-15 container">
         <section className="bg-white">
           <h2 className="text-center text-black text-[38px] sm:text-[38px] font-light mb-10">
             Select Clients
@@ -248,7 +248,7 @@ const expertise = () => {
           </div>
         </section>
       </div>
-      <div className="bg-[#F1F1F1] h-[500px]  pt-3 flex justify-center items-center">
+      <div className="bg-[#F1F1F1] h-[500px]  py-5 flex justify-center items-center">
         <section className="max-w-6xl mt-4 mx-auto px-4 sm:px-6 lg:px-8 container overflow-hidden">
           <Swiper
             modules={[Pagination, Autoplay]}
@@ -273,7 +273,7 @@ const expertise = () => {
               <SwiperSlide key={index} className="flex justify-center">
                 <div className="flex flex-col items-center text-center max-w-[1071px] w-full px-4">
                   <div
-                    className="text-[#BD302B] text-[24px] sm:text-[24px] font-light mb-4"
+                    className="text-[#BD302B] text-[24px] sm:text-[26px] font-light mb-4"
                     style={{ lineHeight: "28px" }}
                     dangerouslySetInnerHTML={{ __html: testimonial.text }}
                   />

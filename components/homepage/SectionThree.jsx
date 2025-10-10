@@ -219,7 +219,7 @@ const SectionThree = () => {
             local support and deeper insights, helping clients achieve
             forecasting excellence across the European life sciences sector.
           </p>
-          <Link href="/">
+          <Link href="/developing_successful_eu_pharma_and_medtech_forecasts">
             <button className="mainBg border-0 w-[220px] font-light mt-8 h-[40px] flex justify-center items-center">
               WATCH WEBINAR NOW
             </button>
