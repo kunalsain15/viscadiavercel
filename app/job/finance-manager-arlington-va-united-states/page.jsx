@@ -123,7 +123,7 @@ const page = () => {
       </div>
       <div className="max-w-[1200px] mx-auto py-12 px-6">
         <div className="flex flex-col items-center justify-center mb-10 space-y-4 text-center">
-          <img src="/careers/roles.png" alt="Roles Icon" className="mx-auto" />
+          <img src="/careers/Roles.png" alt="Roles Icon" className="mx-auto" />
           <h2 className="text-[#BD302B] font-bold text-2xl uppercase tracking-wide">
             Roles and Responsibilities
           </h2>
