@@ -252,6 +252,7 @@ export const pressReeaseData = [
     date: "March 19, 2024",
      titletwo: "Viscadia to Sponsor PMRC EU, April 16 -17, 2024",
     duration: "2-minute read",
+    
     content: [
       `<p>
 		Washington, D.C., March 19, 2024—Viscadia, a premier global forecasting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharma Market Research Conference taking place in Munich, Germany from April 16-17.  Viscadia is a Gold Sponsor of the conference.<p>`,
@@ -274,12 +275,21 @@ export const pressReeaseData = [
     thumbnail: "./pressReleseImages/thumbnail/Small-1536x1060.png",
     title: "Viscadia Named Top APAC Consulting Firm by Vault",
     date: "February 26, 2024",
+    titletwo: "Viscadia Named Top APAC Consulting Firm by Vault",
     duration: "2-minute read",
     content: [
       `<p>Washington, D.C., February 26, 2024 – Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its recognition as a Vault Top Consulting Firm in the Asia Pacific Region for the year 2024.</p>`,
       `<p>Vault, a leading authority in industry insights and intelligence, conducts surveys tailored to specific sectors, companies, and professions to provide comprehensive rankings and reviews. These reviews are essential for lateral hires and prospective graduates and leverage exclusive insider information from verified employees within the consulting industry. Vault’s annual surveys assess thousands of consulting professionals on key factors such as prestige, quality of life, and overall workplace satisfaction across diverse categories.</p>`,
       `<p>Viscadia has secured a prominent position as the 16th top firm on the prestigious list of leading consulting firms in the APAC region. It notably ranks 6th in the category of Best Consulting Firms in Asia-Pacific for Health & Wellness, 10th for Relationships with Supervisors, and 11th for Work/Life Balance.</p>`,
       `<p>Commenting on this recognition, Satish K. Kauta, Founder & CEO of Viscadia, shared his satisfaction, affirming, “Being recognized as a Vault Top Consulting Firm in the Asia Pacific Region for 2024 is a testament to our relentless pursuit of excellence in forecasting for the life sciences industry as well as being an employer of choice. This acknowledgment reinforces our commitment to providing exceptional value to our clients and our colleagues globally.”</p>`,
+    ],
+        contenttwo: [
+      `<p>
+		Washington, D.C., March 19, 2024—Viscadia, a premier global forecasting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharma Market Research Conference taking place in Munich, Germany from April 16-17.  Viscadia is a Gold Sponsor of the conference.<p>`,
+      `<p>
+        On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
+      `<p>Commenting on this presentation, Dr. Willson remarked, “Today’s life sciences markets are increasingly competitive, and pipelines in many therapeutic areas are crowded with new products.  In these complex environments it is critical now more than ever to have robust demand assumptions driving product revenue forecasts.  We will discuss the different elements of demand research and forecasting in crowded markets”.</p>`,
+      `<p>Viscadia will also host a booth on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia globally.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the European life sciences ecosystem”.</p>`,
     ],
   },
   {

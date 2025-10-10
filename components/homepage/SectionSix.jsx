@@ -31,7 +31,7 @@ const SectionSix = () => {
               key={i}
               className="flex flex-col items-start justify-start w-[250px] h-[300px] text-center"
             >
-              <img src={award.img} alt="" className="w-full h-[50%]" />
+              <img src={award.img} alt="" className="w-full h-[60%]" />
               <p
                 key={i}
                 className="text-[15px] leading-6 text-gray-700 font-light mt-3"
