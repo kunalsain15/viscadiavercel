@@ -27,13 +27,13 @@ const SectionOne = () => {
           </h3>
         </div>
         <div className="h-full sm:mt-0 mt-5 md:w-[50%] px-3">
-          <p className="text-[17px] text-stone-700 font-light">
+          <p className="text-[17px] text-[#63666A] font-light">
             We leverage decades of experience to deliver custom forecast models
             that establish a solid foundation for accurately projecting product
             performance and they are agile, allowing for real-time scenario
             planning as the market landscape changes.{" "}
           </p>
-          <p className="text-[17px] text-stone-700 font-light mt-5">
+          <p className="text-[17px] text-[#63666A] font-light mt-5">
             With teams in the United States, Switzerland, and India, we are
             well-equipped to provide the support global pharmaceutical and
             biotechnology companies need to make decisions quickly and with

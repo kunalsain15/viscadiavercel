@@ -14,9 +14,13 @@ const page = () => {
         const res = await axios.get(
           `https://api.viscadia.com/api/v1/webinar/${id}`
         );
-        if (res.data.success) setWebinarData(res.data.webinar);
+        if (res.data.success) {
+          setWebinarData(res.data.webinar);
+        } else {
+          console.error("API returned success: false");
+        }
       } catch (err) {
-        console.error(err);
+        console.error("Error fetching webinar:", err);
       } finally {
         setLoading(false);
       }
@@ -24,7 +28,6 @@ const page = () => {
 
     if (id) fetchWebinar();
   }, [id]);
-
   return (
     <>
       {loading ? (

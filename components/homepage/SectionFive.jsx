@@ -58,29 +58,29 @@ const SectionFive = () => {
 
   return (
     <div className="bg-white pb-12 sm:pb-25">
-      <div className="2xl:max-w-[1400px] md:max-w-[85%] mx-auto px-6">
+      <div className="2xl:max-w-[1400px] md:max-w-[87%] mx-auto px-6">
         <h2 className="sm:text-center text-left text-[22px] sm:text-[38px] sm:leading-[45px] font-light mb-13">
           Viscadia forecasting delivers value throughout each stage of the life
           sciences product journey
         </h2>
-        <div ref={ref} className="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div ref={ref} className="grid grid-cols-1 md:grid-cols-3 gap-14">
           {statsData.map((item, i) => (
-            <div key={i} className="flex flex-col">
+            <div key={i} className="flex  flex-col">
               {/* Animated number */}
               <h3 className="text-[85px] font-[100] mainColor leading-[83px]">
                 {startCount ? <CountUp end={item.value} duration={3} /> : 0}
                 {item.suffix}
               </h3>
-              <p className="uppercase text-[26px] font-light text-gray-700">
+              <p className="uppercase  mb-4 text-[24px] font-light text-black">
                 {item.label}
               </p>
               <div className="w-full bg-gray-300 h-[3px] my-3"></div>
-              <p className="text-[15px] text-gray-600 min-h-[80px] max-w-[90%] text-start">
+              <p className="text-[15px] tracking-wide mt-4 text-black font-light min-h-[80px] max-w-[90%] text-start">
                 {item.description}
               </p>
               <Link
                 href={item.link}
-                className="mt-4 mainBg font-light text-white w-[fit-content] text-sm px-5 py-2"
+                className="mt-4 mainBg font-light text-white w-[fit-content] text-[15px] px-5 py-2"
               >
                 {item.btn}
               </Link>

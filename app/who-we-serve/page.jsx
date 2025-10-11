@@ -285,11 +285,11 @@ const expertise = () => {
                     decoding="async"
                   />
                   <div className="flex flex-col items-center">
-                    <span className="text-[#F0D769] font-['Open_Sans'] text-xl font-normal">
+                    <span className="text-black font-['Open_Sans'] text-xl font-semibold">
                       {testimonial.name}
                     </span>
                     <span
-                      className="text-[#133D66] text-sm sm:text-lg font-normal"
+                      className="text-black text-sm sm:text-lg font-light"
                       dangerouslySetInnerHTML={{ __html: testimonial.title }}
                     />
                     {testimonial.videoLink && (

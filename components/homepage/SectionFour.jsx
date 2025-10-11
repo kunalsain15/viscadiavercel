@@ -8,7 +8,7 @@ import "swiper/css/pagination";
 const SectionFour = () => {
   return (
     <div className="mb-8 sm:mb-20 mt-12 sm:px-0 px-6 bg-[#EEEEEE]">
-      <div className="2xl:max-w-[1400px] md:max-w-[87%] mx-auto pt-15">
+      <div className="2xl:max-w-[1400px] md:max-w-[87%] mx-auto pt-13">
         <Swiper
           spaceBetween={30}
           slidesPerView={1}
@@ -18,18 +18,18 @@ const SectionFour = () => {
           className="pb-10 min-h-[430px]"
         >
           <SwiperSlide className="h-full w-full dflex flex-col gap-6 justify-center items-center">
-            <i className="text-[18px] font-[300] text-center mainColor ">
+            <i className="text-[18.2px] font-[300] leading-6 text-center mainColor ">
               Viscadia brought additional dimensions to the existing forecast,
               which aided buy-in from our stakeholders. I needed someone to work
               alongside me, and they were the ideal partner
             </i>
             <img
-              className="h-[150px] w-[150px] rounded-full object-cover"
+              className="h-[150px] mt-3 w-[150px] rounded-full object-cover"
               src="./homeAssets/sectionFourSlider/Rob-Hernandez.webp"
               alt="Rob Hernandez"
             />
             <div>
-              <h2 className="text-[22px] font-bold text-center">
+              <h2 className="text-[23px] font-bold text-center">
                 Rob Hernandez
               </h2>
               <p className=" text-[#000000] font-light opacity-85 text-[14px] text-center">
@@ -59,7 +59,7 @@ const SectionFour = () => {
               alt="Irina Baramova"
             />
             <div>
-              <h2 className="text-[22px] opacity-85 font-bold text-center">
+              <h2 className="text-[23px] font-bold text-center">
                 Irina Baramova
               </h2>
               <p className=" text-[#000000] opacity-85 font-light text-[14px] text-center">
@@ -85,7 +85,7 @@ const SectionFour = () => {
               alt="Lorenz Muller"
             />
             <div>
-              <h2 className="text-[22px] font-bold text-center">
+              <h2 className="text-[23px] font-bold text-center">
                 Lorenz Muller
               </h2>
               <p className="max-w-[190px] text-[#000000] font-light opacity-85 text-[14px] text-center">
@@ -105,7 +105,7 @@ const SectionFour = () => {
               alt="Josh Franklin"
             />
             <div>
-              <h2 className="text-[22px] font-bold text-center">
+              <h2 className="text-[23px] font-bold text-center">
                 Josh Franklin
               </h2>
               <p className=" text-[#000000] font-light opacity-85 text-[14px] text-center">
@@ -134,7 +134,7 @@ const SectionFour = () => {
               alt="Sarah Yue"
             />
             <div>
-              <h2 className="text-[22px] font-bold text-center">Sarah Yue</h2>
+              <h2 className="text-[23px] font-bold text-center">Sarah Yue</h2>
               <p className="max-w-[190px] text-[#000000] font-light opacity-85 text-[14px] text-center">
                 {" "}
                 Associate Director

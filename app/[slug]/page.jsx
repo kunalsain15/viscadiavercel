@@ -35,40 +35,55 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
 
         {/* Meta */}
         <div className="mt-3 flex flex-wrap items-center gap-1 text-[17px] font-light text-neutral-600">
-          <span>{data?.date}</span>
+          <span className="text-black font-light">{data?.date}</span>
           <span className="h-4 bg-stone-400 w-[1px]" />
-          <span>Press Release</span>
+          <span className="text-black font-light">Press Release</span>
           <span className="h-4 bg-stone-400 w-[1px]" />
-          <span>{data?.duration}</span>
+          <span className="text-black font-light">{data?.duration}</span>
         </div>
 
         {/* Hero image */}
-        <div className="mt-6 overflow-hidden shadow-sm ">
-          <img
-            src={data?.img}
-            alt={data?.title}
-            className="h-auto w-full object-cover"
-          />
+        <div className="mt-6 overflow-hidden">
+          {data?.img ? (
+            <img
+              src={data.img}
+              alt={data.title || ""}
+              className="h-auto w-full shadow-sm object-cover"
+            />
+          ) : data?.imgone ? (
+            <img
+              src={data.imgone}
+              alt={data.title || ""}
+              className="h-[250px] mb-10 mx-auto block"
+            />
+          ) : (
+            <img
+              src={data.imgtwo}
+              alt={data.title || ""}
+              className="h-[150px] mb-10 mx-auto block"
+            />
+          )}
         </div>
+
         <h1 className="text-[26px] text-[#3452FF] font-light mt-4 leading-tight">
           {data?.titlethree}
         </h1>
         <article className="prose prose-neutral max-w-none md:prose-lg mt-3">
-          {data?.contenttwo.map((item, index) => {
-            return (
+          {Array.isArray(data?.contenttwo) &&
+            data.contenttwo.map((item, index) => (
               <div
                 key={index}
                 dangerouslySetInnerHTML={{ __html: item }}
-                className="mb-4 text-[14px] text-[#63666A] font-light"
+                className="mb-4 text-[16px] text-[#63666A] font-light"
               />
-            );
-          })}
+            ))}
         </article>
 
         <div className="mt-8">
-          <h2 className="text-[25px] font-light mb-4">About Viscadia</h2>
+          <h2 className="text-2xl font-light mb-4">{data?.aboutheader}</h2>
+
           <p
-            className="mb-4 text-[16px] text-stone-600 font-light"
+            className="mb-4 text-[16px] text-[#63666A] font-light"
             dangerouslySetInnerHTML={{ __html: data?.about }}
           ></p>
         </div>
@@ -97,31 +112,46 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
                 <p>
                   <a
                     href="mailto:media@viscadia.com"
-                    className=" text-blue-700 font-light"
+                    className=" text-[#3452FF] text-[16px] font-light"
                   >
                     info@viscadia.com
                   </a>
                 </p>
               </div>
-              <h3 className="text-[17px] text-stone-700 mt-4">
+              <h3 className="text-[16px] font-normal text-[#63666A] mt-4">
+                {/* <a
+                  href="mailto: info@viscadia.com"
+                  className=" text-[#3452FF] font-light"
+                >
+                  Viscadia
+                </a>{" "} */}
                 Viscadia | Forecasting Confidence
               </h3>
-              <div className="mt-3 space-y-1 text-sm text-neutral-700">
-                <p className="text-[16px] text-stone-700">
-                  Visit us on LinkedIn:
+              <div className="mt-3  text-sm text-neutral-700">
+                <p className="text-[16px] font-normal text-[#63666A]">
+                  Visit us on LinkedIn
                 </p>
                 <p>
-                  <a href="#" className="text-blue-700">
+                  <a
+                    href="https://www.linkedin.com/company/viscadia-inc-"
+                    className="text-[#3452FF] text-base underline"
+                  >
                     Linkdin
                   </a>
                 </p>
                 <p>
-                  <a href="#" className="text-blue-700">
+                  <a
+                    href="https://www.facebook.com/Viscadia"
+                    className="text-[#3452FF] text-base underline"
+                  >
                     Facebook
                   </a>
                 </p>
                 <p>
-                  <a href="#" className="text-blue-700">
+                  <a
+                    href="https://x.com/Viscadia"
+                    className="text-[#3452FF] text-base underline"
+                  >
                     Twitter
                   </a>
                 </p>

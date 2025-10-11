@@ -5,24 +5,24 @@ import axios from "axios";
 const page = () => {
   const [showevents, setShowEvents] = useState([]);
   const [loading, setLoading] = useState(true);
-  // useEffect(() => {
-  //   const showdata = async () => {
-  //     try {
-  //       const showAllevents = await axios.get(
-  //         "https://api.viscadia.com/api/v1/events"
-  //       );
-  //       setShowEvents(showAllevents?.data?.data || []);
-  //       console.log(showAllevents?.data?.data || []);
-  //     } catch (err) {
-  //       console.log(err);
-  //     } finally {
-  //       setTimeout(() => {
-  //         setLoading(false);
-  //       }, 1500);
-  //     }
-  //   };
-  //   showdata();
-  // }, []);
+  useEffect(() => {
+    const showdata = async () => {
+      try {
+        const showAllevents = await axios.get(
+          "https://api.viscadia.com/api/v1/events"
+        );
+        setShowEvents(showAllevents?.data?.data || []);
+        console.log(showAllevents?.data?.data || []);
+      } catch (err) {
+        console.log(err);
+      } finally {
+        setTimeout(() => {
+          setLoading(false);
+        }, 1500);
+      }
+    };
+    showdata();
+  }, []);
   const events = [
     {
       id: 1,
@@ -107,7 +107,7 @@ const page = () => {
         </div>
       </div>
       <div className="sm:mt-24 mt-6 mb-6 sm:mb-24">
-        {!loading ? (
+        {loading ? (
           <div className="flex justify-center items-center col-span-full py-20">
             <img
               src="/__Iphone-spinner-1.gif"

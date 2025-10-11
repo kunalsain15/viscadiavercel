@@ -60,7 +60,7 @@ import React from "react";
 const CharityWaterSection = () => {
   return (
     <section className="bg-white py-16">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-12 ">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9 ">
         {/* Left: Image */}
         <div className="w-full">
           <img

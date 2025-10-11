@@ -36,8 +36,13 @@ const SectionOne = () => {
         </div>
       </div>
 
-        <h3 className="text-[37px] font-light text-center mt-25">Forecasting specialists for the life sciences industry</h3>
-        <p className="text-[16px] font-light text-center mt-3">Providing critical overarching expertise across your cross-functional areas of need:</p>
+      <h3 className="text-[37px] font-light text-center mt-25">
+        Forecasting specialists for the life sciences industry
+      </h3>
+      <p className="text-[16px] font-light text-center mt-3">
+        Providing critical overarching expertise across your cross-functional
+        areas of need:
+      </p>
 
       <div className="min-h-[500px] flex items-center  py-8 2xl:max-w-[1440px] md:max-w-[85%] mx-auto">
         <div className="grid w-full grid-cols-3 gap-3 mt-7  mx-auto">

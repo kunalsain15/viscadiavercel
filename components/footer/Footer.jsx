@@ -4,17 +4,17 @@ import Link from "next/link";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#63666A] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-[90%]">
+    <footer className="bg-[#63666A] h-[330px] text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-13 py-8 w-[90%]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="flex flex-col items-center md:items-start">
-            <h2 className="text-[16px] font-light mb-5 sm:mb-4 font-arial">
+            <h2 className="text-[16px] pt-2 font-light mb-5 sm:mb-5 font-arial">
               Driving decisions one forecast at a time™.
             </h2>
             <div className="flex sm:space-x-4">
               <a
                 href="https://www.linkedin.com/company/viscadia-inc-/"
-                className="inline-block w-10 h-10 sm:w-10 sm:h-10" // ✅ equal size (40px)
+                className="inline-block w-10 h-10 sm:w-9 sm:h-9" // ✅ equal size (40px)
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -33,7 +33,7 @@ const Footer = () => {
               </a>
             </div>
 
-            <div className="mb-4 text-center md:text-left">
+            <div className="mb-5 text-center md:text-left">
               <Link
                 href="/contact-us"
                 className="text-[14px] font-light mt-6 sm:mt-6 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
@@ -46,12 +46,12 @@ const Footer = () => {
             </p>
           </div>
 
-          <div className="flex sm:space-y-0 space-y-6 justify-center gap-9 sm:gap-30">
+          <div className="flex sm:space-y-0 pt-2 space-y-6 justify-center gap-9 sm:gap-27">
             <div className="flex flex-col items-center md:items-start">
               <h2 className="text-2xl md:text-[21px] font-light mb-4 font-arial">
                 Useful Links
               </h2>
-              <ul className="space-y-3 text-center md:text-left">
+              <ul className="space-y-4 text-center md:text-left">
                 <li>
                   <Link
                     href="/case-studies/"
@@ -127,19 +127,19 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        <div className="mt-8 text-center">
+        <div className="mt-10 text-center">
           <p className="text-[12px] text-white font-arial font-light leading-relaxed">
             © 2025 Viscadia Inc. All Rights Reserved.
             <br className="block sm:hidden" /> {/* Line break only on mobile */}
             <a
               href="/privacy-policy"
-              className="text-white  underline sm:no-underline text-[12px] font-light ml-2"
+              className="text-white  underline sm:no-underline text-[13px] font-light ml-1"
             >
               Privacy Policy
             </a>{" "}
             <a
               href="/terms-of-use"
-              className="text-white  underline sm:no-underline text-[12px] font-light ml-2"
+              className="text-white  underline sm:no-underline text-[12px] font-light ml-1"
             >
               Terms of Use
             </a>
