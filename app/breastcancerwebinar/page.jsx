@@ -524,62 +524,119 @@ const page = () => {
             </h2>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 px-3 sm:px-0 mt-6 mb-48 justify-center">
-              {webinar.forecasting
-                ?.filter((person) => person.id)
-                .map((person) =>
-                  person.link ? (
-                    <Link key={person.id} href={person.link}>
-                      <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
-                        <div className="relative w-full h-[260px] group overflow-hidden">
-                          <img
-                            src={person.image}
-                            alt={person.name}
-                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                          />
-                          <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
-                            <p className="text-[14px] leading-4">
-                              {person.description}
-                            </p>
-                            {person.click && (
-                              <span className="mt-4 text-[14px]">
-                                {person.click}
-                              </span>
-                            )}
-                          </div>
-                        </div>
-                        <div className="mt-2 text-center">
-                          <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
-                            {person.name}
-                          </h2>
-                          <p className="text-black text-[14px] px-1 font-light">
-                            {person.role}
-                          </p>
-                        </div>
-                      </div>
-                    </Link>
-                  ) : (
-                    <div
-                      key={person.id}
-                      className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-default"
-                    >
-                      <div className="relative w-full h-[260px] group overflow-hidden">
-                        <img
-                          src={person.image}
-                          alt={person.name}
-                          className="w-full h-full object-cover"
-                        />
-                      </div>
-                      <div className="mt-2 text-center">
-                        <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
-                          {person.name}
-                        </h2>
-                        <p className="text-black text-[14px] px-1 font-light">
-                          {person.role}
-                        </p>
-                      </div>
+              {/* Satish K. Kauta */}
+              <Link href="/leadership-satish-k-kauta">
+                <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                  <div className="relative w-full h-[260px] group overflow-hidden">
+                    <img
+                      src="/casestudies/SKK-LinkedIn-1-1.webp"
+                      alt="Satish K. Kauta"
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                      <p className="text-[14px] leading-4">
+                        Satish is the Founder and CEO of Viscadia, with a career
+                        spanning more than 25 years in the life sciences
+                        industry. Having held forecasting leadership roles in
+                        global life science companies such as Pfizer and Abbvie,
+                        Satish also has deep experience in market research, new
+                        product planning, and business development.
+                      </p>
+                      <span className="mt-4 text-[14px]">
+                        Click to learn more{" "}
+                      </span>
                     </div>
-                  )
-                )}
+                  </div>
+                  <div className="mt-2 text-center">
+                    <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
+                      Satish K. Kauta
+                    </h2>
+                    <p className="text-black text-[14px] px-1 font-light">
+                      Founder & CEO
+                    </p>
+                  </div>
+                </div>
+              </Link>
+
+              {/* Shruti Gupta */}
+              {/* <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-default">
+                <div className="relative w-full h-[260px] group overflow-hidden">
+                  <img
+                    src="/webinars/Shruti-Gupta_WEB_large.jpg"
+                    alt="Shruti Gupta"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="mt-2 text-center">
+                  <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                    Shruti Gupta
+                  </h2>
+                  <p className="text-black text-[14px] px-1 font-light">
+                    Director, Viscadia India
+                  </p>
+                </div>
+              </div> */}
+
+              <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                <div className="relative w-full h-[260px] group overflow-hidden">
+                  <img
+                    src="/webinars/Shruti-Gupta_WEB_large.jpg"
+                    alt="Shruti Gupta"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                    <p className="text-[14px] leading-4">
+                      Shruti leads forecasting and commercial assessment teams
+                      in our New Delhi, India office. She has more than 13 years
+                      of analytical consulting experience for the pharmaceutical
+                      and biotech industry.
+                    </p>
+                    <span className="mt-4 text-[14px]">
+                      Click to learn more{" "}
+                    </span>
+                  </div>
+                </div>
+                <div className="mt-2 text-center">
+                  <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
+                    Shruti Gupta
+                  </h2>
+                  <p className="text-black text-[14px] px-1 font-light">
+                    Director, Viscadia India
+                  </p>
+                </div>
+              </div>
+
+              {/* Anindya Roy */}
+              <Link href="/leadership-anindya-roy">
+                <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                  <div className="relative w-full h-[260px] group overflow-hidden">
+                    <img
+                      src="/casestudies/anindya.webp"
+                      alt="Anindya Roy"
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                      <p className="text-[14px] leading-4">
+                        Anindya leads the forecasting and business strategy team
+                        in our Cambridge office. He has more than 15 years of
+                        analytical consulting experience for the pharmaceutical
+                        and biotechnology industry.
+                      </p>
+                      <span className="mt-4 text-[14px]">
+                        Click to learn more{" "}
+                      </span>
+                    </div>
+                  </div>
+                  <div className="mt-2 text-center">
+                    <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D]">
+                      Anindya Roy
+                    </h2>
+                    <p className="text-black text-[14px] px-1 font-light">
+                      principal
+                    </p>
+                  </div>
+                </div>
+              </Link>
             </div>
           </div>
         </div>

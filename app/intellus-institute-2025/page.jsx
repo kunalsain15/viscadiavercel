@@ -137,7 +137,7 @@ const page = () => {
       {events.map((event) => (
         <div key={event.id}>
           {/* Hero Section */}
-          <div className="relative sm:mb-0 mb-3 2xl:max-w-[1600px] mx-auto w-full  flex   flex-col-reverse lg:flex-row">
+          <div className="relative sm:mb-0 mb-3  2xl:max-w-[1800px] mx-auto w-full  flex   flex-col-reverse lg:flex-row">
             <div className="md:w-[69%] ">
               <div className="sm:absolute sm:p-0 p-4 top-32  flex-col items-start text-left  eventsbanner">
                 <img

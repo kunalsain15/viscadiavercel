@@ -50,8 +50,18 @@ function Leadership() {
         <div className="pb-6 pt-5 sm:pt-8 md:pb-8">
           <Link href="/leadership" className="inline-block group">
             <p className="text-base text-gray-600 font-light hover:text-gray-900 cursor-pointer transition-colors flex items-center">
-              <svg className="w-4 h-4 mr-1 transition-transform group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 19l-7-7 7-7" />
+              <svg
+                className="w-4 h-4 mr-1 transition-transform group-hover:-translate-x-1"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={1.5}
+                  d="M15 19l-7-7 7-7"
+                />
               </svg>
               Back
             </p>
@@ -73,17 +83,18 @@ function Leadership() {
             <p className="text-gray-600 font-light leading-relaxed text-base lg:text-lg">
               {leader.description}
             </p>
-            <div className="pt-4">
+            <div class="flex items-center">
               <a
-                href={leader.linkedIn}
+                href="https://www.linkedin.com/in/anindyaaroy"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 bg-[#0077B5] text-white rounded-lg hover:bg-[#006399] transition-colors font-light"
+                class="inline-block hover:opacity-80 transition-opacity"
               >
-                <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                </svg>
-                Connect on LinkedIn
+                <img
+                  src="/casestudies/linkedin.png"
+                  alt="LinkedIn Profile"
+                  class="h-8 w-auto"
+                />
               </a>
             </div>
           </div>
@@ -147,9 +158,9 @@ function Leadership() {
             {/* Business Expertise */}
             <div className="text-center space-y-4">
               <div className="flex justify-center mb-6">
-                <img 
-                  src={leader.imgone} 
-                  alt="Business Expertise" 
+                <img
+                  src={leader.imgone}
+                  alt="Business Expertise"
                   className="w-16 h-16 object-contain"
                 />
               </div>
@@ -169,9 +180,9 @@ function Leadership() {
             {/* Therapeutic Expertise */}
             <div className="text-center space-y-4">
               <div className="flex justify-center mb-6">
-                <img 
-                  src={leader.imgtwo} 
-                  alt="Therapeutic Expertise" 
+                <img
+                  src={leader.imgtwo}
+                  alt="Therapeutic Expertise"
                   className="w-16 h-16 object-contain"
                 />
               </div>
@@ -181,16 +192,18 @@ function Leadership() {
               <div className="space-y-2 text-gray-700">
                 <p className="text-base font-light">{leader.paraeighteen}</p>
                 <p className="text-base font-light">{leader.parathiryfive}</p>
-                <p className="text-base font-light">{leader.parathirtyfourtyone}</p>
+                <p className="text-base font-light">
+                  {leader.parathirtyfourtyone}
+                </p>
               </div>
             </div>
 
             {/* Education */}
             <div className="text-center space-y-4">
               <div className="flex justify-center mb-6">
-                <img 
-                  src={leader.imgthree} 
-                  alt="Education" 
+                <img
+                  src={leader.imgthree}
+                  alt="Education"
                   className="w-16 h-16 object-contain"
                 />
               </div>

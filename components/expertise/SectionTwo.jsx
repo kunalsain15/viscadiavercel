@@ -63,7 +63,7 @@ const SectionTwo = () => {
                   </p>
                 </div>
                 <Link
-                  href={"/models-and-platforms"}
+                  href={"/therapeutic-areas"}
                   className="mainBg border-0 font-light text-[14px]  w-[134px] h-[38px] flex justify-center items-center"
                 >
                   LEARN MORE

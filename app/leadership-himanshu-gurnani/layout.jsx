@@ -5,13 +5,13 @@ export const metadata = {
   description:
     "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market experience.",
   alternates: {
-    canonical: "https://viscadia.com/leadership-doug-wilson/",
+    canonical: "https://viscadia.com/leadership-doug-willson/",
   },
   openGraph: {
     title: "Doug Willson | Viscadia",
     description:
       "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market experience.",
-    url: "https://viscadia.com/leadership-doug-wilson/",
+    url: "https://viscadia.com/leadership-doug-willson/",
     siteName: "Viscadia",
     type: "article",
     images: [
