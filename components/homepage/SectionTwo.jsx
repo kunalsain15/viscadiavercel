@@ -16,7 +16,7 @@ const SectionTwo = () => {
         <div className="flex sm:px-9 flex-wrap justify-center gap-3 mt-9  mx-auto">
           <div className="h-[210px] w-full sm:w-[45%] md:w-[30%] items-center flex flex-col sm:justify-between">
             <div className="flex justify-center items-center flex-col">
-              <img
+              <img 
                 className="h-[80px] w-[80px] object-cover"
                 src="./homeAssets/Market-Research-Icon.png"
                 alt=""
