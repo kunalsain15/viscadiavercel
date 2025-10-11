@@ -107,7 +107,7 @@ export const pressReeaseData = [
       "<p>Mr. Martin commented, “I am delighted to join Viscadia at such an exciting time in the company’s evolution. The strategic landscape for the biopharma and MedTech ecosystem is dynamic, and it’s critical for firms in this space to have a trusted partner that can help them drive decisions through forecasting. As forecasting specialists, Viscadia offers unparalleled expertise. I look forward to developing outstanding relationships and delivering best-in-class forecasting solutions to companies in the life sciences industry.”</p>",
     ],
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting.  We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/Viscadia-Named-a-Vault-Top-Consulting-Firm-2025-1536x803.png",
