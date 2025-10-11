@@ -70,7 +70,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/view-2"
+                    href="/view"
                     className="text-white text-[16px] font-light"
                   >
                     Events
