@@ -133,7 +133,9 @@ const page = () => {
       },
     },
   ];
-
+  const scrollToForm = () => {
+    formRef.current?.scrollIntoView({ behavior: "smooth" }); // smooth scroll
+  };
   const slugify = (text) =>
     text
       .toString()
@@ -165,6 +167,7 @@ const page = () => {
                   impact of key trends and events on product adoption.
                 </p>
                 <button
+                  onClick={scrollToForm}
                   className="mt-6  cursor-pointer bg-[#BD302B] text-white font-sans font-light text-[18px] px-[23px] py-[7px] hover:bg-[#CF2E2E] transition-colors"
                   type="button"
                 >

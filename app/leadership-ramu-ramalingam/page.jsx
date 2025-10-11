@@ -10,7 +10,7 @@ const leaders = [
     role: "Principal",
     description:
       "Ramu joined Viscadia as Principal in March 2025. His career spans over 20 years as a life sciences business development leaders with experience in pharma R&D, clinical research and commercial operations. He is passionate about establishing and maintaining strong relationships with clients and delivering solutions that help them make critical strategic decisions.",
-    linkedIn: "linkedin.com/in/ramu-ramalingam-phd/",
+    linkedIn: "https://www.linkedin.com/in/ramu-ramalingam-phd/",
     paraone: "Experience",
     paratwo:
       "Prior to Viscadia, Mr. Ramalingam served as Vice President of Business Development at ACL Digital, where he was responsible for building commercial operations capabilities to secure new clients as well as grow existing relationships. Prior to ACL Digital, he was Vice President at Ontada, where he built strategic commercial plans to acquire new business for their real-world data solutions and Senior Vice President of US Sales at WNS Global Services. Mr. Ramalingam has also held data analytics, insights and forecasting leadership roles at Indegene and Schering Plough (now Merck). He holds a PhD in genetic engineering from Madurai Kamaraj University, an MS in Industrial Microbiology from the University of Madras, and an MBA in Finance from Rutgers University. ",
@@ -48,8 +48,7 @@ const leaders = [
     parathirtysix: "Forecast Modeling",
     parafive: "Market Research",
     paraone: "MBA, Finance",
-    paratwo:
-      "Rutgers University.",
+    paratwo: "Rutgers University.",
   },
 ];
 

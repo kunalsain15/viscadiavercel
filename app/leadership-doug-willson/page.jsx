@@ -14,7 +14,7 @@ const leaders = [
     paraone: "Experience",
     paratwo:
       "Doug specializes in early-stage commercial assessments, pre-launch and in-line forecasts, and market sizing studies for pharmaceuticals, biotechnology, medical devices, and diagnostics. Doug also possesses a strong background in business strategy and promotional analytics.",
-    parafour: "Prior to founding Viscadia, Satish held a variety of roles at:",
+    parafour: "Prior to Viscadia, Doug held a variety of leadership roles at:",
     parafive: "Ipsos Healthcare",
     parasix: "ZS Associates",
     paraseven: "Bell Falla",
@@ -180,17 +180,21 @@ function Leadership() {
           <p className="text-xl font-light">{leader.paratwnetyfour}</p>
           <p className="text-base text-[#000000] font-light ">
             {leader.paratwentytwo} <br />
-            <i className="text-[12px] font-light">
+            <i className="text-[14px] text-[#63666A] font-light">
               {leader.paratwentynineteen}
             </i>
           </p>
           <p className="text-base text-[#000000] font-light mt-8">
             {leader.paratwnetyseven} <br />
-            <i className="text-[12px] font-light">{leader.paratwentyeight}</i>
+            <i className="text-[14px] text-[#63666A] font-light">
+              {leader.paratwentyeight}
+            </i>
           </p>
           <p className="text-base text-[#000000] font-light mt-6">
             {leader.paratwentyfouty} <br />
-            <i className="text-[12px] font-light">{leader.paratwentyone}</i>
+            <i className="text-[14px] text-[#63666A] font-light">
+              {leader.paratwentyone}
+            </i>
           </p>
         </div>
       </div>

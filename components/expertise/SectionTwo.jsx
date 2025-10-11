@@ -43,7 +43,7 @@ const SectionTwo = () => {
                 </div>
                 <Link
                   href={"/forecasting-solutions"}
-                  className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+                  className="mainBg border-0 font-light text-[14px]  w-[134px] h-[38px] flex justify-center items-center"
                 >
                   LEARN MORE
                 </Link>
@@ -64,7 +64,7 @@ const SectionTwo = () => {
                 </div>
                 <Link
                   href={"/models-and-platforms"}
-                  className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+                  className="mainBg border-0 font-light text-[14px]  w-[134px] h-[38px] flex justify-center items-center"
                 >
                   LEARN MORE
                 </Link>
@@ -84,8 +84,8 @@ const SectionTwo = () => {
                   </p>
                 </div>
                 <Link
-                  href={"/cycle-support"}
-                  className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+                  href={"/who-we-serve"}
+                  className="mainBg border-0 font-light text-[14px]  w-[134px] h-[38px] flex justify-center items-center"
                 >
                   LEARN MORE
                 </Link>
@@ -99,12 +99,12 @@ const SectionTwo = () => {
           Ensure your forecasts are comprehensive, dynamic, and clear. <br />
           Driving decisions one forecast at a time™.
         </h3>
-          <Link
-                  href={"/contact-us"}
-                  className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center uppercase mt-8 font-light"
-                >
-                  Contact us
-                </Link>
+        <Link
+          href={"/contact-us"}
+          className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center uppercase mt-8 font-light"
+        >
+          Contact us
+        </Link>
       </div>
     </>
   );
