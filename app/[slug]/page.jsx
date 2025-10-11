@@ -43,27 +43,29 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
         </div>
 
         {/* Hero image */}
-        <div className="mt-6 overflow-hidden">
-          {data?.img ? (
-            <img
-              src={data.img}
-              alt={data.title || ""}
-              className="h-auto w-full shadow-sm object-cover"
-            />
-          ) : data?.imgone ? (
-            <img
-              src={data.imgone}
-              alt={data.title || ""}
-              className="h-[250px] mb-10 mx-auto block"
-            />
-          ) : (
-            <img
-              src={data.imgtwo}
-              alt={data.title || ""}
-              className="h-[150px] mb-10 mx-auto block"
-            />
-          )}
-        </div>
+        {(data?.img || data?.imgone || data?.imgtwo) && (
+          <div className="mt-6 overflow-hidden">
+            {data?.img ? (
+              <img
+                src={data.img}
+                alt={data.title || ""}
+                className="h-auto w-full shadow-sm object-cover"
+              />
+            ) : data?.imgone ? (
+              <img
+                src={data.imgone}
+                alt={data.title || ""}
+                className="h-[250px] mb-10 mx-auto block"
+              />
+            ) : (
+              <img
+                src={data.imgtwo}
+                alt={data.title || ""}
+                className="h-[150px] mb-10 mx-auto block"
+              />
+            )}
+          </div>
+        )}
 
         <h1 className="text-[26px] text-[#3452FF] font-light mt-4 leading-tight">
           {data?.titlethree}

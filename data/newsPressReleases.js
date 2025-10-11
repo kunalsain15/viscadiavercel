@@ -7,7 +7,7 @@ export const pressReeaseData = [
     titletwo:
       "Aparajit Ghosh Joins Viscadia as Principal, Head of Consulting and India Operations",
     date: "June 9, 2025",
-    duration: "2-minute",
+    duration: "2-minute read",
     contenttwo: [
       "<p><em>Arlington, Virginia June 9, 2025 </em> – Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, is pleased to announce the appointment of Aparajit Ghosh as Principal. Based in India, Aparajit will serve as the Head of Viscadia’s Consulting function and India operations, overseeing practice leadership, client engagement, and innovative product development initiatives.</p>",
       "<p>Aparajit is a seasoned healthcare and pharmaceuticals consulting leader, bringing over 15 years of forecasting experience. His expertise spans commercial forecasting, digital transformation, large-scale process outsourcing, and organizational enablement. Throughout his career, he has led impactful engagements for global pharmaceutical clients, delivering strategic insights that drive growth and operational excellence.</p>",
@@ -29,7 +29,7 @@ export const pressReeaseData = [
     titletwo:
       "Pharmaceutical Management Science Association Conference USA 2025",
     date: "April 28, 2025",
-    duration: "2-minute",
+
     content: [
       "<p>Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharmaceutical Management Science Association Conference taking place in Hollywood, FL from May 18-21.</p>",
     ],
@@ -40,7 +40,7 @@ export const pressReeaseData = [
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research to inform and drive the forecast, design and build custom models and platforms that create and integrate the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/PR-Inside_PMRC.png",
@@ -62,8 +62,9 @@ export const pressReeaseData = [
       "<p>Commenting on this presentation, Dr. Willson remarked, “Survey-based demand studies for pipeline products rarely provide good estimates of timing and order-of-entry effects. During this presentation, we will share new tools for modeling timing and order-of-entry that combine models based on secondary data with new metrics from survey-based demand research.”</p>",
       "<p>Viscadia will also host a booth on the exhibit floor. Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at PMRC EU. We look forward to welcoming our European colleagues to our booth to discuss how demand studies can inform forecast assumptions and drive better decision making.””</p>",
     ],
+    aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research to inform and drive the forecast, design and build custom models and platforms that create and integrate the forecast and provide ongoing cycle support to manage the forecasting process. To learn more,  <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/ramu-ramalingam-pr-large.png",
@@ -84,14 +85,16 @@ export const pressReeaseData = [
       "<p>Prior to Viscadia, Mr. Ramalingam served as Vice President of Business Development at ACL Digital, where he was responsible for building commercial operations capabilities to secure new clients as well as grow existing relationships. Prior to ACL Digital, he was Vice President at Ontada, where he built strategic commercial plans to acquire new business for their real-world data solutions and Senior Vice President of US Sales at WNS Global Services. Mr. Ramalingam has also held data analytics, insights and forecasting leadership roles at Indegene and Schering Plough (now Merck). He holds a PhD in genetic engineering from Madurai Kamaraj University, an MS in Industrial Microbiology from the University of Madras, and an MBA in Finance from Rutgers University. </p>",
       "<p>Mr. Ramalingam commented, “I am thrilled to join Viscadia at such an exciting time in the company’s evolution. I look forward to developing deep relationships with existing clients, growing new business and collaborating with the talented team at Viscadia to help life sciences companies drive decision-making through best-in-class forecasting solutions.”   </p>",
     ],
+    aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting.  We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/jim-martin-pr-lg-image.png",
     thumbnail:
       "./pressReleseImages/thumbnail/jim-martin-pr-thumbnail-530x384.png",
     title: "Jim Martin to Join Viscadia as Head of Client Development",
+    titletwo: "Jim Martin to Join Viscadia as Head of Client Development",
     date: "February 24, 2025",
     duration: "2-minute read",
     content: [
@@ -106,8 +109,9 @@ export const pressReeaseData = [
       "<p>Prior to Viscadia, Mr. Martin served as Senior Vice President at Ipsos Healthcare Advisory, where he was responsible for new business growth for North America. Prior to Ipsos, Mr. Martin was Senior Director of Business Development for Putnam Associates, a Biopharma Strategic Consulting company, where he was focused on maximizing client portfolio value and informing investment decisions for disease, asset and portfolio strategy. He holds an MBA from Thunderbird School of Global Management at Arizona State University and a Bachelor of Science in Foreign Service from Georgetown University.</p>",
       "<p>Mr. Martin commented, “I am delighted to join Viscadia at such an exciting time in the company’s evolution. The strategic landscape for the biopharma and MedTech ecosystem is dynamic, and it’s critical for firms in this space to have a trusted partner that can help them drive decisions through forecasting. As forecasting specialists, Viscadia offers unparalleled expertise. I look forward to developing outstanding relationships and delivering best-in-class forecasting solutions to companies in the life sciences industry.”</p>",
     ],
+    aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting.  We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/Viscadia-Named-a-Vault-Top-Consulting-Firm-2025-1536x803.png",
@@ -129,8 +133,9 @@ export const pressReeaseData = [
       "<p>Viscadia has secured a prominent position as the 10th top firm on the prestigious list of leading consulting firms in the APAC region, climbing from 16th in 2024.  Notably, the firm is ranked in the Top 10 on key categories such as firm culture, internal mobility, relationships with supervisors, compensation, satisfaction and selectivity, with each category representing a substantial increase in its ranking over 2024.</p>",
       "<p>Commenting on this recognition, Satish K. Kauta, Founder & CEO of Viscadia, shared his satisfaction, affirming, “Being recognized as a Vault Top Consulting Firm in the Asia Pacific Region once again for 2025 is a testament to our core values as well as our commitment to be an employer of choice. I am delighted that Viscadia has reached Top 10 status, achieving new heights in its rankings across all categories.  This acknowledgment reinforces our commitment to providing exceptional value to our clients and our colleagues globally.”</p>",
     ],
+    aboutheader: "About Viscadia",
     about:
-      "Viscadia is a leading global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support.  To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/Intellus-Worldwide-2025-Summit_-large-1536x803.png",
@@ -154,7 +159,7 @@ export const pressReeaseData = [
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support.  To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/PMRC_InBanner_Large-1536x803.png",
@@ -174,10 +179,10 @@ export const pressReeaseData = [
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
-    // img: "./pressReleseImages/Small-556x384.png",
+    // imgtwo: "./pressReleseImages/thumbnail/Small-556x384.png",
     thumbnail: "./pressReleseImages/thumbnail/Small-556x384.png",
     title:
       "Viscadia Named a Great Place to Work® in India for the Third Consecutive Year",
@@ -196,7 +201,7 @@ export const pressReeaseData = [
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     // img: "./pressReleseImages/Swiss-Announcement-Thumbnail1-555x384.png",
@@ -210,7 +215,7 @@ export const pressReeaseData = [
     duration: "3-minute read",
     content: [
       `<p><span data-contrast="auto">
-              Viscadia, a leading consulting firm specializing in forecasting and market research for the life sciences industry, is pleased to announce its expansion with the opening of a new office in Lucerne, Switzerland.</p>`,
+                Viscadia, a leading consulting firm specializing in forecasting and market research for the life sciences industry, is pleased to announce its expansion with the opening of a new office in Lucerne, Switzerland.</p>`,
       "<h3>Strengthening Global Reach </h3>",
       "<p>The new Swiss office will serve as the hub for Viscadia’s European operations. Lucerne’s central location, close to major pharmaceutical and biotechnology companies, combined with a highly educated and skilled workforce, makes it an ideal location for Viscadia’s continued expansion.</p>",
       `<p><span data-contrast="auto">“Our expansion into Switzerland reflects our global commitment to our clients by establishing operations in Europe’s leading life sciences market,” said Satish Kauta, Founder and CEO of Viscadia. “Our Lucerne office will allow us to grow our European client base, tap into local talent, and further strengthen our expertise in the European market.”</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:278}">&nbsp;</span></p>`,
@@ -225,7 +230,7 @@ export const pressReeaseData = [
 
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting.  We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     imgone: "./pmsa.png",
@@ -236,7 +241,7 @@ export const pressReeaseData = [
     titletwo: "Viscadia to Sponsor PMSA, May 5-8, 2024",
     content: [
       `<p>
-      Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation…</p>`,
+        Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation…</p>`,
       `<p>On May 6, a poster entitled, “Risk Modeling in Early-Stage Forecasts – A Machine Learning Approach” will be on display during the Welcome Reception and will be available for viewing throughout the conference. The poster was developed by Anindya Roy, a Principal with Viscadia.  Anindya has 15 years of experience in forecasting and analytics for the life sciences industry.</p>`,
       "<p>Commenting on this poster presentation, Anindya remarked, “Understanding risks and the range of potential outcomes is crucial for decision-making predicated on early-stage forecasts. The primary source of uncertainty in these forecasts is clinical uncertainty. Risk varies significantly by therapeutic categories, and the risk landscape at the product levels has also changed significantly over time. A novel, machine learning based approach that incorporates clinical risk objectively into these early-stage forecasts will go a long way towards making them more effective and actionable”.</p>",
       " <p>Viscadia will also host a booth (Booth 106-108) on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the life sciences forecasting ecosystem”.</p>",
@@ -244,7 +249,7 @@ export const pressReeaseData = [
     ],
     contenttwo: [
       `<p>
-      Washington, D.C., April 5, 2024—Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharmaceutical Management Science Association Conference taking place in Denver, CO from May 5-8.   Viscadia is a Gold Sponsor of the conference.</p>`,
+        Washington, D.C., April 5, 2024—Viscadia, a global consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharmaceutical Management Science Association Conference taking place in Denver, CO from May 5-8.   Viscadia is a Gold Sponsor of the conference.</p>`,
       `<p>On May 6, a poster entitled, “Risk Modeling in Early-Stage Forecasts – A Machine Learning Approach” will be on display during the Welcome Reception and will be available for viewing throughout the conference. The poster was developed by Anindya Roy, a Principal with Viscadia.  Anindya has 15 years of experience in forecasting and analytics for the life sciences industry.</p>`,
       "<p>Commenting on this poster presentation, Anindya remarked, “Understanding risks and the range of potential outcomes is crucial for decision-making predicated on early-stage forecasts. The primary source of uncertainty in these forecasts is clinical uncertainty. Risk varies significantly by therapeutic categories, and the risk landscape at the product levels has also changed significantly over time. A novel, machine learning based approach that incorporates clinical risk objectively into these early-stage forecasts will go a long way towards making them more effective and actionable”.</p>",
       " <p>Viscadia will also host a booth (Booth 106-108) on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the life sciences forecasting ecosystem”.</p>",
@@ -252,7 +257,7 @@ export const pressReeaseData = [
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
     mediacontact: "Media Contact:",
   },
   {
@@ -266,23 +271,23 @@ export const pressReeaseData = [
 
     content: [
       `<p>
-      Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through…<p>`,
+        Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through…<p>`,
       `<p>
-          On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
+            On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
       `<p>Commenting on this presentation, Dr. Willson remarked, “Today’s life sciences markets are increasingly competitive, and pipelines in many therapeutic areas are crowded with new products.  In these complex environments it is critical now more than ever to have robust demand assumptions driving product revenue forecasts.  We will discuss the different elements of demand research and forecasting in crowded markets”.</p>`,
       `<p>Viscadia will also host a booth on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia globally.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the European life sciences ecosystem”.</p>`,
     ],
     contenttwo: [
       `<p>
-      Washington, D.C., March 19, 2024—Viscadia, a premier global forecasting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharma Market Research Conference taking place in Munich, Germany from April 16-17.  Viscadia is a Gold Sponsor of the conference.<p>`,
+        Washington, D.C., March 19, 2024—Viscadia, a premier global forecasting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its participation in the Pharma Market Research Conference taking place in Munich, Germany from April 16-17.  Viscadia is a Gold Sponsor of the conference.<p>`,
       `<p>
-          On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
+            On April 16, Viscadia will host a presentation from Doug Willson, Ph.D. entitled, “When You Can’t See the Forest for the Trees – Demand Research and Forecasting in Markets with Crowded Pipelines” scheduled for 12:10 pm CET.  Dr. Willson is a Principal with Viscadia and has 30 years of experience in forecasting and analytics for the life sciences industry.</p>`,
       `<p>Commenting on this presentation, Dr. Willson remarked, “Today’s life sciences markets are increasingly competitive, and pipelines in many therapeutic areas are crowded with new products.  In these complex environments it is critical now more than ever to have robust demand assumptions driving product revenue forecasts.  We will discuss the different elements of demand research and forecasting in crowded markets”.</p>`,
       `<p>Viscadia will also host a booth on the exhibit floor.  Satish Kauta, Founder & CEO of Viscadia, commented, “We are delighted to have a strong presence at the conference as we enter the next phase of growth for Viscadia globally.  We look forward to welcoming colleagues to our booth and engaging stakeholders in the European life sciences ecosystem”.</p>`,
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
     mediacontact: "Media Contact:",
   },
   {
@@ -300,7 +305,7 @@ export const pressReeaseData = [
     ],
     contenttwo: [
       `<p>
-      Washington, D.C., February 26, 2024 – Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its recognition as a Vault Top Consulting Firm in the Asia Pacific Region for the year 2024.<p>`,
+        Washington, D.C., February 26, 2024 – Viscadia, a premier global management consulting firm renowned for empowering life sciences companies with clarity and confidence through forecasting, proudly announces its recognition as a Vault Top Consulting Firm in the Asia Pacific Region for the year 2024.<p>`,
       `<p>Vault, a leading authority in industry insights and intelligence, conducts surveys tailored to specific sectors, companies, and professions to provide comprehensive rankings and reviews. These reviews are essential for lateral hires and prospective graduates and leverage exclusive insider information from verified employees within the consulting industry. Vault’s annual surveys assess thousands of consulting professionals on key factors such as prestige, quality of life, and overall workplace satisfaction across diverse categories.</p>`,
       `<p>Viscadia has secured a prominent position as the 16th top firm on the prestigious list of leading consulting firms in the APAC region. It notably ranks 6th in the category of Best Consulting Firms in Asia-Pacific for Health & Wellness, 10th for Relationships with Supervisors, and 11th for Work/Life Balance.</p>`,
       `<p>Commenting on this recognition, Satish K. Kauta, Founder & CEO of Viscadia, shared his satisfaction, affirming, “Being recognized as a Vault Top Consulting Firm in the Asia Pacific Region for 2024 is a testament to our relentless pursuit of excellence in forecasting for the life sciences industry as well as being an employer of choice. This acknowledgment reinforces our commitment to providing exceptional value to our clients and our colleagues globally.”</p>`,
@@ -338,7 +343,7 @@ export const pressReeaseData = [
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a leading global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
     mediacontact: "Media Contact:",
   },
   {
@@ -372,7 +377,7 @@ export const pressReeaseData = [
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a leading global forecasting firm that empowers the life sciences industry by providing the optimal ingredients to achieve forecasting confidence. With a team of forecasting specialists and a commitment to excellence, we leverage our deep forecasting expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize your decision making through ongoing comprehensive cycle support. To learn more, <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
   {
     img: "./pressReleseImages/Inc-Best-In-Business-Small-2-1536x802.webp",
@@ -403,7 +408,7 @@ export const pressReeaseData = [
     ],
     aboutheader: "About Viscadia",
     about:
-      "Viscadia is a leading global forecasting firm that empowers the life sciences industry by providing the optimal ingredients to achieve forecasting confidence. With a team of forecasting specialists and a commitment to excellence, we leverage our deep forecasting expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize your decision making through ongoing comprehensive cycle support. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>..",
+      "Viscadia is a premier global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. We conduct market research that informs and drives the forecast, design and build custom models and platforms that create the forecast and provide ongoing cycle support to manage the forecasting process. To learn more, visit <a href='https://www.viscadia.com' target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a>.",
   },
 
   {
@@ -421,7 +426,7 @@ export const pressReeaseData = [
       `<p>Scott Omelianuk, editor-in-chief of Inc., says, “Inc. magazine is dedicated to showcasing America’s most dynamic businesses and the great things they do. The Best in Business awards shine a light on those that have gone above and beyond their original mission to make a social, environmental, or economic impact, benefiting those around them.”</p>`,
       `<p>Another testament to camaraderie at Viscadia is it being certified Great Place to Work (from Oct’22 to Oct’23). At Viscadia, leadership believes in creating an environment that is conducive to the growth and development of their employees. It strives to create a culture of trust, respect, and collaboration that allows its team members to reach their full potential. As one of the best healthcare consulting firms, receiving two prestigious recognitions, Great Place to Work-Certified™ and Inc.’s Best in Business is a testament to Viscadia’s commitment to making a positive impact within and outside its corporation, leaving no room for doubt about its corporate competence and commitment to giving back to society.</p>`,
       `<p><strong>ABOUT</strong> <strong>VISCADIA</strong></p>`,
-      `<p>Viscadia is a leading global forecasting firm specializing in <a href="https://bff.ola.mybluehost.me//expertise/forecasting-solutions/business-development-licensing/" target="_blank" rel="external noopener nofollow">pharma business development and licensing solutions</a>&nbsp;for the life sciences industry. We capitalize on decades of corporate and consulting pharmaceutical experience to design and build forecast models, platforms, and processes that are comprehensive, dynamic, and clear.</p>`,
+      `<p>Viscadia is a leading global forecasting firm specializing in <a href="https://bff.ola.mybluehost.me//expertise/forecasting-solutions/business-development-licensing/" target="_blank" style="color:blue" rel="external noopener nofollow">pharma business development and licensing solutions</a>&nbsp;for the life sciences industry. We capitalize on decades of corporate and consulting pharmaceutical experience to design and build forecast models, platforms, and processes that are comprehensive, dynamic, and clear.</p>`,
       `<p>For more information, visit <a href="https://www.linkedin.com/company/viscadia-inc" target="_blank" rel="noopener">LinkedIn</a></p>`,
       `<p><strong>ABOUT INC.</strong></p>`,
       `<p>The world’s most trusted business-media brand, Inc. offers entrepreneurs the knowledge, tools, connections, and community they need to build great companies. Its award-winning multiplatform content reaches more than 50 million people each month across a variety of channels including websites, newsletters, social media, podcasts, and print. Its prestigious Inc. 5000 list, produced every year since 1982, analyzes company data to recognize the fastest-growing privately held businesses in the United States. The global recognition that comes with inclusion in the 5000 gives the founders of the best businesses an opportunity to engage with an exclusive community of their peers; and the credibility that helps them drive sales and recruit talent. The associated Inc. 5000 Conference is part of a highly acclaimed portfolio of bespoke events produced by Inc.</p>`,
@@ -433,8 +438,8 @@ export const pressReeaseData = [
       `<p>Scott Omelianuk, editor-in-chief of Inc., says, “Inc. magazine is dedicated to showcasing America’s most dynamic businesses and the great things they do. The Best in Business awards shine a light on those that have gone above and beyond their original mission to make a social, environmental, or economic impact, benefiting those around them.”</p>`,
       `<p>Another testament to camaraderie at Viscadia is it being certified Great Place to Work (from Oct’22 to Oct’23). At Viscadia, leadership believes in creating an environment that is conducive to the growth and development of their employees. It strives to create a culture of trust, respect, and collaboration that allows its team members to reach their full potential. As one of the best healthcare consulting firms, receiving two prestigious recognitions, Great Place to Work-Certified™ and Inc.’s Best in Business is a testament to Viscadia’s commitment to making a positive impact within and outside its corporation, leaving no room for doubt about its corporate competence and commitment to giving back to society.</p>`,
       `<p><strong>ABOUT</strong> <strong>VISCADIA</strong></p>`,
-      `<p>Viscadia is a leading global forecasting firm specializing in <a href="https://bff.ola.mybluehost.me//expertise/forecasting-solutions/business-development-licensing/" target="_blank" rel="external noopener nofollow">pharma business development and licensing solutions</a>&nbsp;for the life sciences industry. We capitalize on decades of corporate and consulting pharmaceutical experience to design and build forecast models, platforms, and processes that are comprehensive, dynamic, and clear.</p>`,
-      `<p>For more information, visit <a href="https://www.linkedin.com/company/viscadia-inc" target="_blank" rel="noopener">LinkedIn</a></p>`,
+      `<p>Viscadia is a leading global forecasting firm that empowers the life sciences industry with clarity and confidence through forecasting. With a team of forecasting specialists and a commitment to excellence, we leverage our expertise to design and build custom models, execute market research to frame the business case and ask the right questions, and optimize decision-making through ongoing comprehensive cycle support. To learn more, visit <a href='https://www.viscadia.com' style="color:blue" target='_blank' rel='noopener noreferrer' style='color:#3452ff; font-wight:300; '>www.viscadia.com</a></p>`,
+      `<p>For more information, visit <a href="https://www.linkedin.com/company/viscadia-inc" style="color:blue" target="_blank" rel="noopener">LinkedIn</a></p>`,
       `<p><strong>ABOUT INC.</strong></p>`,
       `<p>The world’s most trusted business-media brand, Inc. offers entrepreneurs the knowledge, tools, connections, and community they need to build great companies. Its award-winning multiplatform content reaches more than 50 million people each month across a variety of channels including websites, newsletters, social media, podcasts, and print. Its prestigious Inc. 5000 list, produced every year since 1982, analyzes company data to recognize the fastest-growing privately held businesses in the United States. The global recognition that comes with inclusion in the 5000 gives the founders of the best businesses an opportunity to engage with an exclusive community of their peers; and the credibility that helps them drive sales and recruit talent. The associated Inc. 5000 Conference is part of a highly acclaimed portfolio of bespoke events produced by Inc.</p>`,
     ],
