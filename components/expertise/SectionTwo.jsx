@@ -4,7 +4,7 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <>
-      <div className="md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex my-10">
+      <div className="banner1293 md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex my-10">
         <div className="w-[50%] min-h-[200px] px-6">
           <h3 className="mainColor text-[33px] leading-[35px] font-light">
             We help reduce the analytical burden and anxiety of developing,

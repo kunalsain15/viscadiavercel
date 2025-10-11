@@ -441,3 +441,14 @@ body {
     margin-top: 0px;
   }
 }
+
+
+@media (max-width : 1280px) {
+  .banner1293{
+    max-width: 97%;
+    height: 80%;
+  }
+  .bannerHeight1293 {
+    height: 440px;
+  }
+}
