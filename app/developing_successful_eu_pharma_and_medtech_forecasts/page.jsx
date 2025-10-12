@@ -152,71 +152,6 @@ const page = () => {
   return (
     <div>
       <style jsx>{`
-        .safari-flex-wrap {
-          display: -webkit-box;
-          display: -webkit-flex;
-          display: -ms-flexbox;
-          display: flex;
-          -webkit-flex-wrap: wrap;
-          -ms-flex-wrap: wrap;
-          flex-wrap: wrap;
-        }
-
-        .safari-flex-col-reverse {
-          -webkit-box-orient: vertical;
-          -webkit-box-direction: reverse;
-          -webkit-flex-direction: column-reverse;
-          -ms-flex-direction: column-reverse;
-          flex-direction: column-reverse;
-        }
-
-        .safari-group-hover\:scale-110:hover {
-          -webkit-transform: scale(1.1);
-          -ms-transform: scale(1.1);
-          transform: scale(1.1);
-        }
-
-        .safari-transition {
-          -webkit-transition: all 0.5s ease;
-          -moz-transition: all 0.5s ease;
-          -o-transition: all 0.5s ease;
-          transition: all 0.5s ease;
-        }
-
-        .spin-slow {
-          -webkit-animation: spin 1.5s linear infinite;
-          -moz-animation: spin 1.5s linear infinite;
-          -o-animation: spin 1.5s linear infinite;
-          animation: spin 1.5s linear infinite;
-        }
-
-        @-webkit-keyframes spin {
-          from {
-            -webkit-transform: rotate(0deg);
-          }
-          to {
-            -webkit-transform: rotate(360deg);
-          }
-        }
-
-        @-moz-keyframes spin {
-          from {
-            -moz-transform: rotate(0deg);
-          }
-          to {
-            -moz-transform: rotate(360deg);
-          }
-        }
-
-        @-o-keyframes spin {
-          from {
-            -o-transform: rotate(0deg);
-          }
-          to {
-            -o-transform: rotate(360deg);
-          }
-        }
-
         @keyframes spin {
           from {
             transform: rotate(0deg);
@@ -224,6 +159,10 @@ const page = () => {
           to {
             transform: rotate(360deg);
           }
+        }
+
+        .spin-slow {
+          animation: spin 1.5s linear infinite;
         }
 
         .scrollbar-hide {
@@ -234,34 +173,103 @@ const page = () => {
           display: none;
         }
 
-        /* Safari specific fixes */
-        @supports (-webkit-appearance: none) {
-          .unpakingwebinar {
-            -webkit-box-flex: 1;
-            -webkit-flex: 1;
-            -ms-flex: 1;
-            flex: 1;
-          }
+        .group {
+          position: relative;
+        }
 
-          .group {
-            position: relative;
-          }
+        .group-hover\:opacity-100:hover {
+          opacity: 1 !important;
+        }
 
-          .group-hover\:opacity-100:hover {
-            opacity: 1 !important;
-          }
+        .group-hover\:scale-110:hover img {
+          transform: scale(1.1);
+        }
 
-          .group-hover\:scale-110:hover img {
-            -webkit-transform: scale(1.1);
-            transform: scale(1.1);
+        .image-container {
+          position: relative;
+          width: 100%;
+          height: 260px;
+          overflow: hidden;
+        }
+
+        .image-container img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform 0.5s ease;
+        }
+
+        .image-overlay {
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background-color: rgba(189, 48, 43, 0.7);
+          color: white;
+          padding: 1.5rem;
+          opacity: 0;
+          transition: opacity 0.5s ease;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        }
+
+        .image-container:hover .image-overlay {
+          opacity: 1;
+        }
+
+        .image-container:hover img {
+          transform: scale(1.1);
+        }
+
+        .flex-row-reverse {
+          display: flex !important;
+          flex-direction: row-reverse !important;
+          gap: 2rem;
+        }
+
+        @media (max-width: 768px) {
+          .flex-row-reverse {
+            flex-direction: column-reverse !important;
+            gap: 1rem;
           }
+        }
+
+        .text-section {
+          flex: 0 0 auto;
+          min-width: 0;
+        }
+
+        .image-section {
+          flex: 0 0 auto;
+          width: auto;
+        }
+
+        .flex-between {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+
+        @media (max-width: 640px) {
+          .flex-between {
+            flex-direction: column;
+          }
+        }
+
+        .flex-wrap-center {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 2.5rem;
         }
       `}</style>
 
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
-          <div className="safari-flex-col-reverse flex sm:flex-row mt-20 2xl:max-w-[2100px] mx-auto">
-            <div className="xl:mb-0 mb-3 unpakingwebinar md:max-w-[330px] lg:max-w-[525px] xl:max-w-[640px]">
+          <div className="flex-row-reverse mt-20 2xl:max-w-[2100px] mx-auto">
+            <div className="text-section xl:mb-0 mb-3 md:max-w-[330px] lg:max-w-[525px] xl:max-w-[640px] px-4 sm:px-0">
               <h2 className="text-xl md:text-[24px] font-light leading-8 lg:leading-9 mb-4">
                 {webinar.title}
               </h2>
@@ -269,7 +277,7 @@ const page = () => {
                 {webinar.titlethree}
               </p>
             </div>
-            <div className="flex-shrink-0">
+            <div className="image-section px-4 sm:px-0">
               <img
                 src={webinar.image || webinar.bgimageone}
                 alt={webinar.title}
@@ -284,14 +292,12 @@ const page = () => {
               className="w-full block sm:hidden"
             />
             <section
-              key={webinar.id}
               className="relative sm:min-h-[350px] h-[280px] bg-white bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
               style={{
                 backgroundImage: `url(${webinar.about?.image})`,
-                backgroundAttachment: "fixed",
               }}
             >
-              <div className="container mx-auto px-6 sm:px-0 py-12 md:py-16">
+              <div className="container mx-auto px-6 sm:px-0 py-12 md:py-16 w-full">
                 <div className="max-w-2xl ml-auto text-left">
                   <h2 className="text-white text-[18px] sm:text-[32px] font-light leading-tight">
                     {webinar.about?.title}
@@ -304,7 +310,7 @@ const page = () => {
                       >
                         <img
                           src="/webinars/check-removebg-preview.png"
-                          className="w-10 h-10 mr-3 sm:block hidden"
+                          className="w-10 h-10 mr-3 sm:block hidden flex-shrink-0"
                           alt="check"
                         />
                         <span className="text-[12px] sm:text-[14px]">
@@ -318,7 +324,7 @@ const page = () => {
             </section>
           </div>
 
-          <div className="webinarvideo mt-[20px] mb-[30px] text-center">
+          <div className="webinarvideo mt-[20px] mb-[30px] text-center px-4 sm:px-0">
             <h2 className="text-black text-[18px] sm:text-[34px] font-light">
               {webinar.webinarVideo.text}
             </h2>
@@ -328,7 +334,7 @@ const page = () => {
             {webinar.webinarVideo.image ? (
               <img
                 src={webinar.webinarVideo.image}
-                className="w-[731px] sm:h-[481px] px-3 h-[200px] mx-auto cursor-pointer hover:opacity-80 transition-opacity"
+                className="w-full sm:w-[731px] sm:h-[481px] px-3 h-[200px] mx-auto cursor-pointer hover:opacity-80 transition-opacity"
                 alt={webinar.webinarVideo.alt}
                 onClick={() => setIsOpen(true)}
               />
@@ -336,12 +342,14 @@ const page = () => {
 
             {/* Popup Form */}
             {isOpen && (
-              <div className="w-full h-full fixed top-0 left-0 z-50 flex justify-center items-center">
+              <div className="w-full h-full fixed top-0 left-0 z-50 flex justify-center items-center bg-black bg-opacity-50">
                 <div className="h-[600px] max-h-[96vh] overflow-y-auto scrollbar-hide relative w-[90%] max-w-[560px] bg-white shadow-lg rounded-lg p-4 sm:p-8 flex flex-col items-center mx-4">
-                  <i
+                  <button
                     onClick={() => setIsOpen(false)}
-                    className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full z-10"
-                  ></i>
+                    className="absolute top-2 right-2 bg-black text-white h-[25px] w-[25px] flex justify-center items-center rounded-full hover:bg-gray-800 transition z-10"
+                  >
+                    ✕
+                  </button>
 
                   <form
                     className="w-full px-2 sm:px-6 space-y-4 sm:space-y-6 mt-4"
@@ -382,8 +390,9 @@ const page = () => {
                                 <img
                                   src="/webinars/caution.png"
                                   alt="error"
+                                  className="w-4 h-4"
                                 />
-                                <p className="pt-1">{errors.firstName}</p>
+                                <p>{errors.firstName}</p>
                               </div>
                             )}
                           </div>
@@ -415,8 +424,9 @@ const page = () => {
                                 <img
                                   src="/webinars/caution.png"
                                   alt="error"
+                                  className="w-4 h-4"
                                 />
-                                <p className="pt-1">{errors.lastName}</p>
+                                <p>{errors.lastName}</p>
                               </div>
                             )}
                           </div>
@@ -443,8 +453,12 @@ const page = () => {
                       />
                       {errors.email && (
                         <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
-                          <img src="/webinars/caution.png" alt="error" />
-                          <p className="pt-1">{errors.email}</p>
+                          <img
+                            src="/webinars/caution.png"
+                            alt="error"
+                            className="w-4 h-4"
+                          />
+                          <p>{errors.email}</p>
                         </div>
                       )}
                     </div>
@@ -468,8 +482,12 @@ const page = () => {
                       />
                       {errors.company && (
                         <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
-                          <img src="/webinars/caution.png" alt="error" />
-                          <p className="pt-1">{errors.company}</p>
+                          <img
+                            src="/webinars/caution.png"
+                            alt="error"
+                            className="w-4 h-4"
+                          />
+                          <p>{errors.company}</p>
                         </div>
                       )}
                     </div>
@@ -495,8 +513,12 @@ const page = () => {
                       />
                       {errors.phoneNumber && (
                         <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
-                          <img src="/webinars/caution.png" alt="error" />
-                          <p className="pt-1">{errors.phoneNumber}</p>
+                          <img
+                            src="/webinars/caution.png"
+                            alt="error"
+                            className="w-4 h-4"
+                          />
+                          <p>{errors.phoneNumber}</p>
                         </div>
                       )}
                     </div>
@@ -540,20 +562,19 @@ const page = () => {
             <h2 className="text-black text-[18px] text-center sm:text-[34px] font-light mb-6">
               {webinar.forecasting[0].header}
             </h2>
-            <div className="safari-flex-wrap px-3 sm:px-0 justify-center gap-10 mb-2 sm:mb-48">
+            <div className="flex-wrap-center mb-2 sm:mb-48">
               {webinar.forecasting
                 ?.filter((person) => person.id)
                 .map((person) =>
                   person.link ? (
                     <Link key={person.id} href={person.link}>
                       <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
-                        <div className="group relative w-full h-[260px] overflow-hidden">
+                        <div className="group image-container">
                           <img
                             src={person.image}
                             alt={person.name}
-                            className="w-full h-full object-cover safari-transition"
                           />
-                          <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 safari-transition flex flex-col justify-between">
+                          <div className="image-overlay">
                             <p className="text-[14px] leading-4">
                               {person.description}
                             </p>
@@ -579,11 +600,10 @@ const page = () => {
                       key={person.id}
                       className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-default"
                     >
-                      <div className="relative w-full h-[260px] group overflow-hidden">
+                      <div className="image-container">
                         <img
                           src={person.image}
                           alt={person.name}
-                          className="w-full h-full object-cover"
                         />
                       </div>
                       <div className="mt-2 text-center">
@@ -604,11 +624,13 @@ const page = () => {
 
       {isConfirmationOpen && (
         <div className="h-full w-full fixed top-0 left-0 bg-[#00000080] z-50 flex justify-center items-center">
-          <div className="relative w-[560px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
-            <i
+          <div className="relative w-[90%] sm:w-[560px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center mx-4">
+            <button
               onClick={() => setIsConfirmationOpen(false)}
-              className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full z-10"
-            ></i>
+              className="absolute top-2 right-2 bg-black text-white h-[25px] w-[25px] flex justify-center items-center rounded-full hover:bg-gray-800 transition z-10"
+            >
+              ✕
+            </button>
             <h2
               className="text-[#bd302b] mb-2 text-center font-light text-[32px] leading-[39px] font-roboto"
               style={{ textShadow: "0px 0px 0px rgba(2, 2, 2, 0.23)" }}
@@ -616,7 +638,7 @@ const page = () => {
               To watch the video, please <br /> submit the form below:
             </h2>
 
-            <div className="bg-[#e0ffc7] border border-[#b4d39b] w-[500px] p-6 mx-auto flex flex-col items-center">
+            <div className="bg-[#e0ffc7] border border-[#b4d39b] w-full sm:w-[500px] p-6 mx-auto flex flex-col items-center mt-4">
               <p className="text-[#63666A] text-base font-light mb-4 text-center">
                 Thank you for submitting.
               </p>
