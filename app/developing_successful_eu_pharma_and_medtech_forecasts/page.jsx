@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { API_ENDPOINTS } from "@/endpoint";
+
 const page = () => {
   const formRef = useRef(null);
   const [loading, setLoading] = useState(false);
@@ -49,6 +50,7 @@ const page = () => {
 
     setErrors((prev) => ({ ...prev, [name]: errorMsg }));
   };
+  
   const handleSubmit = async (e) => {
     e.preventDefault();
 
@@ -83,8 +85,9 @@ const page = () => {
       setLoading(false);
     }
   };
+  
   const scrollToForm = () => {
-    formRef.current?.scrollIntoView({ behavior: "smooth" }); // smooth scroll
+    formRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
   const webinars = [
@@ -106,14 +109,13 @@ const page = () => {
       },
       forecasting: [
         { header: "Speaker" },
-
         {
           id: 1,
           image: "/casestudies/doug.webp",
           name: "Doug Willson",
           role: "Principal",
           description:
-            "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
+            "Douglas "Doug" Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
           click: "Click to learn more >",
           link: "/leadership-doug-willson",
         },
@@ -123,7 +125,7 @@ const page = () => {
           name: "Rajat Parmar",
           role: "Associate Principal",
           description:
-            "Rajat leads Viscadia’s European office in Lucerne, Switzerland, bringing over 8 years of expertise in forecasting, market research, and financial modelling in the life sciences industry.",
+            "Rajat leads Viscadia's European office in Lucerne, Switzerland, bringing over 8 years of expertise in forecasting, market research, and financial modelling in the life sciences industry.",
           click: "Click to learn more >",
           link: "/leadership-rajat-parmar",
         },
@@ -136,22 +138,49 @@ const page = () => {
     },
   ];
 
-  const slugify = (text) =>
-    text
-      .toString()
-      .toLowerCase()
-      .replace(/\s+/g, "-")
-      .replace(/[^\w-]+/g, "")
-      .replace(/--+/g, "-")
-      .replace(/^-+/, "")
-      .replace(/-+$/, "");
-
   return (
     <div>
+      {/* Add global Safari fixes */}
+      <style jsx global>{`
+        * {
+          -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+        }
+        
+        /* Fix Safari flex shrink issues */
+        img {
+          flex-shrink: 0;
+          max-width: 100%;
+          height: auto;
+        }
+        
+        /* Ensure proper rendering in Safari */
+        .safari-flex-fix {
+          display: -webkit-box;
+          display: -webkit-flex;
+          display: -ms-flexbox;
+          display: flex;
+        }
+        
+        /* Fix background image rendering in Safari */
+        .safari-bg-fix {
+          -webkit-background-size: cover;
+          background-size: cover;
+          background-position: right top;
+        }
+        
+        @media (min-width: 640px) {
+          .safari-bg-fix {
+            background-position: left top;
+          }
+        }
+      `}</style>
+
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
-          <div className="flex 2xl:max-w-[2100px] mx-auto flex-col-reverse sm:flex-row mt-20">
-            <div className=" xl:mb-0 mb-3 unpakingwebinar md:max-w-[330px] lg:max-w-[525px]  xl:max-w-[640px] ">
+          {/* Fixed hero section with explicit flex properties */}
+          <div className="safari-flex-fix 2xl:max-w-[2100px] mx-auto flex-col-reverse sm:flex-row mt-20 items-start">
+            <div className="xl:mb-0 mb-3 unpakingwebinar w-full sm:w-auto md:max-w-[330px] lg:max-w-[525px] xl:max-w-[640px] flex-shrink-0 px-4 sm:px-0">
               <h2 className="text-xl md:text-[24px] font-light leading-8 lg:leading-9 mb-4">
                 {webinar.title}
               </h2>
@@ -159,11 +188,11 @@ const page = () => {
                 {webinar.titlethree}
               </p>
             </div>
-            <div>
+            <div className="w-full sm:w-auto flex-shrink-0">
               <img
                 src={webinar.image || webinar.bgimageone}
                 alt={webinar.title}
-                className="w-full h-full sm:border-none border-2 border-gray-200 "
+                className="w-full h-auto sm:border-none border-2 border-gray-200"
               />
             </div>
           </div>
@@ -172,29 +201,35 @@ const page = () => {
             <img
               src="/webinars/pharmacysite.png"
               className="w-full block sm:hidden"
+              alt="pharmacy"
             />
+            {/* Fixed background section with explicit height and positioning */}
             <section
               key={webinar.id}
-              className="relative sm:min-h-[350px] h-[280px] bg-white bg-cover bg-no-repeat bg-right-top sm:bg-left-top flex items-center"
-              style={{ backgroundImage: `url(${webinar.about?.image})` }}
+              className="safari-bg-fix relative min-h-[280px] sm:min-h-[350px] bg-white bg-no-repeat safari-flex-fix items-center"
+              style={{ 
+                backgroundImage: `url(${webinar.about?.image})`,
+                backgroundSize: 'cover',
+                backgroundPosition: 'right top'
+              }}
             >
-              <div className="container mx-auto px-6 sm:px-0 py-12 md:py-16">
+              <div className="container mx-auto px-6 sm:px-0 py-12 md:py-16 w-full">
                 <div className="max-w-2xl ml-auto text-left">
                   <h2 className="text-white text-[18px] sm:text-[32px] font-light leading-tight">
                     {webinar.about?.title}
                   </h2>
-                  <ul className="mt-6 space-y-5 ">
+                  <ul className="mt-6 space-y-5">
                     {webinar.about?.points?.map((point, idx) => (
                       <li
                         key={idx}
-                        className="flex items-center text-white font-light text-base leading-snug"
+                        className="safari-flex-fix items-start text-white font-light text-base leading-snug"
                       >
                         <img
                           src="/webinars/check-removebg-preview.png"
-                          className=" w-10 h-10 mr-3 sm:block hidden"
+                          className="w-10 h-10 mr-3 sm:block hidden flex-shrink-0"
                           alt="check"
                         />
-                        <span className="text-[12px] sm:text-[14px]">
+                        <span className="text-[12px] sm:text-[14px] flex-1">
                           {point}
                         </span>
                       </li>
@@ -215,15 +250,16 @@ const page = () => {
             {webinar.webinarVideo.image ? (
               <img
                 src={webinar.webinarVideo.image}
-                className="w-[731px] sm:h-[481px] px-3 h-[200px] mx-auto cursor-pointer"
+                className="w-full max-w-[731px] sm:h-[481px] px-3 h-[200px] mx-auto cursor-pointer"
                 alt={webinar.webinarVideo.alt}
                 onClick={() => setIsOpen(true)}
               />
             ) : null}
+            
             {/* Popup Form */}
             {isOpen && (
-              <div className="w-full h-full fixed top-0 left-0 z-50 flex justify-center items-center ">
-                <div className="h-[600px] max-h-[96vh] overflow-y-auto scrollbar-hide relative w-[90%] max-w-[560px] bg-white shadow-lg rounded-lg p-4 sm:p-8 flex flex-col items-center mx-4">
+              <div className="w-full h-full fixed top-0 left-0 z-50 safari-flex-fix justify-center items-center bg-black bg-opacity-50">
+                <div className="h-[600px] max-h-[96vh] overflow-y-auto scrollbar-hide relative w-[90%] max-w-[560px] bg-white shadow-lg rounded-lg p-4 sm:p-8 safari-flex-fix flex-col items-center mx-4">
                   <style jsx>{`
                     .scrollbar-hide {
                       -ms-overflow-style: none;
@@ -235,7 +271,7 @@ const page = () => {
                   `}</style>
                   <i
                     onClick={() => setIsOpen(false)}
-                    className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
+                    className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] safari-flex-fix justify-center items-center rounded-full"
                   ></i>
 
                   <form
@@ -251,7 +287,7 @@ const page = () => {
                         <label className="block text-left text-black font-medium mb-1">
                           Name <span className="text-red-600">*</span>
                         </label>
-                        <div className="flex flex-col sm:flex-row gap-3 sm:gap-6">
+                        <div className="safari-flex-fix flex-col sm:flex-row gap-3 sm:gap-6">
                           {/* First Name */}
                           <div className="w-full">
                             <input
@@ -268,19 +304,19 @@ const page = () => {
                                   : "border-gray-300"
                               }`}
                             />
-                            <div className="flex justify-start">
+                            <div className="safari-flex-fix justify-start">
                               <span className="text-gray-500 mt-1 text-sm">
                                 First
                               </span>
                             </div>
                             {errors.firstName && (
-                              <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                              <div className="safari-flex-fix items-center gap-2 mt-1 text-red-600 text-sm">
                                 <img
                                   src="/webinars/caution.png"
                                   alt="error"
-                                  className=""
+                                  className="flex-shrink-0"
                                 />
-                                <p className="pt-1"> {errors.firstName}</p>
+                                <p className="pt-1">{errors.firstName}</p>
                               </div>
                             )}
                           </div>
@@ -301,20 +337,20 @@ const page = () => {
                                   : "border-gray-300"
                               }`}
                             />
-                            <div className="flex mt-1 justify-start">
+                            <div className="safari-flex-fix mt-1 justify-start">
                               <span className="text-gray-500 text-sm">
                                 Last
                               </span>
                             </div>
 
                             {errors.lastName && (
-                              <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                              <div className="safari-flex-fix items-center gap-2 mt-1 text-red-600 text-sm">
                                 <img
                                   src="/webinars/caution.png"
                                   alt="error"
-                                  className=""
+                                  className="flex-shrink-0"
                                 />
-                                <p className="pt-1"> {errors.lastName}</p>
+                                <p className="pt-1">{errors.lastName}</p>
                               </div>
                             )}
                           </div>
@@ -340,11 +376,11 @@ const page = () => {
                         }`}
                       />
                       {errors.email && (
-                        <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                        <div className="safari-flex-fix items-center gap-2 mt-1 text-red-600 text-sm">
                           <img
                             src="/webinars/caution.png"
                             alt="error"
-                            className=""
+                            className="flex-shrink-0"
                           />
                           <p className="pt-1">{errors.email}</p>
                         </div>
@@ -369,13 +405,13 @@ const page = () => {
                         }`}
                       />
                       {errors.company && (
-                        <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                        <div className="safari-flex-fix items-center gap-2 mt-1 text-red-600 text-sm">
                           <img
                             src="/webinars/caution.png"
                             alt="error"
-                            className=""
+                            className="flex-shrink-0"
                           />
-                          <p className="pt-1"> {errors.company}</p>
+                          <p className="pt-1">{errors.company}</p>
                         </div>
                       )}
                     </div>
@@ -400,21 +436,21 @@ const page = () => {
                         }`}
                       />
                       {errors.phoneNumber && (
-                        <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                        <div className="safari-flex-fix items-center gap-2 mt-1 text-red-600 text-sm">
                           <img
                             src="/webinars/caution.png"
                             alt="error"
-                            className=""
+                            className="flex-shrink-0"
                           />
-                          <p className="pt-1"> {errors.phoneNumber}</p>
+                          <p className="pt-1">{errors.phoneNumber}</p>
                         </div>
                       )}
                     </div>
 
-                    <div className="flex justify-center">
+                    <div className="safari-flex-fix justify-center">
                       <button
                         type="submit"
-                        className="bg-[#BD302B] text-white px-8 py-2 rounded hover:bg-[#972622] transition duration-300 flex items-center justify-center"
+                        className="bg-[#BD302B] text-white px-8 py-2 rounded hover:bg-[#972622] transition duration-300 safari-flex-fix items-center justify-center"
                         disabled={loading}
                       >
                         {loading ? (
@@ -424,49 +460,12 @@ const page = () => {
                             viewBox="0 0 100 101"
                             xmlns="http://www.w3.org/2000/svg"
                           >
-                            {/* Outer circle transparent */}
                             <path
-                              d="M100 50.5908C100 78.2051 77.6142
-                                      100.591 50 100.591C22.3858 100.591
-                                      0 78.2051 0 50.5908C0 22.9766 22.3858
-                                      0.59082 50 0.59082C77.6142 0.59082
-                                      100 22.9766 100 50.5908ZM9.08144
-                                      50.5908C9.08144 73.1895 27.4013
-                                      91.5094 50 91.5094C72.5987 91.5094
-                                      90.9186 73.1895 90.9186
-                                      50.5908C90.9186 27.9921 72.5987
-                                      9.67226 50 9.67226C27.4013
-                                      9.67226 9.08144 27.9921 9.08144
-                                      50.5908Z"
+                              d="M100 50.5908C100 78.2051 77.6142 100.591 50 100.591C22.3858 100.591 0 78.2051 0 50.5908C0 22.9766 22.3858 0.59082 50 0.59082C77.6142 0.59082 100 22.9766 100 50.5908ZM9.08144 50.5908C9.08144 73.1895 27.4013 91.5094 50 91.5094C72.5987 91.5094 90.9186 73.1895 90.9186 50.5908C90.9186 27.9921 72.5987 9.67226 50 9.67226C27.4013 9.67226 9.08144 27.9921 9.08144 50.5908Z"
                               fill="transparent"
                             />
-                            {/* Spinning part white */}
                             <path
-                              d="M93.9676 39.0409C96.393
-                                      38.4038 97.8624 35.9116
-                                      97.0079 33.5539C95.2932
-                                      28.8227 92.871 24.3692
-                                      89.8167 20.348C85.8452
-                                      15.1192 80.8826 10.7238
-                                      75.2124 7.41289C69.5422
-                                      4.10194 63.2754 1.94025
-                                      56.7698 1.05124C51.7666
-                                      0.367541 46.6976 0.446843
-                                      41.7345 1.27873C39.2613
-                                      1.69328 37.813 4.19778
-                                      38.4501 6.62326C39.0873
-                                      9.04874 41.5694 10.4717
-                                      44.0505 10.1071C47.8511
-                                      9.54855 51.7191 9.52689
-                                      55.5402 10.0491C60.8642
-                                      10.7766 65.9928 12.5457
-                                      70.6331 15.2552C75.2735
-                                      17.9648 79.3347 21.5619
-                                      82.5849 25.841C84.9175
-                                      28.9121 86.7997 32.2913
-                                      88.1811 35.8758C89.083
-                                      38.2158 91.5421 39.6781
-                                      93.9676 39.0409Z"
+                              d="M93.9676 39.0409C96.393 38.4038 97.8624 35.9116 97.0079 33.5539C95.2932 28.8227 92.871 24.3692 89.8167 20.348C85.8452 15.1192 80.8826 10.7238 75.2124 7.41289C69.5422 4.10194 63.2754 1.94025 56.7698 1.05124C51.7666 0.367541 46.6976 0.446843 41.7345 1.27873C39.2613 1.69328 37.813 4.19778 38.4501 6.62326C39.0873 9.04874 41.5694 10.4717 44.0505 10.1071C47.8511 9.54855 51.7191 9.52689 55.5402 10.0491C60.8642 10.7766 65.9928 12.5457 70.6331 15.2552C75.2735 17.9648 79.3347 21.5619 82.5849 25.841C84.9175 28.9121 86.7997 32.2913 88.1811 35.8758C89.083 38.2158 91.5421 39.6781 93.9676 39.0409Z"
                               fill="white"
                             />
                           </svg>
@@ -487,20 +486,20 @@ const page = () => {
             <h2 className="text-black text-[18px] text-center sm:text-[34px] font-light mb-6">
               {webinar.forecasting[0].header}
             </h2>
-            <div className="flex flex-wrap px-3 sm:px-0 justify-center gap-10 mb-2 sm:mb-48">
+            <div className="safari-flex-fix flex-wrap px-3 sm:px-0 justify-center gap-10 mb-2 sm:mb-48">
               {webinar.forecasting
                 ?.filter((person) => person.id)
                 .map((person) =>
                   person.link ? (
                     <Link key={person.id} href={person.link}>
-                      <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                      <div className="safari-flex-fix pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
                         <div className="relative w-full h-[260px] group overflow-hidden">
                           <img
                             src={person.image}
                             alt={person.name}
                             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                           />
-                          <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                          <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 safari-flex-fix flex-col justify-between">
                             <p className="text-[14px] leading-4">
                               {person.description}
                             </p>
@@ -524,7 +523,7 @@ const page = () => {
                   ) : (
                     <div
                       key={person.id}
-                      className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-default"
+                      className="safari-flex-fix pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-default"
                     >
                       <div className="relative w-full h-[260px] group overflow-hidden">
                         <img
@@ -550,11 +549,11 @@ const page = () => {
       ))}
 
       {isConfirmationOpen && (
-        <div className="h-full w-full fixed top-0 left-0 bg-[#00000080] z-50 flex justify-center items-center">
-          <div className="relative w-[560px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
+        <div className="h-full w-full fixed top-0 left-0 bg-[#00000080] z-50 safari-flex-fix justify-center items-center">
+          <div className="relative w-[560px] bg-white shadow-lg rounded-lg p-8 safari-flex-fix flex-col items-center">
             <i
               onClick={() => setIsConfirmationOpen(false)}
-              className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
+              className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] safari-flex-fix justify-center items-center rounded-full"
             ></i>
             <h2
               className="text-[#bd302b] mb-2 text-center font-light text-[32px] leading-[39px] font-roboto"
@@ -563,7 +562,7 @@ const page = () => {
               To watch the video, please <br /> submit the form below:
             </h2>
 
-            <div className="bg-[#e0ffc7] border border-[#b4d39b] w-[500px] p-6 mx-auto flex flex-col items-center">
+            <div className="bg-[#e0ffc7] border border-[#b4d39b] w-[500px] p-6 mx-auto safari-flex-fix flex-col items-center">
               <p className="text-[#63666A] text-base font-light mb-4 text-center">
                 Thank you for submitting.
               </p>
@@ -571,7 +570,7 @@ const page = () => {
                 href="https://www.youtube.com/embed/mgaBEJ-MrHY?si=yShL9-LEisiqKFTu"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-[#BD302B] text-white px-6 py-2 rounded  transition duration-300"
+                className="bg-[#BD302B] text-white px-6 py-2 rounded transition duration-300"
               >
                 Please click here to watch webinar
               </a>
