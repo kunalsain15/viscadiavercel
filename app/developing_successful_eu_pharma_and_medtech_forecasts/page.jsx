@@ -115,7 +115,7 @@ const page = () => {
           name: "Doug Willson",
           role: "Principal",
           description:
-            "Douglas "Doug" Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
+            "Douglas Doug Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
           click: "Click to learn more >",
           link: "/leadership-doug-willson",
         },
