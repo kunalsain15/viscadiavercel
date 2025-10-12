@@ -39,7 +39,7 @@ const leaders = [
     id: 5,
     image: "/casestudies/Aparajit_1920x1080_Profile.png",
     name: "Aparajit Ghosh",
-    role: "principal Head of Consulting and Head Operations",
+    role: "Principal, Head of Consulting and Operations",
     description:
       "Aparajit is a seasoned healthcare and pharmaceuticals consulting leader with 15 years of industry experience. As the head of our India operations, he drives practice leadership, client engagement, and innovative product development initiatives.",
   },
