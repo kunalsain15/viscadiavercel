@@ -115,7 +115,7 @@ const page = () => {
           name: "Doug Willson",
           role: "Principal",
           description:
-            "Douglas Doug Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
+            "Douglas "Doug" Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
           click: "Click to learn more >",
           link: "/leadership-doug-willson",
         },
@@ -173,6 +173,15 @@ const page = () => {
           .safari-bg-fix {
             background-position: left top;
           }
+        }
+        
+        /* Scrollbar hide for modal */
+        .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+          display: none;
         }
       `}</style>
 
@@ -260,15 +269,6 @@ const page = () => {
             {isOpen && (
               <div className="w-full h-full fixed top-0 left-0 z-50 safari-flex-fix justify-center items-center bg-black bg-opacity-50">
                 <div className="h-[600px] max-h-[96vh] overflow-y-auto scrollbar-hide relative w-[90%] max-w-[560px] bg-white shadow-lg rounded-lg p-4 sm:p-8 safari-flex-fix flex-col items-center mx-4">
-                  <style jsx>{`
-                    .scrollbar-hide {
-                      -ms-overflow-style: none;
-                      scrollbar-width: none;
-                    }
-                    .scrollbar-hide::-webkit-scrollbar {
-                      display: none;
-                    }
-                  `}</style>
                   <i
                     onClick={() => setIsOpen(false)}
                     className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] safari-flex-fix justify-center items-center rounded-full"
