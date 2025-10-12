@@ -223,27 +223,48 @@ const page = () => {
           transform: scale(1.1);
         }
 
-        .flex-row-reverse {
+        .hero-container {
           display: flex !important;
-          flex-direction: row-reverse !important;
-          gap: 2rem;
+          flex-direction: row !important;
+          gap: 0;
+          align-items: flex-start;
+          width: 100%;
+          margin-top: 80px;
         }
 
         @media (max-width: 768px) {
-          .flex-row-reverse {
+          .hero-container {
             flex-direction: column-reverse !important;
             gap: 1rem;
+            margin-top: 60px;
           }
         }
 
         .text-section {
-          flex: 0 0 auto;
-          min-width: 0;
+          flex: 0 0 45%;
+          padding-right: 2rem;
+          padding-left: 1rem;
+          z-index: 10;
+        }
+
+        @media (max-width: 768px) {
+          .text-section {
+            flex: 0 0 auto;
+            padding-right: 1rem;
+            padding-left: 1rem;
+            width: 100%;
+          }
         }
 
         .image-section {
-          flex: 0 0 auto;
-          width: auto;
+          flex: 1;
+          min-width: 0;
+        }
+
+        @media (max-width: 768px) {
+          .image-section {
+            width: 100%;
+          }
         }
 
         .flex-between {
@@ -268,8 +289,8 @@ const page = () => {
 
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
-          <div className="flex-row-reverse mt-20 2xl:max-w-[2100px] mx-auto">
-            <div className="text-section xl:mb-0 mb-3 md:max-w-[330px] lg:max-w-[525px] xl:max-w-[640px] px-4 sm:px-0">
+          <div className="hero-container">
+            <div className="text-section">
               <h2 className="text-xl md:text-[24px] font-light leading-8 lg:leading-9 mb-4">
                 {webinar.title}
               </h2>
@@ -277,7 +298,7 @@ const page = () => {
                 {webinar.titlethree}
               </p>
             </div>
-            <div className="image-section px-4 sm:px-0">
+            <div className="image-section">
               <img
                 src={webinar.image || webinar.bgimageone}
                 alt={webinar.title}
