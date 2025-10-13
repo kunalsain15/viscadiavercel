@@ -69,11 +69,16 @@ const RenderSectionsAlternate = () => {
             />
           </div>
           <div className="md:h-full sm:mt-0 mt-4 md:w-[44%] flex flex-col justify-center">
-            <h3 className="text-2xl sm:text-[38px] font-light">dasdaCore Values</h3>
-            <p className="text-[24px] font-light">The ideals that drive us</p>
+            <h3 className="text-2xl sm:text-[38px] font-light">
+              charity: water
+            </h3>
+            <p className="text-[24px] font-light">
+              663 million people around the world live without clean water.
+            </p>
             <p className="text-[17px]  text-[#63666A] font-light mt-4 ">
-              We are deeply committed to a vision of shared growth and success
-              for our clients, colleagues and communities.
+              Clean water changes everything. Viscadia is proud to partner with
+              charity: water to help provide clean and safe drinking water to
+              people in developing nations.
             </p>
             <Link
               href="/core-values"

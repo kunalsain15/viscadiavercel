@@ -1104,7 +1104,7 @@ const page = () => {
                       }
                     >
                       <ReCAPTCHA
-                        sitekey="6LdLXdMrAAAAAAb-VOquW5jyyiCALwqSLiRK_yy8"
+                        sitekey="544a728f549d732ee71c4cba3ed330b0a2b6398f"
                         onChange={() => {
                           setVerified(true);
                           setCaptchaError(false);
