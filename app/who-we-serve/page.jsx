@@ -100,46 +100,24 @@ const expertise = () => {
     ],
     [
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/Group-845-r1hvmhx8fymghyscyr3yng07iestkhswe2cg6zcuf4.webp",
+        src: "./whoweserve/geron.webp",
         alt: "CollegiumPharmaceuticals",
         title: "CollegiumPharmaceuticals",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/Group-844-r1hvmhx8fymghyscyr3yng07iestkhswe2cg6zcuf4.webp",
-        alt: "Taro",
-        title: "Taro",
+        src: "./whoweserve/dexcom.webp",
+        alt: "dexcom",
+        title: "desxcom",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/Group-843-r1hvmgze94l66ctq48pc2y8qx0xgcsp61xoyppe8lc.webp",
-        alt: "Lupin",
-        title: "Lupin",
+        src: "./whoweserve/genmap.webp",
+        alt: "genmap",
+        title: "genmap",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-62-r1hvmrbmcazbq2epfv68cdmtg9ihpgu7rcvazqywow.webp",
-        alt: "Daiichi-Sankyo",
-        title: "Daiichi-Sankyo",
-      },
-    ],
-    [
-      {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-65-r1hvms9gj50m1odcadkuwvea1ndux5xy3hish0xiio.webp",
-        alt: "geron",
-        title: "geron",
-      },
-      {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/Group-847-r1hvmiv2msnqtkqzt9il7xro3so6s6wmq6zxo9bg8w.webp",
-        alt: "Dexcom",
-        title: "Dexcom",
-      },
-      {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/Group-842-r1hvmgze94l66ctq48pc2y8qx0xgcsp61xoyppe8lc.webp",
-        alt: "Genmab",
-        title: "Genmab",
-      },
-      {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/Group-846-r1hvmiv2msnqtkqzt9il7xro3so6s6wmq6zxo9bg8w.webp",
-        alt: "Medexus-pharma",
-        title: "Medexus pharma",
+        src: "./whoweserve/medexus.webp",
+        alt: "medexus",
+        title: "medexus",
       },
     ],
   ];
