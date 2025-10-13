@@ -20,10 +20,8 @@ const events = [
     },
     speaker: {
       speaker: "Speaker",
-      imgone:
-        "https://viscadia.com/wp-content/uploads/2025/08/Shivangi-Dhir-720x720-1-384x384.png",
-      imgtwo:
-        "https://viscadia.com/wp-content/uploads/2024/02/Mask-group-5-384x384.webp",
+      imgone: "./casestudies/doug.webp",
+      imgtwo: "./events/Shivangi-Dhir-Dp.png",
       headerone: "Shivangi Dhir & Doug Willson",
       headertwo: "Manager & Principal, Viscadia",
       headerthree:

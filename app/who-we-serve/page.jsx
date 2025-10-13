@@ -12,90 +12,90 @@ const expertise = () => {
   const clients = [
     [
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-47-r1hvmlol7arlsemwcsqgxf21vyaafa7tqkye4379q8.webp",
+        src: "./whoweserve/gileda.webp",
         alt: "Gilead",
         title: "Gilead",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-46-r1hvmlol7arlsemwcsqgxf21vyaafa7tqkye4379q8.webp",
+        src: "./whoweserve/apteve.webp",
         alt: "Aptevo",
         title: "Aptevo",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-48-r1hvmmmfe4sw40lj7b53hwtihc5nmzbk2plvld5vk0.webp",
+        src: "./whoweserve/mallinckrodt.webp",
         alt: "Mallinckrodt",
         title: "Mallinckrodt",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-49-r1hvmmmfe4sw40lj7b53hwtihc5nmzbk2plvld5vk0.webp",
+        src: "./whoweserve/melinta.webp",
         alt: "Melinta",
         title: "Melinta",
       },
     ],
     [
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-50-r1hvmmmfe4sw40lj7b53hwtihc5nmzbk2plvld5vk0.webp",
+        src: "./whoweserve/Takeda.webp",
         alt: "Takeda",
         title: "Takeda",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-51-r1hvmnk9kyu6fmk61tjq2ekz2q10uofaeu9d2n4hds.webp",
+        src: "./whoweserve/chiesi.webp",
         alt: "Chiesi",
         title: "Chiesi",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-52-r1hvmnk9kyu6fmk61tjq2ekz2q10uofaeu9d2n4hds.webp",
+        src: "./whoweserve/helsinn.webp",
         alt: "Helsinn",
         title: "Helsinn",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-54-r1hvmoi3rsvgr8iswbycmwcfo3we2dj0qywujx337k.webp",
+        src: "./whoweserve/acasti.webp",
         alt: "AcastiPharma",
         title: "AcastiPharma",
       },
     ],
     [
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-53-r1hvmoi3rsvgr8iswbycmwcfo3we2dj0qywujx337k.webp",
+        src: "./whoweserve/avion.webp",
         alt: "Ipsen",
         title: "Ipsen",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-55-r1hvmpfxymwr2uhfqucz7e3w9hrra2mr33kc171p1c.webp",
+        src: "./whoweserve/seagen.webp",
         alt: "astellas",
         title: "astellas",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-56-r1hvmpfxymwr2uhfqucz7e3w9hrra2mr33kc171p1c.webp",
+        src: "./whoweserve/Horizon.webp",
         alt: "Pharmacosmos",
         title: "Pharmacosmos",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-57-r1hvmpfxymwr2uhfqucz7e3w9hrra2mr33kc171p1c.webp",
+        src: "./whoweserve/avadel.webp",
         alt: "Zogenix",
         title: "Zogenix",
       },
     ],
     [
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-58-r1hvmqds5gy1egg2lcrlrvvcuvn4hrqhf87tih0av4.webp",
-        alt: "AvionPharmaceuticals",
-        title: "AvionPharmaceuticals",
+        src: "./whoweserve/collegium.webp",
+        alt: "collegium",
+        title: "collegium",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/Group-848-r1hvmjswtmp156pmnrx7sfj4p6jjzw0d2bnf5ja22o.webp",
-        alt: "Seagen",
-        title: "Seagen",
+        src: "./whoweserve/taro.webp",
+        alt: "taro",
+        title: "taro",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-60-r1hvmrbmcazbq2epfv68cdmtg9ihpgu7rcvazqywow.webp",
+        src: "./whoweserve/lupin.webp",
         alt: "Horizon",
         title: "Horizon",
       },
       {
-        src: "https://viscadia.com/wp-content/uploads/elementor/thumbs/image-61-r1hvmrbmcazbq2epfv68cdmtg9ihpgu7rcvazqywow.webp",
-        alt: "Avadel",
-        title: "Avadel",
+        src: "./whoweserve/Daiichi.webp",
+        alt: "Whoweserve",
+        title: "whoweserve",
       },
     ],
     [

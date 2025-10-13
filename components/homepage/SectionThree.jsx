@@ -97,7 +97,7 @@ const SectionThree = () => {
   ];
   return (
     <div>
-      <div className="2xl:max-w-[1440px] mt-[447px] md:px-0 px-6 justify-between lg:mt-[156px] md:max-w-[81%] mx-auto min-h-[380px] flex md:flex-row flex-col mb-16">
+      <div className="2xl:max-w-[1300px] mt-[447px] md:px-0 px-6 justify-between lg:mt-[156px] md:max-w-[81%] mx-auto min-h-[380px] flex md:flex-row flex-col mb-16">
         <div className="md:w-[74%] h-full">
           <h3 className="text-[24px]  md:text-[38px] leading-[1.1] sm:leading-[45px] font-light">
             The Devil is in the Details - A Checklist for Developing Successful

@@ -58,12 +58,15 @@ const SectionFive = () => {
 
   return (
     <div className="bg-white pb-12 sm:pb-25">
-      <div className="2xl:max-w-[1400px] md:max-w-[87%] mx-auto px-6">
+      <div className="2xl:max-w-[1900px] md:max-w-[87%] mx-auto px-6">
         <h2 className="sm:text-center text-left text-[22px] sm:text-[38px] sm:leading-[45px] font-light mb-13">
           Viscadia forecasting delivers value throughout each stage of the life
           sciences product journey
         </h2>
-        <div ref={ref} className="grid grid-cols-1 md:grid-cols-3 gap-14">
+        <div
+          ref={ref}
+          className="grid grid-cols-1 2xl:max-w-[1400px] mx-auto md:max-w-[93%] md:grid-cols-3 gap-14"
+        >
           {statsData.map((item, i) => (
             <div key={i} className="flex  flex-col">
               {/* Animated number */}
