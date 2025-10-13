@@ -14,7 +14,7 @@ const Footer = () => {
             <div className="flex sm:space-x-4">
               <a
                 href="https://www.linkedin.com/company/viscadia-inc-/"
-                className="inline-block w-10 h-10 sm:w-9 sm:h-9" // ✅ equal size (40px)
+                className="inline-block w-10 h-10 sm:w-9 sm:h-9"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"

@@ -289,9 +289,9 @@ const page = () => {
 
       {webinars.map((webinar, index) => (
         <div key={webinar.id || index}>
-          <div className="hero-container">
-            <div className="text-section">
-              <h2 className="text-xl md:text-[24px] font-light leading-8 lg:leading-9 mb-4">
+          <div className="flex 2xl:max-w-[2100px] mx-auto flex-col-reverse sm:flex-row mt-20">
+            <div className="p-6 xl:mb-0 mb-3 xl:p-20 unpakingwebinar lg:p-12  max-w-[640px] ">
+              <h2 className="text-xl md:text-[28px] font-light leading-8 lg:leading-9 mb-4">
                 {webinar.title}
               </h2>
               <p className="text-base text-[#63666A] font-light leading-tight">
@@ -591,10 +591,7 @@ const page = () => {
                     <Link key={person.id} href={person.link}>
                       <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
                         <div className="group image-container">
-                          <img
-                            src={person.image}
-                            alt={person.name}
-                          />
+                          <img src={person.image} alt={person.name} />
                           <div className="image-overlay">
                             <p className="text-[14px] leading-4">
                               {person.description}
@@ -622,10 +619,7 @@ const page = () => {
                       className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-default"
                     >
                       <div className="image-container">
-                        <img
-                          src={person.image}
-                          alt={person.name}
-                        />
+                        <img src={person.image} alt={person.name} />
                       </div>
                       <div className="mt-2 text-center">
                         <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
