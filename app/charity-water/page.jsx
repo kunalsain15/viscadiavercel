@@ -1,8 +1,7 @@
-import SectionOne from '@/components/charityWater/SectionOne'
-import SectionThree from '@/components/charityWater/SectionThree'
-import SectionTwo from '@/components/charityWater/SectionTwo'
-import React from 'react'
-
+import SectionOne from "@/components/charityWater/SectionOne";
+import SectionThree from "@/components/charityWater/SectionThree";
+import SectionTwo from "@/components/charityWater/SectionTwo";
+import React from "react";
 
 export const metadata = {
   title: "charity : water | Viscadia",
@@ -21,7 +20,7 @@ export const metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://viscadia.com/wp-content/uploads/2023/06/Charity-Water-Family-on-Road-1.webp",
+        url: "./charityWater/Charity-Water-Family-on-Road-1.webp",
         width: 800,
         height: 530,
       },
@@ -42,11 +41,11 @@ export const metadata = {
 const page = () => {
   return (
     <div>
-      <SectionOne/>
-      <SectionTwo/>
-      <SectionThree/>
+      <SectionOne />
+      <SectionTwo />
+      <SectionThree />
     </div>
-  )
-}
+  );
+};
 
-export default page
+export default page;

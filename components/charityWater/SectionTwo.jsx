@@ -64,7 +64,7 @@ const CharityWaterSection = () => {
         {/* Left: Image */}
         <div className="w-full">
           <img
-            src="https://viscadia.com/wp-content/uploads/2023/06/Charity-Water-Family-on-Road-1.webp" // 🔄 replace with your image path
+            src="./charityWater/Charity-Water-Family-on-Road-1.webp" // 🔄 replace with your image path
             alt="charity: water"
             className="w-full h-full  shadow-lg"
           />

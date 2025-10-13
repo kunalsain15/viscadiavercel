@@ -15,7 +15,7 @@ const SectionOne = () => {
       <div className="h-full w-full absolute top-0 left-0 z-10 flex justify-center items-center flex-col">
         <div className="pt-15 sm:space-y-2 space-y-3">
           <h2
-            className="fade-in-1 text-[32px] text-center md:text-[54px] text-[#CCCCCC] font-thin
+            className="fade-in-1 text-[30px] sm:text-[32px] text-center md:text-[54px] text-[#CCCCCC] font-thin
 "
           >
             Clear, Confident, Actionable

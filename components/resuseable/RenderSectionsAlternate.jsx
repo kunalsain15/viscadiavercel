@@ -69,7 +69,7 @@ const RenderSectionsAlternate = () => {
             />
           </div>
           <div className="md:h-full sm:mt-0 mt-4 md:w-[44%] flex flex-col justify-center">
-            <h3 className="text-2xl sm:text-[38px] font-light">Core Values</h3>
+            <h3 className="text-2xl sm:text-[38px] font-light">dasdaCore Values</h3>
             <p className="text-[24px] font-light">The ideals that drive us</p>
             <p className="text-[17px]  text-[#63666A] font-light mt-4 ">
               We are deeply committed to a vision of shared growth and success
