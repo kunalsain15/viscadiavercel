@@ -34,7 +34,7 @@ const SectionThree = () => {
       name: "charity: water",
     },
     {
-      text: `We are grateful to Viscadia for all the support it has been giving to Nanhe Khwab. The initiatives (automating our processes) Viscadia has taken have made us pretty efficient. The NGO visits by Viscadia representatives had been really fruitful in the past and we hope to have more of such in the future.`,
+      text: "“We are grateful to Viscadia for all the support it has been giving to Nanhe Khwab. The initiatives (automating our processes) Viscadia has taken have made us pretty efficient. The NGO visits by Viscadia representatives had been really fruitful in the past and we hope to have more of such in the future.”",
       name: "Nanhe Khwab",
     },
   ];

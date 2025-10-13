@@ -1,5 +1,5 @@
 import React from "react";
-import RenderSectionsAlternate from "../resuseable/RenderSectionsAlternate";
+import RenderSection from "../resuseable/RenderSection";
 
 const SectionTwo = () => {
   const data = [
@@ -14,15 +14,16 @@ const SectionTwo = () => {
     {
       img: "./socialImpact/viscadiaVolunteers.webp",
       title: "Viscadia Volunteers",
-      subTitle: "Our colleagues donate their time and energy to a number of worthwhile causes.",
+      subTitle:
+        "Our colleagues donate their time and energy to a number of worthwhile causes.",
       description:
         "Our commitment to excellence includes being a servant-leader in our communities.",
       link: "/viscadia-volunteers",
-    }
+    },
   ];
   return (
     <div>
-      <RenderSectionsAlternate colorType={1} data={data} />
+      <RenderSection colorType={1} data={data} />
     </div>
   );
 };

@@ -363,7 +363,9 @@ const page = () => {
       ))}
 
       {/* Book a Meeting Form */}
-      <CommonForm />
+      <div ref={formRef}>
+        <CommonForm />
+      </div>
     </div>
   );
 };

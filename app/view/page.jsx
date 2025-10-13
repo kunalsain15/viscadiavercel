@@ -116,7 +116,7 @@ const ViscadiaHero = () => {
               className="w-full h-full flex items-center justify-center relative"
             >
               <img
-                src="https://viscadia.com/wp-content/uploads/2023/05/About-the-event-Featured-Image.jpg"
+                src="./charityWater/About-the-event-Featured-Image-view.jpg"
                 alt="About the Event"
                 className="absolute inset-0 w-full h-full object-cover"
               />

@@ -4,31 +4,31 @@ import React from "react";
 const SectionOne = () => {
   return (
     <div>
-     <div className="h-[480px] bannerHeight1293 w-full bg-black relative text-white">
-  <img
-    className="h-full w-full opacity-40"
-    src="/forecastingSolutions/vis_hero_interior_EXPERTISE.gif"
-  />
-  {/* overlay text */}
-  <div className="h-full w-full absolute top-0 left-0 z-10">
-    <div className="2xl:max-w-[1400px] banner1293 md:max-w-[85%] flex justify-end h-[70%] flex-col mx-auto">
-      <h2 className="md:text-[33px] font-extralight">
-        Forecasting Solutions
-      </h2>
-      <h3 className="text-[52px] leading-14 font-[300]">
-        Accurate forecasting for <br /> critical business needs
-      </h3>
-    </div>
-  </div>
-</div>
+      <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white bannerHeight1293">
+        <img
+          className="h-full w-full opacity-40"
+          src="/forecastingSolutions/vis_hero_interior_EXPERTISE.gif"
+        />
+        {/* overlay text */}
+        <div className="h-full w-full absolute top-0 left-0 z-10">
+          <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2 banner1293 md:max-w-[85%] flex justify-end  lg:h-[76%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
+              Forecasting Solutions
+            </h2>
+            <h3 className="text-[32px] md:text-[40ppx] lg:text-[50px] lg:max-w-[55%] sm:leading-14 font-[300]">
+              Accurate forecasting for critical business needs
+            </h3>
+          </div>
+        </div>
+      </div>
 
       <div className="bg-[#F1F1F1]">
         <div className="min-h-[430px] md:max-w-[85%] mx-auto 2xl:max-w-[1300px] flex flex-col justify-center items-center">
-          <h3 className="text-[39px] mainColor font-light leading-[39px] text-center">
+          <h3 className="sm:text-[37px] text-[18px] mainColor font-light leading-[39px] text-center">
             Decades of pharmaceutical and biotechnology experience have taught
             us that forecasting models expose risks and opportunities.
           </h3>
-          <p className="text-[33px] leading-[34px] text-center mainColor font-light mt-10">
+          <p className="sm:text-[30px] text-[18px] leading-[34px] text-center mainColor font-light mt-10">
             Our forecasting platforms are carefully calibrated to support
             real-time scenario planning and "what-if" analyses by allowing
             cross-functional stakeholders to confidently characterize, compare

@@ -3,17 +3,19 @@ import React from "react";
 const SectionOne = () => {
   return (
     <div>
-      <div className="h-[500px] w-full bg-black relative text-white">
+      <div className="sm:h-[480px] h-[400px]  w-full bg-black relative text-white bannerHeight1293">
         <img
           className="h-full w-full opacity-40"
           src="./aboutAssets/vis_hero_interior_ABOUT.gif"
         />
         {/* overlay text  */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1425px] space-y-1 flex mt-8 justify-center md:max-w-[83%] items-start h-full flex-col mx-auto px-6">
-            <h2 className="text-[24px] md:text-[30px] font-light">About Us</h2>
-            <h3 className="text-[32px] md:text-[50px] sm:leading-14 font-[300]">
-              Forecasting specialists for <br /> the life sciences industry
+          <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2 banner1293 md:max-w-[83%] flex justify-end  lg:h-[76%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
+              About Us
+            </h2>
+            <h3 className="text-[30px] md:text-[40ppx] lg:text-[50px] lg:max-w-[57%] sm:leading-14 font-[300]">
+              Forecasting specialists for the life sciences industry
             </h3>
           </div>
         </div>

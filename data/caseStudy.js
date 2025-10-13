@@ -1,6 +1,6 @@
 export const caseStudyCardsData = [
   {
-    title: "GLOBAL PATIENT CASE DEMAND STUDY",
+    title: "Global PATIENT CASE DEMAND STUDY",
     text: "Global demand study for a rare type of hematological cancer with complex treatment dynamics",
     img: "../caseStudiesAssets/Global-Patient-384x384.png",
   },
@@ -59,7 +59,7 @@ export const caseStudyCardsData = [
 export const caseStudyDetailsData = [
   {
     id: 1,
-    urlTitle: "GLOBAL PATIENT CASE DEMAND STUDY",
+    urlTitle: "Global Patient Case Demand Study",
     img: "../caseStudiesAssets/Global-Patient-384x384.png",
     title:
       "Global demand study for a rare type of hematological cancer with complex treatment dynamics",
@@ -536,7 +536,7 @@ export const caseStudyDetailsData = [
         title: "Forecast analytics and storyboards",
         texts: [
           "Designed clear, comprehensive and actionable forecast summaries for executive decision making",
-          "Automated the workflow of consolidating regional forecast scenarios into a single storybaord",
+          "Automated the workflow of consolidating regional forecast scenarios into a single storyboard",
         ],
       },
     ],
@@ -981,7 +981,8 @@ export const caseStudyDetailsData = [
       "A global biotechnology company wanted to forecastmarket potential for their oral TKI inhibitor of the HER2 protein, which had been approved for oncology indication for all major markets.",
       "Viscadia was asked to design and build an epidemiology-based patient flow model to construct a market landscape and assess product potential across 22 different markets around the world, while also incorporating regional nuances specific to several key markets.",
     ],
-      mainSubtitle : "Streamlined forecasting processes for a global oncology asset with ~$1.5B total revenue spread across 22 geographies",
+    mainSubtitle:
+      "Streamlined forecasting processes for a global oncology asset with ~$1.5B total revenue spread across 22 geographies",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Complex.png",
@@ -1083,7 +1084,8 @@ export const caseStudyDetailsData = [
       "An upcoming specialty pharmaceutical firm was looking to elevate its forecasting infrastructure for its pain management portfolio.",
       "Viscadia designed and built a statistical trend-based forecast platform for predicting demand across different channels. While accounting for market, product or channel level event impacts. Furthermore, it granted the capability to download essential summaries and execute comprehensive calculations quickly.",
     ],
-      mainSubtitle : "A comprehensive inline model that incorporates the synergistic effect of product/market and contracting events.",
+    mainSubtitle:
+      "A comprehensive inline model that incorporates the synergistic effect of product/market and contracting events.",
     challenges: [
       {
         img: "../caseStudiesAssets/detailsImages/Data-Reconc.png",
@@ -1176,21 +1178,21 @@ export const caseStudyDetailsData = [
 
 export const whitePapersData = [
   {
-     id : 1,
+    id: 1,
     title: "PAYERS AND THE INFLATION REDUCTION ACT",
     text: "Initial Perspectives and Forecast Implications",
     img: "../caseStudiesAssets/whitePaper/Viscadia_whitepaper-cover-image_PAYERS-297x384.png",
     pdf: "./pdf/white-paper/Viscadia_White-Paper_Payers-and-the-Inflation-Reduction-Act_R2.pdf",
   },
   {
-     id : 2,
+    id: 2,
     title: "THE UPCOMING CROWDED PIPELINE CRISIS AND WHAT TO DO ABOUT IT",
     text: "A Forecaster’s Perspective",
     img: "../caseStudiesAssets/whitePaper/WP_Thumbnail-297x384.png",
     pdf: "./pdf/white-paper/Viscadia_WhitePaper_Upcoming-Crowded-Pipeline-Crisis.pdf",
   },
   {
-     id : 3,
+    id: 3,
     title:
       "OPTIMIZING EARLY-STAGE COMMERCIAL ASSESSMENTS FOR EMERGING BIOPHARMA",
     text: "",
