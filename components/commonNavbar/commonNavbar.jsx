@@ -96,7 +96,7 @@
 //   ];
 
 //   return (
-//     <div className="fixed h-[86px] top-0 left-0 right-0 bg-white z-50">
+//     <div className="fixed sm:h-[86px] sm:pt-0 pt-1 top-0 left-0 right-0 bg-white z-50">
 //       <div className="container max-w-[1600px] mx-auto navbarmain items-center justify-center">
 //         <div className="relative ">
 //           <nav className="navbarsight relative  z-50 ">
@@ -2265,18 +2265,21 @@ const CommonNavbar = () => {
                   }`}
                 >
                   <div className="flex flex-col items-start p-4 animate-slideDown">
-                    {/* About Viscadia */}
                     <div className="w-full">
                       <button
                         onClick={() => {
-                          setMobileAboutOpen(!mobileAboutOpen);
+                          if (!mobileAboutOpen) {
+                            setMobileAboutOpen(true);
+                          } else {
+                            window.location.href = "/about-us";
+                          }
                           setActiveMenu("about");
                         }}
                         className={`w-full text-left py-2 text-base ${
                           activeMenu === "about"
                             ? "text-[#BD302B] font-normal"
                             : "text-[#63666A] font-normal"
-                        } hover:text-[#BD302B]`}
+                        } hover:text-[#BD302B']`}
                       >
                         About Viscadia
                       </button>
@@ -2374,7 +2377,12 @@ const CommonNavbar = () => {
                           <div className="w-full">
                             <button
                               onClick={() => {
-                                setMobileCustomOpen(!mobileCustomOpen);
+                                if (!mobileCustomOpen) {
+                                  setMobileCustomOpen(true);
+                                } else {
+                                  window.location.href =
+                                    "/forecasting-solutions";
+                                }
                                 setActiveMenu("customForecasting");
                               }}
                               className={`w-full text-left py-1 text-sm ${
@@ -2391,14 +2399,19 @@ const CommonNavbar = () => {
                                 <div className="w-full">
                                   <button
                                     onClick={() => {
-                                      setMobileMarketOpen(!mobileMarketOpen);
+                                      if (!mobileMarketOpen) {
+                                        setMobileMarketOpen(true);
+                                      } else {
+                                        window.location.href =
+                                          "/market-research";
+                                      }
                                       setActiveMenu("marketResearch");
                                     }}
                                     className={`w-full text-left py-1 text-sm ${
                                       activeMenu === "marketResearch"
                                         ? "text-[#BD302B]"
                                         : "text-[#63666A]"
-                                    } hover:text-[#BD302B]`}
+                                    } hover:text-[#BD302B']`}
                                   >
                                     Market Research
                                   </button>
@@ -2478,14 +2491,18 @@ const CommonNavbar = () => {
                     <div className="w-full">
                       <button
                         onClick={() => {
-                          setMobileCaseStudiesOpen(!mobileCaseStudiesOpen);
+                          if (!mobileCaseStudiesOpen) {
+                            setMobileCaseStudiesOpen(true);
+                          } else {
+                            window.location.href = "/case-studies";
+                          }
                           setActiveMenu("caseStudies");
                         }}
                         className={`w-full text-left py-2 text-base font-normal ${
                           activeMenu === "caseStudies"
                             ? "text-[#BD302B]"
                             : "text-[#63666A]"
-                        } hover:text-[#BD302B]`}
+                        } hover:text-[#BD302B']`}
                       >
                         Case Studies & White Papers
                       </button>
@@ -2504,7 +2521,7 @@ const CommonNavbar = () => {
                             Case Studies
                           </Link>
                           <Link
-                            href="/case-studies"
+                            href="/case-studies#white-paper"
                             onClick={() => setActiveMenu("whitepapers")}
                             className={`block py-1 text-sm ${
                               activeMenu === "whitepapers"
@@ -2534,16 +2551,18 @@ const CommonNavbar = () => {
                     <div className="w-full">
                       <button
                         onClick={() => {
-                          setMobileEventsWebinarsOpen(
-                            !mobileEventsWebinarsOpen
-                          );
+                          if (!mobileEventsWebinarsOpen) {
+                            setMobileEventsWebinarsOpen(true);
+                          } else {
+                            window.location.href = "/events";
+                          }
                           setActiveMenu("eventsWebinars");
                         }}
                         className={`w-full text-left py-2 text-base font-normal ${
                           activeMenu === "eventsWebinars"
                             ? "text-[#BD302B]"
                             : "text-[#63666A]"
-                        } hover:text-[#BD302B]`}
+                        } hover:text-[#BD302B']`}
                       >
                         Events & Webinars
                       </button>
@@ -2624,14 +2643,18 @@ const CommonNavbar = () => {
                           <div className="w-full">
                             <button
                               onClick={() => {
-                                setMobileWebinarsOpen(!mobileWebinarsOpen);
+                                if (!mobileWebinarsOpen) {
+                                  setMobileWebinarsOpen(true);
+                                } else {
+                                  window.location.href = "/webinars";
+                                }
                                 setActiveMenu("webinars");
                               }}
                               className={`w-full text-left py-1 text-sm ${
                                 activeMenu === "webinars"
                                   ? "text-[#BD302B]"
                                   : "text-[#63666A]"
-                              } hover:text-[#BD302B]`}
+                              } hover:text-[#BD302B']`}
                             >
                               Webinars
                             </button>
@@ -2702,7 +2725,11 @@ const CommonNavbar = () => {
                     <div className="w-full">
                       <button
                         onClick={() => {
-                          setMobileJoinOpen(!mobileJoinOpen);
+                          if (!mobileJoinOpen) {
+                            setMobileJoinOpen(true);
+                          } else {
+                            window.location.href = "/join-viscadia";
+                          }
                           setActiveMenu("join");
                         }}
                         className={`w-full text-left py-2 text-base font-normal ${

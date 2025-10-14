@@ -48,7 +48,7 @@ const SectionOne = () => {
       </div>
 
       {/* Swiper & Text Section */}
-      <div className="mx-auto md:max-w-[80%] 2xl:max-w-[1400px] py-16 sm:py-20">
+      <div className="mx-auto md:max-w-[80%] 2xl:max-w-[1400px] py-9 sm:py-20">
         <div className="md:min-h-[450px] sm:flex justify-between">
           {/* Swiper */}
           <div className="sm:w-[50%] w-full sm:px-0 px-4">

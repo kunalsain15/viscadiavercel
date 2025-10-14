@@ -198,13 +198,13 @@ const expertise = () => {
       <div className="max-w-6xl  mx-auto sm:px-6 mt-20 lg:px-8 pb-15 container">
         <section className="bg-white">
           <h2 className="text-center text-black text-[38px] sm:text-[38px] font-light mb-10">
-            Select Clients
+            Our Clients
           </h2>
           <div className="space-y-2">
             {clients.map((row, rowIndex) => (
               <div
                 key={rowIndex}
-                className="flex flex-row flex-wrap justify-between items-center gap-2 sm:gap-10 px-0 py-2.5"
+                className="flex flex-row flex-wrap justify-between items-center space-y-3 sm:space-y-5 gap-2 sm:gap-10 px-0 py-2.5"
               >
                 {row.map((client, index) => (
                   <div

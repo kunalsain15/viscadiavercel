@@ -53,29 +53,31 @@ const SectionTwo = () => {
   ];
   return (
     <div>
-      <div className="min-h-[400px] w-full py-10">
-        <div className="md:max-w-[85%] grid grid-cols-4 2xl:max-w-[1400px] mx-auto">
+      <div className="sm:min-h-[400px] w-full py-5 sm:py-10">
+        <div className="md:max-w-[85%] sm:px-0 px-3 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:max-w-[1400px] mx-auto">
           {data?.map((el, index) => (
             <div
               key={index}
               className="h-[200px] border-b flex justify-center items-center flex-col gap-2"
             >
               <img src={el.img} alt={el.title} className="h-[55px]" />
-              <p className="text-[23px] font-light uppercase text-center">{el.title}</p>
+              <p className="text-[23px] font-light uppercase text-center">
+                {el.title}
+              </p>
             </div>
           ))}
         </div>
       </div>
-      <div className="md:max-w-[85%] 2xl:max-w-[1400px] mx-auto mb-10">
-        <div className="w-full min-h-[300px] flex gap-10 my-20">
-          <div className="w-[40%]">
+      <div className="md:max-w-[85%]  sm:px-0 px-3 2xl:max-w-[1400px] mx-auto mb-10">
+        <div className="w-full space-y-4 min-h-[300px] md:flex gap-10 my-20">
+          <div className="md:w-[40%] w-full">
             <img
               className="h-full"
               src="./therapeuticAreas/Group-287.png"
               alt=""
             />
           </div>
-          <div className="w-[60%]">
+          <div className="md:w-[60%] w-full">
             <h2 className="text-[22px] font-light">Mira Aubuchon, MD, FACOG</h2>
             <p className="text-[17px] font-light mt-5">
               Patient preference, efficacy, side effects and affordability
@@ -91,18 +93,28 @@ const SectionTwo = () => {
             </p>
           </div>
         </div>
-        <div className="w-full min-h-[300px] flex gap-10 my-20 flex-row-reverse">
-          <div className="w-[40%]">
+        <div className="w-full space-y-4 sm:min-h-[300px] md:flex gap-10 my-20 flex-row-reverse">
+          <div className="md:w-[40%] w-full">
             <img
               className="h-full"
               src="./therapeuticAreas/Group-286@2x-e1615490185133.webp"
               alt=""
             />
           </div>
-          <div className="w-[60%]">
+          <div className="md:w-[60%] w-full">
             <h2 className="text-[22px] font-light">Sapan K. Polepalle, MD</h2>
             <p className="text-[17px] font-light mt-5">
-            Men’s health has evolved rapidly in the last decade, bringing men’s sexual, physical, endocrine, and mental issues to the forefront. Several factors influence the choice of treatment and providing effective health care often requires a multi-disciplinary approach to treatment. Forecasting demand in these therapy areas not only requires a comprehensive forecast methodology, but also a deep understanding of patient and physician preference. Viscadia puts our deep therapeutic expertise and decades of forecasting experience for products with complex patient journeys to work for you — helping you achieve greater confidence and clarity in your forecasts.
+              Men’s health has evolved rapidly in the last decade, bringing
+              men’s sexual, physical, endocrine, and mental issues to the
+              forefront. Several factors influence the choice of treatment and
+              providing effective health care often requires a
+              multi-disciplinary approach to treatment. Forecasting demand in
+              these therapy areas not only requires a comprehensive forecast
+              methodology, but also a deep understanding of patient and
+              physician preference. Viscadia puts our deep therapeutic expertise
+              and decades of forecasting experience for products with complex
+              patient journeys to work for you — helping you achieve greater
+              confidence and clarity in your forecasts.
             </p>
           </div>
         </div>

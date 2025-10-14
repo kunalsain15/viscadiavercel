@@ -11,11 +11,11 @@ const SectionOne = () => {
         />
         {/* overlay text */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2 banner1293 md:max-w-[85%] flex justify-end  lg:h-[76%] flex-col mx-auto">
+          <div className="2xl:max-w-[1400px]  sm:px-0 px-2 banner1293 md:max-w-[85%] flex justify-end  lg:h-[76%] flex-col mx-auto">
             <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
               Forecasting Solutions
             </h2>
-            <h3 className="text-[32px] md:text-[40ppx] lg:text-[50px] lg:max-w-[55%] sm:leading-14 font-[300]">
+            <h3 className="text-[32px] md:text-[40ppx] lg:text-[50px] lg:max-w-[55%] leading-10 sm:leading-14 font-[300]">
               Accurate forecasting for critical business needs
             </h3>
           </div>
@@ -23,12 +23,12 @@ const SectionOne = () => {
       </div>
 
       <div className="bg-[#F1F1F1]">
-        <div className="min-h-[430px] md:max-w-[85%] mx-auto 2xl:max-w-[1300px] flex flex-col justify-center items-center">
-          <h3 className="sm:text-[37px] text-[18px] mainColor font-light leading-[39px] text-center">
+        <div className="sm:min-h-[430px] sm:py-0 py-6 md:max-w-[85%] mx-auto 2xl:max-w-[1300px] flex flex-col justify-center items-center">
+          <h3 className="sm:text-[37px] text-[20px] sm:px-0 px-2 mainColor font-normal sm:font-light sm:leading-[39px] text-center">
             Decades of pharmaceutical and biotechnology experience have taught
             us that forecasting models expose risks and opportunities.
           </h3>
-          <p className="sm:text-[30px] text-[18px] leading-[34px] text-center mainColor font-light mt-10">
+          <p className="sm:text-[30px] text-base text-[#BE302C] sm:px-0 px-2 sm:leading-[34px] text-center mainColor font-light mt-7 sm:mt-10">
             Our forecasting platforms are carefully calibrated to support
             real-time scenario planning and "what-if" analyses by allowing
             cross-functional stakeholders to confidently characterize, compare
@@ -37,51 +37,49 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <h3 className="text-[37px] font-light text-center mt-25">
+      <h3 className="text-xl sm:text-[37px] text-black font-light text-center mt-9 sm:mt-18 xl:mt-25">
         Forecasting specialists for the life sciences industry
       </h3>
-      <p className="text-[16px] font-light text-center mt-3">
+      <p className="text-[14px] sm:text-[16px] sm:px-0 px-2 text-[#474748] font-light text-center mt-3">
         Providing critical overarching expertise across your cross-functional
         areas of need:
       </p>
 
       <div className="min-h-[500px] flex items-center  py-8 2xl:max-w-[1440px] md:max-w-[85%] mx-auto">
-        <div className="grid w-full grid-cols-3 gap-3 mt-7  mx-auto">
+        <div className="grid w-full  lg:space-y-0 space-y-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-7  mx-auto">
           <div className="min-h-[300px] px-3 items-center flex flex-col justify-between">
-            <div className="flex justify-center items-center flex-col">
+            <div className="flex lg:space-y-0 space-y-2  justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="/two.png"
+                src="/forecastingSolutions/analytics.svg"
                 alt=""
               />
               <p className="text-center text-[26px] font-light mt-3">
                 Market Research
               </p>
-              <p className="text-center text-[18px] font-light mt-2">
-                Explore how customized and cross-functional
-              </p>
-              <p className="text-center text-[18px] font-light ">
-                market research drives confidence with stakeholders
+              <p className="text-center text-[16px] text-black font-light mt-2">
+                Explore how customized and cross-functional market research
+                drives confidence with stakeholders
               </p>
             </div>
             <Link
               href={"/market-research"}
-              className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+              className="mainBg border-0 sm:mt-4 mt-2 text-[15px] font-light  w-[145px] h-[40px] flex justify-center items-center"
             >
               LEARN MORE
             </Link>
           </div>
           <div className="min-h-[300px] px-3 items-center flex flex-col justify-between">
-            <div className="flex justify-center items-center flex-col">
+            <div className="flex lg:space-y-0 space-y-2 justify-center items-center flex-col">
               <img
-                className="h-[80px] w-[80px] object-cover"
-                src="/forecastingimgone.png"
+                className="h-[80px] text-[#BD2F2C] w-[80px] object-cover"
+                src="/forecastingSolutions/market-search.svg"
                 alt=""
               />
               <p className="text-center text-[26px] font-light mt-3">
                 Models and Platforms
               </p>
-              <p className="text-center text-[18px] font-light mt-2">
+              <p className="text-center text-[16px] text-black  font-light mt-2">
                 Leverage precision forecast models and platforms to make
                 critical decisions quickly and effectively, to meet and exceed
                 your growth objectives
@@ -89,22 +87,22 @@ const SectionOne = () => {
             </div>
             <Link
               href={"/models-and-platforms"}
-              className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+              className="mainBg border-0 sm:mt-4 mt-2 font-light text-[15px]  w-[145px] h-[40px] flex justify-center items-center"
             >
               LEARN MORE
             </Link>
           </div>
           <div className="min-h-[300px] px-3 items-center flex flex-col justify-between">
-            <div className="flex justify-center items-center flex-col">
+            <div className="flex lg:space-y-0 space-y-2 justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="/Group 3467224.png"
+                src="/forecastingSolutions/cycle-support.svg"
                 alt=""
               />
               <p className="text-center text-[26px] font-light mt-3">
                 Cycle Support
               </p>
-              <p className="text-center text-[18px] font-light mt-2">
+              <p className="text-center text-black  text-[16px] font-light mt-2">
                 Optimize your decision-making with comprehensive cycle support -
                 ensuring effective actions and clarity throughout the
                 forecasting journey
@@ -112,7 +110,7 @@ const SectionOne = () => {
             </div>
             <Link
               href={"/cycle-support"}
-              className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center"
+              className="mainBg border-0 sm:mt-4 mt-4 font-light text-[15px] w-[145px] h-[40px] flex justify-center items-center"
             >
               LEARN MORE
             </Link>

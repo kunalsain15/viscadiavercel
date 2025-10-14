@@ -10,14 +10,14 @@ const leaders = [
     description:
       "Satish is the Founder and CEO of Viscadia, with a career spanning more than 25 years in the life sciences industry. Having held forecasting leadership roles in global life science companies such as Pfizer and AbbVie, Satish also has deep experience in market research, new product planning, and business development.",
   },
-  {
-    id: 2,
-    image: "/casestudies/doug.webp",
-    name: "Doug Willson",
-    role: "Principal",
-    description:
-      "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
-  },
+  // {
+  //   id: 2,
+  //   image: "/casestudies/doug.webp",
+  //   name: "Doug Willson",
+  //   role: "Principal",
+  //   description:
+  //     "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
+  // },
   {
     id: 3,
     image: "/casestudies/Ramu-Ramalingam-1.png",

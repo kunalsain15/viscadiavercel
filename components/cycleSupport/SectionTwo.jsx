@@ -3,17 +3,22 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <div>
-      <div className="bg-[#d3f5ff67]">
-        <div className="md:max-w-[85%] 2xl:max-w-[1400px] flex mx-auto">
-          <div className="w-[45%] min-h-[500px] flex flex-col justify-center">
-            <h2 className="text-[35px] font-light leading-[35px]">
-             Your Trusted Partner Every Step of the Way
+      <div className="bg-[#d3f5ff67] sm:mt-0 mt-8 sm:py-0 py-3">
+        <div className="flex flex-wrap max-w-full xl:px-0 px-3 xl:max-w-[85%] 2xl:max-w-[1400px] mx-auto">
+          <div className="w-full lg:w-[45%] xl:py-0 pt-4 pb-4 xl:min-h-[500px] flex flex-col justify-center">
+            <h2 className="text-[18px] sm:text-[35px] font-light sm:leading-[35px]">
+              Your Trusted Partner Every Step of the Way
             </h2>
-            <p className="mt-8 text-[19px] font-light">
-             As your trusted partner throughout your forecasting journey, Viscadia excels in identifying assets, predicting market shifts, and facilitating swift decision-making in M&A scenarios. With our cross-functional collaboration and support, you can maneuver effortlessly through unforgiving timelines, staying one step ahead of your competition with unwavering confidence.
+            <p className="sm:mt-8 mt-4 text-[15px] sm:text-[19px] font-light">
+              As your trusted partner throughout your forecasting journey,
+              Viscadia excels in identifying assets, predicting market shifts,
+              and facilitating swift decision-making in M&A scenarios. With our
+              cross-functional collaboration and support, you can maneuver
+              effortlessly through unforgiving timelines, staying one step ahead
+              of your competition with unwavering confidence.
             </p>
           </div>
-          <div className="w-[55%] min-h-[500px] flex items-center">
+          <div className="w-full lg:w-[55%] xl:min-h-[500px] flex items-center">
             <img
               src="./homePageSubPagesImg/CycleSupport0724-681x363.png"
               alt=""
@@ -21,9 +26,14 @@ const SectionTwo = () => {
           </div>
         </div>
       </div>
-      <div className="md:max-w-[85%] 2xl:max-w-[1400px] min-h-[100px] mx-auto py-12">
-        <p className="text-[23px] font-light">
-       At Viscadia, our team of specialists goes above and beyond to help you create and fulfill a seamless forecasting process that aligns with your global objectives. We understand the challenges of integrating global forecasts and leading a forecast process across the enterprise, and that’s why our dynamic cycle support is designed to empower you with adaptability as a non-negotiable asset.
+      <div className="md:max-w-[85%] sm:px-0 px-3 2xl:max-w-[1400px] md:min-h-[100px] mx-auto py-9 sm:py-12">
+        <p className="text-base sm:text-[23px] font-light">
+          At Viscadia, our team of specialists goes above and beyond to help you
+          create and fulfill a seamless forecasting process that aligns with
+          your global objectives. We understand the challenges of integrating
+          global forecasts and leading a forecast process across the enterprise,
+          and that’s why our dynamic cycle support is designed to empower you
+          with adaptability as a non-negotiable asset.
         </p>
       </div>
     </div>

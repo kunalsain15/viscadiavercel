@@ -12,15 +12,15 @@ const PressReleseCard = () => {
       .trim()
       .replace(/\s+/g, "-");
   return (
-    <div className="grid grid-cols-1 md:grid-cols-3 py-14 gap-8 w-full md:max-w-[85%] mx-auto 2xl:max-w-[1400px]">
+    <div className="grid grid-cols-1 sm:px-0 px-3 md:grid-cols-2 lg:grid-cols-3 py-7 sm:py-14 gap-8 w-full md:max-w-[85%] mx-auto 2xl:max-w-[1400px]">
       {data?.map((item, indx) => {
         return (
           <Link
             href={makeSlug(item?.title)}
             key={indx}
-            className="min-h-[500px] mb-7 "
+            className="xl:min-h-[500px]  "
           >
-            <div className="h-[260px] relative">
+            <div className="h-[260px]  relative">
               <div className="h-full  w-full absolute top-0 hover:top-[-10px] transition-all duration-500 left-0">
                 <img
                   className="h-full w-full   rounded-md "

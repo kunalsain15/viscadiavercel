@@ -61,13 +61,15 @@ const SectionTwo = () => {
         {awards.map((award, index) => (
           <SwiperSlide
             key={index}
-            className="flex sm:px-0 px-4 flex-col justify-center  sm:justify-start items-center"
+            className="flex sm:px-0 px-4 flex-col justify-center sm:justify-start items-center"
           >
-            <img className="h-[150px]" src={award.img} alt={award.title} />
-            <h3 className="text-[26px] text-left leading-6 text-gray-700 font-light mt-3">
+            <div className="flex sm:justify-start justify-center w-full">
+              <img className="h-[150px]" src={award.img} alt={award.title} />
+            </div>
+            <h3 className="text-[26px] text-center sm:text-left leading-6 text-gray-700 font-light mt-3">
               {award.title}
             </h3>
-            <p className="text-[16px] text-left leading-6 text-gray-700 font-light mt-3">
+            <p className="text-[16px] text-center sm:text-left leading-6 text-gray-700 font-light mt-3">
               {award.text}
             </p>
           </SwiperSlide>
