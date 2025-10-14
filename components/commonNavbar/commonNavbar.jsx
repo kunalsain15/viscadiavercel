@@ -1501,7 +1501,7 @@ const CommonNavbar = () => {
   ];
 
   return (
-    <div className="fixed h-[86px] top-0 left-0 right-0 bg-white z-50">
+    <div className="fixed sm:h-[86px] sm:pt-0 pt-1 top-0 left-0 right-0 bg-white z-50">
       <div className="container max-w-[1600px] mx-auto navbarmain items-center justify-center">
         <div className="relative ">
           <nav className="navbarsight relative  z-50 ">

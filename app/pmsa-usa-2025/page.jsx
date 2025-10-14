@@ -44,7 +44,7 @@ const events = [
         id: 3,
         image: "/casestudies/anindya.webp",
         name: "Anindya Roy",
-        role: "principal",
+        role: "Principal",
         description:
           "Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.",
         click: "Click to learn more >",
@@ -306,9 +306,9 @@ const page = () => {
                     key={index}
                     className="col-span-full cursor-pointer flex justify-center"
                   >
-                    <a href={item.agendaLink || "#"}>
+                    <a href="https://www.pmsa.org/conference/annual-conference/conference-agenda#agenda">
                       <button className="bg-[#BD302B] cursor-pointer font-light text-white px-6 py-2">
-                        {item.agenda}
+                        <p>Agenda</p>
                       </button>
                     </a>
                   </div>

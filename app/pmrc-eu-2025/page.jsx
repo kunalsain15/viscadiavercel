@@ -6,7 +6,7 @@ import CommonForm from "@/components/CommonFormEvents/CommonForm";
 const events = [
   {
     id: 5,
-    title: "PMRC EC 2025",
+    title: "PMRC EU 2025",
     slug: "pmrc-eu-2025",
     bgimagethree: "/events/PMRC-EUROPE-2025.png",
     logosizethree: "/events/PMRC-EU-Logo-1536x391.png",

@@ -648,7 +648,7 @@ const events = [
         id: 3,
         image: "/casestudies/anindya.webp",
         name: "Anindya Roy",
-        role: "principal",
+        role: "Principal",
         description:
           "Anindya leads the forecasting and business strategy team in our Cambridge office. He has more than 15 years of analytical consulting experience for the pharmaceutical and biotechnology industry.",
         click: "Click to learn more >",
