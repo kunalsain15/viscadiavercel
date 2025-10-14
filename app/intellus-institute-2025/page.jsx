@@ -21,7 +21,7 @@ const events = [
     speaker: {
       speaker: "Speaker",
       imgone: "./casestudies/doug.webp",
-      imgtwo: "./events/Shivangi-Dhir-Dp.png",
+      imgtwo: "./events/shivangi-dhir.png",
       headerone: "Shivangi Dhir & Doug Willson",
       headertwo: "Manager & Principal, Viscadia",
       headerthree:
@@ -225,7 +225,7 @@ const page = () => {
                     {event.speaker.imgtwo && (
                       <a href={event.speaker.linktwo || "#"}>
                         <img
-                          src={event.speaker.imgtwo}
+                          src="./events/shivangi-dhir.png"
                           alt="Speaker 2"
                           className="lg:w-[185px] sm:mt-0 mt-5 lg:h-[185px] w-[150px] h-[150px]   object-cover rounded-full"
                         />

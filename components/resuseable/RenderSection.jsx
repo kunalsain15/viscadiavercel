@@ -26,7 +26,7 @@ const RenderSectionsAlternate = () => {
               people in developing nations.
             </p>
             <Link
-              href="/core-values"
+              href="/charity-water"
               className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
             >
               LEARN MORE
@@ -56,7 +56,7 @@ const RenderSectionsAlternate = () => {
               our communities.
             </p>
             <Link
-              href="/leadership"
+              href="/viscadia-volunteers"
               className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
             >
               LEARN MORE
