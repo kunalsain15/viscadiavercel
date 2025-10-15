@@ -272,7 +272,7 @@ const LeadershipSection = () => {
       {leaders.map((person) => {
         const slug = person.slug;
         return (
-          <Link key={person.id} href={`/${slug}`}>
+          <Link key={person.id} href={`/leadership/${slug}`}>
             <div className="flex pb-3 xl:px-0 px-2 hover:shadow-[0_5px_15px_rgba(0,0,0,0.35)] flex-col items-center cursor-pointer">
               <div className="relative group overflow-hidden shadow-lg">
                 <img

@@ -146,12 +146,15 @@ const page = () => {
                       key={job.id}
                       className="flex items-center justify-between border-b pb-6 border-gray-300"
                     >
-                      <span className="text-[#BD302B] text-[18px] font-light">
-                        {job.sub_heading}
-                      </span>
-                      <span className="text-[#BD302B] text-[18px] font-light">
-                        {job.country}
-                      </span>
+                      <div className="flex">
+                        <div className="text-[#BD302B] text-[18px] font-light">
+                          {job.sub_heading},
+                        </div>
+                        <span className="text-[#BD302B] ml-1 text-[18px] font-light">
+                          {job.country}
+                        </span>
+                      </div>
+
                       <Link href={`/job/${job.slug}`}>
                         <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[12px] font-light px-7 py-[10px]">
                           APPLY NOW
