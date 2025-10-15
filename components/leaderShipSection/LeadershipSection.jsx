@@ -18,14 +18,14 @@ const leaders = [
   //   description:
   //     "Douglas “Doug” Willson, Ph.D., leads the forecasting and business strategy team in our Cambridge office. He has over 30 years of forecasting and quantitative market research experience within the life sciences industry.",
   // },
-  {
-    id: 3,
-    image: "/casestudies/Ramu-Ramalingam-1.png",
-    name: "Ramu Ramalingam",
-    role: "Principal",
-    description:
-      "His career spans over 20 years as a life sciences business development leader with experience in pharma R&D, clinical research and commercial operations. He is passionate about establishing and maintaining strong relationships with clients and delivering solutions that help them make critical strategic decisions.  ",
-  },
+  // {
+  //   id: 3,
+  //   image: "/casestudies/Ramu-Ramalingam-1.png",
+  //   name: "Ramu Ramalingam",
+  //   role: "Principal",
+  //   description:
+  //     "His career spans over 20 years as a life sciences business development leader with experience in pharma R&D, clinical research and commercial operations. He is passionate about establishing and maintaining strong relationships with clients and delivering solutions that help them make critical strategic decisions.  ",
+  // },
 
   {
     id: 4,

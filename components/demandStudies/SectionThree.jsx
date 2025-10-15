@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import Link from "next/link";
 import React from "react";
 import CountUp from "react-countup";
@@ -9,7 +9,8 @@ const SectionThree = () => {
       value: 65,
       suffix: "+",
       label: "Therapy Areas",
-      description: "Extensive experience across therapy areas including cardiology, oncology, immunology, pain, rare diseases, respiratory conditions, women’s health, and more",
+      description:
+        "Extensive experience across therapy areas including cardiology, oncology, immunology, pain, rare diseases, respiratory conditions, women’s health, and more",
     },
     {
       value: 40,
@@ -22,13 +23,12 @@ const SectionThree = () => {
       value: 14,
       suffix: "",
       label: "of the Top 20 Biopharma Companies",
-      description:
-        "Clients for demand research in the past 5 years",
+      description: "Clients for demand research in the past 5 years",
     },
   ];
 
   return (
-    <div className="bg-white pb-25">
+    <div className="bg-white pb-7 sm:pb-25">
       <div className="2xl:max-w-[1400px] md:max-w-[85%] mx-auto px-6">
         <h2 className="text-center text-[38px] leading-[45px] font-light mb-13">
           Why Viscadia?
@@ -37,13 +37,14 @@ const SectionThree = () => {
           {stats.map((item, i) => (
             <div key={i} className="flex flex-col">
               {/* Animated number */}
-              <h3 className="text-[70px] font-[300] mainColor leading-[83px]">
-                <CountUp end={item.value} duration={3} />{item.suffix}
+              <h3 className="sm:text-[70px] text-[40px] font-[300] mainColor leading-[83px]">
+                <CountUp end={item.value} duration={3} />
+                {item.suffix}
               </h3>
               <p className=" text-[19px] font-light text-gray-900">
                 {item.label}
               </p>
-              <div className="w-20 bg-black h-[1px] my-3" ></div>
+              <div className="w-20 bg-black h-[1px] my-3"></div>
               <p className="text-[15px] text-gray-600 font-light min-h-[80px] max-w-[90%] text-start">
                 {item.description}
               </p>
@@ -52,9 +53,14 @@ const SectionThree = () => {
         </div>
       </div>
 
-      <div className='w-full flex justify-center mt-10'>
-         <Link href={'/contact-us'} className='className="mt-8 mainBg text-white text-[16px] font-light px-3 py-2 w-fit"'>Get in Touch</Link>
-       </div>
+      <div className="w-full flex justify-center mt-10">
+        <Link
+          href={"/contact-us"}
+          className='className="mt-8 mainBg text-white text-[16px] font-light px-3 py-2 w-fit"'
+        >
+          Get in Touch
+        </Link>
+      </div>
     </div>
   );
 };

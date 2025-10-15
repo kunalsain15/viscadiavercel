@@ -24,17 +24,17 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
         {/* Title */}
         <Link
           href="/news-press-releases"
-          className="h-[33px] w-fit px-3 mainBg font-light text-[15px] flex justify-center items-center gap-1 rounded-sm mb-4"
+          className="h-[33px] sm:mx-0 mx-3 w-fit px-3 mainBg font-light text-[15px] flex justify-center items-center gap-1 rounded-sm mb-4"
         >
           <i className="ri-arrow-left-s-line font-bold text-2xl"></i> News &
           Press Releases
         </Link>
-        <h1 className="text-3xl md:text-4xl font-light leading-tight">
+        <h1 className="text-xl sm:mt-0 mt-2 sm:text-3xl sm:px-0 px-2 md:text-4xl font-light leading-tight">
           {data?.titletwo}
         </h1>
 
         {/* Meta */}
-        <div className="mt-3 flex flex-wrap items-center gap-1 text-[17px] font-light text-neutral-600">
+        <div className="mt-3 flex sm:px-0 px-3 flex-wrap items-center gap-1 text-[17px] font-light text-neutral-600">
           <span className="text-black font-light">{data?.date}</span>
           <span className="h-4 bg-stone-400 w-[1px]" />
           <span className="text-black font-light">Press Release</span>
@@ -44,7 +44,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
 
         {/* Hero image */}
         {(data?.img || data?.imgone || data?.imgtwo) && (
-          <div className="mt-6 overflow-hidden">
+          <div className="mt-6 sm:px-0 px-3 overflow-hidden">
             {data?.img ? (
               <img
                 src={data.img}
@@ -67,10 +67,10 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           </div>
         )}
 
-        <h1 className="text-[26px] text-[#3452FF] font-light mt-4 leading-tight">
+        <h1 className="text-base sm:text-[26px]  text-[#3452FF] font-light mt-4 leading-tight">
           {data?.titlethree}
         </h1>
-        <article className="prose prose-neutral max-w-none md:prose-lg mt-3">
+        <article className="prose prose-neutral sm:px-0 px-3 max-w-none md:prose-lg mt-3">
           {Array.isArray(data?.contenttwo) &&
             data.contenttwo.map((item, index) => (
               <div
@@ -81,7 +81,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
             ))}
         </article>
 
-        <div className="mt-8">
+        <div className="mt-8 sm:px-0 px-3">
           <h2 className="text-2xl font-light mb-4">{data?.aboutheader}</h2>
 
           <p
@@ -89,11 +89,11 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
             dangerouslySetInnerHTML={{ __html: data?.about }}
           ></p>
         </div>
-        <p className="text-[#63666A] font-light text-sm">{data?.para}</p>
-        <p className="text-[#63666A] mt-3 font-light text-sm">
+        <p className="text-[#63666A]    font-light text-sm">{data?.para}</p>
+        <p className="text-[#63666A]  mt-3 font-light text-sm">
           {data?.paraone}
         </p>
-        <h2 className="text-[24px] mb-8 mt-24 text-[#000000] font-light">
+        <h2 className="text-[24px] sm:px-0 px-3 mb-8 mt-24 text-[#000000] font-light">
           {data?.mediacontact}
         </h2>
         {/* Footer contact panel */}
@@ -102,11 +102,11 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           className="mt-4 grid gap-4 border-t-2 bg-white py-6  md:grid-cols-2"
         >
           <div>
-            <p className="text-[#63666A] font-light">
+            <p className="text-[#63666A] sm:px-0 px-3 font-light">
               For more information, please contact our media relations team.
             </p>
           </div>
-          <div className="flex justify-end">
+          <div className="flex justify-start sm:px-0 px-3 sm:justify-end">
             <div>
               <h3 className="text-[24px] font-light">Contact</h3>
               <div className="mt-3 space-y-1 text-sm text-neutral-700">

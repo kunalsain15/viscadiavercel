@@ -165,14 +165,11 @@ const expertise = () => {
     <div className="font-arial">
       <SectionOne />
       {/* Top Section */}
-      <div className="bg-[#F1F1F1] h-[350px] pt-2 flex justify-center items-center">
+      <div className="bg-[#F1F1F1] sm:pt-2 sm:pb-0 pt-6 pb-6 sm:h-[350px]  flex justify-center items-center">
         <div className="max-w-6xl  mx-auto px-4 sm:px-6 lg:px-8 container">
-          <div className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="text-white p-0 text-center">
-              <h2
-                className="text-2xl md:text-[30px] font-light text-[#BD302B] mb-4 text-start"
-                style={{ lineHeight: "32px" }}
-              >
+              <h2 className="text-xl sm:leading-[32px] sm:text-2xl md:text-[30px] font-light text-[#BD302B] mb-4 text-start">
                 We work with large and mid-sized pharmaceutical and
                 biotechnology companies as well as emerging specialty firms.
               </h2>
@@ -195,16 +192,16 @@ const expertise = () => {
       </div>
 
       {/* Forecasting Solutions, Therapeutic Areas, Who We Serve */}
-      <div className="max-w-6xl  mx-auto sm:px-6 mt-20 lg:px-8 pb-15 container">
+      <div className="max-w-6xl  mx-auto sm:px-6 mt-6 sm:mt-20 lg:px-8 pb-6 sm:pb-15 container">
         <section className="bg-white">
-          <h2 className="text-center text-black text-[38px] sm:text-[38px] font-light mb-10">
+          <h2 className="text-center text-black  text-2xl sm:text-[38px] font-light mb-10">
             Our Clients
           </h2>
           <div className="space-y-2">
             {clients.map((row, rowIndex) => (
               <div
                 key={rowIndex}
-                className="flex flex-row flex-wrap justify-between items-center space-y-3 sm:space-y-5 gap-2 sm:gap-10 px-0 py-2.5"
+                className="flex flex-row flex-wrap sm:px-0 px-3 justify-center  sm:justify-between items-center space-y-3 sm:space-y-5 gap-2 sm:gap-10  py-2.5"
               >
                 {row.map((client, index) => (
                   <div
@@ -226,7 +223,7 @@ const expertise = () => {
           </div>
         </section>
       </div>
-      <div className="bg-[#F1F1F1] h-[500px]  py-5 flex justify-center items-center">
+      <div className="bg-[#F1F1F1] sm:h-[500px]  py-5 flex justify-center items-center">
         <section className="max-w-6xl mt-4 mx-auto px-4 sm:px-6 lg:px-8 container overflow-hidden">
           <Swiper
             modules={[Pagination, Autoplay]}

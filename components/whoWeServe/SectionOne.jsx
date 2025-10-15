@@ -7,7 +7,7 @@ const SectionOne = () => {
         <img className="h-full w-full opacity-40" src="/whoweare.png" />
         {/* overlay text */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px]  sm:px-0 px-2 banner1295 md:max-w-[85%] flex justify-end  lg:h-[80%] flex-col mx-auto">
+          <div className="2xl:max-w-[1400px]  sm:px-0 px-2 banner1296 md:max-w-[85%] flex justify-end  lg:h-[80%] flex-col mx-auto">
             <h2 className="text-[24px] mb-1 md:text-[30px] font-light xl:leading-14 ">
               Who We Serve
             </h2>
