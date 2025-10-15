@@ -1432,6 +1432,7 @@ const CommonNavbar = () => {
     isDropdownItemClickedforecasting,
     setIsDropdownItemClickedforecasting,
   ] = useState(false);
+  const [isSocialImpact, setIsSocialImpact] = useState(false);
   const [mobileEventsOpen, setMobileEventsOpen] = useState(false);
   const [mobileWebinarsOpen, setMobileWebinarsOpen] = useState(false);
   const [mobileJoinOpen, setMobileJoinOpen] = useState(false);
@@ -1594,7 +1595,7 @@ const CommonNavbar = () => {
                           <div className="relative group/social">
                             <Link
                               href="/social-impact"
-                              onClick={() => setIsDropdownItemClicked(true)}
+                              onClick={() => setIsDropdownItemClickedforecasting(true) }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                 isDropdownItemClicked
                                   ? "text-black font-normal"
@@ -1603,6 +1604,7 @@ const CommonNavbar = () => {
                             >
                               Social Impact
                             </Link>
+                       
 
                             <div className="absolute top-0 ms-[2px] left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
                               <Link
@@ -1671,7 +1673,7 @@ const CommonNavbar = () => {
                             <Link
                               href="/forecasting-solutions"
                               onClick={() =>
-                                setIsDropdownItemClickedforecasting(true)
+                                setIsDropdownItemClickedforecasting(false)
                               }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                 isDropdownItemClickedforecasting
@@ -2301,7 +2303,11 @@ const CommonNavbar = () => {
                           <div className="w-full">
                             <button
                               onClick={() => {
-                                setMobileSocialOpen(!mobileSocialOpen);
+                                if (!mobileSocialOpen) {
+                                  setMobileSocialOpen(true);
+                                } else {
+                                  window.location.href = "/social-impact"; // redirect if already open
+                                }
                                 setActiveMenu("socialImpact");
                               }}
                               className={`w-full text-left py-1 text-sm ${

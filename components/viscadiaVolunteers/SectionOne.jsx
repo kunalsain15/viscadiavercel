@@ -43,7 +43,7 @@ const SectionOne = () => {
           the start:
         </h3>
         <h3 className="text-xl sm:text-[38px] mt-3 mainColor font-light text-center">
-          our communities need our support.
+          Our communities need our support.
         </h3>
       </div>
 

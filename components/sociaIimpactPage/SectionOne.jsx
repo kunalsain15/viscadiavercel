@@ -27,7 +27,7 @@ const SectionOne = () => {
           the start:
         </h3>
         <h3 className="text-xl sm:text-[35px] leading-[32px] mainColor font-light text-center">
-          our communities need our support.
+          Our communities need our support.
         </h3>
       </div>
     </div>

@@ -83,7 +83,7 @@ const SectionThree = () => {
           <a
             href="https://www.charitywater.org/projects/104-20"
             target="_blank"
-            className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
+            className="mt-4 mainBg uppercase text-white w-[fit-content] font-light text-sm px-5 py-2"
           >
             View Project
           </a>
