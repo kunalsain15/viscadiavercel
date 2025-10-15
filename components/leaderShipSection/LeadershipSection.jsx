@@ -85,7 +85,7 @@ const slugify = (text) =>
 const LeadershipSection = () => {
   return (
     <>
-      <div className="max-w-6xl mx-auto  leaderhsipsection  py-10 px-5 lg:py-20 lg:px-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 2xl:grid-cols-3 gap-10 justify-items-center">
+      <div className="max-w-6xl mx-auto  leaderhsipsection  py-10 px-5 lg:py-20 lg:px-20 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 gap-10 justify-items-center">
         {leaders.map((person) => {
           const slug = `leadership-${slugify(person.name)}`;
           return (

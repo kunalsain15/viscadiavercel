@@ -30,38 +30,33 @@ const page = () => {
 
   const router = useRouter();
 
-useEffect(() => {
-  const fetchData = async () => {
-    setLoading(true);
-    try {
-      const response = await axios.get(
-        `http://192.168.0.191:4005/api/v1/career/${slug}`
-      );
-      const data = response?.data?.data;
-
-      let sectionTwo = [];
+  useEffect(() => {
+    const fetchSlug = async () => {
+      setLoading(true);
       try {
-        sectionTwo = data?.section_two_sub_heading
-          ? JSON.parse(data.section_two_sub_heading)
-          : [];
-      } catch (parseError) {
-        console.error("Failed to parse section_two_sub_heading:", parseError);
-        sectionTwo = [
-          { subHeading: data?.section_two_sub_heading, keyPoints: [] },
-        ];
+        const response = await axios.get(
+          `https://api.viscadia.com/api/v1/career/${slug}`
+        );
+
+        const data = response?.data?.data;
+
+        // Parse section_two_sub_heading if it's a string
+        if (data?.section_two_sub_heading) {
+          data.section_two_sub_heading = JSON.parse(
+            data.section_two_sub_heading
+          );
+        }
+
+        setPrincipal(data); // now principal.section_two_sub_heading is an array
+      } catch (err) {
+        console.error("Error fetching career slug:", err.message || err);
+      } finally {
+        setLoading(false);
       }
+    };
 
-      setPrincipal({ ...data, section_two_sub_heading: sectionTwo });
-    } catch (err) {
-      console.error("Error fetching career data:", err.message || err);
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  if (slug) fetchData();
-}, [slug]);
-
+    if (slug) fetchSlug();
+  }, [slug]);
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
