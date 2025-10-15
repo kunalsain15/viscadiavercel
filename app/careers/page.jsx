@@ -149,6 +149,9 @@ const page = () => {
                       <span className="text-[#BD302B] text-[18px] font-light">
                         {job.sub_heading}
                       </span>
+                      <span className="text-[#BD302B] text-[18px] font-light">
+                        {job.country}
+                      </span>
                       <Link href={`/job/${job.slug}`}>
                         <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[12px] font-light px-7 py-[10px]">
                           APPLY NOW

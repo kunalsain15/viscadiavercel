@@ -187,10 +187,10 @@ const page = () => {
           <div className="grid grid-cols-1 eventshomepage gap-y-8 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1400px] max-w-[85%] mx-auto">
             {showevents.map((event) => (
               <div
-                key={`dynamic-${event.id}`}
+                key={`dynamic-${event.slug}`}
                 className="flex flex-col space-y-3"
               >
-                <Link href={`/events/${event.id}`}>
+                <Link href={`/events/${event.slug}`}>
                   <img
                     src={event.image}
                     alt={event.title}
@@ -203,7 +203,7 @@ const page = () => {
                 <p className="text-black font-light text-base leading-relaxed flex-grow">
                   {event.sub_heading || event.description}
                 </p>
-                <Link href={`/events/${event.id}`}>
+                <Link href={`/events/${event.slug}`}>
                   <button
                     className="frm_button_submit mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-base px-[20px] py-[7px] frm_final_submit w-fit"
                     type="button"

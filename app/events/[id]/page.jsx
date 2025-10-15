@@ -14,7 +14,7 @@ const page = () => {
     const fetchEvent = async () => {
       try {
         const res = await axios.get(
-          `http://192.168.0.191:4005/api/v1/events/${slug}`
+          `https://api.viscadia.com/api/v1/events/${slug}`
         );
 
         if (res.data.success) setEvent(res.data.data);
@@ -133,7 +133,7 @@ const page = () => {
                     </div>
                     <div className="h-[30px] ">
                       <p className="text-[14px] text-white max-w-[80%]">
-                        {pageData?.sub_heading}
+                        {pageData?.experience}
                       </p>
                     </div>
                   </div>
