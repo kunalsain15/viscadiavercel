@@ -262,7 +262,7 @@ const LeadershipSection = () => {
 
   useEffect(() => {
     axios
-      .get("http://54.176.14.90:4005/api/v1/leadership")
+      .get("https://api.viscadia.com/api/v1/leadership")
       .then((res) => setLeaders(res.data.data))
       .catch((err) => console.error(err));
   }, []);

@@ -13,7 +13,7 @@
 //     const fetchLeader = async () => {
 //       try {
 //         const res = await axios.get(
-//           `http://54.176.14.90:4005/api/v1/leadership/${id}`
+//           `https://api.viscadia.com/api/v1/leadership/${id}`
 //         );
 //         if (res.data.success) {
 //           setLeader(res.data.data);
@@ -168,7 +168,7 @@ const Page = () => {
     const fetchLeader = async () => {
       try {
         const res = await axios.get(
-          `http://54.176.14.90:4005/api/v1/leadership/${slug}`
+          `https://api.viscadia.com/api/v1/leadership/${slug}`
         );
         if (res.data.success) {
           setLeader(res.data.data);

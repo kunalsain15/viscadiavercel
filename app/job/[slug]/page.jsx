@@ -35,7 +35,7 @@ const page = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          `http://54.176.14.90:4005/api/v1/career/${slug}`
+          `https://api.viscadia.com/api/v1/career/${slug}`
         );
 
         const data = response?.data?.data;
@@ -72,7 +72,7 @@ const page = () => {
 
     try {
       const uploadResponse = await axios.post(
-        "http://54.176.14.90:4005/api/upload/single",
+        "https://api.viscadia.com/api/upload/single",
         data,
         { headers: { "Content-Type": "multipart/form-data" } }
       );
@@ -134,7 +134,7 @@ const page = () => {
       };
 
       await axios.post(
-        "http://54.176.14.90:4005/api/forms/career-application",
+        "https://api.viscadia.com/api/forms/career-application",
         payload,
         { headers: { "Content-Type": "application/json" } }
       );

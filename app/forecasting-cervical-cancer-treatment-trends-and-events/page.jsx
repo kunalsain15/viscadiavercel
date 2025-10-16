@@ -64,7 +64,7 @@ const page = () => {
     setLoading(true);
     try {
       const response = await axios.post(
-        "http://54.176.14.90:4005/api/forms/common-form/webinar",
+        "https://api.viscadia.com/api/forms/common-form/webinar",
         {
           ...formData,
         }
