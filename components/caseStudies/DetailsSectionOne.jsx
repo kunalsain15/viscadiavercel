@@ -3,7 +3,7 @@ import React from "react";
 const DetailsSectionOne = ({ data }) => {
   return (
     <div>
-      <div className="h-[480px] w-full bg-black relative text-white">
+      <div className="sm:h-[480px] w-full bg-black relative text-white">
         <img
           className="h-full w-full opacity-80"
           src="/caseStudiesAssets/detailsBg.png"
@@ -28,7 +28,7 @@ const DetailsSectionOne = ({ data }) => {
             />
           </div>
           <div className="max-w-[calc(100%-550px)] min-h-[100%] flex flex-col justify-center">
-            <h1 className="text-[40px] leading-[40px] font-light">
+            <h1 className="text-xl sm:text-[40px] leading-[40px] font-light">
               {data?.title}
             </h1>
             <div className="">

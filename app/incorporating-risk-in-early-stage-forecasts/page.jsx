@@ -63,7 +63,7 @@ const page = () => {
 
     try {
       const response = await axios.post(
-        "https://api.viscadia.com/api/forms/common-form/webinar",
+        "http://54.176.14.90:4005/api/forms/common-form/webinar",
         {
           ...formData,
         }

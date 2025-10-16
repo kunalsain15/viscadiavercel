@@ -32,7 +32,7 @@ const ViscadiaHero = () => {
   ];
   return (
     <>
-      <div className="relative pt-[190px] min-h-screen w-full flex flex-col items-center justify-center text-center overflow-hidden">
+      <div className="relative  pt-[100px] sm:pt-[190px] min-h-screen w-full flex flex-col items-center justify-center text-center overflow-hidden">
         {/* Background Image */}
         <img
           src="/view-2/GettyImages-614436826-scaled-1-1-1-1.webp"
@@ -147,7 +147,7 @@ const ViscadiaHero = () => {
             Who we serve
           </h2>
           <img
-            src="https://viscadia.com/wp-content/uploads/2023/08/xpartners-logo.jpg.pagespeed.ic_.lfbAlXPA5P-1024x451.webp"
+            src="./whoweserve/biotech.png"
             alt="Partners Logo"
             className="w-full max-w-[801px] h-auto"
           />

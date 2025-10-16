@@ -9,7 +9,7 @@ const page = () => {
     const showdata = async () => {
       try {
         const showAllevents = await axios.get(
-          "https://api.viscadia.com/api/v1/webinar"
+          "http://54.176.14.90:4005/api/v1/webinar"
         );
         setShowWebinar(showAllevents?.data?.data || []);
         console.log(showAllevents?.data?.data || []);
@@ -122,18 +122,20 @@ const page = () => {
               >
                 <Link href={`/webinars/${webinar.id}`}>
                   <img
-                    src={webinar.image_one}
+                    src={webinar.image_on || "/webinars/Group-79-1.webp"}
                     alt={webinar.heading_one}
                     className="object-cover rounded transition-transform duration-300 ease-in-out hover:scale-110"
                   />
                 </Link>
                 <h2 className="text-base sm:text-xl font-light leading-snug pt-1">
-                  {webinar.heading_one}
+                  {webinar.heading_one ||
+                    "Test The Devil is in the Details – A Checklist for Developing Successful EU Pharma and MedTech Forecasts"}
                 </h2>
                 <p className="text-[#63666A] pt-4 font-light text-[18px] leading-relaxed flex-grow">
-                  {webinar.sub_heading}
+                  {webinar.sub_headin ||
+                    "Test Successfully transitioning US forecasts to European markets or beginning with a Europe-first strategy requires careful consideration and expertise."}
                 </p>
-                <Link href={`/webinars/${webinar.id}`}>
+                <Link href={`/webinars/${webinar.slug}`}>
                   <button
                     className="frm_button_submit mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-base px-[20px] py-[7px] frm_final_submit w-fit"
                     type="button"

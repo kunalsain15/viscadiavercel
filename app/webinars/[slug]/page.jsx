@@ -4,7 +4,8 @@ import { useParams } from "next/navigation";
 import axios from "axios";
 
 const page = () => {
-  const { id } = useParams();
+  const params = useParams();
+  const slug = params?.slug;
   const [webinarData, setWebinarData] = useState(null);
   const [loading, setLoading] = useState(true);
 
@@ -12,7 +13,7 @@ const page = () => {
     const fetchWebinar = async () => {
       try {
         const res = await axios.get(
-          `https://api.viscadia.com/api/v1/webinar/${id}`
+          `http://54.176.14.90:4005/api/v1/webinar/${slug}`
         );
         if (res.data.success) {
           setWebinarData(res.data.webinar);
@@ -26,8 +27,8 @@ const page = () => {
       }
     };
 
-    if (id) fetchWebinar();
-  }, [id]);
+    if (slug) fetchWebinar();
+  }, [slug]);
   return (
     <>
       {loading ? (
@@ -40,23 +41,25 @@ const page = () => {
         </div>
       ) : (
         <div>
-          <div className="h-[340px] mt-20 w-full shadow relative flex">
+          <div className="h-[340px] w-full shadow relative flex">
             <div className="EventPagesectionOne w-full h-[340px] object-cover absolute z-10">
               <img
                 className="h-full w-full object-cover"
-                src="/webinars/SectionOneBg.jpeg"
-                alt=""
+                src="/events/SectionOneBg.png"
+                alt="Background"
               />
             </div>
             <div className="w-[60%] pt-10 h-full px-7 flex flex-col gap-10 relative z-20">
               <div className="">
                 <div className="h-[40px] w-full">
                   <h1 className="w-full h-full text-[#000000] text-[30px]">
-                    {webinarData?.heading_one}
+                    {webinarData?.heading_on ||
+                      "Unpacking Vaccine Forecasting: Key Market Insights and Forecast Modelling Fundamentals  "}
                   </h1>
                 </div>
                 <p className="w-full mt-3 text-[#000000] text-[20px] font-light">
-                  {webinarData?.sub_heading}
+                  {webinarData?.sub_headin ||
+                    "Join us for an in-depth webinar where we’ll explore the dynamic landscape of vaccine forecasting. We will examine the current and future market trends, share insights into the complexities of predicting vaccine demand, and break down the essential fundamentals of developing effective vaccine forecasting models. Don’t miss out on this opportunity to deepen your understanding of vaccine forecasts."}
                 </p>
                 <button className="grediantBg cursor-pointer text-white p-2 mt-10 rounded-none px-8 text-[16px]">
                   View Webinar
@@ -70,7 +73,7 @@ const page = () => {
               </div>
               <div className="left-0 z-10 top-0 h-full overflow-hidden w-full bg-white flex justify-center items-center flex-col">
                 <img
-                  src={webinarData?.image_one}
+                  src={webinarData?.image_on || "/webinars/vaccine.png"}
                   className="h-full w-full object-cover"
                   alt=""
                 />
@@ -107,7 +110,7 @@ const page = () => {
                 <div className="w-[80%]">
                   <div className="h-[60px]">
                     <h1 className="w-full h-full text-white text-[31px] font-light">
-                      {webinarData?.heading_one}
+                      {webinarData?.heading_on || "header"}
                     </h1>
                   </div>
                   <div>
@@ -139,7 +142,10 @@ const page = () => {
                     controls
                     muted
                     loop
-                    src={webinarData?.webibarVideo}
+                    src={
+                      webinarData?.webibarVideo ||
+                      "/webinars/Webinar-Cover-1536x828.png"
+                    }
                     className="h-full w-full object-cover"
                   ></video>
                 </div>
@@ -158,8 +164,8 @@ const page = () => {
                   {/* Speaker Image */}
                   <div className="h-[160px] w-[160px] rounded-full overflow-hidden bg-[#FFF5F5] flex items-center justify-center">
                     <img
-                      src={el?.image}
-                      alt={el?.fullName}
+                      src={el?.image || "/casestudies/KT-Headshot.png"}
+                      alt={el?.fullNae}
                       className="w-full h-full object-cover"
                     />
                   </div>

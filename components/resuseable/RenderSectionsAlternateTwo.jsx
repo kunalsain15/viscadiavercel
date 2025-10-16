@@ -1,17 +1,19 @@
 import Link from "next/link";
 import React from "react";
 
-const RenderSectionsAlternateTwo = ({data,colorType=1}) => {
+const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
   return (
     <>
       {data.map((el, indx) => {
         return (
-          <div key={indx}
+          <div
+            key={indx}
             className={` w-full ${
               indx % 2 === colorType ? "bg-stone-300" : "bg-white"
             }`}
           >
-            <div className={`md:h-[450px] md:max-w-[85%] flex justify-between ${
+            <div
+              className={`md:h-[450px] md:max-w-[85%] flex justify-between ${
                 indx % 2 === 0 ? "flex-row" : "flex-row-reverse"
               }  2xl:max-w-[1400px] mx-auto`}
             >
@@ -32,7 +34,10 @@ const RenderSectionsAlternateTwo = ({data,colorType=1}) => {
                 <p className="text-[17px] font-light mt-8 opacity-80">
                   {el?.description}
                 </p>
-                <Link href={el?.link} className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2">
+                <Link
+                  href={el?.link}
+                  className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
+                >
                   LEARN MORE
                 </Link>
               </div>

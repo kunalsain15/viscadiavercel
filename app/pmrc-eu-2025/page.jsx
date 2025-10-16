@@ -98,14 +98,15 @@ const page = () => {
       {events.map((event) => (
         <div key={event.id}>
           {/* Hero Section */}
-          <div className="relative headevents mt-20 w-full flex flex-col-reverse sm:flex-row">
+
+          <div className="relative mt-20 w-full flex flex-col-reverse sm:flex-row">
             {/* Left Section with Content */}
-            <div className="relative z-20 w-full md:w-[69%] h-[260px] sm:h-[340px]  lg:h-[370px]">
-              <div className="sm:absolute z-20  top-10 left-8 xl:left-10 flex flex-col items-start text-left logoeventsize">
+            <div className="relative sm:px-0 px-3 z-20 w-full md:w-[69%] h-full sm:h-[340px]  lg:h-[370px]">
+              <div className="sm:absolute  sm:py-0 py-7 z-20  sm:top-13 left-8 xl:left-10 flex flex-col items-start text-left logoeventsize">
                 <img
                   src={event.logosizethree}
                   alt="event logo"
-                  className="mb-4  h-[100px] mt-[30px] "
+                  className="mb-4 h-[90px] sm:h-[100px] sm:mt-[30px] "
                 />
 
                 {/* Title */}

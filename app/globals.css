@@ -333,10 +333,27 @@ body {
   margin-top: 30px;
   margin-bottom: 30px;
 }
-@media screen and (max-width: 3211px) and (min-width: 1281px) {
-  .eventsbanner {
-    margin-left: 69px !important;
+@media screen and (max-width: 5060px) and (min-width: 3001px) {
+  .logoeventsize {
+    margin-left: 340px !important;
   }
+}
+@media screen and (max-width: 3000px) and (min-width: 2041px) {
+  .logoeventsize {
+    margin-left: 240px !important;
+  }
+}
+@media screen and (max-width: 2040px) and (min-width: 1661px) {
+  .logoeventsize {
+    margin-left: 114px !important;
+  }
+}
+@media screen and (max-width: 1660px) and (min-width: 1281px) {
+  .logoeventsize {
+    margin-left: 64px !important;
+  }
+}
+@media screen and (max-width: 3211px) and (min-width: 1281px) {
   .leaderhsipsection {
     display: grid;
     margin-top: 36px;
@@ -346,9 +363,6 @@ body {
 
   .leaderhsipcommonbanner {
     height: 480px !important;
-  }
-  .logoeventsize {
-    margin-left: 64px !important;
   }
 }
 

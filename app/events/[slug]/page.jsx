@@ -4,17 +4,19 @@ import Link from "next/link";
 import axios from "axios";
 import { useParams } from "next/navigation";
 import CommonForm from "@/components/CommonFormEvents/CommonForm";
+
 const page = () => {
   const [event, setEvent] = useState(null);
   const [loading, setLoading] = useState(true);
-  const { id } = useParams();
+  const params = useParams();
+  const slug = params?.slug;
   const pageData = event;
 
   useEffect(() => {
     const fetchEvent = async () => {
       try {
         const res = await axios.get(
-          `https://api.viscadia.com/api/v1/events/${slug}`
+          `http://54.176.14.90:4005/api/v1/events/${slug}`
         );
 
         if (res.data.success) setEvent(res.data.data);
@@ -41,6 +43,13 @@ const page = () => {
       {!loading && (
         <div className="mt-20 bg-white">
           <div className="h-[400px] w-full relative flex ">
+            <div className="EventPagesectionOne w-full  h-[400px] object-cover absolute z-10">
+              <img
+                className="h-full w-full object-cover"
+                src="/events/SectionOneBg.png"
+                alt="Background"
+              />
+            </div>
             <div className="w-[60%] h-full p-4 pt-[40px] flex flex-col gap-4 relative z-20 ps-[70px]">
               <div className="w-[240px]">
                 <div className="h-[180px] w-full relative">
@@ -84,7 +93,7 @@ const page = () => {
             </div>
 
             {/* Right side main image */}
-            <div className="w-[42%] h-full rightSide bg-amber-400 z-0 flex justify-end relative">
+            <div className="w-[42%] h-full rightSide z-0 flex justify-end relative">
               <div className="absolute left-0 top-0 h-full w-full bg-[#FFF8F8] flex justify-center items-center flex-col">
                 <img
                   src={pageData?.image}
@@ -123,7 +132,7 @@ const page = () => {
               </div>
 
               {/* Right side text section */}
-              <div className="w-[60%] h-full rightSide bg-amber-400 flex items-center relative">
+              <div className="w-[60%] h-full rightSide bg-red-400 flex items-center relative">
                 <div className="w-[100%] relative z-10 flex justify-end">
                   <div className="w-[90%] pb-[100px]">
                     <div className="h-[60px] flex items-center">
@@ -133,7 +142,7 @@ const page = () => {
                     </div>
                     <div className="h-[30px] ">
                       <p className="text-[14px] text-white max-w-[80%]">
-                        {pageData?.experience}
+                        {pageData?.sub_heading}
                       </p>
                     </div>
                   </div>
@@ -234,7 +243,11 @@ const page = () => {
                 {pageData?.forecasting_specialists?.map((person) => (
                   <>
                     {person?.image && person.fullName && (
-                      <Link className="relative" href={"#"}>
+                      <Link
+                        key={person.id}
+                        className="relative"
+                        href={`/leadership/${person?.slug}`}
+                      >
                         <div className="flex pb-3  hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
                           <div className="relative w-full h-[260px] group overflow-hidden">
                             <img
