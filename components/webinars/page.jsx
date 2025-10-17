@@ -122,7 +122,7 @@ const page = () => {
               >
                 <Link href={`/webinars/${webinar.id}`}>
                   <img
-                    src={webinar.image_on || "/webinars/Group-79-1.webp"}
+                    src={webinar.image_one || "/webinars/Group-79-1.webp"}
                     alt={webinar.heading_one}
                     className="object-cover rounded transition-transform duration-300 ease-in-out hover:scale-110"
                   />
@@ -132,7 +132,7 @@ const page = () => {
                     "Test The Devil is in the Details – A Checklist for Developing Successful EU Pharma and MedTech Forecasts"}
                 </h2>
                 <p className="text-[#63666A] pt-4 font-light text-[18px] leading-relaxed flex-grow">
-                  {webinar.sub_headin ||
+                  {webinar.sub_heading ||
                     "Test Successfully transitioning US forecasts to European markets or beginning with a Europe-first strategy requires careful consideration and expertise."}
                 </p>
                 <Link href={`/webinars/${webinar.slug}`}>
@@ -158,7 +158,7 @@ const page = () => {
                     className="object-cover rounded transition-transform duration-300 ease-in-out hover:scale-110"
                   />
                 </Link>
-                <h2 className="text-base sm:text-xl font-light leading-snug pt-1">
+                <h2 className="text-xl sm:text-[22px] font-light leading-none pt-1">
                   {event.title}
                 </h2>
                 <p className="text-black font-light text-base leading-relaxed mb-3 flex-grow">
