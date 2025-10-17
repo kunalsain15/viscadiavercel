@@ -13,7 +13,7 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
             }`}
           >
             <div
-              className={`lg:h-[450px] lg:max-w-[85%] md:flex justify-between ${
+              className={`lg:h-[450px] lg:max-w-[85%] lg:flex justify-between ${
                 indx % 2 === 0 ? "flex-row" : "flex-row-reverse"
               }  2xl:max-w-[1400px] mx-auto`}
             >
@@ -28,8 +28,8 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
                   alt={el?.img}
                 />
               </div>
-              <div className="text-2xl lg:text-[48px] text-black font-light leading-tight">
-                <h3 className="text-[#63666A] text-base font-light leading-relaxed">
+              <div className="md:h-full md:w-[50%] lg:w-[70%] lg:flex flex-col justify-center">
+                <h3 className="text-2xl lg:text-[48px] text-black font-light leading-tight">
                   {el?.title}
                 </h3>
                 <p className="text-[24px] font-light">{el?.subTitle}</p>
