@@ -41,10 +41,10 @@ const page = () => {
         </div>
       ) : (
         <div>
-          <div className="h-[340px] w-full shadow relative flex">
+          <div className="h-[440px] w-full shadow relative flex">
             <div className="EventPagesectionOne w-full h-[340px] object-cover absolute z-10">
               <img
-                className="h-full w-full object-cover"
+                className="h-full bg-no-repeat bg-cover bg-center w-full object-cover"
                 src="/events/SectionOneBg.png"
                 alt="Background"
               />
@@ -53,28 +53,22 @@ const page = () => {
               <div className="">
                 <div className="h-[40px] w-full">
                   <h1 className="w-full h-full text-[#000000] text-[30px]">
-                    {webinarData?.heading_on ||
-                      "Unpacking Vaccine Forecasting: Key Market Insights and Forecast Modelling Fundamentals  "}
+                    {webinarData?.heading_one}
                   </h1>
                 </div>
                 <p className="w-full mt-3 text-[#000000] text-[20px] font-light">
-                  {webinarData?.sub_headin ||
-                    "Join us for an in-depth webinar where we’ll explore the dynamic landscape of vaccine forecasting. We will examine the current and future market trends, share insights into the complexities of predicting vaccine demand, and break down the essential fundamentals of developing effective vaccine forecasting models. Don’t miss out on this opportunity to deepen your understanding of vaccine forecasts."}
+                  {webinarData?.sub_heading}
                 </p>
-                <button className="grediantBg cursor-pointer text-white p-2 mt-10 rounded-none px-8 text-[16px]">
+                {/* <button className="grediantBg cursor-pointer text-white p-2 mt-10 rounded-none px-8 text-[16px]">
                   View Webinar
-                </button>
+                </button> */}
               </div>
             </div>
             <div className="w-[42%] border-dashed border-[#BD2F2C] border h-full rightSide bg-amber-400 z-0 flex justify-end relative">
-              <div className="absolute left-0 top-0 h-full w-full bg-[#FFF8F8] flex justify-center items-center flex-col">
-                <img src="../icons/upload.png" alt="" />
-                <h3 className="text-[#BD2F2C] mt-2">Upload Image</h3>
-              </div>
-              <div className="left-0 z-10 top-0 h-full overflow-hidden w-full bg-white flex justify-center items-center flex-col">
+              <div className="left-0 z-10 top-0  h-full overflow-hidden w-full bg-white flex justify-center items-center flex-col">
                 <img
-                  src={webinarData?.image_on || "/webinars/vaccine.png"}
-                  className="h-full w-full object-cover"
+                  src={webinarData?.image_one}
+                  className="h-full w-full object-cover bg-no-repeat bg-cover bg-center"
                   alt=""
                 />
               </div>
@@ -110,7 +104,7 @@ const page = () => {
                 <div className="w-[80%]">
                   <div className="h-[60px]">
                     <h1 className="w-full h-full text-white text-[31px] font-light">
-                      {webinarData?.heading_on || "header"}
+                      {webinarData?.heading_one}
                     </h1>
                   </div>
                   <div>
@@ -164,8 +158,8 @@ const page = () => {
                   {/* Speaker Image */}
                   <div className="h-[160px] w-[160px] rounded-full overflow-hidden bg-[#FFF5F5] flex items-center justify-center">
                     <img
-                      src={el?.image || "/casestudies/KT-Headshot.png"}
-                      alt={el?.fullNae}
+                      src={el?.image}
+                      alt={el?.fullName}
                       className="w-full h-full object-cover"
                     />
                   </div>

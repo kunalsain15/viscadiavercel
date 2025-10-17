@@ -127,7 +127,7 @@ const page = () => {
                     className="object-cover rounded transition-transform duration-300 ease-in-out hover:scale-110"
                   />
                 </Link>
-                <h2 className="text-base sm:text-xl font-light leading-snug pt-1">
+                <h2 className="text-xl mt-2 sm:text-[34px] font-light leading-none mb-3">
                   {webinar.heading_one ||
                     "Test The Devil is in the Details – A Checklist for Developing Successful EU Pharma and MedTech Forecasts"}
                 </h2>
@@ -161,7 +161,7 @@ const page = () => {
                 <h2 className="text-base sm:text-xl font-light leading-snug pt-1">
                   {event.title}
                 </h2>
-                <p className="text-[#63666A] pt-4 font-light text-[18px] leading-relaxed flex-grow">
+                <p className="text-black font-light text-base leading-relaxed mb-3 flex-grow">
                   {event.description}
                 </p>
                 <Link href={`/${event.slug}`}>
