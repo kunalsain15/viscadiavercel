@@ -217,7 +217,7 @@ const page = () => {
       </div>
 
       {principal.responsibilities_status && (
-        <div className="max-w-[1200px] mx-auto py-12 px-6">
+        <div className="max-w-[1200px] bg-white mx-auto py-12 px-6">
           <div className="text-center mb-10">
             <img
               src="/careers/Roles.png"
