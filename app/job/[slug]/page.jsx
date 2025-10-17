@@ -215,130 +215,73 @@ const page = () => {
           </div>
         ))}
       </div>
-
-      {principal.responsibilities_status && (
-        <div className="max-w-[1200px] bg-white mx-auto py-12 px-6">
-          <div className="text-center mb-10">
-            <img
-              src="/careers/Roles.png"
-              alt="Roles Icon"
-              className="mx-auto mb-4"
-            />
-            <h2 className="text-[#BD302B] inline-block font-bold text-2xl uppercase tracking-wide">
-              Roles and Responsibilities
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-2 text-left text-[#333] leading-relaxed">
-            {principal.responsibilities.map((item, idx) => (
-              <div key={idx} className="space-y-8">
-                <h3 className="text-[#444444] tracking-wide font-medium text-[18px] mb-3">
-                  {item.subHeading}
-                </h3>
-                <ul className="list-disc text-[#676767] font-light pl-6 space-y-2 text-base">
-                  {item.keyPoints.map((point, i) => (
-                    <li key={i}>{point}</li>
-                  ))}
-                </ul>
+      {[
+        {
+          status: principal.responsibilities_status,
+          data: principal.responsibilities,
+          img: "/careers/Roles.png",
+          title: "Roles and Responsibilities",
+        },
+        {
+          status: principal.qualifications_status,
+          data: principal.qualifications,
+          img: "/careers/Qualifcation.png",
+          title: "Qualifications",
+        },
+        {
+          status: principal.key_skills_status,
+          data: principal.key_skills,
+          img: "/careers/Technical-Expertise.png",
+          title: "Key Skills",
+        },
+        {
+          status: principal.benefits_status,
+          data: principal.benefits,
+          img: "/careers/Benefits.png",
+          title: "Benefits",
+        },
+      ]
+        // Step 1: Filter only sections that have status true AND data is non-empty
+        .filter(
+          (section) => section.status && section.data && section.data.length > 0
+        )
+        // Step 2: Map over filtered sections for alternating backgrounds
+        .map((section, idx) => (
+          <div
+            key={idx}
+            className={`py-12 px-6 ${
+              idx % 2 === 0 ? "bg-white" : "bg-[#F1F0F1]"
+            }`}
+          >
+            <div className="max-w-[1200px] mx-auto">
+              <div className="text-center mb-10">
+                <img
+                  src={section.img}
+                  alt={`${section.title} Icon`}
+                  className="mx-auto mb-4"
+                />
+                <h2 className="text-[#BD302B] mt-5 inline-block font-bold text-2xl uppercase tracking-wide">
+                  {section.title}
+                </h2>
               </div>
-            ))}
-          </div>
-        </div>
-      )}
 
-      {principal.qualifications_status && (
-        <div className="bg-[#F1F0F1]">
-          <div className="max-w-[1200px] mx-auto py-12 px-6">
-            <div className="text-center mb-10">
-              <img
-                src="/careers/Qualifcation.png"
-                alt="Roles Icon"
-                className="mx-auto mb-4"
-              />
-              <h2 className="text-[#BD302B] mt-5 inline-block font-bold text-2xl uppercase">
-                Qualifications
-              </h2>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-9 text-left leading-relaxed">
-              {principal.qualifications.map((item, idx) => (
-                <div key={idx} className="space-y-8">
-                  <h3 className="font-medium text-[#444444] text-[16px] mb-2">
-                    {item.subHeading}
-                  </h3>
-                  <ul className="list-disc text-[#676767] font-light space-y-2 text-base">
-                    {item.keyPoints.map((point, i) => (
-                      <li key={i}>{point}</li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      )}
-
-      {principal.key_skills_status && (
-        <div className="max-w-[1200px] mx-auto py-12 px-6">
-          <div className="text-center mb-10">
-            <img
-              src="/careers/Technical-Expertise.png"
-              alt="Roles Icon"
-              className="mx-auto mb-7"
-            />
-            <h2 className="text-[#BD302B] inline-block font-bold text-2xl uppercase tracking-wide">
-              Key Skills
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-9 text-left text-[#333] leading-relaxed">
-            {principal.key_skills.map((item, idx) => (
-              <div key={idx} className="space-y-8">
-                <h3 className="font-medium text-[#444444] text-[16px] mb-2">
-                  {item.subHeading}
-                </h3>
-                <ul className="list-disc text-[#676767] font-light space-y-1 text-base">
-                  {item.keyPoints.map((point, i) => (
-                    <li key={i}>{point}</li>
-                  ))}
-                </ul>
+              <div className="grid md:grid-cols-2 gap-9 text-left leading-relaxed">
+                {section.data.map((item, i) => (
+                  <div key={i} className="space-y-8">
+                    <h3 className="font-medium text-[#444444] text-[18px] mb-2">
+                      {item.subHeading}
+                    </h3>
+                    <ul className="list-disc text-[#676767] font-light space-y-2 text-base">
+                      {item.keyPoints.map(
+                        (point, j) => point !== "" && <li key={j}>{point}</li>
+                      )}
+                    </ul>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {principal.benefits_status && (
-        <div className="bg-white">
-          <div className="max-w-[1200px] mx-auto py-12 px-6">
-            <div className="text-center mb-10">
-              <img
-                src="/careers/Benefits.png"
-                alt="Benefits Icon"
-                className="mx-auto mb-4"
-              />
-              <h2 className="text-[#BD302B] mt-5 inline-block font-bold text-2xl uppercase">
-                Benefits
-              </h2>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-9 text-left leading-relaxed">
-              {principal.benefits.map((item, idx) => (
-                <div key={idx} className="space-y-8">
-                  <h3 className="font-medium text-[#444444] text-[16px] mb-2">
-                    {item.subHeading}
-                  </h3>
-                  <ul className="list-disc text-[#676767] font-light space-y-2 text-base">
-                    {item.keyPoints.map((point, i) => (
-                      <li key={i}>{point}</li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
             </div>
           </div>
-        </div>
-      )}
+        ))}
 
       <div className="Contact Information">
         <div className="py-8 px-4 sm:px-6 lg:px-8">
