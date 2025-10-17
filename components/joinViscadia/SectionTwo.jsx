@@ -4,7 +4,7 @@ const SectionTwo = () => {
   return (
     <div className=" w-full">
       <div className="bg-[#F4D35E] w-full">
-        <div className="min-h-[230px] mx-auto md:max-w-[85%] 2xl:max-w-[1400px] flex flex-col justify-start items-center">
+        <div className="md:min-h-[230px] mx-auto md:max-w-[85%] lg:px-0 px-3 2xl:max-w-[1400px] flex flex-col justify-start items-center">
           <img src="./joinViscadia/qouteIcon.png" alt="" />
           <q className="text-center text-[23px] font-light leading-[28px] mt-5">
             As someone who thrives in team settings, I felt right at home in
@@ -30,18 +30,26 @@ const SectionTwo = () => {
           <div className="w-[50%] flex flex-col justify-center">
             <h2 className="text-[33px] font-light">10 Years and Counting</h2>
             <p className="text-[22px] font-light mt-5">
-             In 2020, Viscadia celebrated an important milestone, our 10th anniversary. To celebrate we created a video that reflects on the important milestones along the way and the people who helped us get there.
+              In 2020, Viscadia celebrated an important milestone, our 10th
+              anniversary. To celebrate we created a video that reflects on the
+              important milestones along the way and the people who helped us
+              get there.
             </p>
           </div>
         </div>
-    
       </div>
 
-        <div className="bg-[#ECECEE] w-full">
+      <div className="bg-[#ECECEE] w-full">
         <div className="min-h-[210px] mx-auto md:max-w-[85%] 2xl:max-w-[1400px] flex flex-col justify-start items-center">
           <img src="./joinViscadia/qouteIcon.png" alt="" />
           <q className="text-center text-[23px] font-light leading-[28px] mt-5">
-         I started my career at a place where the analytics tasks were always highly structured, leaving little room for creativity. I enjoy working at Viscadia in a supportive environment that encourages me to innovate and solve unstructured business problems. The collegial work culture soon instilled in me a sense of responsibility for my team — and their constant support helped me excel in my role and grow as a professional.
+            I started my career at a place where the analytics tasks were always
+            highly structured, leaving little room for creativity. I enjoy
+            working at Viscadia in a supportive environment that encourages me
+            to innovate and solve unstructured business problems. The collegial
+            work culture soon instilled in me a sense of responsibility for my
+            team — and their constant support helped me excel in my role and
+            grow as a professional.
           </q>
           <p className="text-center text-[23px] font-light leading-[25px] mt-5">
             Associate
