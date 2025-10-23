@@ -102,7 +102,7 @@ const ViscadiaHero = () => {
         </div>
       </section>
 
-      <div className="max-w-6xl mx-auto p-4 mt-10 mb-16">
+      <div className="max-w-6xl mx-auto p-4 mt-10 ">
         {/* Heading */}
         <h2 className="text-2xl sm:text-[48px] font-light mb-4">
           About the <span className="font-bold">Event</span>
@@ -140,16 +140,16 @@ const ViscadiaHero = () => {
         </div>
       </div>
 
-      <div className="flex max-w-6xl mx-auto flex-wrap w-full bg-white justify-center">
+      <div className="flex max-w-6xl mt-[26px] lg:px-0 px-3 mb-[36px] sm:mb-[72px] mx-auto flex-wrap w-full bg-white justify-center">
         {/* Section 1: Who we serve */}
-        <div className="flex flex-col items-center py-8 w-full md:w-1/2">
+        <div className="flex flex-col lg:px-0 px-3 items-center mt-[32px] w-full md:w-1/2">
           <h2 className="text-[18px] sm:text-[34px] text-[#163D66] font-light mb-4">
             Who we serve
           </h2>
           <img
-            src="./whoweserve/biotech.png"
+            src="/events/xclient-feedback.png.pagespeed.ic_.kr2fitltdn.webp"
             alt="Partners Logo"
-            className="w-full max-w-[801px] h-auto"
+            className="lg:max-w-[801px] h-auto "
           />
         </div>
 
@@ -159,9 +159,9 @@ const ViscadiaHero = () => {
             What they say about us
           </h2>
           <img
-            src="https://viscadia.com/wp-content/uploads/2023/08/xclient-feedback.png.pagespeed.ic_.KR2fITLTDn.webp"
+            src="/events/xpartners-logo.jpg.pagespeed.ic_.lfbalxpa5p-1024x451.webp"
             alt="Client Feedback"
-            className="w-[323px] h-auto"
+            className=" h-auto"
           />
         </div>
       </div>
@@ -179,7 +179,7 @@ const ViscadiaHero = () => {
                     src="/view-2/Frame-45.png"
                     className="w-20 h-20 mx-auto"
                   />
-                  <p className="text-[#BD302B] max-w-[870px] mx-auto font-light text-lg sm:text-xl mt-7 mb-9">
+                  <p className="text-[#BD302B] lg:max-w-[870px] mx-auto font-light text-base sm:text-xl mt-7 mb-9">
                     {t.text}
                   </p>
                   <img
@@ -198,7 +198,7 @@ const ViscadiaHero = () => {
               </div>
             ))}
           </div>
-          <div className="elementor-widget-container mt-9 mb-5 text-[14px] font-light text-[#63666A]">
+          <div className="elementor-widget-container lg:px-0 px-3 mt-9 mb-5 text-[14px] font-light text-[#63666A]">
             If you are interested in learning more about Viscadia and how we can
             create a positive impact on a global scale, please feel free to
             reach out to us at

@@ -1,6 +1,6 @@
 export const caseStudyCardsData = [
   {
-    title: "Global PATIENT CASE DEMAND STUDY",
+    title: "GLOBAL PATIENT CASE DEMAND STUDY",
     text: "Global demand study for a rare type of hematological cancer with complex treatment dynamics",
     img: "../caseStudiesAssets/Global-Patient-384x384.png",
   },

@@ -38,7 +38,7 @@ const page = () => {
       title:
         "The Devil is in the Details – A Checklist for Developing Successful EU Pharma and MedTech Forecasts",
       slug: "developing_successful_eu_pharma_and_medtech_forecasts",
-      image: "/webinars/webinar_img.png",
+      image: "/webinars/world_of_pill-557x384.png",
       description:
         "Successfully transitioning US forecasts to European markets or beginning with a Europe-first strategy requires careful consideration and expertise.",
     },
@@ -46,7 +46,7 @@ const page = () => {
       id: 3,
       title: "Strategies for Developing Successful Global Med Tech Forecasts",
       slug: "strategies-for-developing-successful-global-med-tech-forecasts",
-      image: "/webinars/webinar_img.png",
+      image: "/webinars/doctor-from-future-concept-557x384.png",
       description:
         "Join us as we discuss the unique challenges in global forecasting for new medical technologies.",
     },
