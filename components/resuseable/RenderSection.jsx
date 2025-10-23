@@ -38,20 +38,20 @@ const RenderSectionsAlternate = () => {
         <div className="md:h-[450px] md:max-w-[78%] sm:flex justify-between flex-row-reverse 2xl:max-w-[1100px] mx-auto">
           <div className="md:h-full md:w-[50%] flex items-center justify-center">
             <img
-              className="sm:px-14 px-4 bg-center object-cover"
+              className="sm:px-14 px-0 bg-center object-cover"
               src="./charityWater/viscadia-impact.png"
               alt="viscadia-volunteers"
             />
           </div>
-          <div className="md:h-full  sm:pb-0 pb-4 sm:space-y-2 space-y-6 sm:mt-0 mt-4 md:w-[41%] flex flex-col justify-center">
+          <div className="md:h-full  sm:pb-0 pb-4 sm:space-y-2 space-y-4 sm:mt-0 mt-4 md:w-[41%] flex flex-col justify-center">
             <h3 className="text-2xl sm:text-[38px] font-light">
               Viscadia Volunteers
             </h3>
-            <p className="text-[22px] leading-7 sm:text-[23px] font-light">
+            <p className="text-[17px]  text-[#63666A] font-light ">
               Our colleagues donate their time and energy to a number of
               worthwhile causes.
             </p>
-            <p className="text-[17px] text-[#63666A] font-light sm:mt-4 ">
+            <p className="text-[17px]  text-[#63666A] font-light">
               Our commitment to excellence includes being a servant-leader in
               our communities.
             </p>

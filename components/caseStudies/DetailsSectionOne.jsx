@@ -29,8 +29,8 @@ const DetailsSectionOne = ({ data }) => {
               alt=""
             />
           </div>
-          <div className="lg:max-w-[calc(100%-550px)] min-h-[100%] flex flex-col justify-center">
-            <h1 className="text-xl sm:text-[40px] leading-[40px] font-light">
+          <div className="lg:max-w-[calc(100%-550px)] md:px-0 md:pb-0 pb-6 px-2 sm:mt-0 mt-5 min-h-[100%] flex flex-col justify-center">
+            <h1 className="text-xl sm:text-[40px] sm:leading-[40px] font-light">
               {data?.title}
             </h1>
             <div className="">

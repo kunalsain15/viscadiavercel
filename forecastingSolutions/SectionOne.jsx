@@ -15,7 +15,7 @@ const SectionOne = () => {
             <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
               Forecasting Solutions
             </h2>
-            <h3 className="text-[32px] md:text-[40ppx] lg:text-[50px] lg:max-w-[55%] leading-10 sm:leading-14 font-[300]">
+            <h3 className="text-[32px] md:text-[40px] lg:text-[50px] lg:max-w-[55%] leading-10 sm:leading-14 font-[300]">
               Accurate forecasting for critical business needs
             </h3>
           </div>
@@ -24,7 +24,7 @@ const SectionOne = () => {
 
       <div className="bg-[#F1F1F1]">
         <div className="sm:min-h-[430px] sm:py-0 py-6 md:max-w-[85%] mx-auto 2xl:max-w-[1300px] flex flex-col justify-center items-center">
-          <h3 className="sm:text-[37px] text-[20px] sm:px-0 px-2 mainColor font-normal sm:font-light sm:leading-[39px] text-center">
+          <h3 className="sm:text-[37px] text-[20px] sm:px-0 px-3 mainColor font-normal sm:font-light sm:leading-[39px] text-center">
             Decades of pharmaceutical and biotechnology experience have taught
             us that forecasting models expose risks and opportunities.
           </h3>

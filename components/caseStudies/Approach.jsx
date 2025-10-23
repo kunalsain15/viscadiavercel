@@ -2,7 +2,7 @@ import CaseStudyDetailsPageCardsRendere from "../resuseable/CaseStudyDetailsPage
 
 const Approach = ({ approach }) => {
   return (
-    <div className=" md:max-w-[85%] 2xl:max-w-[1400px] mx-auto mt-[40px]">
+    <div className=" md:max-w-[85%]  2xl:max-w-[1400px] mx-auto mt-[40px]">
       <div className=" w-full">
         {/* header  */}
         <div className="flex flex-col justify-center items-center">
@@ -13,7 +13,7 @@ const Approach = ({ approach }) => {
           />
           <h3 className="text-center text-[38px] mt-5 font-light">APPROACH</h3>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-10">
+        <div className="grid md:px-0 px-3 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-10">
           {approach?.map((data, index) => (
             <CaseStudyDetailsPageCardsRendere key={index} data={data} />
           ))}
