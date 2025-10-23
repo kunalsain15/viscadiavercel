@@ -412,7 +412,7 @@ export const pressReeaseData = [
   },
 
   {
-    img: "https://viscadia.com/wp-content/uploads/2023/04/Best-in-Business-winner-new-900x604-1.webp",
+    image: "",
     thumbnail:
       "./pressReleseImages/thumbnail/Best-in-Business-winner-new-900x604-1-300x201.webp",
     title: "Viscadia Named Best in Business by Inc. Magazines",

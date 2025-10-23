@@ -122,18 +122,25 @@ const page = () => {
               >
                 <Link href={`/webinars/${webinar.id}`}>
                   <img
-                    src={webinar.image_one || "/webinars/Group-79-1.webp"}
+                    src={webinar.image_one}
                     alt={webinar.heading_one}
                     className="object-cover rounded transition-transform duration-300 ease-in-out hover:scale-110"
                   />
                 </Link>
-                <h2 className="text-xl mt-2 sm:text-[34px] font-light leading-none mb-3">
-                  {webinar.heading_one ||
-                    "Test The Devil is in the Details – A Checklist for Developing Successful EU Pharma and MedTech Forecasts"}
+                <h2
+                  className="text-xl mt-2 sm:text-[34px] font-light leading-none mb-3"
+                  style={{
+                    display: "-webkit-box",
+                    WebkitLineClamp: 3,
+                    WebkitBoxOrient: "vertical",
+                    overflow: "hidden",
+                    textOverflow: "ellipsis",
+                  }}
+                >
+                  {webinar.heading_one}
                 </h2>
                 <p className="text-[#63666A] pt-4 font-light text-[18px] leading-relaxed flex-grow">
-                  {webinar.sub_heading ||
-                    "Test Successfully transitioning US forecasts to European markets or beginning with a Europe-first strategy requires careful consideration and expertise."}
+                  {webinar.sub_heading}
                 </p>
                 <Link href={`/webinars/${webinar.slug}`}>
                   <button
@@ -158,9 +165,19 @@ const page = () => {
                     className="object-cover rounded transition-transform duration-300 ease-in-out hover:scale-110"
                   />
                 </Link>
-                <h2 className="text-xl sm:text-[22px] font-light leading-none pt-1">
+                <h2
+                  className="text-xl sm:text-[22px] font-light leading-none pt-1"
+                  style={{
+                    display: "-webkit-box",
+                    WebkitLineClamp: 3,
+                    WebkitBoxOrient: "vertical",
+                    overflow: "hidden",
+                    textOverflow: "ellipsis",
+                  }}
+                >
                   {event.title}
                 </h2>
+
                 <p className="text-black font-light text-base leading-relaxed mb-3 flex-grow">
                   {event.description}
                 </p>
