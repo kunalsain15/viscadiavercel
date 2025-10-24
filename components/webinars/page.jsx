@@ -9,7 +9,7 @@ const page = () => {
     const showdata = async () => {
       try {
         const showAllevents = await axios.get(
-          "https://api.viscadia.com/api/v1/webinar"
+          "http://192.168.0.191:4005/api/v1/webinar"
         );
         setShowWebinar(showAllevents?.data?.data || []);
         console.log(showAllevents?.data?.data || []);
@@ -117,10 +117,10 @@ const page = () => {
           <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1400px] max-w-[85%] mx-auto">
             {showwebinar.map((webinar) => (
               <div
-                key={`dynamic-${webinar.id}`}
+                key={`dynamic-${webinar.slug}`}
                 className="flex flex-col space-y-6"
               >
-                <Link href={`/webinars/${webinar.id}`}>
+                <Link href={`/webinars/${webinar.slug}`}>
                   <img
                     src={webinar.image_one}
                     alt={webinar.heading_one}
@@ -128,7 +128,7 @@ const page = () => {
                   />
                 </Link>
                 <h2
-                  className="text-xl mt-2 sm:text-[34px] font-light leading-none mb-3"
+                  className="text-xl mt-2 sm:text-[22px] font-light leading-none mb-3"
                   style={{
                     display: "-webkit-box",
                     WebkitLineClamp: 3,

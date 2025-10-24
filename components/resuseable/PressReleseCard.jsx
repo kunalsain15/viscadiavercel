@@ -19,7 +19,7 @@ const PressReleseCard = () => {
   useEffect(() => {
     const fetchApi = async () => {
       try {
-        const res = await axios.get("https://api.viscadia.com/api/v1/article");
+        const res = await axios.get("http://192.168.0.191:4005/api/v1/article");
         console.log("API response:", res.data.data);
         const apiData = Array.isArray(res.data.data) ? res.data.data : [];
         setData([...apiData, ...pressReeaseData]);
@@ -45,7 +45,7 @@ const PressReleseCard = () => {
           />
         </div>
       ) : (
-        <div className="grid grid-cols-1 sm:px-0 px-3 md:grid-cols-2 lg:grid-cols-3 py-7 sm:py-14 gap-8 w-full md:max-w-[85%] mx-auto 2xl:max-w-[1400px]">
+        <div className="grid grid-cols-1 sm:px-0 px-3 sm:grid-cols-2 lg:grid-cols-3 py-7 sm:py-14 gap-8 w-full md:max-w-[85%] mx-auto 2xl:max-w-[1400px]">
           {data?.map((item, indx) => (
             <Link
               href={`/${makeSlug(item?.title)}`}

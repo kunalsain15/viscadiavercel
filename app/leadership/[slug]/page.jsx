@@ -158,7 +158,7 @@ import React, { useState, useEffect } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import axios from "axios";
-
+import { notFound } from "next/navigation";
 const Page = () => {
   const { slug } = useParams();
   const [leader, setLeader] = useState(null);
@@ -198,13 +198,8 @@ const Page = () => {
       </div>
     );
   }
-
   if (!leader) {
-    return (
-      <div className="flex justify-center items-center h-screen">
-        <p className="text-red-600 text-lg">No leader data found.</p>
-      </div>
-    );
+    notFound();
   }
 
   return (

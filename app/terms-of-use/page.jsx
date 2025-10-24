@@ -3,20 +3,17 @@ import React from "react";
 const page = () => {
   return (
     <div>
-      <div className="h-[480px] w-full bg-black relative text-white">
-        <img
-          className="h-full w-full opacity-40"
-          src="./termsPageBnner.png"
-        />
-        {/* overlay text  */}
+      <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white">
+        <img className="h-full w-full opacity-40" src="./termsPageBnner.png" />
+
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] md:max-w-[85%] flex justify-end h-[70%] flex-col mx-auto">
-            <h2 className="md:text-[45px]">Terms of Use</h2>
+          <div className="2xl:max-w-[1400px]  sm:px-0 px-2 banner1294 md:max-w-[85%] flex justify-end  lg:h-[70%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[45px]">Terms of Use</h2>
           </div>
         </div>
       </div>
-      <div className="2xl:max-w-[1400px] md:max-w-[90%] mx-auto py-10">
-        <h1 className="text-[22px] font-light">
+      <div className="2xl:max-w-[1400px] lg:px-0 px-3 md:max-w-[90%] mx-auto lg:py-10 py-6">
+        <h1 className="text-xl sm:text-[22px] font-light">
           Please read these terms of use carefully before using or obtaining any
           materials, information or services through this site.
         </h1>
@@ -35,8 +32,8 @@ const page = () => {
             Terms, then please leave our site immediately.
           </span>
         </div>
-        <ul className="list-disc mt-2 ">
-          <li className="text-stone-500 ">
+        <ul className="list-disc mt-2 leading-6">
+          <li className="text-[#63666A] ">
             OWNERSHIP. We, along with our service and information providers
             (“Providers”), own and have copyrights on our site and all of its
             contents. You will not copy, reproduce, republish, upload, post,
@@ -65,7 +62,7 @@ const page = () => {
             trademarks of their respective owners.
           </li>
           <li className="mt-2 font-light text-[14px]">
-            <b className="text-stone-500">USE OF SITE</b>. You may only use our
+            <b className="text-[#63666A]">USE OF SITE</b>. You may only use our
             site if you are at least 18 years of age and can enter into binding
             contracts (our site is not available for use by minors). You agree
             to be completely responsible for all charges, fees, duties, taxes
@@ -92,7 +89,7 @@ const page = () => {
             unreasonable load on our computer equipment
           </li>
           <li className="mt-2 font-light text-[14px]">
-            <b className="text-stone-500">USER INFORMATION</b>. Content you send
+            <b className="text-[#63666A]">USER INFORMATION</b>. Content you send
             to us, as between us and you, whether via e-mail, forms, messages,
             ideas, and/or suggestions, becomes our sole property and is
             transmitted at your sole risk. You are strictly prohibited from
@@ -102,7 +99,7 @@ const page = () => {
             extent of the law.
           </li>
           <li className="mt-2 font-light text-[14px]">
-            <b className="text-stone-500">SOFTWARE AVAILABLE ON THIS SITE</b>.
+            <b className="text-[#63666A]">SOFTWARE AVAILABLE ON THIS SITE</b>.
           </li>
           <li className="mt-2 font-light text-[14px]">
             Any software that is made available to download from our site
@@ -186,26 +183,103 @@ const page = () => {
             TIME.
           </li>
           <li className="mt-2 font-light text-[14px]">
-           <b>LIMITATION OF LIABILITY</b>. WE WILL NOT BE, AND OUR PROVIDERS WILL NOT BE, RESPONSIBLE OR LIABLE FOR (A) ANY DAMAGES TO, OR VIRUSES THAT MAY INFECT, YOUR COMPUTER EQUIPMENT OR OTHER PROPERTY AS THE RESULT OF YOUR ACCESS TO, USE OF OR BROWSING IN OUR SITE OR YOUR DOWNLOADING OF ANY CONTENT, INFORMATION, MATERIALS, DATA, TEXT, IMAGES, VIDEO OR AUDIO FROM OUR SITE, OR (B) ANY INJURY, LOSS, CLAIM, DAMAGE, OR ANY SPECIAL, EXEMPLARY, PUNITIVE, INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES OF ANY KIND (INCLUDING WITHOUT LIMITATION LOST PROFITS OR LOST SAVINGS), WHETHER BASED IN CONTRACT, TORT, STRICT LIABILITY OR OTHERWISE, THAT ARISES OUT OF OR IS IN ANY WAY CONNECTED WITH (I) ANY USE OF OUR SITE OR CONTENT, DATA, MATERIALS OR INFORMATION FOUND THEREIN, (II) ANY FAILURE OR DELAY (INCLUDING, WITHOUT LIMITATION, THE USE OF OR INABILITY TO USE ANY COMPONENT OF THIS SITE FOR PURCHASES), OR (III) THE PERFORMANCE OR NON PERFORMANCE BY US OR ANY PROVIDER, EVEN IF WE HAVE BEEN, OR A PROVIDER HAS BEEN, ADVISED OF THE POSSIBILITY OF DAMAGES TO SUCH PARTIES OR ANY OTHER PARTY. This disclaimer of liability applies to any damages or injury caused by any failure of performance, error, omission, interruption, deletion, defect, delay in operation or transmission, computer virus, communication line failure, theft or destruction or unauthorized access to, alteration of, or use of record, whether for breach of contract, tortious behavior, negligence, or under any other cause of action.
-
+            <b>LIMITATION OF LIABILITY</b>. WE WILL NOT BE, AND OUR PROVIDERS
+            WILL NOT BE, RESPONSIBLE OR LIABLE FOR (A) ANY DAMAGES TO, OR
+            VIRUSES THAT MAY INFECT, YOUR COMPUTER EQUIPMENT OR OTHER PROPERTY
+            AS THE RESULT OF YOUR ACCESS TO, USE OF OR BROWSING IN OUR SITE OR
+            YOUR DOWNLOADING OF ANY CONTENT, INFORMATION, MATERIALS, DATA, TEXT,
+            IMAGES, VIDEO OR AUDIO FROM OUR SITE, OR (B) ANY INJURY, LOSS,
+            CLAIM, DAMAGE, OR ANY SPECIAL, EXEMPLARY, PUNITIVE, INDIRECT,
+            INCIDENTAL OR CONSEQUENTIAL DAMAGES OF ANY KIND (INCLUDING WITHOUT
+            LIMITATION LOST PROFITS OR LOST SAVINGS), WHETHER BASED IN CONTRACT,
+            TORT, STRICT LIABILITY OR OTHERWISE, THAT ARISES OUT OF OR IS IN ANY
+            WAY CONNECTED WITH (I) ANY USE OF OUR SITE OR CONTENT, DATA,
+            MATERIALS OR INFORMATION FOUND THEREIN, (II) ANY FAILURE OR DELAY
+            (INCLUDING, WITHOUT LIMITATION, THE USE OF OR INABILITY TO USE ANY
+            COMPONENT OF THIS SITE FOR PURCHASES), OR (III) THE PERFORMANCE OR
+            NON PERFORMANCE BY US OR ANY PROVIDER, EVEN IF WE HAVE BEEN, OR A
+            PROVIDER HAS BEEN, ADVISED OF THE POSSIBILITY OF DAMAGES TO SUCH
+            PARTIES OR ANY OTHER PARTY. This disclaimer of liability applies to
+            any damages or injury caused by any failure of performance, error,
+            omission, interruption, deletion, defect, delay in operation or
+            transmission, computer virus, communication line failure, theft or
+            destruction or unauthorized access to, alteration of, or use of
+            record, whether for breach of contract, tortious behavior,
+            negligence, or under any other cause of action.
           </li>
           <li className="mt-2 font-light text-[14px]">
-           deletion, defect, delay in operation or transmission, computer virus, communication line failure, theft or destruction or unauthorized access to, alteration of, or use of record, whether for breach of contract, tortious behavior, negligence, or under any other cause of action.
+            deletion, defect, delay in operation or transmission, computer
+            virus, communication line failure, theft or destruction or
+            unauthorized access to, alteration of, or use of record, whether for
+            breach of contract, tortious behavior, negligence, or under any
+            other cause of action.
           </li>
           <li className="mt-2 font-light text-[14px]">
-           <b>DOLLAR LIMITATION</b>. If, despite the limitations in Sections 8 and 9 above, we are, or a Provider is, found liable for any loss or damage which arises out of or is in any way connected with any of the occurrences described in such sections, then our liability and the Providers’ liability will in no event exceed, in total US$500.00. Some states do not allow the limitation of liability, so the limitations above may not apply to you. Such limitations on liability are in addition to, and not in lieu of, any limitations on liability set forth in any other agreement between you and us.
-
+            <b>DOLLAR LIMITATION</b>. If, despite the limitations in Sections 8
+            and 9 above, we are, or a Provider is, found liable for any loss or
+            damage which arises out of or is in any way connected with any of
+            the occurrences described in such sections, then our liability and
+            the Providers’ liability will in no event exceed, in total
+            US$500.00. Some states do not allow the limitation of liability, so
+            the limitations above may not apply to you. Such limitations on
+            liability are in addition to, and not in lieu of, any limitations on
+            liability set forth in any other agreement between you and us.
           </li>
           <li className="mt-2 font-light text-[14px]">
-         <b>INDEMNIFICATION</b>. You will defend and indemnify us and any Provider and each of our officers, directors, employees and agents from and against any claim, cause of action or demand, including without limitation reasonable legal and accounting fees, brought by you or on your behalf in excess of the liability described above or by third parties as a result of your breach of these Terms or the documents made part of these Terms by reference, your violation of any law or the rights of a third party or your use of our site.
-
-
+            <b>INDEMNIFICATION</b>. You will defend and indemnify us and any
+            Provider and each of our officers, directors, employees and agents
+            from and against any claim, cause of action or demand, including
+            without limitation reasonable legal and accounting fees, brought by
+            you or on your behalf in excess of the liability described above or
+            by third parties as a result of your breach of these Terms or the
+            documents made part of these Terms by reference, your violation of
+            any law or the rights of a third party or your use of our site.
           </li>
           <li className="mt-2 font-light text-[14px]">
-        The headings in these Terms are for your convenience and reference only. Such headings do not limit or affect these Terms. Your acceptance of these Terms and use of our site do not create a joint venture, partnership, employment or agency relationship with us. You may not assign, delegate or transfer your rights or obligations under these Terms. We may modify these Terms at any time. Your continued use of our site, following any modification of these Terms, will be subject to the Terms in effect at the time of your use. You will review these Terms periodically. Your continued use of our site, following any modification, will be your acceptance of the modified Terms. Except as described in the preceding sentences, you and we can only modify these Terms in a written document signed or otherwise accepted by you and by us. Other terms may apply to your purchases of services through our site and to your use of other portions of our site. You will observe these other terms. If we fail to act with respect to your breach or anyone else’s breach of these Terms or any other terms on any occasion, we are not waiving our right to act with respect to future or similar breaches. If a court finds any provision of these Terms to be unenforceable or invalid, that provision will be enforced to the fullest extent permitted by applicable law and the other Terms will remain valid and enforceable. These Terms, together with those items made a part of these terms by reference, make up the entire agreement between us and you relating to your use of our site, and replaces any prior understandings or agreements (whether oral or written) regarding your use of our site. The laws of the Commonwealth of Virginia (USA), without regard to its conflict of laws rules, will govern these terms, as well as your and our observance of them. If you take any legal action relating to your use of our site or these Terms, you agree to file such action only in the state and federal courts located in Arlington, Virginia (USA). In any such action or any action we may initiate, the prevailing party will be entitled to recover all legal expenses incurred in connection with the action, including, but not limited to, costs, both taxable and non-taxable, and reasonable attorneys’ fees. A printed version of this agreement and of any notice given in electronic form shall be admissible in judicial or administrative proceedings based upon or relating to these Terms to the same extent and subject to the same conditions as other business documents and records originally generated and maintained in printed form.
-
+            The headings in these Terms are for your convenience and reference
+            only. Such headings do not limit or affect these Terms. Your
+            acceptance of these Terms and use of our site do not create a joint
+            venture, partnership, employment or agency relationship with us. You
+            may not assign, delegate or transfer your rights or obligations
+            under these Terms. We may modify these Terms at any time. Your
+            continued use of our site, following any modification of these
+            Terms, will be subject to the Terms in effect at the time of your
+            use. You will review these Terms periodically. Your continued use of
+            our site, following any modification, will be your acceptance of the
+            modified Terms. Except as described in the preceding sentences, you
+            and we can only modify these Terms in a written document signed or
+            otherwise accepted by you and by us. Other terms may apply to your
+            purchases of services through our site and to your use of other
+            portions of our site. You will observe these other terms. If we fail
+            to act with respect to your breach or anyone else’s breach of these
+            Terms or any other terms on any occasion, we are not waiving our
+            right to act with respect to future or similar breaches. If a court
+            finds any provision of these Terms to be unenforceable or invalid,
+            that provision will be enforced to the fullest extent permitted by
+            applicable law and the other Terms will remain valid and
+            enforceable. These Terms, together with those items made a part of
+            these terms by reference, make up the entire agreement between us
+            and you relating to your use of our site, and replaces any prior
+            understandings or agreements (whether oral or written) regarding
+            your use of our site. The laws of the Commonwealth of Virginia
+            (USA), without regard to its conflict of laws rules, will govern
+            these terms, as well as your and our observance of them. If you take
+            any legal action relating to your use of our site or these Terms,
+            you agree to file such action only in the state and federal courts
+            located in Arlington, Virginia (USA). In any such action or any
+            action we may initiate, the prevailing party will be entitled to
+            recover all legal expenses incurred in connection with the action,
+            including, but not limited to, costs, both taxable and non-taxable,
+            and reasonable attorneys’ fees. A printed version of this agreement
+            and of any notice given in electronic form shall be admissible in
+            judicial or administrative proceedings based upon or relating to
+            these Terms to the same extent and subject to the same conditions as
+            other business documents and records originally generated and
+            maintained in printed form.
           </li>
-          <li className="mt-10 text-[15px]">These Terms are effective as of July 10, 2010.</li>
+          <li className="mt-10 text-[15px]">
+            These Terms are effective as of July 10, 2010.
+          </li>
           <li className="mt-8 text-[12px]">4848-1010-8175, v. 3.1.</li>
         </ul>
       </div>

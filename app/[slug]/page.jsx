@@ -172,7 +172,7 @@ import { pressReeaseData } from "@/data/newsPressReleases";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import axios from "axios";
-
+import { notFound } from "next/navigation";
 const IMAGE_SRC =
   "https://viscadia.com/wp-content/uploads/2025/02/Viscadia-Named-a-Vault-Top-Consulting-Firm-2025-1536x803.png";
 
@@ -227,11 +227,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
   }
 
   if (!data) {
-    return (
-      <div className="text-center mt-24 text-neutral-600">
-        No press release found.
-      </div>
-    );
+    notFound();
   }
 
   return (
@@ -266,14 +262,37 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           </span>
         </div>
         <div className="mt-6 sm:px-0 px-3 overflow-hidden">
+          {/* {data?.section_one_image && (
+            <img
+              src={
+                data?.section_one_image ||
+                data?.img ||
+                data?.imgtwo ||
+                "https://viscadia.com/pressReleseImages/Thumbnail-Card-530x384.png"
+              }
+              alt={data?.title || ""}
+              className="h-auto w-full shadow-sm object-cover"
+            />
+          )} */}
+
           {(data?.section_one_image || data?.img || data?.image) && (
             <img
-              src={data?.section_one_image || data?.img || data?.image}
+              src={data?.section_one_image || data?.img || data?.image || ""}
               alt={data?.title || ""}
               className="h-auto w-full shadow-sm object-cover"
             />
           )}
         </div>
+        {/* <div className="mt-6 sm:px-0 px-3 overflow-hidden">
+          <img
+            src={
+              data?.section_one_image ||
+              "https://viscadia.com/pressReleseImages/Thumbnail-Card-530x384.png"
+            }
+            alt={data?.title || "Press Release Thumbnail"}
+            className="h-auto w-full shadow-sm object-cover"
+          />
+        </div> */}
         {/* Content */}
         <h1 className="text-base sm:text-[26px] text-[#3452FF] font-light mt-4 leading-tight">
           {data?.titlethree}

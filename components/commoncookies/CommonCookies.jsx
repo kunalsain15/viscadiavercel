@@ -83,7 +83,7 @@ const CommonCookies = ({ triggerOpen }) => {
       >
         <button
           onClick={openPopup}
-          className="w-12 h-12 hover:bg-red-800 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 active:shadow-lg"
+          className="w-12 h-12 cursor-pointer hover:bg-red-800 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 active:shadow-lg"
           style={{ backgroundColor: "#8B0E0A" }}
           aria-label="Consent Preferences"
         >

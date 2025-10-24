@@ -44,9 +44,9 @@ function Leadership() {
   const leader = leaders[0];
 
   return (
-    <section className="bg-white mt-[60px] md:mt-[80px] text-gray-900">
+    <section className="bg-white mt-[60px]  md:mt-[80px] text-gray-900">
       {/* Header Section with Back Button */}
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1028px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="pb-6 pt-5 sm:pt-8 md:pb-8">
           <Link href="/leadership" className="inline-block group">
             <p className="text-base text-gray-600 font-light hover:text-gray-900 cursor-pointer transition-colors flex items-center">
@@ -69,7 +69,7 @@ function Leadership() {
         </div>
 
         {/* Hero Section - Profile */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 pb-16 md:pb-20">
+        <div className="grid grid-cols-1  lg:grid-cols-2 gap-8 lg:gap-16 pb-16 md:pb-20">
           {/* Left - Text Content */}
           <div className="space-y-6 order-2 lg:order-1">
             <div>
@@ -105,7 +105,7 @@ function Leadership() {
               <img
                 src={leader.image}
                 alt={leader.name}
-                className="w-full h-auto object-cover"
+                className="w-full h-full object-cover"
               />
             </div>
           </div>
@@ -114,7 +114,7 @@ function Leadership() {
 
       {/* Experience Section */}
       <div className="bg-gray-100 py-12 md:py-16 lg:py-20">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-[1028px] mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-light text-gray-900 mb-8">
             {leader.paraone}
           </h2>
