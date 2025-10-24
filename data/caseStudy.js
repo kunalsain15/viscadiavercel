@@ -24,6 +24,7 @@ export const caseStudyCardsData = [
     text: "Global launch forecast planning for an oncology asset",
     img: "../caseStudiesAssets/case-study-img7-500x500.webp",
   },
+  //test
   {
     title: "GROSS TO NET (GTN) MODELING",
     text: "Designing a dynamic tool for detailed gross to net revenue modeling",
