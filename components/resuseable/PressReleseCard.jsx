@@ -19,7 +19,7 @@ const PressReleseCard = () => {
   useEffect(() => {
     const fetchApi = async () => {
       try {
-        const res = await axios.get("http://192.168.0.191:4005/api/v1/article");
+        const res = await axios.get("https://api.viscadia.com/api/v1/article");
         console.log("API response:", res.data.data);
         const apiData = Array.isArray(res.data.data) ? res.data.data : [];
         setData([...apiData, ...pressReeaseData]);
