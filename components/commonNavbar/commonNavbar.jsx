@@ -1595,7 +1595,9 @@ const CommonNavbar = () => {
                           <div className="relative group/social">
                             <Link
                               href="/social-impact"
-                              onClick={() => setIsDropdownItemClickedforecasting(true) }
+                              onClick={() =>
+                                setIsDropdownItemClickedforecasting(true)
+                              }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
                                 isDropdownItemClicked
                                   ? "text-black font-normal"
@@ -1604,7 +1606,6 @@ const CommonNavbar = () => {
                             >
                               Social Impact
                             </Link>
-                       
 
                             <div className="absolute top-0 ms-[2px] left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
                               <Link

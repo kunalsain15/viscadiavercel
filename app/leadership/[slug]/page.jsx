@@ -1,11 +1,10 @@
-
 "use client";
 import React, { useState, useEffect } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import axios from "axios";
 import { notFound } from "next/navigation";
-const Page = () => {
+const page = () => {
   const { slug } = useParams();
   const [leader, setLeader] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -148,4 +147,4 @@ const Page = () => {
   );
 };
 
-export default Page;
+export default page;

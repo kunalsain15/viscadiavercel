@@ -37,24 +37,19 @@ const page = () => {
         const response = await axios.get(
           `https://api.viscadia.com/api/v1/career/${slug}`
         );
-
         const data = response?.data?.data;
-
-        // Parse section_two_sub_heading if it's a string
         if (data?.section_two_sub_heading) {
           data.section_two_sub_heading = JSON.parse(
             data.section_two_sub_heading
           );
         }
-
-        setPrincipal(data); // now principal.section_two_sub_heading is an array
+        setPrincipal(data);
       } catch (err) {
         console.error("Error fetching career slug:", err.message || err);
       } finally {
         setLoading(false);
       }
     };
-
     if (slug) fetchSlug();
   }, [slug]);
 
