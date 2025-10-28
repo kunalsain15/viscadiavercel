@@ -16,7 +16,7 @@
 //     const fetchEvent = async () => {
 //       try {
 //         const res = await axios.get(
-//           `https://api.viscadia.com/api/v1/events/${slug}`
+//           `http://192.168.0.191:4005/api/v1/events/${slug}`
 //         );
 
 //         if (res.data.success) setEvent(res.data.data);
@@ -313,7 +313,7 @@
 //     const fetchEvent = async () => {
 //       try {
 //         const res = await axios.get(
-//           `https://api.viscadia.com/api/v1/events/${slug}`
+//           `http://192.168.0.191:4005/api/v1/events/${slug}`
 //         );
 
 //         if (res.data.success) setEvent(res.data.data);
@@ -588,27 +588,6 @@
 
 // export default page;
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 "use client";
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
@@ -656,7 +635,7 @@ const page = () => {
           <div className="h-[400px] w-full relative sm:flex ">
             <div className="EventPagesectionOne w-full  h-[400px] object-cover absolute z-10">
               <img
-                className="h-full w-fullsm:block hidden object-cover"
+                className="h-full w-full object-cover"
                 src="/events/SectionOneBg.png"
                 alt="Background"
               />
@@ -677,7 +656,7 @@ const page = () => {
                   </h1>
                 </div>
 
-                <div className="xl:flex xl:space-y-0 space-y-2 items-center gap-6 mt-3 text-[#133D66] text-[14px] font-light whitespace-nowrap w-full ">
+                <div className="mt-8 mb-3 sm:flex gap-10">
                   <div className="flex gap-2  items-center">
                     <img
                       className="h-[20px]"
