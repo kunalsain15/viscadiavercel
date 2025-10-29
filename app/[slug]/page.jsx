@@ -289,7 +289,6 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
         );
         if (res.data?.data) {
           setData(res.data.data);
-          console.log("Image URL:", res.data.data.section_one_image);
         }
       } catch (err) {
         console.error("API error:", err);
@@ -348,7 +347,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           <img
             src={data.section_one_image}
             alt={data.title || "Section image"}
-            className="h-auto w-full shadow-sm object-cover"
+            className="max-h-[600px] w-full shadow-sm object-cover"
           />
         </div>
 

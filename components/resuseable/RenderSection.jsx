@@ -5,7 +5,7 @@ const RenderSectionsAlternate = () => {
   return (
     <>
       <div className="w-full bg-white sm:mt-0 mt-5 sm:px-0 px-4">
-        <div className="md:h-[450px] md:max-w-[78%] sm:flex justify-between flex-row 2xl:max-w-[1100px] mx-auto">
+        <div className="md:h-[450px] md:max-w-[78%] md:gap-28 sm:flex justify-between flex-row 2xl:max-w-[1100px] mx-auto">
           <div className="md:h-full md:w-[50%] flex items-center justify-start">
             <img
               className="h-[330px] object-cover"
@@ -13,7 +13,7 @@ const RenderSectionsAlternate = () => {
               alt="charity-water"
             />
           </div>
-          <div className="md:h-full space-y-2 sm:mt-0 mt-4 md:w-[44%] flex flex-col justify-center">
+          <div className="md:h-full space-y-2 sm:mt-0 mt-4 md:w-[58%] flex flex-col justify-center">
             <h3 className="text-2xl sm:text-[38px] font-light">
               charity: water
             </h3>
@@ -43,16 +43,17 @@ const RenderSectionsAlternate = () => {
               alt="viscadia-volunteers"
             />
           </div>
-          <div className="md:h-full  sm:pb-0 pb-4 sm:space-y-2 space-y-4 sm:mt-0 mt-4 md:w-[41%] flex flex-col justify-center">
+          <div className="md:h-full  sm:pb-0 pb-4 sm:space-y-3 space-y-4 sm:mt-0 mt-4 md:w-[49%] flex flex-col justify-center">
             <h3 className="text-2xl sm:text-[38px] font-light">
               Viscadia Volunteers
             </h3>
-            <p className="text-[17px]  text-[#63666A] font-light ">
-              Our colleagues donate their time and energy to a number of
+            <p className="text-[22px]  text-black font-light ">
+              Our colleagues donate their time and energy to a <br /> number of
               worthwhile causes.
             </p>
             <p className="text-[17px]  text-[#63666A] font-light">
-              Our commitment to excellence includes being a servant-leader in
+              Our commitment to excellence includes being a servant-leader in{" "}
+              <br />
               our communities.
             </p>
             <Link
