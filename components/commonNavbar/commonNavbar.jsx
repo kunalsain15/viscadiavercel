@@ -1874,49 +1874,49 @@ const CommonNavbar = () => {
                             </Link>
                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                               <Link
-                                href="/intellus-institute-2025"
+                                href="/events/intellus-institute-2025"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                               >
                                 INTELLUS INSTITUTE 2025
                               </Link>
                               <Link
-                                href="/fpw-2025"
+                                href="/events/fpw-2025"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                               >
                                 FPW 2025
                               </Link>
                               <Link
-                                href="/bio-international-convention-2025"
+                                href="/events/bio-international-convention-2025"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                               >
                                 BIO 2025
                               </Link>
                               <Link
-                                href="/pmsa-usa-2025"
+                                href="/events/pmsa-usa-2025"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                               >
                                 PMSA USA 2025
                               </Link>
                               <Link
-                                href="/pmrc-eu-2025"
+                                href="/events/pmrc-eu-2025"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                               >
                                 PMRC EU 2025
                               </Link>
                               <Link
-                                href="/intellus-summit-2025"
+                                href="/events/intellus-summit-2025"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                               >
                                 INTELLUS SUMMIT 2025
                               </Link>
                               <Link
-                                href="/pmrc-usa-2025"
+                                href="/events/pmrc-usa-2025"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                               >
                                 PMRC USA 2025
                               </Link>
                               <Link
-                                href="/new-product-planning-summit"
+                                href="/events/new-product-planning-summit"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                               >
                                 NPP 2024
@@ -2090,49 +2090,49 @@ const CommonNavbar = () => {
                         {/* Sub-dropdown for Events */}
                         <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                           <Link
-                            href="/intellus-institute-2025"
+                            href="/events/intellus-institute-2025"
                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             INTELLUS INSTITUTE 2025
                           </Link>
                           <Link
-                            href="/fpw-2025"
+                            href="/events/fpw-2025"
                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             FPW 2025
                           </Link>
                           <Link
-                            href="/bio-international-convention-2025"
+                            href="/events/bio-international-convention-2025"
                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             BIO 2025
                           </Link>
                           <Link
-                            href="/pmsa-usa-2025"
+                            href="/events/pmsa-usa-2025"
                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             PMSA USA 2025
                           </Link>
                           <Link
-                            href="/pmrc-eu-2025"
+                            href="/events/pmrc-eu-2025"
                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             PMRC EU 2025
                           </Link>
                           <Link
-                            href="/intellus-summit-2025"
+                            href="/events/intellus-summit-2025"
                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             INTELLUS SUMMIT 2025
                           </Link>
                           <Link
-                            href="/pmrc-usa-2025"
+                            href="/events/pmrc-usa-2025"
                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             PMRC USA 2025
                           </Link>
                           <Link
-                            href="/new-product-planning-summit"
+                            href="/events/new-product-planning-summit"
                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                           >
                             NPP 2024
@@ -2595,49 +2595,49 @@ const CommonNavbar = () => {
                             {mobileEventsOpen && (
                               <div className="pl-4">
                                 <Link
-                                  href="/intellus-institute-2025"
+                                  href="/events/intellus-institute-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   INTELLUS INSTITUTE 2025
                                 </Link>
                                 <Link
-                                  href="/fpw-2025"
+                                  href="/events/fpw-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   FPW 2025
                                 </Link>
                                 <Link
-                                  href="/bio-international-convention-2025"
+                                  href="/events/bio-international-convention-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   BIO 2025
                                 </Link>
                                 <Link
-                                  href="/pmsa-usa-2025"
+                                  href="/events/pmsa-usa-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   PMSA USA 2025
                                 </Link>
                                 <Link
-                                  href="/pmrc-eu-2025"
+                                  href="/events/pmrc-eu-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   PMRC EU 2025
                                 </Link>
                                 <Link
-                                  href="/intellus-summit-2025"
+                                  href="/events/intellus-summit-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   INTELLUS SUMMIT 2025
                                 </Link>
                                 <Link
-                                  href="/pmrc-usa-2025"
+                                  href="/events/pmrc-usa-2025"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   PMRC USA 2025
                                 </Link>
                                 <Link
-                                  href="/new-product-planning-summit"
+                                  href="/events/new-product-planning-summit"
                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   NPP 2024
