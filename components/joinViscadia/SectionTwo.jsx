@@ -6,7 +6,7 @@ const SectionTwo = () => {
       <div className="bg-[#F4D35E] w-full">
         <div className="md:min-h-[230px] mx-auto md:max-w-[85%] lg:px-0 px-3 2xl:max-w-[1400px] flex flex-col justify-start items-center">
           <img src="./joinViscadia/qouteIcon.png" alt="" />
-          <q className="text-center text-[23px] font-light leading-[28px] mt-5">
+          <q className="text-center text-[24px] font-light leading-[28px] mt-5">
             As someone who thrives in team settings, I felt right at home in
             Viscadia’s collaborative culture. Challenging projects, experienced
             mentors, and engaging travel opportunities ensure that you are
@@ -40,9 +40,13 @@ const SectionTwo = () => {
       </div>
 
       <div className="bg-[#ECECEE] w-full">
-        <div className="min-h-[210px] mx-auto md:max-w-[85%] 2xl:max-w-[1400px] flex flex-col justify-start items-center">
-          <img src="./joinViscadia/qouteIcon.png" alt="" />
-          <q className="text-center text-[23px] font-light leading-[28px] mt-5">
+        <div className="min-h-[210px] pb-11 mx-auto md:max-w-[85%] 2xl:max-w-[1400px] flex flex-col justify-start items-center">
+          <img
+            src="./joinViscadia/qouteIcon.png"
+            alt=""
+            className="h-[60px] w-[60px]"
+          />
+          <q className="text-center text-[24px] font-light leading-[28px] mt-5">
             I started my career at a place where the analytics tasks were always
             highly structured, leaving little room for creativity. I enjoy
             working at Viscadia in a supportive environment that encourages me

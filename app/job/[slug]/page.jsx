@@ -15,7 +15,8 @@ const page = () => {
   const [errors, setErrors] = useState("");
   const [principal, setPrincipal] = useState(null);
   const { slug } = useParams();
-  const id = slug.split("-").pop();
+  // const id = slug.split("-").pop();
+  const id = principal?.id;
 
   const [formData, setFormData] = useState({
     resume: "",
@@ -126,8 +127,9 @@ const page = () => {
         school: formData.school,
         graduationYear: formData.graduation_year,
         resume: formData.resumeUrl,
+        jobID: id,
       };
-
+      console.log("Submitting form data:", payload);
       await axios.post(
         "https://api.viscadia.com/api/forms/career-application",
         payload,
@@ -135,6 +137,7 @@ const page = () => {
       );
 
       setSuccess("Your responses were successfully submitted. Thank you!");
+
       setFormData({
         resume: "",
         resumeUrl: "",
@@ -457,6 +460,7 @@ const page = () => {
                       }
                     >
                       <ReCAPTCHA
+                        // sitekey="6LfhcugrAAAAAHFf6n_fF4hWJELvYjkT2NcCodo5"
                         sitekey="6LfhcugrAAAAAHFf6n_fF4hWJELvYjkT2NcCodo5"
                         onChange={() => {
                           setVerified(true);

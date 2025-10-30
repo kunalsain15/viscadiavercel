@@ -52,7 +52,7 @@ const SectionOne = () => {
         <div className="md:min-h-[450px] sm:flex justify-between">
           {/* Swiper */}
           <div className="sm:w-[50%] w-full sm:px-0 px-4">
-            <Swiper
+            {/* <Swiper
               spaceBetween={30}
               slidesPerView={1}
               loop={true}
@@ -69,7 +69,11 @@ const SectionOne = () => {
                   />
                 </SwiperSlide>
               ))}
-            </Swiper>
+            </Swiper> */}
+            <img
+              src="./viscadiaVolunteersAssets/imageone.webp"
+              className="pb-10 min-h-[430px]"
+            />
           </div>
 
           {/* Text */}

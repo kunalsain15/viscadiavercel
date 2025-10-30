@@ -91,7 +91,7 @@ const CommonForm = () => {
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] text-sm rounded-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
+                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] text-sm rounded-sm font-bold text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Name*"
                 required
               />
@@ -102,7 +102,7 @@ const CommonForm = () => {
                 name="company"
                 value={formData.company}
                 onChange={handleChange}
-                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
+                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-bold text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Company*"
                 required
               />
@@ -116,7 +116,7 @@ const CommonForm = () => {
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
+                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-bold text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Email*"
                 required
               />
@@ -127,7 +127,7 @@ const CommonForm = () => {
                 name="job_title"
                 value={formData.job_title}
                 onChange={handleChange}
-                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
+                className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-bold text-[#2e2e2e] bg-white focus:outline-none"
                 placeholder="Job Title"
                 required
               />
@@ -140,7 +140,7 @@ const CommonForm = () => {
               name="contact_number"
               value={formData.contact_number}
               onChange={handleChange}
-              className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-semibold text-[#2e2e2e] bg-white focus:outline-none"
+              className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-bold text-[#2e2e2e] bg-white focus:outline-none"
               placeholder="Contact Number"
               required
             />
@@ -152,7 +152,7 @@ const CommonForm = () => {
               rows="4"
               value={formData.message}
               onChange={handleChange}
-              className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-medium text-[#2e2e2e] bg-white focus:outline-none"
+              className="focus:border-blue-800 w-full p-3 border border-[#6D6D6D] rounded-sm text-sm font-bold text-[#2e2e2e] bg-white focus:outline-none"
               placeholder="Message"
               required
             ></textarea>

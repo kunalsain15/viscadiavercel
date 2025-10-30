@@ -236,7 +236,7 @@ const page = () => {
 
                 <div className="max-w-md text-left">
                   {event.speaker.headerone && (
-                    <h4 className="text-[#BD302B] hover:text-[#F4D35E] text-lg font-normal mb-1">
+                    <h4 className="text-[#BD302B] hover:text-[#8b0e0a] text-lg font-normal mb-1">
                       {event.speaker.headerone}
                     </h4>
                   )}
@@ -263,7 +263,7 @@ const page = () => {
                   {event.speaker.button && event.speaker.buttonLink && (
                     <a
                       href={event.speaker.buttonLink}
-                      className="inline-block bg-[#BD302B] hover:bg-[#cf1e18] text-white text-base font-light py-2 px-6"
+                      className="inline-block bg-[#BD302B] hover:bg-[#8b0e0a] text-white text-base font-light py-2 px-6"
                     >
                       {event.speaker.button}
                     </a>

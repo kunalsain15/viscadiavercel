@@ -194,7 +194,7 @@ export default page;
 //     const showdata = async () => {
 //       try {
 //         const showAllevents = await axios.get(
-//           "https://api.viscadia.com/api/v1/events"
+//           "http://192.168.0.191:4005/api/v1/events"
 //         );
 //         setShowEvents(showAllevents?.data?.data || []);
 //         console.log(showAllevents?.data?.data || []);

@@ -73,10 +73,10 @@ const ContactPage = () => {
 
         const newFieldErrors = {};
         Object.keys(errors).forEach((key) => {
-          newFieldErrors[key] = errors[key][0]; // sirf field-specific message
+          newFieldErrors[key] = errors[key][0];
         });
 
-        setFieldErrors(newFieldErrors); // frontend me dynamic show
+        setFieldErrors(newFieldErrors);
         setError(
           "Please correct any issues noted below and resubmit the form."
         ); // generic top message

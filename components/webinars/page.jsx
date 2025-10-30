@@ -114,7 +114,7 @@ const page = () => {
       </div>
       <div>
         <>
-          <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1400px] max-w-[85%] mx-auto">
+          <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:grid-cols-2 lg:grid-cols-3  gap-6 2xl:max-w-[1400px] max-w-[85%] mx-auto">
             {showwebinar.map((webinar) => (
               <div
                 key={`dynamic-${webinar.slug}`}
@@ -166,10 +166,10 @@ const page = () => {
                   />
                 </Link>
                 <h2
-                  className="text-xl sm:text-[22px] font-light leading-none pt-1"
+                  className="text-xl  sm:text-[22px] font-light leading-7 pt-1"
                   style={{
                     display: "-webkit-box",
-                    WebkitLineClamp: 3,
+                    WebkitLineClamp: 2,
                     WebkitBoxOrient: "vertical",
                     overflow: "hidden",
                     textOverflow: "ellipsis",
@@ -178,13 +178,13 @@ const page = () => {
                   {event.title}
                 </h2>
 
-                <p className="text-black font-light text-base leading-relaxed mb-3 flex-grow">
+                <p className="text-[#63666A] font-light text-[18px] mb-3 flex-grow">
                   {event.description}
                 </p>
                 <Link href={`/${event.slug}`}>
                   <button
-                    className="frm_button_submit mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-[12px] px-[24px] py-[8px] frm_final_submit w-fit"
                     type="button"
+                    className="mt-8 cursor-pointer tracking-[0.6px] bg-[#bD302b] hover:bg-[#8B0E0A] text-white font-sans font-light text-[12px] px-[24px] py-[8px] rounded-none w-fit"
                   >
                     VIEW WEBINAR
                   </button>

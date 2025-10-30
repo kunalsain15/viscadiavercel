@@ -21,7 +21,7 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <div className=" space-y-2 sm:px-0 px-4 py-4 sm:py-18 bg-[#F1F1F1] text-center mx-auto">
+      <div className=" space-y-2 sm:px-0 px-4 py-4 sm:py-18 bg-[#EEEEEE] text-center mx-auto">
         <h3 className="text-base  sm:text-[29px] sm:leading-[32px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:

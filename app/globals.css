@@ -456,6 +456,11 @@ body {
   }
 }
 
+@media (min-width: 1640px) {
+  .headerevents {
+    margin-left: 100px;
+  }
+}
 @media (max-width: 1280px) {
   .banner1293 {
     max-width: 97%;
