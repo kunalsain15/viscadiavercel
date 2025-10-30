@@ -20,7 +20,7 @@ const SectionOne = () => {
           >
             Clear, Confident, Actionable
           </h2>
-          <h3 className="fade-in-2 max-w-[900px] text-center text-[32px] md:text-[54px] sm:leading-[56px] font-[300]">
+          <h3 className="fade-in-2 max-w-[1100px] text-center text-[32px] md:text-[54px] sm:leading-[56px] font-[300]">
             Forecasting from Life Sciences Specialists
           </h3>
         </div>
