@@ -27,6 +27,7 @@
 //     isDropdownItemClickedforecasting,
 //     setIsDropdownItemClickedforecasting,
 //   ] = useState(false);
+//   const [isSocialImpact, setIsSocialImpact] = useState(false);
 //   const [mobileEventsOpen, setMobileEventsOpen] = useState(false);
 //   const [mobileWebinarsOpen, setMobileWebinarsOpen] = useState(false);
 //   const [mobileJoinOpen, setMobileJoinOpen] = useState(false);
@@ -189,7 +190,9 @@
 //                           <div className="relative group/social">
 //                             <Link
 //                               href="/social-impact"
-//                               onClick={() => setIsDropdownItemClicked(true)}
+//                               onClick={() =>
+//                                 setIsDropdownItemClickedforecasting(true)
+//                               }
 //                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
 //                                 isDropdownItemClicked
 //                                   ? "text-black font-normal"
@@ -266,7 +269,7 @@
 //                             <Link
 //                               href="/forecasting-solutions"
 //                               onClick={() =>
-//                                 setIsDropdownItemClickedforecasting(true)
+//                                 setIsDropdownItemClickedforecasting(false)
 //                               }
 //                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
 //                                 isDropdownItemClickedforecasting
@@ -466,49 +469,49 @@
 //                             </Link>
 //                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
 //                               <Link
-//                                 href="/intellus-institute-2025"
+//                                 href="/events/intellus-institute-2025"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                               >
 //                                 INTELLUS INSTITUTE 2025
 //                               </Link>
 //                               <Link
-//                                 href="/fpw-2025"
+//                                 href="/events/fpw-2025"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                               >
 //                                 FPW 2025
 //                               </Link>
 //                               <Link
-//                                 href="/bio-international-convention-2025"
+//                                 href="/events/bio-international-convention-2025"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                               >
 //                                 BIO 2025
 //                               </Link>
 //                               <Link
-//                                 href="/pmsa-usa-2025"
+//                                 href="/events/pmsa-usa-2025"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                               >
 //                                 PMSA USA 2025
 //                               </Link>
 //                               <Link
-//                                 href="/pmrc-eu-2025"
+//                                 href="/events/pmrc-eu-2025"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                               >
 //                                 PMRC EU 2025
 //                               </Link>
 //                               <Link
-//                                 href="/intellus-summit-2025"
+//                                 href="/events/intellus-summit-2025"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                               >
 //                                 INTELLUS SUMMIT 2025
 //                               </Link>
 //                               <Link
-//                                 href="/pmrc-usa-2025"
+//                                 href="/events/pmrc-usa-2025"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                               >
 //                                 PMRC USA 2025
 //                               </Link>
 //                               <Link
-//                                 href="/new-product-planning-summit"
+//                                 href="/events/new-product-planning-summit"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                               >
 //                                 NPP 2024
@@ -682,49 +685,49 @@
 //                         {/* Sub-dropdown for Events */}
 //                         <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
 //                           <Link
-//                             href="/intellus-institute-2025"
+//                             href="/events/intellus-institute-2025"
 //                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                           >
 //                             INTELLUS INSTITUTE 2025
 //                           </Link>
 //                           <Link
-//                             href="/fpw-2025"
+//                             href="/events/fpw-2025"
 //                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                           >
 //                             FPW 2025
 //                           </Link>
 //                           <Link
-//                             href="/bio-international-convention-2025"
+//                             href="/events/bio-international-convention-2025"
 //                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                           >
 //                             BIO 2025
 //                           </Link>
 //                           <Link
-//                             href="/pmsa-usa-2025"
+//                             href="/events/pmsa-usa-2025"
 //                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                           >
 //                             PMSA USA 2025
 //                           </Link>
 //                           <Link
-//                             href="/pmrc-eu-2025"
+//                             href="/events/pmrc-eu-2025"
 //                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                           >
 //                             PMRC EU 2025
 //                           </Link>
 //                           <Link
-//                             href="/intellus-summit-2025"
+//                             href="/events/intellus-summit-2025"
 //                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                           >
 //                             INTELLUS SUMMIT 2025
 //                           </Link>
 //                           <Link
-//                             href="/pmrc-usa-2025"
+//                             href="/events/pmrc-usa-2025"
 //                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                           >
 //                             PMRC USA 2025
 //                           </Link>
 //                           <Link
-//                             href="/new-product-planning-summit"
+//                             href="/events/new-product-planning-summit"
 //                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
 //                           >
 //                             NPP 2024
@@ -860,18 +863,21 @@
 //                   }`}
 //                 >
 //                   <div className="flex flex-col items-start p-4 animate-slideDown">
-//                     {/* About Viscadia */}
 //                     <div className="w-full">
 //                       <button
 //                         onClick={() => {
-//                           setMobileAboutOpen(!mobileAboutOpen);
+//                           if (!mobileAboutOpen) {
+//                             setMobileAboutOpen(true);
+//                           } else {
+//                             window.location.href = "/about-us";
+//                           }
 //                           setActiveMenu("about");
 //                         }}
 //                         className={`w-full text-left py-2 text-base ${
 //                           activeMenu === "about"
 //                             ? "text-[#BD302B] font-normal"
 //                             : "text-[#63666A] font-normal"
-//                         } hover:text-[#BD302B]`}
+//                         } hover:text-[#BD302B']`}
 //                       >
 //                         About Viscadia
 //                       </button>
@@ -893,7 +899,11 @@
 //                           <div className="w-full">
 //                             <button
 //                               onClick={() => {
-//                                 setMobileSocialOpen(!mobileSocialOpen);
+//                                 if (!mobileSocialOpen) {
+//                                   setMobileSocialOpen(true);
+//                                 } else {
+//                                   window.location.href = "/social-impact"; // redirect if already open
+//                                 }
 //                                 setActiveMenu("socialImpact");
 //                               }}
 //                               className={`w-full text-left py-1 text-sm ${
@@ -969,7 +979,12 @@
 //                           <div className="w-full">
 //                             <button
 //                               onClick={() => {
-//                                 setMobileCustomOpen(!mobileCustomOpen);
+//                                 if (!mobileCustomOpen) {
+//                                   setMobileCustomOpen(true);
+//                                 } else {
+//                                   window.location.href =
+//                                     "/forecasting-solutions";
+//                                 }
 //                                 setActiveMenu("customForecasting");
 //                               }}
 //                               className={`w-full text-left py-1 text-sm ${
@@ -986,14 +1001,19 @@
 //                                 <div className="w-full">
 //                                   <button
 //                                     onClick={() => {
-//                                       setMobileMarketOpen(!mobileMarketOpen);
+//                                       if (!mobileMarketOpen) {
+//                                         setMobileMarketOpen(true);
+//                                       } else {
+//                                         window.location.href =
+//                                           "/market-research";
+//                                       }
 //                                       setActiveMenu("marketResearch");
 //                                     }}
 //                                     className={`w-full text-left py-1 text-sm ${
 //                                       activeMenu === "marketResearch"
 //                                         ? "text-[#BD302B]"
 //                                         : "text-[#63666A]"
-//                                     } hover:text-[#BD302B]`}
+//                                     } hover:text-[#BD302B']`}
 //                                   >
 //                                     Market Research
 //                                   </button>
@@ -1073,14 +1093,18 @@
 //                     <div className="w-full">
 //                       <button
 //                         onClick={() => {
-//                           setMobileCaseStudiesOpen(!mobileCaseStudiesOpen);
+//                           if (!mobileCaseStudiesOpen) {
+//                             setMobileCaseStudiesOpen(true);
+//                           } else {
+//                             window.location.href = "/case-studies";
+//                           }
 //                           setActiveMenu("caseStudies");
 //                         }}
 //                         className={`w-full text-left py-2 text-base font-normal ${
 //                           activeMenu === "caseStudies"
 //                             ? "text-[#BD302B]"
 //                             : "text-[#63666A]"
-//                         } hover:text-[#BD302B]`}
+//                         } hover:text-[#BD302B']`}
 //                       >
 //                         Case Studies & White Papers
 //                       </button>
@@ -1099,7 +1123,7 @@
 //                             Case Studies
 //                           </Link>
 //                           <Link
-//                             href="/case-studies"
+//                             href="/case-studies#white-paper"
 //                             onClick={() => setActiveMenu("whitepapers")}
 //                             className={`block py-1 text-sm ${
 //                               activeMenu === "whitepapers"
@@ -1129,16 +1153,18 @@
 //                     <div className="w-full">
 //                       <button
 //                         onClick={() => {
-//                           setMobileEventsWebinarsOpen(
-//                             !mobileEventsWebinarsOpen
-//                           );
+//                           if (!mobileEventsWebinarsOpen) {
+//                             setMobileEventsWebinarsOpen(true);
+//                           } else {
+//                             window.location.href = "/events";
+//                           }
 //                           setActiveMenu("eventsWebinars");
 //                         }}
 //                         className={`w-full text-left py-2 text-base font-normal ${
 //                           activeMenu === "eventsWebinars"
 //                             ? "text-[#BD302B]"
 //                             : "text-[#63666A]"
-//                         } hover:text-[#BD302B]`}
+//                         } hover:text-[#BD302B']`}
 //                       >
 //                         Events & Webinars
 //                       </button>
@@ -1164,49 +1190,49 @@
 //                             {mobileEventsOpen && (
 //                               <div className="pl-4">
 //                                 <Link
-//                                   href="/intellus-institute-2025"
+//                                   href="/events/intellus-institute-2025"
 //                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
 //                                 >
 //                                   INTELLUS INSTITUTE 2025
 //                                 </Link>
 //                                 <Link
-//                                   href="/fpw-2025"
+//                                   href="/events/fpw-2025"
 //                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
 //                                 >
 //                                   FPW 2025
 //                                 </Link>
 //                                 <Link
-//                                   href="/bio-international-convention-2025"
+//                                   href="/events/bio-international-convention-2025"
 //                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
 //                                 >
 //                                   BIO 2025
 //                                 </Link>
 //                                 <Link
-//                                   href="/pmsa-usa-2025"
+//                                   href="/events/pmsa-usa-2025"
 //                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
 //                                 >
 //                                   PMSA USA 2025
 //                                 </Link>
 //                                 <Link
-//                                   href="/pmrc-eu-2025"
+//                                   href="/events/pmrc-eu-2025"
 //                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
 //                                 >
 //                                   PMRC EU 2025
 //                                 </Link>
 //                                 <Link
-//                                   href="/intellus-summit-2025"
+//                                   href="/events/intellus-summit-2025"
 //                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
 //                                 >
 //                                   INTELLUS SUMMIT 2025
 //                                 </Link>
 //                                 <Link
-//                                   href="/pmrc-usa-2025"
+//                                   href="/events/pmrc-usa-2025"
 //                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
 //                                 >
 //                                   PMRC USA 2025
 //                                 </Link>
 //                                 <Link
-//                                   href="/new-product-planning-summit"
+//                                   href="/events/new-product-planning-summit"
 //                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
 //                                 >
 //                                   NPP 2024
@@ -1219,14 +1245,18 @@
 //                           <div className="w-full">
 //                             <button
 //                               onClick={() => {
-//                                 setMobileWebinarsOpen(!mobileWebinarsOpen);
+//                                 if (!mobileWebinarsOpen) {
+//                                   setMobileWebinarsOpen(true);
+//                                 } else {
+//                                   window.location.href = "/webinars";
+//                                 }
 //                                 setActiveMenu("webinars");
 //                               }}
 //                               className={`w-full text-left py-1 text-sm ${
 //                                 activeMenu === "webinars"
 //                                   ? "text-[#BD302B]"
 //                                   : "text-[#63666A]"
-//                               } hover:text-[#BD302B]`}
+//                               } hover:text-[#BD302B']`}
 //                             >
 //                               Webinars
 //                             </button>
@@ -1297,7 +1327,11 @@
 //                     <div className="w-full">
 //                       <button
 //                         onClick={() => {
-//                           setMobileJoinOpen(!mobileJoinOpen);
+//                           if (!mobileJoinOpen) {
+//                             setMobileJoinOpen(true);
+//                           } else {
+//                             window.location.href = "/join-viscadia";
+//                           }
 //                           setActiveMenu("join");
 //                         }}
 //                         className={`w-full text-left py-2 text-base font-normal ${
@@ -1407,6 +1441,7 @@
 import Link from "next/link";
 import React, { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
+import axios from "axios";
 const CommonNavbar = () => {
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [activeTab, setActiveTab] = useState("");
@@ -1421,6 +1456,8 @@ const CommonNavbar = () => {
   const [isBold, setIsBold] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
   const [isAnimating, setIsAnimating] = useState(false);
+  const [events, setEvents] = useState([]);
+
   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
     useState(false);
   const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
@@ -1501,6 +1538,19 @@ const CommonNavbar = () => {
     "Breast Cancer Forecasting",
   ];
 
+  useEffect(() => {
+    const fetchEvents = async () => {
+      try {
+        const res = await axios.get("https://api.viscadia.com/api/v1/events");
+        if (res.data?.success) {
+          setEvents(res.data.data);
+        }
+      } catch (error) {
+        console.error("Error fetching events:", error);
+      }
+    };
+    fetchEvents();
+  }, []);
   return (
     <div className="fixed sm:h-[86px] sm:pt-0 pt-1 top-0 left-0 right-0 bg-white z-50">
       <div className="container max-w-[1600px] mx-auto navbarmain items-center justify-center">
@@ -1873,6 +1923,18 @@ const CommonNavbar = () => {
                               Events
                             </Link>
                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                              {events?.map((event) => (
+                                <Link
+                                  key={event.id}
+                                  href={`/events/${event.slug}`}
+                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  {event.title}
+                                </Link>
+                              ))}
+                            </div>
+
+                            {/* <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                               <Link
                                 href="/events/intellus-institute-2025"
                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
@@ -1921,7 +1983,7 @@ const CommonNavbar = () => {
                               >
                                 NPP 2024
                               </Link>
-                            </div>
+                            </div> */}
                           </div>
                           <div className="relative z-[9999] group/custom">
                             <Link
@@ -2593,55 +2655,16 @@ const CommonNavbar = () => {
                             </button>
 
                             {mobileEventsOpen && (
-                              <div className="pl-4">
-                                <Link
-                                  href="/events/intellus-institute-2025"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  INTELLUS INSTITUTE 2025
-                                </Link>
-                                <Link
-                                  href="/events/fpw-2025"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  FPW 2025
-                                </Link>
-                                <Link
-                                  href="/events/bio-international-convention-2025"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  BIO 2025
-                                </Link>
-                                <Link
-                                  href="/events/pmsa-usa-2025"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  PMSA USA 2025
-                                </Link>
-                                <Link
-                                  href="/events/pmrc-eu-2025"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  PMRC EU 2025
-                                </Link>
-                                <Link
-                                  href="/events/intellus-summit-2025"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  INTELLUS SUMMIT 2025
-                                </Link>
-                                <Link
-                                  href="/events/pmrc-usa-2025"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  PMRC USA 2025
-                                </Link>
-                                <Link
-                                  href="/events/new-product-planning-summit"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  NPP 2024
-                                </Link>
+                              <div className="pl-4 h-52 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-400 scrollbar-track-gray-100 hover:scrollbar-thumb-gray-500">
+                                {events?.map((event) => (
+                                  <Link
+                                    key={event.id}
+                                    href={`/events/${event.slug}`}
+                                    className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                  >
+                                    {event.title}
+                                  </Link>
+                                ))}
                               </div>
                             )}
                           </div>
