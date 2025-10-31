@@ -331,7 +331,12 @@ body {
 /************evens************/
 .leaderhsipsection {
   margin-top: 30px;
-  margin-bottom: 30px;
+  max-width: 1152px;
+}
+@media (min-width: 1500px) {
+  .leaderhsipsection {
+    max-width: 1600px !important ;
+  }
 }
 @media screen and (max-width: 5060px) and (min-width: 3001px) {
   .logoeventsize {
@@ -357,7 +362,7 @@ body {
   .leaderhsipsection {
     display: grid;
     margin-top: 36px;
-    margin-bottom: 106px;
+    /* margin-bottom: 106px; */
     grid-template-columns: repeat(3, 1fr);
   }
 

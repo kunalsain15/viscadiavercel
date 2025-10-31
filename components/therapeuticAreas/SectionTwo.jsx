@@ -79,7 +79,7 @@ const SectionTwo = () => {
           </div>
           <div className="md:w-[60%] w-full">
             <h2 className="text-[22px] font-light">Mira Aubuchon, MD, FACOG</h2>
-            <p className="text-[17px] font-light mt-5">
+            <p className="text-[16px] text-[#63666A] font-light mt-5">
               Patient preference, efficacy, side effects and affordability
               influence a physician’s treatment choice across a wide spectrum of
               women’s health issues. Accurately forecasting demand requires much
@@ -103,7 +103,7 @@ const SectionTwo = () => {
           </div>
           <div className="md:w-[60%] w-full">
             <h2 className="text-[22px] font-light">Sapan K. Polepalle, MD</h2>
-            <p className="text-[17px] font-light mt-5">
+            <p className="text-[16px] text-[#63666A] font-light mt-5">
               Men’s health has evolved rapidly in the last decade, bringing
               men’s sexual, physical, endocrine, and mental issues to the
               forefront. Several factors influence the choice of treatment and

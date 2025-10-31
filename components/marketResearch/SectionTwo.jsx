@@ -3,13 +3,13 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <div>
-      <div className="bg-[#d3f5ff67] sm:mt-0 mt-8 sm:py-0 py-3">
+      <div className="bg-[#F0F6FB] sm:mt-0 mt-8 sm:py-0 py-3">
         <div className="flex flex-wrap max-w-full xl:px-0 px-3 xl:max-w-[85%] 2xl:max-w-[1400px] mx-auto">
           <div className="w-full lg:w-[45%] xl:py-0 pt-4 pb-4 xl:min-h-[500px] flex flex-col justify-center">
             <h2 className="text-[18px] sm:text-[35px] font-light sm:leading-[35px]">
               Research that Asks the Optimal Questions
             </h2>
-            <p className="sm:mt-8 mt-4 text-[15px] sm:text-[19px] font-light">
+            <p className="sm:mt-8 mt-4 text-[15px] text-[#63666A] sm:text-[19px] font-light">
               Too often, forecasting-related market research is undertaken as a
               stand-alone endeavor without full consideration of forecast needs.
               Results from the conventional approach are predictable –
@@ -21,10 +21,7 @@ const SectionTwo = () => {
             </p>
           </div>
           <div className="w-full lg:w-[55%] xl:min-h-[500px] flex items-center">
-            <img
-              src="./homePageSubPagesImg/MarketResearch0724-1-681x363.png"
-              alt=""
-            />
+            <img src="./homePageSubPagesImg/MarketResearch.png" alt="" />
           </div>
         </div>
       </div>

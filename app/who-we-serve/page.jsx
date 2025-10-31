@@ -192,10 +192,10 @@ const expertise = () => {
       </div>
 
       {/* Forecasting Solutions, Therapeutic Areas, Who We Serve */}
-      <div className="max-w-6xl  mx-auto sm:px-6 mt-6 sm:mt-20 lg:px-8 pb-6 sm:pb-15 container">
+      <div className="max-w-[1110px]  mx-auto sm:px-6 mt-6 sm:mt-20 lg:px-8 pb-6 sm:pb-15 container">
         <section className="bg-white">
           <h2 className="text-center text-black  text-2xl sm:text-[38px] font-light mb-10">
-            Our Clients
+            Select Clients
           </h2>
           <div className="space-y-2">
             {clients.map((row, rowIndex) => (

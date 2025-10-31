@@ -48,7 +48,7 @@ const page = () => {
   }
 
   return (
-    <section className="bg-white mt-[60px] md:mt-[80px] text-gray-900 md:py-12">
+    <section className="bg-white mt-[60px]  md:mt-[80px] text-gray-900 md:py-12">
       <div className="max-w-[1028px] mx-auto">
         <div className="xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16 px-3 md:px-2">
           <Link href="/leadership">
@@ -88,7 +88,7 @@ const page = () => {
           <div className="flex justify-center lg:justify-end col-span-12 md:col-span-5 order-1 md:order-2">
             <div className="relative overflow-hidden shadow-lg rounded-2xl">
               <img
-                src={leader.banner_image || "/casestudies/doug.webp"}
+                src={leader.banner_image || ""}
                 alt={leader.banner_heading}
                 className="w-full max-w-[430px] h-auto object-cover"
               />
@@ -124,12 +124,12 @@ const page = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:gap-0 gap-8 md:grid-cols-3 xl:px-0 px-5 mt-15 mb-9 max-w-[1028px] justify-center mx-auto">
+      <div className="grid grid-cols-1 sm:gap-0 gap-8 md:grid-cols-3 xl:px-0 px-5 mt-18 mb-11 max-w-[1090px] justify-center mx-auto">
         {leader.section_three.map((item, i) => (
           <div key={i} className="text-center space-y-5">
             <img
               key={i}
-              src={item.img || "/casestudies/Therapuetic.png"}
+              src={item.img || ""}
               alt={item.heading || "Default Heading"}
               className={`mx-auto ${i === 0 ? "rotate-270" : ""}`}
             />

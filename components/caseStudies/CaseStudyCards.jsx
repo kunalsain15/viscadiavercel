@@ -102,7 +102,7 @@ const CaseStudyCards = () => {
 
               <div className="flex sm:px-0 px-3 flex-col justify-between py-5">
                 <div className="min-h-[150px] ">
-                  <h2 className="text-xl sm:text-[30px] leading-[33px] font-light text-black">
+                  <h2 className="text-xl sm:text-[29px] leading-[33px] font-light text-black">
                     {el?.title}
                   </h2>
                   <p className="text-base sm:text-[19px] text-gray-600 font-light mt-2">

@@ -15,7 +15,7 @@ const ChallengesCards = ({ data }) => {
       </h3>
       <ul className="list-disc ps-5">
         {data?.texts?.map((el, index) => (
-          <li key={index} className="my-3 text-stone-500 font-light">
+          <li key={index} className="my-3 text-[#63666A] list-none font-light">
             {el}
           </li>
         ))}

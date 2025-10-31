@@ -574,6 +574,18 @@ const page = () => {
                       </p>
                     </div>
                   </div>
+                  <Link
+                    href={
+                      pageData?.extra_stuff
+                        ? JSON.parse(pageData.extra_stuff)?.agenda || "#"
+                        : "#"
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#BD302b] hover:bg-[#8b0e0a] font-light cursor-pointer text-white p-2 rounded-none px-7 text-[16px] mt-2 inline-block"
+                  >
+                    Agenda
+                  </Link>
                 </div>
               </div>
 
@@ -594,7 +606,7 @@ const page = () => {
               <h2 className="text-xl md:text-[30px] my-10 text-center font-light">
                 Our Forecasting Specialists at the Event
               </h2>
-              <div className="grid content-center sm:px-0 px-3 mb-10 grid-cols-1 sm:grid-cols-2  md:grid-cols-3 justify-center 2xl:max-w-[1400px] md:max-w-[85%] mx-auto max gap-10 ">
+              <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-10 gap-5 max-w-[95%]  2xl:max-w-[1800px] mx-auto">
                 {pageData?.forecasting_specialists?.map((person) => (
                   <>
                     {person?.image && person.fullName && (
@@ -610,7 +622,7 @@ const page = () => {
                                 <img
                                   src={person?.image}
                                   alt={person?.fullName}
-                                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                  className="md:max-w-[260px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-b from-[#BD3028]/60 to-[#BD3028]/30 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                                   <p className="text-[14px] leading-4">
@@ -642,7 +654,7 @@ const page = () => {
                               <img
                                 src={person?.image}
                                 alt={person?.fullName}
-                                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                className="md:max-w-[260px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
                               />
                               <div className="absolute inset-0 bg-gradient-to-b from-[#BD3028]/60 to-[#BD3028]/30 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                                 <p className="text-[14px] leading-4">

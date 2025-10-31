@@ -163,7 +163,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 2,
-    urlTitle: "EARLY-STAGE DEMAND RESEARCH",
+    urlTitle: "Early-Stage Demand Research",
     img: "../caseStudiesAssets/Early-Demand-384x384.png",
     title:
       "Global demand study for an early-stage oncology treatment in a high unmet need category",
@@ -260,7 +260,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 3,
-    urlTitle: "PIPELINE FORECAST",
+    urlTitle: "Pipeline Forecast",
     img: "../caseStudiesAssets/Viscadia-Case-Study-Pipeline.webp",
     title: "Global model for oncology condition with a complex patient flow",
     texts: [
@@ -354,7 +354,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 4,
-    urlTitle: "ON-MARKET PRODUCT FORECAST",
+    urlTitle: "On-Market Product Forecast",
     img: "../caseStudiesAssets/Viscadia-Case-Study-On-Market.webp",
     title:
       "Forecasting with higher accuracy and Greater versatility in a competitive market",
@@ -460,7 +460,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 5,
-    urlTitle: "GLOBAL LAUNCH FORECAST MODELING",
+    urlTitle: "Global Launch Forecast Modeling",
     img: "../caseStudiesAssets/case-study-img7-500x500.webp",
     title: "Global launch forecast planning for an oncology asset",
     texts: [
@@ -576,7 +576,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 6,
-    urlTitle: "GROSS TO NET (GTN) MODELING",
+    urlTitle: "Gross To Net (GTN) Modeling",
     img: "../caseStudiesAssets/gtn.webp",
     title:
       "Designing a dynamic tool for detailed gross to net revenue modelling",
@@ -678,7 +678,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 7,
-    urlTitle: "LONG RANGE FORECAST PLANNING",
+    urlTitle: "Long Range Forecast Planning",
     img: "../caseStudiesAssets/Long-Range-Forecast-Planning.webp",
     title: "Long range planning platform for portfolio assessment",
     texts: [
@@ -778,7 +778,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 8,
-    urlTitle: "STRATEGY AND PORTFOLIO OPTIMIZATION",
+    urlTitle: "Strategy And Portfolio Optimization",
     img: "../caseStudiesAssets/portfolio.webp",
     title: "Patient-level forecasting for Four drugs with 1B+ in total revenue",
     texts: [
@@ -875,7 +875,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 9,
-    urlTitle: "GO-TO-MARKET MODEL",
+    urlTitle: "Go-To-Market Model",
     img: "../caseStudiesAssets/Viscadia-Case-Study-Go-to-market-forecast-model.webp",
     title:
       "Detailed patient-journey tracking and Forecasting for rare disease therapy",
@@ -974,7 +974,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 10,
-    urlTitle: "GLOBAL ONCOLOGY FORECASTING",
+    urlTitle: "Global Oncology Forecasting",
     img: "../caseStudiesAssets/Viscadia-Case-Study-Global-Oncology-Forecast-Model.webp",
     title:
       "Building forecasting capabilities for a complex oncology patient flow",
@@ -1077,7 +1077,7 @@ export const caseStudyDetailsData = [
   },
   {
     id: 11,
-    urlTitle: "PAIN MANAGEMENT PORTFOLIO FORECAST",
+    urlTitle: "Pain Management Portfolio Forecast",
     img: "../caseStudiesAssets/pain-management.webp",
     title:
       "Designing a specialized forecast model for pain management portfolio",
