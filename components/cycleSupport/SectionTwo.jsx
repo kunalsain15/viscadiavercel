@@ -4,8 +4,8 @@ const SectionTwo = () => {
   return (
     <div>
       <div className="bg-[#F0F6FB] sm:mt-0 mt-8 sm:py-0 py-3">
-        <div className="flex flex-wrap max-w-full xl:px-0 px-3  xl:max-w-[85%]  2xl:max-w-[1400px]  mx-auto">
-          <div className="w-full lg:w-[45%] px-2 xl:py-0 pt-4 pb-4 xl:min-h-[500px] flex flex-col justify-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 max-w-full xl:px-0 px-3  xl:max-w-[85%] 2xl:max-w-[1400px]  mx-auto">
+          <div className="w-full  px-2 xl:py-0 pt-4 pb-4 xl:min-h-[500px] flex flex-col justify-center">
             <h2 className="text-[18px] sm:text-[35px] font-light sm:leading-[35px]">
               Your Trusted Partner Every Step of the Way
             </h2>
@@ -18,7 +18,7 @@ const SectionTwo = () => {
               of your competition with unwavering confidence.
             </p>
           </div>
-          <div className="w-full lg:w-[54%] 2xl:w-full xl:min-h-[500px] flex items-center">
+          <div className="w-full 2xl:w-full xl:min-h-[500px] flex items-center">
             <img
               src="./homePageSubPagesImg/CycleSupport0724-681x363.png"
               alt=""

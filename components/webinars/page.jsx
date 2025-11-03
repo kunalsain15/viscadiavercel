@@ -199,3 +199,95 @@ const page = () => {
 };
 
 export default page;
+
+// "use client";
+// import React, { useState, useEffect } from "react";
+// import Link from "next/link";
+// import axios from "axios";
+// const page = () => {
+//   const [showwebinar, setShowWebinar] = useState([]);
+//   const [loading, setLoading] = useState(true);
+//   useEffect(() => {
+//     const showdata = async () => {
+//       try {
+//         const showAllevents = await axios.get(
+//           "http://192.168.0.191:4005/api/v1/webinar"
+//         );
+//         setShowWebinar(showAllevents?.data?.data || []);
+//         console.log(showAllevents?.data?.data || []);
+//       } catch (err) {
+//         console.log(err);
+//       } finally {
+//         setTimeout(() => {
+//           setLoading(false);
+//         }, 1500);
+//       }
+//     };
+//     showdata();
+//   }, []);
+
+//   return (
+//     <>
+//       {/* Hero Section */}
+//       <div className="sm:h-[480px] h-[400px] w-full  relative text-white">
+//         <img
+//           className="h-full w-full "
+//           src="/events/vis_hero_interior_EVENTS-WEBINARS2.gif"
+//         />
+//         {/* overlay text  */}
+//         <div className="h-full w-full absolute top-0 left-0 z-10">
+//           <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2  md:max-w-[85%] flex justify-end  lg:h-[64%] flex-col mx-auto">
+//             <h2 className="text-[24px] md:text-[30px] lg:text-[50px] font-light leading-14 ">
+//               Webinars
+//             </h2>
+//           </div>
+//         </div>
+//       </div>
+//       <div>
+//         <>
+//           <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:grid-cols-2 lg:grid-cols-3  gap-6 2xl:max-w-[1400px] max-w-[85%] mx-auto">
+//             {showwebinar.map((webinar) => (
+//               <div
+//                 key={`dynamic-${webinar.slug}`}
+//                 className="flex flex-col space-y-6"
+//               >
+//                 <Link href={`/webinars/${webinar.slug}`}>
+//                   <img
+//                     src={webinar.image_one}
+//                     alt={webinar.heading_one}
+//                     className="object-cover rounded transition-transform duration-300 ease-in-out hover:scale-110"
+//                   />
+//                 </Link>
+//                 <h2
+//                   className="text-xl mt-2 sm:text-[22px] font-light leading-none mb-3"
+//                   style={{
+//                     display: "-webkit-box",
+//                     WebkitLineClamp: 3,
+//                     WebkitBoxOrient: "vertical",
+//                     overflow: "hidden",
+//                     textOverflow: "ellipsis",
+//                   }}
+//                 >
+//                   {webinar.heading_one}
+//                 </h2>
+//                 <p className="text-[#63666A] pt-4 font-light text-[18px] leading-relaxed flex-grow">
+//                   {webinar.sub_heading}
+//                 </p>
+//                 <Link href={`/webinars/${webinar.slug}`}>
+//                   <button
+//                     className="frm_button_submit mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-base px-[20px] py-[7px] frm_final_submit w-fit"
+//                     type="button"
+//                   >
+//                     VIEW WEBINAR
+//                   </button>
+//                 </Link>
+//               </div>
+//             ))}
+//           </div>
+//         </>
+//       </div>
+//     </>
+//   );
+// };
+
+// export default page;
