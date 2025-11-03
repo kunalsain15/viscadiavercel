@@ -8,7 +8,7 @@ const CharityWaterSection = () => {
         {/* Left: Image */}
         <div className="w-full">
           <img
-            src="./charityWater/Charity-Water-Family-on-Road-1.webp" // 🔄 replace with your image path
+            src="./charityWater/Charity-Water-Family-on-Road-1.webp"
             alt="charity: water"
             className="w-full h-full  shadow-lg"
           />
@@ -19,7 +19,7 @@ const CharityWaterSection = () => {
           <h3 className="text-2xl mt-3 sm:text-[34px] font-light">
             charity: water
           </h3>
-          <p className="text-[24px] md:max-w-[74%] font-light">
+          <p className="text-[24px] md:max-w-[90%] font-light">
             663 million people around the world live without clean water.
           </p>
           <p className="text-base font-light mt-6 text-[#63666A]">

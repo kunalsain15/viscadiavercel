@@ -53,7 +53,7 @@ const page = () => {
     const fetchWebinar = async () => {
       try {
         const res = await axios.get(
-          `https://api.viscadia.com/api/v1/webinar/${slug}`
+          `http://192.168.0.191:4005/api/v1/webinar/${slug}`
         );
         if (res.data.success) {
           setWebinarData(res.data.webinar);
@@ -108,6 +108,9 @@ const page = () => {
   const videoData = webinarData?.webinar_video
     ? JSON.parse(webinarData.webinar_video)
     : null;
+
+  const extraStuff = JSON.parse(webinarData?.extra_stuff || "{}");
+
   return (
     <>
       {loading ? (
@@ -120,23 +123,94 @@ const page = () => {
         </div>
       ) : (
         <div>
-          <div className="flex 2xl:max-w-[2100px] mx-auto flex-col-reverse sm:flex-row mt-20">
-            <div className="p-6 xl:mb-0 mb-3 xl:p-20 unpakingwebinar lg:p-12  max-w-[640px] ">
-              <h2 className="text-xl md:text-[28px] font-light leading-8 lg:leading-9 mb-4">
-                {webinarData.heading_one}
-              </h2>
-              <p className="text-xl md:text-[28px] font-light text-[#63666A] mb-4">
-                {webinarData?.sub_heading}
-              </p>
-            </div>
-            <div>
+          {/* <div className="flex  mx-auto flex-col-reverse sm:flex-row mt-20">
+    
+                <div className="p-6 xl:mb-0 mb-3 xl:p-20 unpakingwebinar lg:p-12  max-w-[640px] ">
+                  <h2 className="text-xl md:text-[28px] font-light leading-8 lg:leading-9 mb-4">
+                    {webinarData.heading_one}
+                  </h2>
+                  {extraStuff?.sections?.map((section, index) => (
+                    <div key={index} className="mb-6">
+                      <p className=" text-xl md:text-[28px] text-black font-light leading-8 mb-3 sm:mb-4">
+                        {section.subHeading}
+                      </p>
+                      <ul className=" text-base text-[#63666A] font-light leading-tight">
+                        {section.keyPoints?.map((point, i) => (
+                          <li key={i}>{point}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+                <div>
+                  <img
+                    src="https://viscadia.com/webinars/vaccine.png"
+                    className="w-full h-full sm:border-none border-2 border-gray-200 "
+                  />
+                </div>
+              </div> */}
+
+          <div className="sm:h-[470px] w-full sm:relative sm:flex ">
+            <div className="EventPagesectionOne sm:block hidden w-full  h-full object-cover absolute z-10">
               <img
-                src="https://viscadia.com/webinars/vaccine.png"
-                className="w-full h-full sm:border-none border-2 border-gray-200 "
+                className="h-full  w-full object-cover"
+                src="/events/SectionOneBg.png"
+                alt="Background"
               />
             </div>
+            <div className="relative sm:hidden block w-full h-[200px] overflow-hidden">
+              {/* Red Strip Image */}
+              <img
+                className="absolute top-0 left-[-40%] w-full h-full  z-10"
+                src="/events/SectionOneBg.png"
+                alt="Background"
+              />
+
+              {/* Main Image (under red strip) */}
+              <img
+                src={webinarData?.image_two}
+                className="absolute top-0 left-0 w-full h-full  object-top z-0"
+                alt="Event"
+              />
+            </div>
+
+            <div className="sm:w-[60%] headerevents  h-full p-4 sm:pt-[40px] flex flex-col gap-4  z-20 sm:ps-[70px]">
+              <div>
+                <div className="w-full sm:mt-[120px] mt-8 flex items-center">
+                  <h1 className="text-black text-[18px] md:max-w-[800px] leading-12 sm:text-[40px] font-light">
+                    {webinarData.heading_one}
+                  </h1>
+                </div>
+
+                <div className="mt-4 mb-3 sm:space-y-0 md:max-w-[400px] space-y-2 sm:flex gap-10">
+                  {extraStuff?.sections?.map((section, index) => (
+                    <div key={index} className="mb-6">
+                      <p className=" text-xl md:text-[28px] text-black font-light leading-8 mb-3 sm:mb-4">
+                        {section.subHeading}
+                      </p>
+                      <ul className=" text-base text-[#63666A] font-light leading-tight">
+                        {section.keyPoints?.map((point, i) => (
+                          <li key={i}>{point}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Right side main image */}
+            <div className="sm:block hidden ">
+              <div className="absolute left-0 top-0 h-full w-full bg-[#FFF8F8] flex justify-center items-center flex-col">
+                <img
+                  src={webinarData?.image_two}
+                  className="h-full w-full object-fit"
+                  alt="Event"
+                />
+              </div>
+            </div>
           </div>
-          {/* <img src="/BIO_About.png" className="w-full block sm:hidden" /> */}
+
           <div className="h-[340px] w-full shadow relative flex overflow-hidden">
             <div className="EventPagesectionOne w-full h-[101%] object-cover absolute z-10">
               <img
@@ -167,21 +241,20 @@ const page = () => {
                       {webinarData?.heading_two || "Test"}
                     </h1>
                   </div>
-                  {webinarData?.key_points?.map((el, index) => (
-                    <div
-                      key={index}
-                      className="space-y-4 flex items-center gap-2 my-1"
-                    >
-                      <img
-                        className="object-cover"
-                        src="/icons/keyPoints.png"
-                        alt=""
-                      />
-                      <p className="w-[80%] h-full text-white text-[12px] sm:text-[14px] font-light">
-                        {el}
-                      </p>
-                    </div>
-                  ))}
+                  <div className="space-y-4">
+                    {webinarData?.key_points?.map((el, index) => (
+                      <div key={index} className="flex items-start gap-3">
+                        <img
+                          className="object-contain w-6 h-6 mt-[2px]"
+                          src="/icons/keyPoints.png"
+                          alt="icon"
+                        />
+                        <p className="text-white text-[12px] sm:text-[15px] font-light leading-relaxed">
+                          {el}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
@@ -431,46 +504,46 @@ const page = () => {
                                 >
                                   <path
                                     d="M100 50.5908C100 78.2051 77.6142
-                                          100.591 50 100.591C22.3858 100.591
-                                          0 78.2051 0 50.5908C0 22.9766 22.3858
-                                          0.59082 50 0.59082C77.6142 0.59082
-                                          100 22.9766 100 50.5908ZM9.08144
-                                          50.5908C9.08144 73.1895 27.4013
-                                          91.5094 50 91.5094C72.5987 91.5094
-                                          90.9186 73.1895 90.9186
-                                          50.5908C90.9186 27.9921 72.5987
-                                          9.67226 50 9.67226C27.4013
-                                          9.67226 9.08144 27.9921 9.08144
-                                          50.5908Z"
+                                              100.591 50 100.591C22.3858 100.591
+                                              0 78.2051 0 50.5908C0 22.9766 22.3858
+                                              0.59082 50 0.59082C77.6142 0.59082
+                                              100 22.9766 100 50.5908ZM9.08144
+                                              50.5908C9.08144 73.1895 27.4013
+                                              91.5094 50 91.5094C72.5987 91.5094
+                                              90.9186 73.1895 90.9186
+                                              50.5908C90.9186 27.9921 72.5987
+                                              9.67226 50 9.67226C27.4013
+                                              9.67226 9.08144 27.9921 9.08144
+                                              50.5908Z"
                                     fill="transparent"
                                   />
                                   {/* Spinning part white */}
                                   <path
                                     d="M93.9676 39.0409C96.393
-                                          38.4038 97.8624 35.9116
-                                          97.0079 33.5539C95.2932
-                                          28.8227 92.871 24.3692
-                                          89.8167 20.348C85.8452
-                                          15.1192 80.8826 10.7238
-                                          75.2124 7.41289C69.5422
-                                          4.10194 63.2754 1.94025
-                                          56.7698 1.05124C51.7666
-                                          0.367541 46.6976 0.446843
-                                          41.7345 1.27873C39.2613
-                                          1.69328 37.813 4.19778
-                                          38.4501 6.62326C39.0873
-                                          9.04874 41.5694 10.4717
-                                          44.0505 10.1071C47.8511
-                                          9.54855 51.7191 9.52689
-                                          55.5402 10.0491C60.8642
-                                          10.7766 65.9928 12.5457
-                                          70.6331 15.2552C75.2735
-                                          17.9648 79.3347 21.5619
-                                          82.5849 25.841C84.9175
-                                          28.9121 86.7997 32.2913
-                                          88.1811 35.8758C89.083
-                                          38.2158 91.5421 39.6781
-                                          93.9676 39.0409Z"
+                                              38.4038 97.8624 35.9116
+                                              97.0079 33.5539C95.2932
+                                              28.8227 92.871 24.3692
+                                              89.8167 20.348C85.8452
+                                              15.1192 80.8826 10.7238
+                                              75.2124 7.41289C69.5422
+                                              4.10194 63.2754 1.94025
+                                              56.7698 1.05124C51.7666
+                                              0.367541 46.6976 0.446843
+                                              41.7345 1.27873C39.2613
+                                              1.69328 37.813 4.19778
+                                              38.4501 6.62326C39.0873
+                                              9.04874 41.5694 10.4717
+                                              44.0505 10.1071C47.8511
+                                              9.54855 51.7191 9.52689
+                                              55.5402 10.0491C60.8642
+                                              10.7766 65.9928 12.5457
+                                              70.6331 15.2552C75.2735
+                                              17.9648 79.3347 21.5619
+                                              82.5849 25.841C84.9175
+                                              28.9121 86.7997 32.2913
+                                              88.1811 35.8758C89.083
+                                              38.2158 91.5421 39.6781
+                                              93.9676 39.0409Z"
                                     fill="white"
                                   />
                                 </svg>
@@ -498,7 +571,7 @@ const page = () => {
               {webinarData?.speaker?.map((el, index) => (
                 <Link
                   key={index}
-                  href={`/leadership/${el?.fullName.replace(/\s+/g, "-")}`}
+                  href={`/leadership/${el?.profileUrl}`}
                   className="flex flex-col items-center gap-3 shadow-[0_4px_20px_rgba(0,0,0,0.15)] hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow duration-300 rounded-md bg-white overflow-hidden w-full sm:w-[calc(50%-20px)] md:w-[calc(50%-20px)] max-w-[450px]"
                 >
                   <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">

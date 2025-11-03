@@ -7,7 +7,7 @@ import "swiper/css/pagination";
 
 const SectionFour = () => {
   return (
-    <div className="mb-8 sm:mb-20 mt-12 sm:px-0 px-6 bg-[#EEEEEE]">
+    <div className="mb-8 sm:mb-16 mt-12 sm:px-0 px-6 bg-[#EEEEEE]">
       <div className="2xl:max-w-[1400px] md:max-w-[87%] mx-auto pt-13">
         <Swiper
           spaceBetween={30}
@@ -15,13 +15,14 @@ const SectionFour = () => {
           loop={true}
           modules={[Pagination]}
           pagination={{ clickable: true }}
-          className="pb-10 min-h-[430px]"
+          className="pb-10 min-h-[700px] sm:min-h-[430px]"
         >
           <SwiperSlide className="h-full w-full dflex flex-col gap-6 justify-center items-center">
             <i className="text-[18.2px] font-[300] leading-6 text-center mainColor ">
               Viscadia brought additional dimensions to the existing forecast,
               which aided buy-in from our stakeholders. I needed someone to work
-              alongside me, and they were the ideal partner
+              alongside me,
+              <br /> and they were the ideal partner
             </i>
             <img
               className="h-[150px] mt-3 w-[150px] rounded-full object-cover"
