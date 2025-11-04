@@ -442,38 +442,21 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
 
               <div className="mt-3 text-sm text-neutral-700">
                 <p className="text-[16px] font-normal text-[#63666A]">
-                  Visit us on LinkedIn
+                  Visit us on
                 </p>
 
-                <p>
-                  <a
-                    href="https://www.linkedin.com/company/viscadia-inc-"
-                    className="text-[#3452FF] text-base underline"
-                  >
-                    {" "}
-                    LinkedIn{" "}
-                  </a>
-                </p>
-
-                <p>
-                  <a
-                    href="https://www.facebook.com/Viscadia"
-                    className="text-[#3452FF] text-base underline"
-                  >
-                    {" "}
-                    Facebook{" "}
-                  </a>
-                </p>
-
-                <p>
-                  <a
-                    href="https://x.com/Viscadia"
-                    className="text-[#3452FF] text-base underline"
-                  >
-                    {" "}
-                    Twitter{" "}
-                  </a>
-                </p>
+                {data?.links?.map((item, index) => (
+                  <p key={index}>
+                    <a
+                      href={item.link}
+                      className="text-[#3452FF] text-base underline"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {item.name.charAt(0).toUpperCase() + item.name.slice(1)}
+                    </a>
+                  </p>
+                ))}
               </div>
             </div>
           </div>
