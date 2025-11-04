@@ -60,6 +60,11 @@ body {
 .dropdown:hover .dropdown-menu {
   display: block;
 }
+@media (min-width: 1800px) {
+  .rightimagewebinar {
+    left: 40px;
+  }
+}
 
 @media (max-width: 767px) {
   .dropdown:hover .dropdown-menu {

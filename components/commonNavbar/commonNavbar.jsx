@@ -2,6 +2,7 @@
 // import Link from "next/link";
 // import React, { useState, useEffect } from "react";
 // import { usePathname } from "next/navigation";
+// import axios from "axios";
 // const CommonNavbar = () => {
 //   const [activeDropdown, setActiveDropdown] = useState(null);
 //   const [activeTab, setActiveTab] = useState("");
@@ -16,6 +17,8 @@
 //   const [isBold, setIsBold] = useState(false);
 //   const [isOpen, setIsOpen] = useState(false);
 //   const [isAnimating, setIsAnimating] = useState(false);
+//   const [events, setEvents] = useState([]);
+
 //   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
 //     useState(false);
 //   const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
@@ -96,6 +99,19 @@
 //     "Breast Cancer Forecasting",
 //   ];
 
+//   useEffect(() => {
+//     const fetchEvents = async () => {
+//       try {
+//         const res = await axios.get("https://api.viscadia.com/api/v1/events");
+//         if (res.data?.success) {
+//           setEvents(res.data.data);
+//         }
+//       } catch (error) {
+//         console.error("Error fetching events:", error);
+//       }
+//     };
+//     fetchEvents();
+//   }, []);
 //   return (
 //     <div className="fixed sm:h-[86px] sm:pt-0 pt-1 top-0 left-0 right-0 bg-white z-50">
 //       <div className="container max-w-[1600px] mx-auto navbarmain items-center justify-center">
@@ -468,6 +484,18 @@
 //                               Events
 //                             </Link>
 //                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+//                               {events?.map((event) => (
+//                                 <Link
+//                                   key={event.id}
+//                                   href={`/events/${event.slug}`}
+//                                   className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                                 >
+//                                   {event.title}
+//                                 </Link>
+//                               ))}
+//                             </div>
+
+//                             {/* <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
 //                               <Link
 //                                 href="/events/intellus-institute-2025"
 //                                 className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
@@ -516,7 +544,7 @@
 //                               >
 //                                 NPP 2024
 //                               </Link>
-//                             </div>
+//                             </div> */}
 //                           </div>
 //                           <div className="relative z-[9999] group/custom">
 //                             <Link
@@ -1188,55 +1216,16 @@
 //                             </button>
 
 //                             {mobileEventsOpen && (
-//                               <div className="pl-4">
-//                                 <Link
-//                                   href="/events/intellus-institute-2025"
-//                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   INTELLUS INSTITUTE 2025
-//                                 </Link>
-//                                 <Link
-//                                   href="/events/fpw-2025"
-//                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   FPW 2025
-//                                 </Link>
-//                                 <Link
-//                                   href="/events/bio-international-convention-2025"
-//                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   BIO 2025
-//                                 </Link>
-//                                 <Link
-//                                   href="/events/pmsa-usa-2025"
-//                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   PMSA USA 2025
-//                                 </Link>
-//                                 <Link
-//                                   href="/events/pmrc-eu-2025"
-//                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   PMRC EU 2025
-//                                 </Link>
-//                                 <Link
-//                                   href="/events/intellus-summit-2025"
-//                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   INTELLUS SUMMIT 2025
-//                                 </Link>
-//                                 <Link
-//                                   href="/events/pmrc-usa-2025"
-//                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   PMRC USA 2025
-//                                 </Link>
-//                                 <Link
-//                                   href="/events/new-product-planning-summit"
-//                                   className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   NPP 2024
-//                                 </Link>
+//                               <div className="pl-4 h-52 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-400 scrollbar-track-gray-100 hover:scrollbar-thumb-gray-500">
+//                                 {events?.map((event) => (
+//                                   <Link
+//                                     key={event.id}
+//                                     href={`/events/${event.slug}`}
+//                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+//                                   >
+//                                     {event.title}
+//                                   </Link>
+//                                 ))}
 //                               </div>
 //                             )}
 //                           </div>
@@ -1457,7 +1446,7 @@ const CommonNavbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isAnimating, setIsAnimating] = useState(false);
   const [events, setEvents] = useState([]);
-
+  const [webinars, setWebinars] = useState([]);
   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
     useState(false);
   const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
@@ -1550,6 +1539,20 @@ const CommonNavbar = () => {
       }
     };
     fetchEvents();
+  }, []);
+
+  useEffect(() => {
+    const fetchWebinars = async () => {
+      try {
+        const res = await axios.get("https://api.viscadia.com/api/v1/webinar");
+        if (res.data?.success) {
+          setWebinars(res.data.data);
+        }
+      } catch (error) {
+        console.error("Error fetching webinars:", error);
+      }
+    };
+    fetchWebinars();
   }, []);
   return (
     <div className="fixed sm:h-[86px] sm:pt-0 pt-1 top-0 left-0 right-0 bg-white z-50">
@@ -1933,57 +1936,6 @@ const CommonNavbar = () => {
                                 </Link>
                               ))}
                             </div>
-
-                            {/* <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              <Link
-                                href="/events/intellus-institute-2025"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                INTELLUS INSTITUTE 2025
-                              </Link>
-                              <Link
-                                href="/events/fpw-2025"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                FPW 2025
-                              </Link>
-                              <Link
-                                href="/events/bio-international-convention-2025"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                BIO 2025
-                              </Link>
-                              <Link
-                                href="/events/pmsa-usa-2025"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                PMSA USA 2025
-                              </Link>
-                              <Link
-                                href="/events/pmrc-eu-2025"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                PMRC EU 2025
-                              </Link>
-                              <Link
-                                href="/events/intellus-summit-2025"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                INTELLUS SUMMIT 2025
-                              </Link>
-                              <Link
-                                href="/events/pmrc-usa-2025"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                PMRC USA 2025
-                              </Link>
-                              <Link
-                                href="/events/new-product-planning-summit"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                NPP 2024
-                              </Link>
-                            </div> */}
                           </div>
                           <div className="relative z-[9999] group/custom">
                             <Link
@@ -1993,59 +1945,15 @@ const CommonNavbar = () => {
                               Webinars
                             </Link>
                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              <Link
-                                href="/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                Unpacking Vaccine Forecasting: Key Market
-                                Insights and Forecast Modeling Fundamentals
-                              </Link>
-                              <Link
-                                href="/developing_successful_eu_pharma_and_medtech_forecasts"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                The Devil is in the Details – A Checklist for
-                                Developing Successful EU Pharma and MedTech
-                                Forecasts
-                              </Link>
-                              <Link
-                                href="/strategies-for-developing-successful-global-med-tech-forecasts"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                Strategies for Developing Successful Global Med
-                                Tech Forecasts
-                              </Link>
-                              <Link
-                                href="/forecasting-cervical-cancer-treatment-trends-and-events"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                Forecasting Cervical Cancer Treatment Trends and
-                                Events
-                              </Link>
-                              <Link
-                                href="/incorporating-risk-in-early-stage-forecasts"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                Incorporating Risk in Early-Stage Forecasts
-                              </Link>
-                              <Link
-                                href="/begin-with-the-end-in-mind"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                Begin with the End in Mind
-                              </Link>
-                              <Link
-                                href="/estimating-bolus-patients"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                Estimating Bolus Patients
-                              </Link>
-                              <Link
-                                href="/breastcancerwebinar"
-                                className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                              >
-                                Breast Cancer Forecasting
-                              </Link>
+                              {webinars?.map((webinar) => (
+                                <Link
+                                  key={webinar.id}
+                                  href={`/webinars/${webinar.slug}`}
+                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  {webinar.sub_heading}
+                                </Link>
+                              ))}
                             </div>
                           </div>
                         </div>
@@ -2213,59 +2121,15 @@ const CommonNavbar = () => {
 
                         {/* Sub-dropdown for Webinars */}
                         <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                          <Link
-                            href="/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals"
-                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                          >
-                            Unpacking Vaccine Forecasting: Key Market Insights
-                            and Forecast Modeling Fundamentals
-                          </Link>
-                          <Link
-                            href="/developing_successful_eu_pharma_and_medtech_forecasts"
-                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                          >
-                            The Devil is in the Details – A Checklist for
-                            Developing Successful EU Pharma and MedTech
-                            Forecasts
-                          </Link>
-                          <Link
-                            href="/strategies-for-developing-successful-global-med-tech-forecasts"
-                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                          >
-                            Strategies for Developing Successful Global Med Tech
-                            Forecasts
-                          </Link>
-                          <Link
-                            href="/forecasting-cervical-cancer-treatment-trends-and-events"
-                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                          >
-                            Forecasting Cervical Cancer Treatment Trends and
-                            Events
-                          </Link>
-                          <Link
-                            href="/incorporating-risk-in-early-stage-forecasts"
-                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                          >
-                            Incorporating Risk in Early-Stage Forecasts
-                          </Link>
-                          <Link
-                            href="/begin-with-the-end-in-mind"
-                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                          >
-                            Begin with the End in Mind
-                          </Link>
-                          <Link
-                            href="/estimating-bolus-patients"
-                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                          >
-                            Estimating Bolus Patients
-                          </Link>
-                          <Link
-                            href="/breastcancerwebinar"
-                            className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                          >
-                            Breast Cancer Forecasting
-                          </Link>
+                          {webinars?.map((webinar) => (
+                            <Link
+                              key={webinar.id}
+                              href={`/webinars/${webinar.slug}`}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                            >
+                              {webinar.sub_heading}
+                            </Link>
+                          ))}
                         </div>
                       </div>
                     </div>
@@ -2691,59 +2555,15 @@ const CommonNavbar = () => {
 
                             {mobileWebinarsOpen && (
                               <div className="pl-4">
-                                <Link
-                                  href="/unpacking-vaccine-forecasting-key-market-insights-and-forecast-modeling-fundamentals"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  Unpacking Vaccine Forecasting: Key Market
-                                  Insights and Forecast Modeling Fundamentals
-                                </Link>
-                                <Link
-                                  href="/developing_successful_eu_pharma_and_medtech_forecasts"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  The Devil is in the Details – A Checklist for
-                                  Developing Successful EU Pharma and MedTech
-                                  Forecasts
-                                </Link>
-                                <Link
-                                  href="/strategies-for-developing-successful-global-med-tech-forecasts"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  Strategies for Developing Successful Global
-                                  Med Tech Forecasts
-                                </Link>
-                                <Link
-                                  href="/forecasting-cervical-cancer-treatment-trends-and-events"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  Forecasting Cervical Cancer Treatment Trends
-                                  and Events
-                                </Link>
-                                <Link
-                                  href="/incorporating-risk-in-early-stage-forecasts"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  Incorporating Risk in Early-Stage Forecasts
-                                </Link>
-                                <Link
-                                  href="/begin-with-the-end-in-mind"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  Begin with the End in Mind
-                                </Link>
-                                <Link
-                                  href="/estimating-bolus-patients"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  Estimating Bolus Patients
-                                </Link>
-                                <Link
-                                  href="/breastcancerwebinar"
-                                  className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  Breast Cancer Forecasting
-                                </Link>
+                                {webinars?.map((webinar) => (
+                                  <Link
+                                    key={webinar.id}
+                                    href={`/webinars/${webinar.slug}`}
+                                    className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+                                  >
+                                    {webinar.sub_heading}
+                                  </Link>
+                                ))}
                               </div>
                             )}
                           </div>

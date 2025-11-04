@@ -123,34 +123,7 @@ const page = () => {
         </div>
       ) : (
         <div>
-          {/* <div className="flex  mx-auto flex-col-reverse sm:flex-row mt-20">
-    
-                <div className="p-6 xl:mb-0 mb-3 xl:p-20 unpakingwebinar lg:p-12  max-w-[640px] ">
-                  <h2 className="text-xl md:text-[28px] font-light leading-8 lg:leading-9 mb-4">
-                    {webinarData.heading_one}
-                  </h2>
-                  {extraStuff?.sections?.map((section, index) => (
-                    <div key={index} className="mb-6">
-                      <p className=" text-xl md:text-[28px] text-black font-light leading-8 mb-3 sm:mb-4">
-                        {section.subHeading}
-                      </p>
-                      <ul className=" text-base text-[#63666A] font-light leading-tight">
-                        {section.keyPoints?.map((point, i) => (
-                          <li key={i}>{point}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-                <div>
-                  <img
-                    src="https://viscadia.com/webinars/vaccine.png"
-                    className="w-full h-full sm:border-none border-2 border-gray-200 "
-                  />
-                </div>
-              </div> */}
-
-          <div className="sm:h-[470px] w-full sm:relative sm:flex ">
+          <div className="lg:h-[480px] sm:h-[530px] h-full w-full sm:relative sm:flex ">
             <div className="EventPagesectionOne sm:block hidden w-full  h-full object-cover absolute z-10">
               <img
                 className="h-full  w-full object-cover"
@@ -168,27 +141,27 @@ const page = () => {
 
               {/* Main Image (under red strip) */}
               <img
-                src={webinarData?.image_two}
+                src={webinarData.image_one}
+                alt={webinarData.heading_one}
                 className="absolute top-0 left-0 w-full h-full  object-top z-0"
-                alt="Event"
               />
             </div>
 
-            <div className="sm:w-[60%] headerevents  h-full p-4 sm:pt-[40px] flex flex-col gap-4  z-20 sm:ps-[70px]">
+            <div className="lg:w-[60%] w-full headerevents  h-full px-4  flex flex-col gap-4  z-20 sm:ps-[70px]">
               <div>
-                <div className="w-full sm:mt-[120px] mt-8 flex items-center">
-                  <h1 className="text-black text-[18px] md:max-w-[800px] leading-12 sm:text-[40px] font-light">
-                    {webinarData.heading_one}
+                <div className="w-full sm:mt-[120px] sm:leading-8  mt-6 flex items-center">
+                  <h1 className="text-black text-[18px] md:max-w-[500px] sm:text-[22px] lg:text-[24px] font-light">
+                    {webinarData.sub_heading}
                   </h1>
                 </div>
 
-                <div className="mt-4 mb-3 sm:space-y-0 md:max-w-[400px] space-y-2 sm:flex gap-10">
+                <div className="mt-3 mb-3 sm:space-y-0 md:max-w-[530px] space-y-2 sm:flex gap-10">
                   {extraStuff?.sections?.map((section, index) => (
                     <div key={index} className="mb-6">
-                      <p className=" text-xl md:text-[28px] text-black font-light leading-8 mb-3 sm:mb-4">
+                      <p className=" text-xl md:text-[24px] text-black font-light leading-7 mb-3 sm:mb-4">
                         {section.subHeading}
                       </p>
-                      <ul className=" text-base text-[#63666A] font-light leading-tight">
+                      <ul className=" text-base text-[#63666A]  font-light leading-tight">
                         {section.keyPoints?.map((point, i) => (
                           <li key={i}>{point}</li>
                         ))}
@@ -199,13 +172,12 @@ const page = () => {
               </div>
             </div>
 
-            {/* Right side main image */}
-            <div className="sm:block hidden ">
-              <div className="absolute left-0 top-0 h-full w-full bg-[#FFF8F8] flex justify-center items-center flex-col">
+            <div className="relative sm:block hidden w-full h-full">
+              <div className="absolute rightimagewebinar top-0 left-0 h-full w-full">
                 <img
-                  src={webinarData?.image_two}
-                  className="h-full w-full object-fit"
+                  src={webinarData?.image_one}
                   alt="Event"
+                  className=" w-full h-full"
                 />
               </div>
             </div>
@@ -214,13 +186,13 @@ const page = () => {
           <div className="h-[340px] w-full shadow relative flex overflow-hidden">
             <div className="EventPagesectionOne w-full h-[101%] object-cover absolute z-10">
               <img
-                className="h-full w-full object-cover"
+                className="h-full w-full sm:block hidden object-cover"
                 src="/webinars/sectionTwo.png"
                 alt=""
               />
             </div>
 
-            <div className="w-[45%] h-full flex flex-col gap-10 relative">
+            <div className="w-[45%] sm:block hidden h-full  gap-10 relative">
               <div className="w-[100%] h-full">
                 <div className="h-full w-full bg-amber-200 relative">
                   <div className="absolute left-0 top-0 bg-cover bg-no-repeat bg-right-top sm:bg-left-top h-full overflow-hidden w-full bg-white flex justify-center items-center flex-col">
@@ -233,8 +205,8 @@ const page = () => {
                 </div>
               </div>
             </div>
-            <div className="w-[60%] h-full rightSide bg-[#BD302B] flex items-center justify-center relative py-6">
-              <div className="w-[100%] relative z-10 overflow-y-auto max-h-full flex ml-6 justify-center">
+            <div className="sm:w-[60%] h-full rightSide bg-[#BD302B] flex items-center justify-center relative py-6">
+              <div className="w-[100%] relative z-10  max-h-full flex sm:ml-6 justify-center">
                 <div className="w-[80%]">
                   <div className="h-[60px]">
                     <h1 className="w-full h-full text-white text-2xl sm:text-[26px] font-light leading-tight text-[31px]">
@@ -249,7 +221,7 @@ const page = () => {
                           src="/icons/keyPoints.png"
                           alt="icon"
                         />
-                        <p className="text-white text-[12px] sm:text-[15px] font-light leading-relaxed">
+                        <p className="text-white text-[12px] sm:text-[14px] font-light leading-relaxed">
                           {el}
                         </p>
                       </div>
@@ -567,7 +539,7 @@ const page = () => {
             <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
               Speaker
             </h2>
-            <div className="flex flex-wrap  justify-center xl:p-0 p-4 mt-[20px] sm:mb-[30px] mb-[20px] gap-10 max-w-[1150px] mx-auto">
+            <div className="flex flex-wrap  justify-center xl:p-0 p-4 mt-[20px] sm:mb-[30px] mb-[20px] gap-10 max-w-[830px] mx-auto">
               {webinarData?.speaker?.map((el, index) => (
                 <Link
                   key={index}
@@ -584,10 +556,10 @@ const page = () => {
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between px-5 py-6">
-                      <p className="text-[14px] text-white text-left leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                      <p className="text-[14px] text-white text-left font-light leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                         {el.introduction}
                       </p>
-                      <span className="text-[14px] text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                      <span className="text-[14px] text-white opacity-0 font-light group-hover:opacity-100 transition-opacity duration-500">
                         Click to learn more &gt;
                       </span>
                     </div>

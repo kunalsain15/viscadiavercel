@@ -391,7 +391,7 @@ const page = () => {
                 <img
                   src={pageData.logo}
                   alt="event logo"
-                  className="sm:w-60 sm:h-60 max-h-30"
+                  className="w-[270px] max-[450px]:w-[270px] sm:w-60 sm:h-60 logoeventsmobile"
                 />
               </div>
 
@@ -477,16 +477,16 @@ const page = () => {
               </div>
 
               {/* Right side text section */}
-              <div className="sm:w-[60%] h-full rightSide bg-[#BD302B] flex items-center relative">
+              <div className="xl:w-[60%] lg:w-[70%] sm:px-0 px-3 sm:w-[80%] h-full rightSide bg-[#BD302B] flex items-center relative">
                 <div className="w-[100%] relative z-10 flex justify-center sm:justify-end">
-                  <div className="w-[90%] pb-6 sm:space-y-0 space-y-3 sm:pb-[100px]">
+                  <div className="lg:w-[90%] pb-6 sm:space-y-0 space-y-3 sm:pb-[100px]">
                     <div className="h-[60px] flex items-center">
                       <h1 className="w-full text-white text-xl sm:text-[32px] font-light leading-tight">
                         {pageData?.heading}
                       </h1>
                     </div>
                     <div className="sm:h-[30px] h-auto">
-                      <p className=" font-light text-base leading-[1.2] text-white sm:max-w-[80%]">
+                      <p className=" font-light text-base leading-[1.2] text-white lg:max-w-[80%]">
                         {pageData?.sub_heading}
                       </p>
                     </div>

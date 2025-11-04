@@ -124,7 +124,7 @@ const page = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:gap-0 gap-8 md:grid-cols-3 xl:px-0 px-5 mt-18 mb-11 max-w-[1090px] justify-center mx-auto">
+      {/* <div className="grid grid-cols-1 sm:gap-0 gap-8 md:grid-cols-3 xl:px-0 px-5 mt-18 mb-11 max-w-[1090px] justify-center mx-auto">
         {leader.section_three.map((item, i) => (
           <div key={i} className="text-center space-y-5">
             <img
@@ -140,6 +140,54 @@ const page = () => {
                 {sub}
               </p>
             ))}
+          </div>
+        ))}
+      </div> */}
+      <div className="grid grid-cols-1 min-h-[300px] sm:gap-0 gap-8 md:grid-cols-3 xl:px-0 px-5 mt-15 mb-9 max-w-[1028px] justify-center mx-auto">
+        {leader.section_three.map((item, i) => (
+          <div key={i} className="text-center space-y-5 max-h-[60px]">
+            <img
+              src={item.img || "/casestudies/Therapuetic.png"}
+              alt={item.heading || "Default Heading"}
+              className="mx-auto h-full object-cover"
+            />
+            <p className="text-xl text-black font-light">{item.heading}</p>
+            {item.subHeading.map((sub, j) => {
+              if (i === 2) {
+                let parsed;
+                try {
+                  parsed = JSON.parse(sub);
+                } catch {
+                  parsed = null;
+                }
+                if (parsed && typeof parsed === "object") {
+                  return (
+                    <div key={j}>
+                      {parsed.heading && (
+                        <p className="text-base text-black font-light">
+                          {parsed.heading}
+                        </p>
+                      )}
+                      {parsed.keypoint && (
+                        <p className="text-[14px] text-stone-500 font-light italic">
+                          {parsed.keypoint}
+                        </p>
+                      )}
+                    </div>
+                  );
+                }
+                return (
+                  <p key={j} className="text-base text-black font-light">
+                    {sub}
+                  </p>
+                );
+              }
+              return (
+                <p key={j} className="text-base text-black font-light">
+                  {sub}
+                </p>
+              );
+            })}
           </div>
         ))}
       </div>
