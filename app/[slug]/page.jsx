@@ -401,7 +401,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           <div className="flex justify-start sm:px-0 px-3 sm:justify-end">
             <div>
               <h3 className="text-[24px] font-light">Contact</h3>
-              <div className="mt-3 space-y-1 text-sm text-neutral-700">
+              {/* <div className="mt-3 space-y-1 text-sm text-neutral-700">
                 <p className="font-light text-[18px]">Sara Liu</p>
                 <p>
                   <a
@@ -411,7 +411,30 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
                     info@viscadia.com
                   </a>
                 </p>
-              </div>
+              </div> */}
+              {data?.info_email &&
+                (() => {
+                  let info = null;
+                  try {
+                    info = JSON.parse(data.info_email);
+                  } catch (e) {
+                    console.error("Invalid info_email JSON:", e);
+                  }
+
+                  return (
+                    <div className="mt-3 space-y-1 text-sm text-neutral-700">
+                      <p className="font-light text-[18px]">{info?.name}</p>
+                      <p>
+                        <a
+                          href={info?.email ? `mailto:${info.email}` : "#"}
+                          className="text-[#3452FF] text-[16px] font-light"
+                        >
+                          {info?.email}
+                        </a>
+                      </p>
+                    </div>
+                  );
+                })()}
 
               <h3 className="text-[16px] font-normal text-[#63666A] mt-4">
                 Viscadia | Forecasting Confidence

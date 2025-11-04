@@ -535,48 +535,51 @@ const page = () => {
             </div>
           </div>
 
-          <div className="h-auto mt-0 mb-8  sm:mt-14 sm:mb-14  w-full  pt-5">
-            <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
-              Speaker
-            </h2>
-            <div className="flex flex-wrap  justify-center xl:p-0 p-4 mt-[20px] sm:mb-[30px] mb-[20px] gap-10 max-w-[830px] mx-auto">
-              {webinarData?.speaker?.map((el, index) => (
-                <Link
-                  key={index}
-                  href={`/leadership/${el?.profileUrl}`}
-                  className="flex flex-col items-center gap-3 shadow-[0_4px_20px_rgba(0,0,0,0.15)] hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow duration-300 rounded-md bg-white overflow-hidden w-full sm:w-[calc(50%-20px)] md:w-[calc(50%-20px)] max-w-[450px]"
-                >
-                  <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
-                    <img
-                      src={
-                        el?.imag ||
-                        "https://viscadia.com/casestudies/KT-Headshot.png"
-                      }
-                      alt={el?.full_name}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                    />
-                    <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between px-5 py-6">
-                      <p className="text-[14px] text-white text-left font-light leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        {el.introduction}
-                      </p>
-                      <span className="text-[14px] text-white opacity-0 font-light group-hover:opacity-100 transition-opacity duration-500">
-                        Click to learn more &gt;
-                      </span>
+          {webinarData?.speaker && webinarData.speaker.length > 0 && (
+            <div className="h-auto mt-0 mb-8  sm:mt-14 sm:mb-14  w-full  pt-5">
+              <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
+                Speaker
+              </h2>
+              <div className="flex flex-wrap  justify-center xl:p-0 p-4 mt-[20px] sm:mb-[30px] mb-[20px] gap-10 max-w-[830px] mx-auto">
+                {webinarData?.speaker?.map((el, index) => (
+                  <Link
+                    key={index}
+                    href={`/leadership/${el?.profileUrl}`}
+                    className="flex flex-col items-center gap-3 shadow-[0_4px_20px_rgba(0,0,0,0.15)] hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow duration-300 rounded-md bg-white overflow-hidden w-full sm:w-[calc(50%-20px)] md:w-[calc(50%-20px)] max-w-[450px]"
+                  >
+                    <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
+                      <img
+                        src={
+                          el?.image ||
+                          "https://viscadia.com/casestudies/KT-Headshot.png"
+                        }
+                        alt={el?.full_name}
+                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      />
+                      <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between px-5 py-6">
+                        <p className="text-[14px] text-white text-left font-light leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                          {el.introduction}
+                        </p>
+                        <span className="text-[14px] text-white opacity-0 font-light group-hover:opacity-100 transition-opacity duration-500">
+                          Click to learn more &gt;
+                        </span>
+                      </div>
                     </div>
-                  </div>
 
-                  <div className="mt-2 pb-4 text-center px-3">
-                    <p className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D] transition-colors">
-                      {el?.fullName}
-                    </p>
-                    <p className="text-black text-[14px] px-1 font-light">
-                      {el?.designation}
-                    </p>
-                  </div>
-                </Link>
-              ))}
+                    <div className="mt-2 pb-4 text-center px-3">
+                      <p className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D] transition-colors">
+                        {el?.fullName}
+                      </p>
+                      <p className="text-black text-[14px] px-1 font-light">
+                        {el?.designation}
+                      </p>
+                    </div>
+                  </Link>
+                ))}
+              </div>
             </div>
-          </div>
+          )}
+
           {isConfirmationOpen && (
             <div className="h-full w-full fixed top-0 left-0 bg-[#00000080] z-50 flex justify-center items-center">
               <div className="relative w-[560px] bg-white shadow-lg rounded-lg p-8 flex flex-col items-center">
