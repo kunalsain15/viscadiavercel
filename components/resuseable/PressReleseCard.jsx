@@ -213,27 +213,106 @@
 //   );
 // }
 
+// import axios from "axios";
+// import Link from "next/link";
+// import React from "react";
+
+// export default async function PressReleseCard() {
+//   let data = [];
+
+//   try {
+//     const res = await axios.get(
+//       "https://api.viscadia.com/api/v1/article?limit=1000",
+//       {
+//         next: { revalidate: 60 },
+//       }
+//     );
+//     console.log(res, "response");
+
+//     const apiData = Array.isArray(res.data.data) ? res.data.data : [];
+//     data = [...apiData];
+//   } catch (err) {
+//     console.error("API Error:", err);
+//   }
+
+//   const makeSlug = (str) =>
+//     str
+//       ?.toLowerCase()
+//       .replace(/[^\w\s-]/g, "")
+//       .trim()
+//       .replace(/\s+/g, "-");
+
+//   return (
+//     <div className="grid grid-cols-1 sm:px-0 px-3 sm:grid-cols-2 lg:grid-cols-3 py-7 sm:py-14 gap-8 w-full md:max-w-[85%] mx-auto 2xl:max-w-[1400px]">
+//       {data?.map((item, indx) => {
+//         let sectionThree = {};
+//         try {
+//           sectionThree = JSON.parse(item?.section_three_details || "{}");
+//         } catch (e) {
+//           console.error("Invalid JSON in section_three_details:", e);
+//         }
+
+//         return (
+//           <Link href={`/${item?.slug}`} key={indx} className="xl:min-h-[500px]">
+//             <div className="h-[260px] relative">
+//               <div className="h-full w-full absolute top-0 hover:top-[-10px] transition-all duration-500 left-0">
+//                 <img
+//                   className="h-full w-full object-cover rounded-md"
+//                   src={
+//                     sectionThree?.img || item?.thumbnail
+//                     // item?.sectionOneImage ||
+//                     // item?.section_one_image
+//                   }
+//                   alt={
+//                     sectionThree?.imageName ||
+//                     item?.title ||
+//                     "Press release image"
+//                   }
+//                 />
+//               </div>
+//             </div>
+
+//             <div className="pt-0">
+//               <p className="text-[14px] text-stone-700 mt-3">NEWS</p>
+
+//               <h3 className="text-[23px] leading-[30px] font-light">
+//                 {item?.title || item?.section_three_details}
+//               </h3>
+//             </div>
+//             <p className="text-[14px] text-[#63666A] font-light mt-5">
+//               {item?.section_two_details &&
+//                 JSON.parse(item.section_two_details)[0]?.texts[0]}
+//             </p>
+//           </Link>
+//         );
+//       })}
+//     </div>
+//   );
+// }
+
+"use client";
+
 import axios from "axios";
 import Link from "next/link";
-import React from "react";
+import React, { useEffect, useState } from "react";
 
-export default async function PressReleseCard() {
-  let data = [];
+export default function PressReleseCard() {
+  const [data, setData] = useState([]);
 
-  try {
-    const res = await axios.get(
-      "https://api.viscadia.com/api/v1/article?limit=1000",
-      {
-        next: { revalidate: 60 },
+  useEffect(() => {
+    const fetchData = async () => {
+      try {
+        const res = await axios.get(
+          "https://api.viscadia.com/api/v1/article?limit=1000"
+        );
+        const apiData = Array.isArray(res.data.data) ? res.data.data : [];
+        setData(apiData);
+      } catch (err) {
+        console.error("API Error:", err);
       }
-    );
-    console.log(res, "response");
-
-    const apiData = Array.isArray(res.data.data) ? res.data.data : [];
-    data = [...apiData];
-  } catch (err) {
-    console.error("API Error:", err);
-  }
+    };
+    fetchData();
+  }, []);
 
   const makeSlug = (str) =>
     str
@@ -258,11 +337,7 @@ export default async function PressReleseCard() {
               <div className="h-full w-full absolute top-0 hover:top-[-10px] transition-all duration-500 left-0">
                 <img
                   className="h-full w-full object-cover rounded-md"
-                  src={
-                    sectionThree?.img || item?.thumbnail
-                    // item?.sectionOneImage ||
-                    // item?.section_one_image
-                  }
+                  src={sectionThree?.img || item?.thumbnail}
                   alt={
                     sectionThree?.imageName ||
                     item?.title ||

@@ -53,7 +53,7 @@ const page = () => {
     const fetchWebinar = async () => {
       try {
         const res = await axios.get(
-          `http://192.168.0.191:4005/api/v1/webinar/${slug}`
+          `https://api.viscadia.com/api/v1/webinar/${slug}`
         );
         if (res.data.success) {
           setWebinarData(res.data.webinar);
