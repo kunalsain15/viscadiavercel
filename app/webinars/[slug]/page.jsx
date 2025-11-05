@@ -150,7 +150,7 @@ const page = () => {
             <div className="lg:w-[60%] w-full headerwebinar  h-full px-4  flex flex-col gap-4  z-20 sm:ps-[70px]">
               <div>
                 <div className="w-full sm:mt-[120px] sm:leading-8  mt-6 flex items-center">
-                  <h1 className="text-black text-[20px] md:max-w-[500px] sm:text-[22px] lg:text-[26px] font-light">
+                  <h1 className="text-black text-[20px] md:max-w-[500px] sm:text-[22px] lg:text-[34px] xl:text-[36px] font-light leading-[1.1] xl:whitespace-pre-line">
                     {webinarData.sub_heading}
                   </h1>
                 </div>

@@ -118,14 +118,14 @@ body {
   .nav-menu {
     display: none;
   }
+}
 
+@media (max-width: 1024px) {
   .desktophead {
     display: none !important;
   }
-
   .hamburger {
     display: block;
-    /* hamburger show */
   }
 }
 
@@ -615,6 +615,6 @@ body {
     height: 75%;
   }
   .bannerHeight1293 {
-    height: 400px; /* aap apne requirement ke hisaab se adjust kar sakte ho */
+    height: 400px;
   }
 }
