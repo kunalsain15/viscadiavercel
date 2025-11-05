@@ -37,13 +37,13 @@ const SectionOne = () => {
       </div>
 
       {/* Statement Section */}
-      <div className="md:h-[280px] h-full py-7 sm:py-23 bg-[#f1f1f1] text-center mx-auto">
+      <div className="py-14 bg-[#f1f1f1] text-center mx-auto">
         <h3 className="text-[18px] sm:text-[30px] sm:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-xl sm:text-[38px] mt-3 mainColor font-light text-center">
-          Our communities need our support.
+        <h3 className="text-xl sm:text-[38px] text-[#BE302C] font-normal mt-1 mainColor  text-center">
+          our communities need our support.
         </h3>
       </div>
 
