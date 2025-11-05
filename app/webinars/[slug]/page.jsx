@@ -147,10 +147,10 @@ const page = () => {
               />
             </div>
 
-            <div className="lg:w-[60%] w-full headerevents  h-full px-4  flex flex-col gap-4  z-20 sm:ps-[70px]">
+            <div className="lg:w-[60%] w-full headerwebinar  h-full px-4  flex flex-col gap-4  z-20 sm:ps-[70px]">
               <div>
                 <div className="w-full sm:mt-[120px] sm:leading-8  mt-6 flex items-center">
-                  <h1 className="text-black text-[18px] md:max-w-[500px] sm:text-[22px] lg:text-[24px] font-light">
+                  <h1 className="text-black text-[20px] md:max-w-[500px] sm:text-[22px] lg:text-[26px] font-light">
                     {webinarData.sub_heading}
                   </h1>
                 </div>
@@ -158,7 +158,7 @@ const page = () => {
                 <div className="mt-3 mb-3 sm:space-y-0 md:max-w-[530px] space-y-2 sm:flex gap-10">
                   {extraStuff?.sections?.map((section, index) => (
                     <div key={index} className="mb-6">
-                      <p className=" text-xl md:text-[24px] text-black font-light leading-7 mb-3 sm:mb-4">
+                      <p className=" text-[18px] md:text-[24px] text-black font-light leading-7 mb-3 sm:mb-4">
                         {section.subHeading}
                       </p>
                       <ul className=" text-base text-[#63666A]  font-light leading-tight">
@@ -183,7 +183,18 @@ const page = () => {
             </div>
           </div>
 
-          <div className="h-[340px] w-full shadow relative flex overflow-hidden">
+          <div className="relative  w-full block sm:hidden overflow-hidden">
+            <img
+              src={webinarData?.image_two}
+              className="w-full bg-center object-cover h-[200px]"
+            />
+            <img
+              src="/icons/BIO_About.png"
+              className="absolute top-0 right-0 h-[200px]  w-auto object-contain"
+            />
+          </div>
+
+          <div className="h-[340px] w-full shadow relative sm:flex overflow-hidden">
             <div className="EventPagesectionOne w-full h-[101%] object-cover absolute z-10">
               <img
                 className="h-full w-full sm:block hidden object-cover"
@@ -205,7 +216,8 @@ const page = () => {
                 </div>
               </div>
             </div>
-            <div className="sm:w-[60%] h-full rightSide bg-[#BD302B] flex items-center justify-center relative py-6">
+
+            <div className="sm:w-[60%] h-full rightSide bg-[#BD302B] flex items-center justify-center relative py-2 sm:py-6">
               <div className="w-[100%] relative z-10  max-h-full flex sm:ml-6 justify-center">
                 <div className="w-[80%]">
                   <div className="h-[60px]">
@@ -252,7 +264,7 @@ const page = () => {
                     <img
                       src={videoData?.thumbnail}
                       alt="Webinar Thumbnail"
-                      className="h-full object-cover w-[731px]  sm:h-[481px] mx-auto cursor-pointer"
+                      className="h-full  w-[731px] object-contain  sm:h-[481px] mx-auto cursor-pointer"
                       onClick={() => setIsOpen(true)}
                     />
                   )}

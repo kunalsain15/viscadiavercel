@@ -69,29 +69,33 @@ const CaseStudy = () => {
             </div>
 
             {/* Section 2 */}
-            <div className="relative min-h-[400px] mt-8 md:max-w-[80%] max-w-[90%] 2xl:max-w-[1400px] mx-auto">
-              <div className="min-h-[300px] sm:flex w-full bg-white shadow-lg relative z-20">
+            {/* ===== Section 2 (Intro) ===== */}
+            <div className="relative min-h-[400px] max-w-[85%] mx-auto">
+              <div className="min-h-[300px] sm:flex w-full bg-white shadow-lg my-8 relative z-20">
                 {/* Left Image */}
                 <div className="sm:w-[35%] relative">
-                  <img
-                    className="absolute top-0 left-0 w-full h-full object-cover"
-                    src={caseStudyData?.img}
-                    alt="Logo"
-                  />
+                  <div className="flex min-h-[100%] w-full relative flex-col items-center justify-center">
+                    <img
+                      className="h-full w-full object-cover"
+                      src={caseStudyData?.img}
+                      alt="Case Study Logo"
+                    />
+                  </div>
                 </div>
 
                 {/* Right Text */}
                 <div className="sm:w-[65%] h-full p-5 sm:p-14 pt-10">
-                  <h1 className="w-full text-black text-xl sm:text-[37px] sm:leading-[38px] font-light">
+                  <h1 className="w-full text-black text-[37px] leading-[38px] font-light">
                     {caseStudyData?.title}
                   </h1>
-                  <div className="flex flex-col sm:mt-4 gap-2">
-                    {caseStudyData?.texts?.map((t, i) => (
+
+                  <div className="flex flex-col mt-4 gap-2">
+                    {caseStudyData?.texts?.map((text, i) => (
                       <h2
                         key={i}
-                        className="text-base mt-5 font-light text-[#63666A]  max-w-[85%]"
+                        className="text-base mt-8 font-light text-[#63666A] leading-[20px] max-w-[85%]"
                       >
-                        {t}
+                        {text}
                       </h2>
                     ))}
                   </div>
