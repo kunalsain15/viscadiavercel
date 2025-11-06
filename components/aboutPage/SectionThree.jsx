@@ -22,21 +22,21 @@ const SectionThree = () => {
   ];
 
   return (
-    <div className="py-16">
-      <div className="max-w-7xl mx-auto px-6">
-        <h2 className="text-center text-2xl md:text-3xl font-light mb-12">
+    <div className="sm:py-16 py-6">
+      <div className="max-w-7xl mx-auto sm:px-6 px-4">
+        <h2 className="text-center text-2xl md:text-[34px] font-light sm:mb-12 mb-6">
           Awards and Accolades
         </h2>
 
         {/* Text under */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+        <div className="grid grid-cols-1  md:grid-cols-4 gap-8 text-center">
           {awards.map((award, index) => (
             <div
               key={index}
               className="flex flex-col justify-start items-center"
             >
-              <img className="h-[150px]" src={award.img} alt={award.img} />
-              <p className="text-[16px] leading-6 text-gray-700 font-light mt-3">
+              <img className="h-[180px]" src={award.img} alt={award.img} />
+              <p className="text-[14px] sm:mt-4 mt-4 leading-6 text-[#4E4E4E] font-normal ">
                 {award.text}
               </p>
             </div>

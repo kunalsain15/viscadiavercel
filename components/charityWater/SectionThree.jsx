@@ -25,7 +25,7 @@ const SectionThree = () => {
   ];
   return (
     <div className="">
-      <div className="sm:py-5 min-h-[346px] sm:mb-0 mb-10 md:max-w-[85%] 2xl:max-w-[1400px] mx-auto">
+      <div className="sm:py-5 min-h-[346px]  mt-10 sm:mb-0 mb-6 md:max-w-[85%] 2xl:max-w-[1400px] mx-auto">
         <div className="max-w-6xl mx-auto px-6">
           {/* Text under */}
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
@@ -48,34 +48,40 @@ const SectionThree = () => {
       </div>
 
       <div className="w-full bg-[#EEEEEE]">
-        <div className="md:max-w-[79%] 2xl:max-w-[1400px] py-6 sm:py-18 mx-auto">
-          <h3 className="text-xl sm:px-0 leading-12 px-4 sm:text-[40px] font-light text-center mainColor">
+        <div className="md:px-7 2xl:max-w-[1400px] py-6 sm:py-18 mx-auto">
+          <h3 className="text-xl sm:px-0  px-4 sm:text-[23px] font-light text-center mainColor">
             “Clean drinking water is something many of us take for granted, but
             over half a billion people spend hours every day collecting unsafe
             water for themselves and their families. We work with charity: water
             to build wells that improve communities and save lives.”
           </h3>
 
-          <h5 className="text-[22px] mt-10 text-center font-medium">
+          <h5 className="text-[26px] mt-10 text-center font-bold">
             Satish K. Kauta
           </h5>
+          <p className="text-[18px] text-center text-[#4E4E4E] mt-1">
+            Founder & CEO
+          </p>
         </div>
       </div>
 
-      <div className="md:h-[450px] sm:px-0 px-4 md:max-w-[85%] my-6 sm:my-20 sm:flex justify-between 2xl:max-w-[1400px] mx-auto">
-        <div className="md:h-full md:w-[50%] flex  items-center">
+      {/* 
+max-w-[1250px] sm:mt-22 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9  */}
+
+      <div className="md:h-[450px] gap-12 sm:px-0  max-w-[1150px] 2xl:max-w-[1180px] grid grid-cols-1 lg:grid-cols-2 my-6 sm:my-20  lg:flex justify-between  mx-auto">
+        <div className="md:h-full xl:px-0 px-4 flex  items-center">
           <img
-            className="h-[450px] object-cover"
+            className="object-cover lg:max-w-[552px] max-h-[532px]"
             src={"./charityWater/Charity-Water-Funded-Projects.webp"}
             alt={"Charity-Water-Funded-Projects.webp"}
           />
         </div>
-        <div className="md:h-full sm:mt-0 mt-4 md:w-[50%] flex flex-col">
+        <div className="md:h-full xl:px-0 px-4 space-y-3 sm:space-y-5 sm:mt-0 mt-4 md:w-[50%] flex flex-col">
           <h3 className="text-[25px] font-light">Funded Projects</h3>
-          <p className="text-[17px] mt-5 font-light text-stone-500">
+          <p className="text-[20px]  font-light text-[#4E4E4E]">
             BANTEAY KRANG, CAMBODIA
           </p>
-          <p className="text-[17px] text-[#63666A] font-light mt-6 sm:mt-8 ">
+          <p className="text-[17px] text-[#63666A] font-light  ">
             Clean water changes everything. Viscadia is proud to partner with
             charity: water to help provide clean and safe drinking water to
             people in developing nations.
@@ -90,8 +96,8 @@ const SectionThree = () => {
         </div>
       </div>
 
-      <div className="md:h-[450px] sm:px-0 px-4 md:max-w-[85%] sm:my-20 sm:flex 2xl:max-w-[1400px] mx-auto">
-        <div className="sm:w-[50%] h-[382px] sm:h-full bg-[#C2C2C2] flex flex-col justify-center items-center">
+      <div className="md:h-[285px]  sm:px-0 px-3 dirtywater  grid grid-cols-1 lg:grid-cols-2   lg:flex justify-between  mx-auto">
+        <div className="lg:w-[50%] lg:py-0 py-7 h-[382px] sm:h-full bg-[#C2C2C2] flex flex-col justify-center items-center">
           <p className="text-2xl sm:text-[30px] font-light text-center">
             Dirty Water Impacts <br />
             Millions <br />
@@ -106,7 +112,7 @@ const SectionThree = () => {
             WATCH THE VIDEO
           </a>
         </div>
-        <div className="sm:w-[50%] sm:py-0 py-12 h-[382px] sm:h-full bg-[#F1F1F1] flex flex-col justify-center items-center">
+        <div className="lg:w-[50%] lg:py-0 py-7  h-[382px] sm:h-full bg-[#F1F1F1] flex flex-col justify-center items-center">
           <img
             className="w-[200px]"
             src="./charityWater/charity_water-1.webp"

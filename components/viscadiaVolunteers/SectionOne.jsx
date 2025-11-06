@@ -25,8 +25,8 @@ const SectionOne = () => {
         {/* Overlay text */}
 
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2 banner1294 md:max-w-[85%] flex justify-end  lg:h-[70%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
+          <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2 banner1294volunteers md:max-w-[85%] flex justify-end  lg:h-[70%] flex-col mx-auto">
+            <h2 className="text-[24px] text-white font-normal md:text-[30px] leading-14 ">
               Social Impact
             </h2>
             <h3 className=" text-[32px] md:text-[50px] leading-14 font-[300] ">
@@ -38,52 +38,54 @@ const SectionOne = () => {
 
       {/* Statement Section */}
       <div className="py-14 bg-[#f1f1f1] text-center mx-auto">
-        <h3 className="text-[18px] sm:text-[30px] sm:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
+        <h3 className="text-[18px] sm:text-[30px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-xl sm:text-[38px] text-[#BE302C] font-normal mt-1 mainColor  text-center">
+        <h3 className="text-xl sm:text-[30px] text-[#BE302C] font-normal mt-1 mainColor  text-center">
           Our communities need our support.
         </h3>
       </div>
 
       {/* Swiper & Text Section */}
-      <div className="mx-auto md:max-w-[80%] 2xl:max-w-[1400px] py-9 sm:py-20">
-        <div className="md:min-h-[450px] sm:flex justify-between">
+      <div className="mx-auto md:max-w-[80%] 2xl:max-w-[1100px] py-9 sm:py-16 mb-9">
+        <div className=" lg:flex justify-between">
           {/* Swiper */}
-          <div className="sm:w-[50%] w-full sm:px-0 px-4">
-            {/* <Swiper
+          <div className="lg:w-[50%] w-full sm:px-0 px-4">
+            <Swiper
               spaceBetween={30}
               slidesPerView={1}
               loop={true}
               modules={[Pagination]}
               pagination={{ clickable: true }}
-              className="pb-10 min-h-[430px]"
+              className="pb-10 lg:w-[456px] h-[302px]"
             >
               {data.map((el) => (
                 <SwiperSlide key={el}>
                   <img
-                    className="h-[360px] w-full object-cover "
+                    className="object-cover "
                     src={el}
                     alt="Viscadia Volunteers"
                   />
                 </SwiperSlide>
               ))}
-            </Swiper> */}
-            <img
+            </Swiper>
+            {/* <img
               src="./viscadiaVolunteersAssets/imageone.webp"
-              className="pb-10 min-h-[430px]"
-            />
+              className="pb-10 max-w-[456px] min-h-[302px]"
+            /> */}
           </div>
 
           {/* Text */}
-          <div className="md:h-full md:w-[45%] space-y-4 sm:space-y-2 flex flex-col justify-center pt-10">
-            <h3 className="text-2xl sm:text-left text-center sm:text-[40px] font-light">
+          <div className="md:h-full lg:w-[46%] space-y-4 sm:space-y-2 flex flex-col justify-center pt-10">
+            <h3 className="text-2xl sm:text-left text-center sm:text-[26px] font-light">
               Giving Back
             </h3>
-            <p className="text-center sm:leading-8 sm:text-left sm:text-[24px] font-light  max-w-[470px] w-full">
-              Our colleagues donate their time and energy to a number of
-              worthwhile causes.
+            <p className="text-center sm:leading-8 sm:text-left sm:text-[22px] font-light w-full">
+              Our colleagues donate their time and energy to a
+              <span className="block md:hidden"></span>
+              <span className="hidden md:inline"> </span>
+              number of worthwhile causes.
             </p>
 
             <p className="text-[17px] sm:px-0 text-[#63666A] px-4 sm:text-left text-center font-light mt-0 sm:mt-5 ">

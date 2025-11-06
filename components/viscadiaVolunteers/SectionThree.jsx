@@ -42,10 +42,10 @@ const SectionThree = () => {
   return (
     <div>
       <div className="sm:min-h-[580px] min-h-full 2xl:max-w-[1400px] md:max-w-[75%] mx-auto ">
-        <h2 className="text-2xl sm:text-4xl font-light text-center">
+        <h2 className="text-2xl sm:text-[26px] font-light text-center">
           Employee Supported
         </h2>
-        <p className="sm:text-[23px] text-[18px] text-center my-4 font-light">
+        <p className="sm:text-[21px] text-[18px] mt-1 text-center  font-light">
           Our employees go above and beyond to support organizations they care
           about in their local communities.
         </p>
@@ -76,10 +76,10 @@ const SectionThree = () => {
               <div className="flex sm:justify-start justify-center w-full">
                 <img className="h-[150px]" src={award.img} alt={award.img} />
               </div>
-              <h3 className="sm:text-[26px] text-center sm:text-left text-xl sm:leading-6 text-black font-light sm:mt-3">
+              <h3 className="sm:text-[18px] text-center sm:text-left text-xl sm:leading-6 text-black font-light sm:mt-3">
                 {award.title}
               </h3>
-              <p className="text-[16px] text-center sm:text-left mt-3 leading-6 text-black font-light ">
+              <p className="text-[14px] text-center sm:text-left mt-3 leading-6 text-black font-light ">
                 {award.text}
               </p>
             </SwiperSlide>
@@ -102,12 +102,12 @@ const SectionThree = () => {
               className="flex  sm:pb-0 pb-7 flex-col justify-center text-center pt-6 sm:pt-10"
             >
               <div className="flex  justify-center">
-                <p className="text-[22px] sm:max-w-[1050px] w-full leading-6 mainColor font-light mt-3 text-center">
+                <p className="text-[22px] sm:max-w-[1450px] w-full leading-6 mainColor font-light mt-3 text-center">
                   {el.text}
                 </p>
               </div>
 
-              <h3 className="text-[18px] font-medium  text-black mt-8">
+              <h3 className="text-[16px] md:text-[25px] font-medium  text-black mt-8">
                 {el.name}
               </h3>
             </SwiperSlide>

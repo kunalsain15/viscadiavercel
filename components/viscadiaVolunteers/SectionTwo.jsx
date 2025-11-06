@@ -30,11 +30,11 @@ const SectionTwo = () => {
   ];
   return (
     <div className="sm:min-h-[700px] sm:py-0 py-9 2xl:max-w-[1400px] md:max-w-[75%] mx-auto ">
-      <h2 className="sm:text-4xl text-2xl font-light text-center">
+      <h2 className="sm:text-[26px] text-2xl font-light text-center">
         Our Charitable Partners
       </h2>
       <div className="flex justify-center">
-        <p className="sm:text-[23px] text-[18px] sm:px-0 px-2 sm:leading-relaxed max-w-[1000px] w-full text-center mt-4 font-light">
+        <p className="sm:text-[22px] text-[18px] sm:px-0 px-2 sm:leading-relaxed max-w-[1000px] w-full text-center mt-2 font-light">
           Over the years we’ve volunteered our time and resources to help
           organizations that help improve the livelihoods of people in our
           communities.
@@ -46,7 +46,7 @@ const SectionTwo = () => {
         loop={true}
         modules={[Pagination]}
         pagination={{ clickable: true }}
-        className="pb-10 min-h-[430px] mt-5"
+        className="pb-10 min-h-[530px] mt-5"
         breakpoints={{
           0: {
             slidesPerView: 1, // 👈 for mobile (below 768px)
@@ -66,10 +66,10 @@ const SectionTwo = () => {
             <div className="flex sm:justify-start justify-center w-full">
               <img className="h-[150px]" src={award.img} alt={award.title} />
             </div>
-            <h3 className="text-[26px] text-center sm:text-left leading-6 text-gray-700 font-light mt-3">
+            <h3 className="text-[18px] text-center sm:text-left leading-6 text-black font-light mt-3">
               {award.title}
             </h3>
-            <p className="text-[16px] text-center sm:text-left leading-6 text-gray-700 font-light mt-3">
+            <p className="text-[14px] text-center sm:text-left leading-6 text-black font-light mt-3">
               {award.text}
             </p>
           </SwiperSlide>

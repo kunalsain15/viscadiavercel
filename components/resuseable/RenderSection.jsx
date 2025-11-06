@@ -53,7 +53,6 @@ const RenderSectionsAlternate = () => {
             </p>
             <p className="text-[17px]  text-[#63666A] font-light">
               Our commitment to excellence includes being a servant-leader in{" "}
-              <br />
               our communities.
             </p>
             <Link
