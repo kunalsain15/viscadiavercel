@@ -595,7 +595,7 @@ body {
   }
   .banner1293expertise {
     max-width: 82%;
-    height: 76%;
+    height: 74%;
   }
   .banner1293about {
     max-width: 82%;
@@ -664,10 +664,7 @@ body {
     height: 70% !important;
     padding-left: 28px;
   }
-  .banner1293expertise {
-    height: 70% !important;
-    padding-left: 28px;
-  }
+
   .banner1294social {
     height: 70% !important;
     padding-left: 28px;
@@ -813,7 +810,7 @@ body {
   }
   .banner1293expertise {
     max-width: 80%;
-    margin-top: 30px;
+
     margin-left: 28px;
   }
   .banner1293about {
@@ -848,8 +845,8 @@ body {
     padding-top: 40px;
   }
   .banner1293expertise {
-    max-width: 80%;
-    margin-top: 30px;
+    max-width: 100%;
+
     margin-left: 28px;
   }
   .banner1294social {
@@ -870,8 +867,8 @@ body {
     height: 67%;
   }
   .banner1293expertise {
-    max-width: 80%;
-    margin-top: 30px;
+    max-width: 100%;
+
     margin-left: 28px;
   }
   .banner1294social {
@@ -892,10 +889,7 @@ body {
     height: 67%;
     max-width: 90%;
   }
-  .banner1293expertise {
-    max-width: 100%;
-    margin-top: 30px;
-  }
+
   .banner1293social {
     max-width: 100%;
     padding-left: 20px;
@@ -913,7 +907,12 @@ body {
     height: 67%;
   }
 }
-
+@media (min-width: 374px) and (max-width: 375px) {
+  .banner1293expertise {
+    max-width: 100%;
+    padding-left: 20px;
+  }
+}
 @media (min-width: 1280px) and (max-width: 2060px) {
   .forwardthinking {
     margin-left: 170px;
@@ -923,4 +922,8 @@ body {
   .managemetnteam {
     width: 450px;
   }
+  
 }
+
+
+
