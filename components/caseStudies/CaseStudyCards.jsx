@@ -25,7 +25,7 @@ const CaseStudyCards = () => {
   const [loading, setLoading] = useState(true);
   useEffect(() => {
     axios
-      .get("http://192.168.0.191:4005/api/v1/casestudy?limit=100")
+      .get("https://api.viscadia.com/api/v1/casestudy?limit=100")
       .then((res) => {
         setCaseStudyCardsData(res.data?.data || []);
       })
