@@ -552,7 +552,7 @@ const page = () => {
               <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
                 Speaker
               </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center px-3 sm:px-0 mb-10 gap-5 max-w-[85%]  2xl:max-w-[1400px] mx-auto">
+              <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-10 gap-5 max-w-[85%] 2xl:max-w-[1400px] mx-auto place-items-center">
                 {webinarData?.speaker?.map((el, index) => (
                   <>
                     {el?.profileUrl ? (
@@ -566,7 +566,7 @@ const page = () => {
                           className="flex flex-col items-center gap-3
                     shadow-[0_4px_20px_rgba(0,0,0,0.15)]
                     hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow
-                    duration-300 rounded-md bg-white overflow-hidden w-full
+                    duration-300 rounded-md bg-white overflow-hidden  sm:w-[350px] sm:h-[300px]
                    "
                         >
                           <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
@@ -608,7 +608,7 @@ const page = () => {
                           className="flex flex-col items-center gap-3
                     shadow-[0_4px_20px_rgba(0,0,0,0.15)]
                     hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow
-                    duration-300 rounded-md bg-white overflow-hidden w-full
+                    duration-300 rounded-md bg-white overflow-hidden sm:w-[350px] sm:h-[300px]
                     "
                         >
                           <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
