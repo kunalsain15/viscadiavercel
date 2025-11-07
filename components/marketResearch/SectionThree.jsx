@@ -3,8 +3,8 @@ import React from "react";
 
 const SectionThree = () => {
   return (
-    <div className="md:max-w-[85%] space-y-4 2xl:max-w-[1400px] sm:pb-0 pb-9 sm:min-h-[350px] sm:pt-10 w-full mx-auto">
-      <h2 className="text-xl text-black sm:px-0 px-3 sm:text-[40px] font-light sm:text-center text-left">
+    <div className="md:max-w-[81%] space-y-4 2xl:max-w-[1400px] sm:pb-0 pb-9 sm:min-h-[350px] sm:pt-10 w-full mx-auto">
+      <h2 className="text-xl text-black sm:px-0 px-3 sm:text-[32px] font-light sm:text-center text-left">
         Empowering You with Confidence
       </h2>
       <p className="sm:text-[19px] sm:px-0 px-3 text-base sm:text-center text-left font-light">
@@ -16,7 +16,7 @@ const SectionThree = () => {
       <div className="w-full flex justify-center mt-10">
         <Link
           href={"/contact-us"}
-          className='className="mt-8 mainBg text-white text-[16px] font-light px-3 py-2 w-fit"'
+          className='className="mt-8 mainBg text-white text-[16px] font-light px-4 py-2 w-fit"'
         >
           Get in Touch
         </Link>

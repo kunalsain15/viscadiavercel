@@ -11,11 +11,11 @@ const SectionOne = () => {
         />
         {/* overlay text */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px]  sm:px-0 px-2 banner1293 md:max-w-[85%] flex justify-end  lg:h-[76%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
+          <div className="2xl:max-w-[1400px]   banner1293forecasting max-w-[90%] md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[32px] font-light leading-14 ">
               Forecasting Solutions
             </h2>
-            <h3 className="text-[32px] md:text-[40px] lg:text-[50px] lg:max-w-[55%] leading-10 sm:leading-14 font-[300]">
+            <h3 className="text-[32px] md:text-[40px] lg:text-[40px]  leading-10 sm:leading-14 font-light">
               Accurate forecasting for critical business needs
             </h3>
           </div>
@@ -23,12 +23,12 @@ const SectionOne = () => {
       </div>
 
       <div className="bg-[#F1F1F1]">
-        <div className="sm:min-h-[430px] sm:py-0 py-6 md:max-w-[85%] mx-auto 2xl:max-w-[1300px] flex flex-col justify-center items-center">
-          <h3 className="sm:text-[37px] text-[20px] sm:px-0 px-3 mainColor font-normal sm:font-light sm:leading-[39px] text-center">
+        <div className="sm:min-h-[274px] h-full sm:py-0 py-6 md:max-w-[85%] mx-auto 2xl:max-w-[1300px] flex flex-col justify-center items-center">
+          <h3 className="sm:text-[32px] text-[20px] text-[#BD2F2C] font-normal sm:px-0 px-3 mainColor  sm:leading-[39px] text-center">
             Decades of pharmaceutical and biotechnology experience have taught
             us that forecasting models expose risks and opportunities.
           </h3>
-          <p className="sm:text-[30px] text-base text-[#BE302C] sm:px-0 px-2 sm:leading-[34px] text-center mainColor font-light mt-7 sm:mt-10">
+          <p className="sm:text-[24px] text-base text-[#BE302C] sm:px-0 px-2 sm:leading-[34px] text-center mainColor font-light mt-7 sm:mt-10">
             Our forecasting platforms are carefully calibrated to support
             real-time scenario planning and "what-if" analyses by allowing
             cross-functional stakeholders to confidently characterize, compare
@@ -37,10 +37,10 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <h3 className="text-xl sm:text-[37px] text-black font-light text-center mt-9 sm:mt-18 xl:mt-25">
+      <h3 className="text-xl sm:text-[32px] text-black font-light text-center mt-9 sm:mt-18 xl:mt-25">
         Forecasting specialists for the life sciences industry
       </h3>
-      <p className="text-[14px] sm:text-[16px] sm:px-0 px-2 text-[#474748] font-light text-center mt-3">
+      <p className="text-[14px] sm:text-xl sm:px-0 px-2 text-[#474748] font-light text-center mt-1">
         Providing critical overarching expertise across your cross-functional
         areas of need:
       </p>

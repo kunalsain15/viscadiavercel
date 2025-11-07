@@ -27,7 +27,7 @@ const SectionTwo = () => {
         </div>
       </div>
       <div className="md:max-w-[85%] sm:px-0 px-3 2xl:max-w-[1400px] md:min-h-[100px] mx-auto py-9 sm:py-12">
-        <p className="text-base sm:text-[23px] font-light">
+        <p className="text-base sm:text-[20px] font-light">
           At Viscadia, our team of specialists goes above and beyond to help you
           create and fulfill a seamless forecasting process that aligns with
           your global objectives. We understand the challenges of integrating

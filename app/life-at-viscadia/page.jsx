@@ -131,11 +131,11 @@ const PeopleFirstSection = () => {
           alt="Hero Banner"
         />
         <div className="h-full w-full md:px-0 px-4 absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] lg:space-y-0 space-y-3 md:max-w-[85%] flex justify-end h-[70%] lg:h-[74%] xl:h-[70%] flex-col mx-auto">
-            <h2 className="sm:text-[33px] text-[22px] font-extralight">
+          <div className="2xl:max-w-[1400px]  banner1295demandstudy  md:max-w-[80%] flex justify-end  lg:h-[72%]  2xl:h-[75%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[32px] font-normal leading-14  ">
               Life at Viscadia
             </h2>
-            <h3 className="sm:text-[52px] text-[29px] sm:leading-14 leading-9 font-[300]">
+            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-normal md:max-w-[99%] sm:leading-12 ">
               Working together towards shared success
             </h3>
           </div>
@@ -143,7 +143,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 1 */}
-      <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 max-w-6xl mx-auto px-4">
+      <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 max-w-[1100px] mx-auto px-4">
         <img
           src="/lifeAtViscadia/people-img2.webp"
           alt="People First"
@@ -164,7 +164,7 @@ const PeopleFirstSection = () => {
 
       {/* Section 2 - Reverse Layout */}
       <div className="bg-[#E7E7E7] py-14">
-        <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center max-w-6xl mx-auto px-4">
+        <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center max-w-[1100px] mx-auto px-4">
           <div className="order-2 md:order-1">
             <h2 className="text-[28px] md:text-[38px] font-light text-black mb-4">
               Serving our Communities
@@ -184,7 +184,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 3 */}
-      <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 max-w-6xl mx-auto px-4">
+      <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 max-w-[1100px] mx-auto px-4">
         <img
           src="/lifeAtViscadia/team-img.webp"
           alt="Team Building"

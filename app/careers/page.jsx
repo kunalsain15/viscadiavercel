@@ -34,11 +34,11 @@ const page = () => {
             src="/lifeAtViscadia/vis_hero_interior_JOIN.gif"
           />
           <div className="h-full w-full absolute top-0 left-0 z-10">
-            <div className="2xl:max-w-[1400px] sm:mt-0 mt-2 sm:px-0 px-2 banner1296 md:max-w-[85%] flex justify-end  lg:h-[76%]  2xl:h-[75%] flex-col mx-auto">
-              <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
+            <div className="2xl:max-w-[1400px]  banner1295demandstudy  md:max-w-[80%] flex justify-end  lg:h-[69%]  2xl:h-[75%] flex-col mx-auto">
+              <h2 className="text-[24px] md:text-[32px] font-normal leading-14  ">
                 Careers
               </h2>
-              <h3 className="text-[32px] md:text-[40ppx] lg:text-[50px] lg:max-w-[55%] sm:leading-14 font-[300]">
+              <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-normal md:max-w-[99%] sm:leading-12 ">
                 At Viscadia, our people are our brand
               </h3>
             </div>
@@ -55,7 +55,7 @@ const page = () => {
       </div>
       <div className="bg-[#DfDfDf]">
         <div className="xl:w-[1180px] w-full mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-0 lg:gap-12 items-center">
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 max-w-[1100px] mx-auto px-4">
             <div className="space-y-6 md:pb-0 pb-7 order-2 lg:order-1">
               <h2 className="text-2xl lg:text-[48px] text-black font-light leading-tight">
                 Who We Are
@@ -63,12 +63,10 @@ const page = () => {
               <div className="space-y-4">
                 <p className="text-[#63666A] text-base font-light leading-relaxed">
                   At Viscadia, we are passionate about delivering excellence at
-                  whatever we do.
-                </p>
-                <p className="text-[#63666A] text-base font-light leading-relaxed">
-                  We are resolute to work through challenges and create
-                  opportunities to learn and grow. As visionary leaders, we
-                  celebrate our past, embrace present, and are fueled by future.
+                  whatever we do. We are resolute to work through challenges and
+                  create opportunities to learn and grow. As visionary leaders,
+                  we celebrate our past, embrace present, and are fueled by
+                  future.
                 </p>
               </div>
             </div>
@@ -86,10 +84,10 @@ const page = () => {
         </div>
         <div className="bg-white">
           <div className="xl:w-[1180px] w-full mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 items-center justify-center mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-2 px-5 items-center justify-center mx-auto">
               <div className="flex text-left justify-center mb-0 xl:mb-30">
                 <Career
-                  className="w-full h-full px-9"
+                  className="w-full h-full  rounded-lg"
                   reverse={true}
                   slides={[
                     { img: "/careers/Sathish_1800x.webp" },
@@ -103,11 +101,10 @@ const page = () => {
                 <h2 className="text-2xl lg:text-[48px] text-black font-light">
                   What Drives Us
                 </h2>
+
                 <p className="text-[#63666A] text-base font-light">
                   At Viscadia, our effectiveness is driven by a clear vision,
                   results-oriented management, and highly self-driven employees.
-                </p>
-                <p className="text-[#63666A] text-base font-light">
                   We are committed to building long-lasting relationships with
                   our clients by delivering unique solutions to their most
                   complex challenges. With our worldwide presence, Viscadia is
@@ -118,8 +115,9 @@ const page = () => {
               </div>
             </div>
           </div>
-          <div className="bg-[#EEEEEE] xl:px-0 px-6 py-16">
-            <div className="xl:w-[1180px] w-full mx-auto">
+
+          <div className="bg-[#EEEEEE] pt-10 xl:px-0 px-6 pb-7">
+            <div className="xl:w-[1180px] md:max-w-[81%] 2xl:max-w-[1400px]  w-full mx-auto">
               <h2 className="text-[32px] text-black font-light">
                 Career Opportunities
               </h2>
@@ -130,7 +128,7 @@ const page = () => {
               </p>
             </div>
 
-            <div className="bg-[#EEEEEE] xl:w-[1180px] w-full mx-auto py-16">
+            <div className="bg-[#EEEEEE] xl:w-[1180px] md:max-w-[81%] 2xl:max-w-[1400px] w-full  mx-auto py-7">
               {loading ? (
                 <div className="flex justify-center items-center  h-[300px]">
                   <img

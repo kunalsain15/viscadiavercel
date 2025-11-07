@@ -29,11 +29,11 @@ const SectionOne = () => {
         />
         {/* overlay text */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] sm:px-0 sm:mt-0  -mt-4 px-2 banner1295 md:max-w-[85%] flex justify-end  lg:h-[82%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
+          <div className="2xl:max-w-[1400px]  sm:mt-0  -mt-4 px-2 banner1295therapeutic  md:max-w-[80%] flex justify-end  lg:h-[72%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[32px] font-normal leading-14 ">
               Therapeutic Areas
             </h2>
-            <h3 className="text-[29px] md:text-[40px] lg:text-[48px] md:max-w-[50%] sm:leading-13 font-[300]">
+            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-normal md:max-w-[99%] sm:leading-12 ">
               Expertise in a wide variety of complex conditions and therapies
             </h3>
           </div>

@@ -552,41 +552,95 @@ const page = () => {
               <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
                 Speaker
               </h2>
-              <div className="flex flex-wrap  justify-center xl:p-0 p-4 mt-[20px] sm:mb-[30px] mb-[20px] gap-10 max-w-[830px] mx-auto">
+              <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center px-3 sm:px-0 mb-10 gap-5 max-w-[85%]  2xl:max-w-[1400px] mx-auto">
                 {webinarData?.speaker?.map((el, index) => (
-                  <Link
-                    key={index}
-                    href={`/leadership/${el?.profileUrl}`}
-                    className="flex flex-col items-center gap-3 shadow-[0_4px_20px_rgba(0,0,0,0.15)] hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow duration-300 rounded-md bg-white overflow-hidden w-full sm:w-[calc(50%-20px)] md:w-[calc(50%-20px)] max-w-[450px]"
-                  >
-                    <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
-                      <img
-                        src={
-                          el?.image ||
-                          "https://viscadia.com/casestudies/KT-Headshot.png"
-                        }
-                        alt={el?.full_name}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                      />
-                      <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between px-5 py-6">
-                        <p className="text-[14px] text-white text-left font-light leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                          {el.introduction}
-                        </p>
-                        <span className="text-[14px] text-white opacity-0 font-light group-hover:opacity-100 transition-opacity duration-500">
-                          Click to learn more &gt;
-                        </span>
-                      </div>
-                    </div>
-
-                    <div className="mt-2 pb-4 text-center px-3">
-                      <p className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D] transition-colors">
-                        {el?.fullName}
-                      </p>
-                      <p className="text-black text-[14px] px-1 font-light">
-                        {el?.designation}
-                      </p>
-                    </div>
-                  </Link>
+                  <>
+                    {el?.profileUrl ? (
+                      <>
+                        {" "}
+                        <Link
+                          key={index}
+                          href={
+                            el?.profileUrl ? `/leadership/${el.profileUrl}` : ""
+                          }
+                          className="flex flex-col items-center gap-3
+                    shadow-[0_4px_20px_rgba(0,0,0,0.15)]
+                    hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow
+                    duration-300 rounded-md bg-white overflow-hidden w-full
+                   "
+                        >
+                          <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
+                            <img
+                              src={
+                                el?.image ||
+                                "https://viscadia.com/casestudies/KT-Headshot.png"
+                              }
+                              alt={el?.full_name}
+                              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                            />
+                            <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between px-5 py-6">
+                              <p className="text-[14px] text-white text-left font-light leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                {el.introduction}
+                              </p>
+                              <span className="text-[14px] text-white opacity-0 font-light group-hover:opacity-100 transition-opacity duration-500">
+                                Click to learn more &gt;
+                              </span>
+                            </div>
+                          </div>
+                          <div className="mt-2 pb-4 text-center px-3">
+                            <p className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D] transition-colors">
+                              {el?.fullName}
+                            </p>
+                            <p className="text-black text-[14px] px-1 font-light">
+                              {el?.designation}
+                            </p>
+                          </div>
+                        </Link>
+                      </>
+                    ) : (
+                      <>
+                        {" "}
+                        <div
+                          key={index}
+                          href={
+                            el?.profileUrl ? `/leadership/${el.profileUrl}` : ""
+                          }
+                          className="flex flex-col items-center gap-3
+                    shadow-[0_4px_20px_rgba(0,0,0,0.15)]
+                    hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow
+                    duration-300 rounded-md bg-white overflow-hidden w-full
+                    "
+                        >
+                          <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
+                            <img
+                              src={
+                                el?.image ||
+                                "https://viscadia.com/casestudies/KT-Headshot.png"
+                              }
+                              alt={el?.full_name}
+                              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                            />
+                            <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between px-5 py-6">
+                              <p className="text-[14px] text-white text-left font-light leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                {el.introduction}
+                              </p>
+                              <span className="text-[14px] text-white opacity-0 font-light group-hover:opacity-100 transition-opacity duration-500">
+                                Click to learn more &gt;
+                              </span>
+                            </div>
+                          </div>
+                          <div className="mt-2 pb-4 text-center px-3">
+                            <p className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D] transition-colors">
+                              {el?.fullName}
+                            </p>
+                            <p className="text-black text-[14px] px-1 font-light">
+                              {el?.designation}
+                            </p>
+                          </div>
+                        </div>
+                      </>
+                    )}
+                  </>
                 ))}
               </div>
             </div>

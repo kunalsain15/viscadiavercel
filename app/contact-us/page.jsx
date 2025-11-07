@@ -119,25 +119,27 @@ const ContactPage = () => {
 
   return (
     <>
-      <div className="grid grid-cols-12 mx-auto xl:px-0 px-5 justify-center pt-[50px] sm:mt-[150px] pb-[50px] sm:mb-[60px] items-start max-w-[1100px]  gap-4  bg-white">
+      <div className="grid grid-cols-12 mx-auto gap-12 justify-center pt-[50px] sm:mt-[150px] pb-[50px] sm:mb-[60px] items-start 2xl:max-w-[1400px] md:max-w-[90%]    bg-white">
         {/* Left Side */}
-        <div className="md:col-span-5 col-span-12">
+
+        <div className="md:col-span-6 col-span-12">
           <div className="mb-8">
             <img
               src="/contact/VIS-map.png"
               alt="World Map"
-              className="w-full lg:px-0 px-12 h-auto"
+              className="w-full  h-full"
             />
           </div>
           <div className="mt-8 sm:text-left text-center">
-            <h1 className="sm:text-2xl text-xl md:text-left text-center md:text-[34px] font-light text-black mb-3 lg:mb-6">
+            <h1 className="sm:text-2xl text-xl md:text-left text-center md:text-[34px] font-light text-black ">
               Contact Viscadia today!
             </h1>
-            <p className="text-[#63666A] md:text-left text-center font-light text-[14px] leading-relaxed">
+            <p className="text-[#63666A] md:text-left text-center font-light text-[16px] mt-1 leading-relaxed">
               To contact us, please complete this form or send an email to{" "}
+              <br />
               <a
                 href="mailto:info@viscadia.com"
-                className="text-[#3452FF] font-light hover:underline"
+                className="text-[#4762FF] text-base font-light underline"
               >
                 info@viscadia.com
               </a>
@@ -147,7 +149,7 @@ const ContactPage = () => {
         </div>
 
         {/* Right Side - Form */}
-        <div className="md:col-span-7 col-span-12">
+        <div className="md:col-span-6 col-span-12">
           <div className="max-w-2xl">
             {success ? (
               <p className=" text-[14px] text-[#63666A] mt-[5px] mb-[15px] bg-[#DFF0D8] rounded-[var(--border-radius)] pt-3 pb-10 p-5 font-light">

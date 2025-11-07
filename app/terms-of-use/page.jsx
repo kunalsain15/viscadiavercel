@@ -7,21 +7,24 @@ const page = () => {
         <img className="h-full w-full opacity-40" src="./termsPageBnner.png" />
 
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px]  sm:px-0 px-2 banner1294 md:max-w-[85%] flex justify-end  lg:h-[70%] flex-col mx-auto">
+          <div className="2xl:max-w-[1400px]  sm:px-0 px-2  md:max-w-[80%] flex justify-end  lg:h-[66%] flex-col mx-auto">
             <h2 className="text-[24px] md:text-[45px]">Terms of Use</h2>
           </div>
         </div>
       </div>
-      <div className="2xl:max-w-[1400px] lg:px-0 px-3 md:max-w-[90%] mx-auto lg:py-10 py-6">
-        <h1 className="text-xl sm:text-[22px] font-light">
+      <div className="2xl:max-w-[1400px] lg:px-0 px-3 md:max-w-[83%] mx-auto lg:py-24 py-6">
+        <h1 className="text-xl sm:text-[22px] text-black font-light">
           Please read these terms of use carefully before using or obtaining any
           materials, information or services through this site.
         </h1>
-        <div className="mt-4">
-          <span className="font-light text-[14px]">
+        <div className="mt-4 mb-19 text-[16px] font-light text-[#63666A] ">
+          <span className="font-light  text-[16px]">
             Viscadia Inc. (“we” or “us”) offers access to and use of&nbsp;
           </span>{" "}
-          <a className="text-blue-800" href="http://techaround.viscadia.com/">
+          <a
+            className="text-blue-800 underline"
+            href="http://techaround.viscadia.com/"
+          >
             <span className="font-light text-[14px]">www.viscadia.com</span>
           </a>{" "}
           <span className="mt-3 font-light text-[14px]">
@@ -33,27 +36,28 @@ const page = () => {
           </span>
         </div>
         <ul className="list-disc mt-2 leading-6">
-          <li className="text-[#63666A] ">
-            OWNERSHIP. We, along with our service and information providers
-            (“Providers”), own and have copyrights on our site and all of its
-            contents. You will not copy, reproduce, republish, upload, post,
-            transmit, distribute, sell, transfer or modify any of the content,
-            data, information or materials found on our site, but you may
-            download, display and print one copy of the materials presented on
-            our site on a single computer for your personal, non-commercial use.
-            Trademarks, logos and service marks displayed on our site (“Marks”)
-            are our, and our Providers’, registered and common law marks. Your
-            use of and access to our site do not grant you any license or right
-            to use any of the Marks. You will not use any robot, spider, other
-            automatic device, or manual process to monitor materials available
-            through our site. All software, applications, and modules used on
-            our site are proprietary to us or licensed to us by other parties.
-            You may not reproduce, reverse engineer, create derivative works of,
-            reverse assemble or reverse compile, sell, lease, distribute, rent,
-            assign, transfer, or modify any software on our site.
+          <li className="text-black text-base font-medium">
+            <span className="text-black font-normal">OWNERSHIP</span>. We, along
+            with our service and information providers (“Providers”), own and
+            have copyrights on our site and all of its contents. You will not
+            copy, reproduce, republish, upload, post, transmit, distribute,
+            sell, transfer or modify any of the content, data, information or
+            materials found on our site, but you may download, display and print
+            one copy of the materials presented on our site on a single computer
+            for your personal, non-commercial use. Trademarks, logos and service
+            marks displayed on our site (“Marks”) are our, and our Providers’,
+            registered and common law marks. Your use of and access to our site
+            do not grant you any license or right to use any of the Marks. You
+            will not use any robot, spider, other automatic device, or manual
+            process to monitor materials available through our site. All
+            software, applications, and modules used on our site are proprietary
+            to us or licensed to us by other parties. You may not reproduce,
+            reverse engineer, create derivative works of, reverse assemble or
+            reverse compile, sell, lease, distribute, rent, assign, transfer, or
+            modify any software on our site.
           </li>
-          <li className="mt-2 font-light text-[14px]">
-            <b className="text-stone-400 text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
+            <b className="text-black font-normal">
               COPYRIGHT AND TRADEMARK NOTICES
             </b>
             . All contents of our site are Copyright 2021, Viscadia Inc. all
@@ -61,12 +65,12 @@ const page = () => {
             product, service and company names listed on our site may be the
             trademarks of their respective owners.
           </li>
-          <li className="mt-2 font-light text-[14px]">
-            <b className="text-[#63666A]">USE OF SITE</b>. You may only use our
-            site if you are at least 18 years of age and can enter into binding
-            contracts (our site is not available for use by minors). You agree
-            to be completely responsible for all charges, fees, duties, taxes
-            and assessments arising out of the use of our site. You also
+          <li className="mt-2 font-light text-[16px]">
+            <b className="text-black font-normal">USE OF SITE</b>. You may only
+            use our site if you are at least 18 years of age and can enter into
+            binding contracts (our site is not available for use by minors). You
+            agree to be completely responsible for all charges, fees, duties,
+            taxes and assessments arising out of the use of our site. You also
             represent and warrant that all information supplied by you is true
             and accurate. You may use our site for services provided, request
             such services, contact us with general inquiries, submit
@@ -88,30 +92,30 @@ const page = () => {
             the normal operation of our site or take any action that imposes an
             unreasonable load on our computer equipment
           </li>
-          <li className="mt-2 font-light text-[14px]">
-            <b className="text-[#63666A]">USER INFORMATION</b>. Content you send
-            to us, as between us and you, whether via e-mail, forms, messages,
-            ideas, and/or suggestions, becomes our sole property and is
-            transmitted at your sole risk. You are strictly prohibited from
+          <li className="mt-2 font-light text-[16px]">
+            <b className="text-black font-normal">USER INFORMATION</b>. Content
+            you send to us, as between us and you, whether via e-mail, forms,
+            messages, ideas, and/or suggestions, becomes our sole property and
+            is transmitted at your sole risk. You are strictly prohibited from
             uploading to our site any material that contains any virus, worm,
             “trojan horse”, time bomb, adware, spyware, or similar contaminating
             or destructive feature. Violators may be prosecuted to the maximum
             extent of the law.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             <b className="text-[#63666A]">SOFTWARE AVAILABLE ON THIS SITE</b>.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             Any software that is made available to download from our site
             (“Software”) is the copyrighted work of us, our affiliates, and/or
             their suppliers.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             We hereby grant to you a personal, nontransferable license to use
             the Software for viewing and otherwise using our site in accordance
             with these terms and for no other purpose.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             Please note that all Software is owned by us, our affiliates, and/or
             their suppliers, and is protected by copyright laws and
             international treaty provisions. Any reproduction or redistribution
@@ -119,30 +123,31 @@ const page = () => {
             severe civil and criminal penalties. Violators will be prosecuted to
             the maximum extent possible.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             WITHOUT LIMITING THE FOREGOING, COPYING OR REPRODUCTION OF THE
             SOFTWARE TO ANY OTHER SERVER OR LOCATION FOR FURTHER REPRODUCTION OR
             REDISTRIBUTION IS EXPRESSLY PROHIBITED. THE SOFTWARE IS WARRANTED,
             IF AT ALL, ONLY ACCORDING TO THE TERMS OF THESE TERMS.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             You acknowledge that the Software is subject to applicable export
             control laws and regulations of the United States. You agree not to
             export or re-export the Software, directly or indirectly, to any
             countries that are subject to United States export restrictions.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             Notwithstanding anything to the contrary herein, if any Software is
             accompanied by an end user license agreement, use of such Software
             shall be governed by the terms of such end user license agreement.
             You may not download or install any such Software unless you have
             read and accepted the terms of such end user license agreement.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-normal text-[16px]">
             <b>
-              PRIVACY. You hereby represent and warrant that you own or have the
-              right to submit all information you send to us. Your use of our
-              site is subject to our Privacy Policy (the “Privacy Policy”). You
+              <span className="text-black font-normal">PRIVACY.</span>. You
+              hereby represent and warrant that you own or have the right to
+              submit all information you send to us. Your use of our site is
+              subject to our Privacy Policy (the “Privacy Policy”). You
               represent and warrant that you have read the Privacy Policy and it
               is reasonable and acceptable to you. Your acceptance of these
               Terms is also your consent to the information practices in our
@@ -150,7 +155,7 @@ const page = () => {
             </b>
           </li>
 
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             <b>LINKS</b>. Our site may contain links to other sites that we do
             not operate or control. We are not responsible for these other
             sites. We provide these links for your reference and convenience. We
@@ -162,7 +167,7 @@ const page = () => {
             including any site controlled by you, to our site without our
             express, written permission.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             <b> WARRANTY DISCLAIMER</b>. WE MAKE, AND OUR PROVIDERS MAKE, NO
             WARRANTY OF ANY KIND REGARDING OUR SITE AND/OR ANY CONTENT, DATA,
             MATERIALS, INFORMATION, PRODUCTS OR SERVICES PROVIDED ON OUR SITE,
@@ -182,7 +187,7 @@ const page = () => {
             SUPPLIERS MAY MAKE IMPROVEMENTS AND/OR CHANGES ON THIS SITE AT ANY
             TIME.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             <b>LIMITATION OF LIABILITY</b>. WE WILL NOT BE, AND OUR PROVIDERS
             WILL NOT BE, RESPONSIBLE OR LIABLE FOR (A) ANY DAMAGES TO, OR
             VIRUSES THAT MAY INFECT, YOUR COMPUTER EQUIPMENT OR OTHER PROPERTY
@@ -207,14 +212,14 @@ const page = () => {
             record, whether for breach of contract, tortious behavior,
             negligence, or under any other cause of action.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             deletion, defect, delay in operation or transmission, computer
             virus, communication line failure, theft or destruction or
             unauthorized access to, alteration of, or use of record, whether for
             breach of contract, tortious behavior, negligence, or under any
             other cause of action.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             <b>DOLLAR LIMITATION</b>. If, despite the limitations in Sections 8
             and 9 above, we are, or a Provider is, found liable for any loss or
             damage which arises out of or is in any way connected with any of
@@ -225,7 +230,7 @@ const page = () => {
             liability are in addition to, and not in lieu of, any limitations on
             liability set forth in any other agreement between you and us.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             <b>INDEMNIFICATION</b>. You will defend and indemnify us and any
             Provider and each of our officers, directors, employees and agents
             from and against any claim, cause of action or demand, including
@@ -235,7 +240,7 @@ const page = () => {
             documents made part of these Terms by reference, your violation of
             any law or the rights of a third party or your use of our site.
           </li>
-          <li className="mt-2 font-light text-[14px]">
+          <li className="mt-2 font-light text-[16px]">
             The headings in these Terms are for your convenience and reference
             only. Such headings do not limit or affect these Terms. Your
             acceptance of these Terms and use of our site do not create a joint
@@ -277,10 +282,12 @@ const page = () => {
             other business documents and records originally generated and
             maintained in printed form.
           </li>
-          <li className="mt-10 text-[15px]">
+          <li className="mt-10 text-[16px] list-none text-black font-normal">
             These Terms are effective as of July 10, 2010.
           </li>
-          <li className="mt-8 text-[12px]">4848-1010-8175, v. 3.1.</li>
+          <li className="mt-8 text-[16px] list-none text-black font-light">
+            4848-1010-8175, v. 3.1.
+          </li>
         </ul>
       </div>
     </div>

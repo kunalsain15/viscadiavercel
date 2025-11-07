@@ -133,13 +133,13 @@ const Footer = () => {
             <br className="block sm:hidden" /> {/* Line break only on mobile */}
             <a
               href="/privacy-policy"
-              className="text-white  underline sm:no-underline text-[13px] font-light ml-1"
+              className="text-white underline text-[13px] font-light ml-1"
             >
               Privacy Policy
             </a>{" "}
             <a
               href="/terms-of-use"
-              className="text-white  underline sm:no-underline text-[12px] font-light ml-1"
+              className="text-white underline text-[12px] font-light ml-1"
             >
               Terms of Use
             </a>

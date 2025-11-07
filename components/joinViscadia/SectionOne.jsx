@@ -10,11 +10,11 @@ const SectionOne = () => {
         />
         {/* overlay text  */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2 banner1294 lg:mr-9 md:max-w-[85%] flex justify-end  lg:h-[70%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
+          <div className="2xl:max-w-[1400px]  banner1295demandstudy  md:max-w-[80%] flex justify-end  lg:h-[72%]  2xl:h-[75%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[32px] font-normal leading-14  ">
               Join Viscadia
             </h2>
-            <h3 className="text-[32px] md:text-[40ppx] lg:text-[50px] lg:max-w-[75%] sm:leading-14 font-[300]">
+            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-normal md:max-w-[99%] sm:leading-12 ">
               Are you passionate about forecasting?
             </h3>
           </div>
