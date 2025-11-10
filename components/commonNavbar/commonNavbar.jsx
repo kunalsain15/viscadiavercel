@@ -1,1262 +1,3 @@
-// "use client";
-// import Link from "next/link";
-// import React, { useState, useEffect } from "react";
-// import { usePathname } from "next/navigation";
-// import axios from "axios";
-// const CommonNavbar = () => {
-//   const [activeDropdown, setActiveDropdown] = useState(null);
-//   const [activeTab, setActiveTab] = useState("");
-//   const [activeMenu, setActiveMenu] = useState("");
-//   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-//   const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
-//   const [mobileSocialOpen, setMobileSocialOpen] = useState(false);
-//   const [mobileForecastingOpen, setMobileForecastingOpen] = useState(false);
-//   const [mobileCustomOpen, setMobileCustomOpen] = useState(false);
-//   const [mobileMarketOpen, setMobileMarketOpen] = useState(false);
-//   const [mobileCaseStudiesOpen, setMobileCaseStudiesOpen] = useState(false);
-//   const [isBold, setIsBold] = useState(false);
-//   const [isOpen, setIsOpen] = useState(false);
-//   const [isAnimating, setIsAnimating] = useState(false);
-//   const [events, setEvents] = useState([]);
-//   const [webinars, setWebinars] = useState([]);
-//   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
-//     useState(false);
-//   const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
-//     useState(false);
-//   const [isDropdownItemClickedviscadia, setIsDropdownItemClickedviscadia] =
-//     useState(false);
-//   const [isDropdownItemClicked, setIsDropdownItemClicked] = useState(false);
-//   const [
-//     isDropdownItemClickedforecasting,
-//     setIsDropdownItemClickedforecasting,
-//   ] = useState(false);
-//   const [isSocialImpact, setIsSocialImpact] = useState(false);
-//   const [mobileEventsOpen, setMobileEventsOpen] = useState(false);
-//   const [mobileWebinarsOpen, setMobileWebinarsOpen] = useState(false);
-//   const [mobileJoinOpen, setMobileJoinOpen] = useState(false);
-
-//   const pathname = usePathname();
-
-//   const handleMouseEnter = (dropdown) => {
-//     setActiveDropdown(dropdown);
-//   };
-
-//   const handleMouseLeave = () => {
-//     setActiveDropdown(null);
-//   };
-//   useEffect(() => {
-//     if (pathname === "/expertise") {
-//       setActiveTab("Forecasting Expertise");
-//       setIsDropdownItemClickedforecasting(false);
-//     } else if (pathname === "/case-studies") {
-//       setActiveTab("Case Studies & White Papers");
-//       setIsDropdownItemClickedcasestudy(false);
-//     } else if (pathname === "/about-us") {
-//       setActiveTab("About Viscadia");
-//       setIsDropdownItemClickedcasestudy(false);
-//     } else if (pathname === "/leadership") {
-//       setActiveTab("Leadership");
-//       setIsDropdownItemClickedcasestudy(false);
-//     } else if (pathname === "/life-at-viscadia") {
-//       setActiveTab("Join Viscadia");
-//       setIsDropdownItemClickedviscadia(false);
-//       setIsDropdownItemClickedcasestudy(false);
-//     } else {
-//       setActiveTab("");
-//       setIsDropdownItemClickedforecasting(false);
-//       setIsDropdownItemClickedcasestudy(false);
-//     }
-//   }, [pathname]);
-
-//   const handleTabClick = (tabName) => {
-//     setActiveTab(tabName);
-//   };
-
-//   const toggleMobileMenu = () => {
-//     setIsMobileMenuOpen(!isMobileMenuOpen);
-//   };
-
-//   const eventsItems = [
-//     "Events",
-//     "INTELLUS INSTITUTE 2025",
-//     "FPW 2025",
-//     "BIO 2025",
-//     "PMSA USA 2025",
-//     "PMRC EU 2025",
-//     "INTELLUS SUMMIT 2025",
-//     "PMRC USA 2025",
-//     "NPP 2024",
-//   ];
-//   const webinarsItems = [
-//     "Webinars",
-//     "Unpacking Vaccine Forecasting",
-//     "EU Pharma and MedTech Forecasts",
-//     "Global MedTech Forecasts",
-//     "Cervical Cancer Forecasts",
-//     "Early-Stage Risk Forecasts",
-//     "Begin With The End",
-//     "Estimating Bolus Patients",
-//     "Breast Cancer Forecasting",
-//   ];
-
-//   useEffect(() => {
-//     const fetchEvents = async () => {
-//       try {
-//         const res = await axios.get("https://api.viscadia.com/api/v1/events");
-//         if (res.data?.success) {
-//           setEvents(res.data.data);
-//         }
-//       } catch (error) {
-//         console.error("Error fetching events:", error);
-//       }
-//     };
-//     fetchEvents();
-//   }, []);
-
-//   useEffect(() => {
-//     const fetchWebinars = async () => {
-//       try {
-//         const res = await axios.get("https://api.viscadia.com/api/v1/webinar");
-//         if (res.data?.success) {
-//           setWebinars(res.data.data);
-//         }
-//       } catch (error) {
-//         console.error("Error fetching webinars:", error);
-//       }
-//     };
-//     fetchWebinars();
-//   }, []);
-//   return (
-//     <div className="fixed sm:h-[86px] sm:pt-0 pt-1 top-0 left-0 right-0 bg-white z-50">
-//       <div className="container max-w-[1600px] mx-auto navbarmain items-center justify-center">
-//         <div className="relative ">
-//           <nav className="navbarsight relative  z-50 ">
-//             <div className="mx-auto">
-//               <div className="flex justify-between mx-auto cursor-pointer items-center">
-//                 <div className="flex items-center">
-//                   <Link href={"/"}>
-//                     <img
-//                       src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg"
-//                       className="logonavbar cursor-pointer "
-//                       alt="Flowbite Logo"
-//                     />
-//                   </Link>
-//                 </div>
-//                 {/* Mobile menu button */}
-//                 <button
-//                   onClick={toggleMobileMenu}
-//                   className="p-1 hamburger bg-[#f2f2f2]"
-//                 >
-//                   {isMobileMenuOpen ? (
-//                     <svg
-//                       className="w-6 h-6 text-gray-600"
-//                       fill="none"
-//                       stroke="currentColor"
-//                       viewBox="0 0 24 24"
-//                       xmlns="http://www.w3.org/2000/svg"
-//                     >
-//                       <path
-//                         strokeLinecap="round"
-//                         strokeLinejoin="round"
-//                         strokeWidth={2}
-//                         d="M6 18L18 6M6 6l12 12"
-//                       />
-//                     </svg>
-//                   ) : (
-//                     <svg
-//                       className="w-6 h-6 text-gray-600"
-//                       fill="none"
-//                       stroke="currentColor"
-//                       viewBox="0 0 24 24"
-//                       xmlns="http://www.w3.org/2000/svg"
-//                     >
-//                       <path
-//                         strokeLinecap="round"
-//                         strokeLinejoin="round"
-//                         strokeWidth={2}
-//                         d="M4 6h16M4 12h16M4 18h16"
-//                       />
-//                     </svg>
-//                   )}
-//                 </button>
-
-//                 {/* Desktop Menu */}
-//                 <div className="desktophead mx-auto flex items-center ">
-//                   <div className="desktopmenu ml-6 mx-auto flex items-center">
-//                     <div
-//                       className="relative group"
-//                       onMouseEnter={() => handleMouseEnter("about")}
-//                       onMouseLeave={handleMouseLeave}
-//                     >
-//                       <Link
-//                         href={"/about-us"}
-//                         onClick={() => {
-//                           handleTabClick("About Viscadia");
-//                           setIsDropdownItemClicked(false);
-//                         }}
-//                         className={`relative inline-block headevents [word-spacing:1px]  py-8 tracking-normal text-base font-normal ${
-//                           activeTab === "About Viscadia"
-//                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-//                             : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-//                         }`}
-//                       >
-//                         About Viscadia
-//                       </Link>
-
-//                       {activeDropdown === "about" && (
-//                         <div className="absolute  tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
-//                           {/* Core Values */}
-//                           <Link
-//                             href="/core-values"
-//                             onClick={() => setIsDropdownItemClicked(true)}
-//                             className={`block px-4  py-1 text-sm whitespace-nowrap ${
-//                               isDropdownItemClicked
-//                                 ? "text-black font-normal"
-//                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
-//                             }`}
-//                           >
-//                             Our Core Values
-//                           </Link>
-//                           <div className="relative group/social">
-//                             <Link
-//                               href="/social-impact"
-//                               onClick={() =>
-//                                 setIsDropdownItemClickedforecasting(true)
-//                               }
-//                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                                 isDropdownItemClicked
-//                                   ? "text-black font-normal"
-//                                   : "text-[#63666A] font-normal hover:text-[#BD302B]"
-//                               }`}
-//                             >
-//                               Social Impact
-//                             </Link>
-
-//                             <div className="absolute top-0 ms-[2px] left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
-//                               <Link
-//                                 href="/charity-water"
-//                                 onClick={() => setIsDropdownItemClicked(true)}
-//                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                                   isDropdownItemClicked
-//                                     ? "text-black font-normal"
-//                                     : "text-[#63666A] font-normal hover:text-[#BD302B]"
-//                                 }`}
-//                               >
-//                                 Charity:water
-//                               </Link>
-//                               <Link
-//                                 href="/viscadia-volunteers"
-//                                 onClick={() => setIsDropdownItemClicked(true)}
-//                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                                   isDropdownItemClicked
-//                                     ? "text-black font-normal"
-//                                     : "text-[#63666A] font-normal hover:text-[#BD302B]"
-//                                 }`}
-//                               >
-//                                 Viscadia Volunteers
-//                               </Link>
-//                             </div>
-//                           </div>
-
-//                           <Link
-//                             href="/news-press-releases"
-//                             onClick={() => setIsDropdownItemClicked(true)}
-//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                               isDropdownItemClicked
-//                                 ? "text-black font-normal"
-//                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
-//                             }`}
-//                           >
-//                             Latest News and Press Releases
-//                           </Link>
-//                         </div>
-//                       )}
-//                     </div>
-
-//                     <div
-//                       className="relative group"
-//                       onMouseEnter={() => handleMouseEnter("forecasting")}
-//                       onMouseLeave={handleMouseLeave}
-//                     >
-//                       <Link
-//                         href={"/expertise"}
-//                         onClick={() => {
-//                           handleTabClick("Forecasting Expertise");
-//                           setIsDropdownItemClickedforecasting(false);
-//                         }}
-//                         className={`relative  inline-block [word-spacing:1px] py-8 text-base font-normal ${
-//                           activeTab === "Forecasting Expertise"
-//                             ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-//                             : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-//                         }`}
-//                       >
-//                         Forecasting Expertise
-//                       </Link>
-
-//                       {activeDropdown === "forecasting" && (
-//                         <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
-//                           <div className="relative group/custom">
-//                             <Link
-//                               href="/forecasting-solutions"
-//                               onClick={() =>
-//                                 setIsDropdownItemClickedforecasting(false)
-//                               }
-//                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                                 isDropdownItemClickedforecasting
-//                                   ? "text-black font-light"
-//                                   : "text-[#63666A] hover:text-[#BD302B]"
-//                               }`}
-//                             >
-//                               Custom Forecasting Solutions
-//                             </Link>
-
-//                             <div className="absolute top-0 ms-[2px] left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-//                               <div className="relative group/market">
-//                                 <Link
-//                                   href="/market-research"
-//                                   onClick={() =>
-//                                     setIsDropdownItemClickedforecasting(true)
-//                                   }
-//                                   className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                                     isDropdownItemClickedforecasting
-//                                       ? "text-black font-light"
-//                                       : "text-[#63666A] hover:text-[#BD302B]"
-//                                   }`}
-//                                 >
-//                                   Market Research
-//                                 </Link>
-
-//                                 <div className="absolute top-0 ms-[2px] left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
-//                                   <Link
-//                                     href="/demand-studies"
-//                                     onClick={() =>
-//                                       setIsDropdownItemClickedforecasting(true)
-//                                     }
-//                                     className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                                       isDropdownItemClickedforecasting
-//                                         ? "text-black font-light"
-//                                         : "text-[#63666A] hover:text-[#BD302B]"
-//                                     }`}
-//                                   >
-//                                     Demand Studies
-//                                   </Link>
-//                                 </div>
-//                               </div>
-
-//                               <Link
-//                                 href="/models-and-platforms"
-//                                 onClick={() =>
-//                                   setIsDropdownItemClickedforecasting(true)
-//                                 }
-//                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                                   isDropdownItemClickedforecasting
-//                                     ? "text-black font-light"
-//                                     : "text-[#63666A] hover:text-[#BD302B]"
-//                                 }`}
-//                               >
-//                                 Models & Platform
-//                               </Link>
-//                               <Link
-//                                 href="/cycle-support"
-//                                 onClick={() =>
-//                                   setIsDropdownItemClickedforecasting(true)
-//                                 }
-//                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                                   isDropdownItemClickedforecasting
-//                                     ? "text-black font-light"
-//                                     : "text-[#63666A] hover:text-[#BD302B]"
-//                                 }`}
-//                               >
-//                                 Cycle Support
-//                               </Link>
-//                             </div>
-//                           </div>
-
-//                           <Link
-//                             href="/therapeutic-areas"
-//                             onClick={() =>
-//                               setIsDropdownItemClickedforecasting(true)
-//                             }
-//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                               isDropdownItemClickedforecasting
-//                                 ? "text-black font-light"
-//                                 : "text-[#63666A] hover:text-[#BD302B]"
-//                             }`}
-//                           >
-//                             Forecasting in Therapeutic Areas
-//                           </Link>
-//                           <Link
-//                             href="/who-we-serve"
-//                             onClick={() =>
-//                               setIsDropdownItemClickedforecasting(true)
-//                             }
-//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                               isDropdownItemClickedforecasting
-//                                 ? "text-black font-light"
-//                                 : "text-[#63666A] hover:text-[#BD302B]"
-//                             }`}
-//                           >
-//                             Who We Serve – Clients and Partners
-//                           </Link>
-//                         </div>
-//                       )}
-//                     </div>
-
-//                     <div
-//                       className="relative group"
-//                       onMouseEnter={() => handleMouseEnter("casestudies")}
-//                       onMouseLeave={handleMouseLeave}
-//                     >
-//                       <Link href="/case-studies">
-//                         <span
-//                           onClick={() => {
-//                             handleTabClick("Case Studies & White Papers");
-//                             setIsDropdownItemClickedcasestudy(false);
-//                           }}
-//                           className={`relative [word-spacing:1px] inline-block py-8 text-base font-normal ${
-//                             activeTab === "Case Studies & White Papers"
-//                               ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-//                               : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-//                           }`}
-//                         >
-//                           Case Studies & White Papers
-//                         </span>
-//                       </Link>
-
-//                       {activeDropdown === "casestudies" && (
-//                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
-//                           <Link
-//                             href="/case-studies#case-study"
-//                             onClick={() =>
-//                               setIsDropdownItemClickedcasestudy(true)
-//                             }
-//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                               isDropdownItemClickedcasestudy
-//                                 ? "text-black font-light"
-//                                 : "text-[#63666A] hover:text-[#BD302B]"
-//                             }`}
-//                           >
-//                             Case Studies
-//                           </Link>
-//                           <Link
-//                             href="/case-studies#white-paper"
-//                             onClick={() =>
-//                               setIsDropdownItemClickedcasestudy(true)
-//                             }
-//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                               isDropdownItemClickedcasestudy
-//                                 ? "text-black font-light"
-//                                 : "text-[#63666A] hover:text-[#BD302B]"
-//                             }`}
-//                           >
-//                             White Papers
-//                           </Link>
-//                         </div>
-//                       )}
-//                     </div>
-//                     {/* Leadership */}
-//                     <div
-//                       className="relative group"
-//                       onMouseEnter={() => handleMouseEnter("leadership")}
-//                       onMouseLeave={handleMouseLeave}
-//                     >
-//                       <Link href="/leadership/">
-//                         <span
-//                           onClick={() => handleTabClick("Leadership")}
-//                           className={`relative [word-spacing:1px] font-normal inline-block py-8 text-base ${
-//                             activeTab === "Leadership"
-//                               ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-//                               : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-//                           }`}
-//                         >
-//                           Leadership
-//                         </span>
-//                       </Link>
-//                     </div>
-//                     <div
-//                       className="relative group eventsrepsonsive"
-//                       onMouseEnter={() => handleMouseEnter("events")}
-//                       onMouseLeave={handleMouseLeave}
-//                     >
-//                       <span
-//                         onClick={() => handleTabClick("Events & Webinars")}
-//                         className={`relative [word-spacing:1px] cursor-pointer inline-block py-8 text-base ${
-//                           activeTab === "Events & Webinars"
-//                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-//                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-//                         }`}
-//                       >
-//                         Events & Webinars
-//                       </span>
-//                       {activeDropdown === "events" && (
-//                         <div className="absolute cursor-pointer tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
-//                           <div className="relative group/custom">
-//                             <Link
-//                               href="/events"
-//                               className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                             >
-//                               Events
-//                             </Link>
-//                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-//                               {events?.map((event) => (
-//                                 <Link
-//                                   key={event.id}
-//                                   href={`/events/${event.slug}`}
-//                                   className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   {event.title}
-//                                 </Link>
-//                               ))}
-//                             </div>
-//                           </div>
-//                           <div className="relative z-[9999] group/custom">
-//                             <Link
-//                               href="/webinars"
-//                               className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                             >
-//                               Webinars
-//                             </Link>
-//                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-//                               {webinars?.map((webinar) => (
-//                                 <Link
-//                                   key={webinar.id}
-//                                   href={`/webinars/${webinar.slug}`}
-//                                   className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                                 >
-//                                   {webinar.sub_heading}
-//                                 </Link>
-//                               ))}
-//                             </div>
-//                           </div>
-//                         </div>
-//                       )}
-//                     </div>
-//                     <div
-//                       className="relative group eventsrepsonsive"
-//                       onMouseEnter={() => handleMouseEnter("join")}
-//                       onMouseLeave={handleMouseLeave}
-//                     >
-//                       <Link
-//                         href={"/join-viscadia"}
-//                         onClick={() => {
-//                           handleTabClick("Join Viscadia");
-//                           setIsDropdownItemClickedviscadia(false);
-//                         }}
-//                         className={`relative [word-spacing:1px] inline-block py-8 text-base ${
-//                           activeTab === "Join Viscadia"
-//                             ? `text-black ${
-//                                 isBold ? "font-bold" : "font-normal"
-//                               } after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black`
-//                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
-//                         }`}
-//                       >
-//                         Join Viscadia
-//                       </Link>
-
-//                       {activeDropdown === "join" && (
-//                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
-//                           <Link
-//                             href="/life-at-viscadia"
-//                             onClick={() =>
-//                               setIsDropdownItemClickedviscadia(true)
-//                             }
-//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                               isDropdownItemClickedviscadia
-//                                 ? "text-black font-normal"
-//                                 : "text-[#63666A] hover:text-[#BD302B]"
-//                             }`}
-//                           >
-//                             Life at Viscadia
-//                           </Link>
-//                           <Link
-//                             href="/careers"
-//                             onClick={() =>
-//                               setIsDropdownItemClickedviscadia(true)
-//                             }
-//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                               isDropdownItemClickedviscadia
-//                                 ? "text-black font-normal "
-//                                 : "text-[#63666A] hover:text-[#BD302B]"
-//                             }`}
-//                           >
-//                             Careers
-//                           </Link>
-//                         </div>
-//                       )}
-//                     </div>
-//                   </div>
-
-//                   <Link href="/contact-us" className="contactus ">
-//                     <button className="cursor-pointer bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-3 xl:px-5 py-[5.5px] text-base font-light">
-//                       Contact Us
-//                     </button>
-//                   </Link>
-//                 </div>
-//                 {/* Desktop Contact Us Button */}
-//                 <Link href="/contact-us" className="contactusdesktop ">
-//                   <button className="cursor-pointer bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-3 xl:px-5 py-[5.5px] text-base font-light">
-//                     Contact Us
-//                   </button>
-//                 </Link>
-//               </div>
-//               <div className="text-center eventsrepsonsivelg gap-5 flex mx-auto justify-center">
-//                 {/* Events & Webinars - Dropdown */}
-//                 <div
-//                   className="relative group eventsrepsonsivelg"
-//                   onMouseEnter={() => handleMouseEnter("events")}
-//                   onMouseLeave={handleMouseLeave}
-//                 >
-//                   {/* Parent Tab */}
-//                   <span
-//                     onClick={() => handleTabClick("Events & Webinars")}
-//                     className={`relative cursor-pointer eventsrepsonsivelg inline-block text-base ${
-//                       activeTab === "Events & Webinars"
-//                         ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:-bottom-[6px] after:h-[3px] after:w-full after:bg-black'
-//                         : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:-bottom-[2px] group-hover:after:h-[2px] group-hover:after:w-full group-hover:after:bg-black'
-//                     }`}
-//                   >
-//                     Events & Webinars
-//                   </span>
-
-//                   {activeDropdown === "events" && (
-//                     <div className="absolute text-left eventsrepsonsivelg cursor-pointer tracking-wide top-[40px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
-//                       {/* Events Menu */}
-//                       <div className="relative group/custom">
-//                         <Link
-//                           href="/events"
-//                           className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                         >
-//                           Events
-//                         </Link>
-
-//                         {/* Sub-dropdown for Events */}
-//                         <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-//                           <Link
-//                             href="/events/intellus-institute-2025"
-//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                           >
-//                             INTELLUS INSTITUTE 2025
-//                           </Link>
-//                           <Link
-//                             href="/events/fpw-2025"
-//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                           >
-//                             FPW 2025
-//                           </Link>
-//                           <Link
-//                             href="/events/bio-international-convention-2025"
-//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                           >
-//                             BIO 2025
-//                           </Link>
-//                           <Link
-//                             href="/events/pmsa-usa-2025"
-//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                           >
-//                             PMSA USA 2025
-//                           </Link>
-//                           <Link
-//                             href="/events/pmrc-eu-2025"
-//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                           >
-//                             PMRC EU 2025
-//                           </Link>
-//                           <Link
-//                             href="/events/intellus-summit-2025"
-//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                           >
-//                             INTELLUS SUMMIT 2025
-//                           </Link>
-//                           <Link
-//                             href="/events/pmrc-usa-2025"
-//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                           >
-//                             PMRC USA 2025
-//                           </Link>
-//                           <Link
-//                             href="/events/new-product-planning-summit"
-//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                           >
-//                             NPP 2024
-//                           </Link>
-//                         </div>
-//                       </div>
-
-//                       {/* Webinars Menu */}
-//                       <div className="relative group/custom">
-//                         <Link
-//                           href="/webinars"
-//                           className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                         >
-//                           Webinars
-//                         </Link>
-
-//                         {/* Sub-dropdown for Webinars */}
-//                         <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-//                           {webinars?.map((webinar) => (
-//                             <Link
-//                               key={webinar.id}
-//                               href={`/webinars/${webinar.slug}`}
-//                               className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-//                             >
-//                               {webinar.sub_heading}
-//                             </Link>
-//                           ))}
-//                         </div>
-//                       </div>
-//                     </div>
-//                   )}
-//                 </div>
-
-//                 <div
-//                   className="relative group mb-8 eventsrepsonsivelg"
-//                   onMouseEnter={() => handleMouseEnter("join")}
-//                   onMouseLeave={handleMouseLeave}
-//                 >
-//                   <Link
-//                     href={"/join-viscadia"}
-//                     onClick={() => {
-//                       handleTabClick("Join Viscadia");
-//                       setIsDropdownItemClickedviscadia(false);
-//                     }}
-//                     className={`relative inline-block py-0 text-base ${
-//                       activeTab === "Join Viscadia"
-//                         ? `text-black ${
-//                             isBold ? "font-bold" : "font-normal"
-//                           } after:content-[""] after:absolute after:left-0 after:-bottom-[2px] after:h-[2px] after:w-full after:bg-black`
-//                         : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:-bottom-[2px] group-hover:after:h-[2px] group-hover:after:w-full group-hover:after:bg-black'
-//                     }`}
-//                   >
-//                     Join Viscadia
-//                   </Link>
-
-//                   {activeDropdown === "join" && (
-//                     <div className="absolute tracking-wide top-[40px] left-0 w-max bg-white shadow-xl z-50">
-//                       <Link
-//                         href="/life-at-viscadia"
-//                         onClick={() => setIsDropdownItemClickedviscadia(true)}
-//                         className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                           isDropdownItemClickedviscadia
-//                             ? "text-black font-normal"
-//                             : "text-[#63666A] hover:text-[#BD302B]"
-//                         }`}
-//                       >
-//                         Life at Viscadia
-//                       </Link>
-//                       <Link
-//                         href="/careers"
-//                         onClick={() => setIsDropdownItemClickedviscadia(true)}
-//                         className={`block px-4 py-1 text-sm whitespace-nowrap ${
-//                           isDropdownItemClickedviscadia
-//                             ? "text-black font-normal "
-//                             : "text-[#63666A] hover:text-[#BD302B]"
-//                         }`}
-//                       >
-//                         Careers
-//                       </Link>
-//                     </div>
-//                   )}
-//                 </div>
-//               </div>
-
-//               {isMobileMenuOpen && (
-//                 <div
-//                   className={`xl:hidden bg-white shadow-xl z-50 overflow-hidden ${
-//                     isMobileMenuOpen ? "animate-slideDown" : "animate-slideUp"
-//                   }`}
-//                 >
-//                   <div className="flex flex-col items-start p-4 animate-slideDown">
-//                     <div className="w-full">
-//                       <button
-//                         onClick={() => {
-//                           if (!mobileAboutOpen) {
-//                             setMobileAboutOpen(true);
-//                           } else {
-//                             window.location.href = "/about-us";
-//                           }
-//                           setActiveMenu("about");
-//                         }}
-//                         className={`w-full text-left py-2 text-base ${
-//                           activeMenu === "about"
-//                             ? "text-[#BD302B] font-normal"
-//                             : "text-[#63666A] font-normal"
-//                         } hover:text-[#BD302B']`}
-//                       >
-//                         About Viscadia
-//                       </button>
-
-//                       {mobileAboutOpen && (
-//                         <div className="pl-4">
-//                           <Link
-//                             href="/core-values"
-//                             onClick={() => setActiveMenu("coreValues")}
-//                             className={`block py-1 text-sm ${
-//                               activeMenu === "coreValues"
-//                                 ? "text-[#BD302B]"
-//                                 : "text-[#63666A]"
-//                             } hover:text-[#BD302B]`}
-//                           >
-//                             Our Core Values
-//                           </Link>
-
-//                           <div className="w-full">
-//                             <button
-//                               onClick={() => {
-//                                 if (!mobileSocialOpen) {
-//                                   setMobileSocialOpen(true);
-//                                 } else {
-//                                   window.location.href = "/social-impact"; // redirect if already open
-//                                 }
-//                                 setActiveMenu("socialImpact");
-//                               }}
-//                               className={`w-full text-left py-1 text-sm ${
-//                                 activeMenu === "socialImpact"
-//                                   ? "text-[#BD302B]"
-//                                   : "text-[#63666A]"
-//                               } hover:text-[#BD302B]`}
-//                             >
-//                               Social Impact
-//                             </button>
-
-//                             {mobileSocialOpen && (
-//                               <div className="pl-4">
-//                                 <Link
-//                                   href="/charity-water"
-//                                   onClick={() => setActiveMenu("charityWater")}
-//                                   className={`block py-1 text-sm ${
-//                                     activeMenu === "charityWater"
-//                                       ? "text-[#BD302B]"
-//                                       : "text-[#63666A]"
-//                                   } hover:text-[#BD302B]`}
-//                                 >
-//                                   Charity:water
-//                                 </Link>
-//                                 <Link
-//                                   href="/viscadia-volunteers"
-//                                   onClick={() => setActiveMenu("volunteers")}
-//                                   className={`block py-1 text-sm ${
-//                                     activeMenu === "volunteers"
-//                                       ? "text-[#BD302B]"
-//                                       : "text-[#63666A]"
-//                                   } hover:text-[#BD302B]`}
-//                                 >
-//                                   Viscadia Volunteers
-//                                 </Link>
-//                               </div>
-//                             )}
-//                           </div>
-
-//                           <Link
-//                             href="/news-press-releases"
-//                             onClick={() => setActiveMenu("news")}
-//                             className={`block py-1 text-sm ${
-//                               activeMenu === "news"
-//                                 ? "text-[#BD302B]"
-//                                 : "text-[#63666A]"
-//                             } hover:text-[#BD302B]`}
-//                           >
-//                             Latest News and Press Releases
-//                           </Link>
-//                         </div>
-//                       )}
-//                     </div>
-
-//                     {/* Forecasting Expertise */}
-//                     <div className="w-full">
-//                       <button
-//                         onClick={() => {
-//                           setMobileForecastingOpen(!mobileForecastingOpen);
-//                           setActiveMenu("forecasting");
-//                         }}
-//                         className={`w-full text-left py-2 text-base font-normal ${
-//                           activeMenu === "forecasting"
-//                             ? "text-[#BD302B]"
-//                             : "text-[#63666A]"
-//                         } hover:text-[#BD302B]`}
-//                       >
-//                         Forecasting Expertise
-//                       </button>
-
-//                       {mobileForecastingOpen && (
-//                         <div className="pl-4">
-//                           <div className="w-full">
-//                             <button
-//                               onClick={() => {
-//                                 if (!mobileCustomOpen) {
-//                                   setMobileCustomOpen(true);
-//                                 } else {
-//                                   window.location.href =
-//                                     "/forecasting-solutions";
-//                                 }
-//                                 setActiveMenu("customForecasting");
-//                               }}
-//                               className={`w-full text-left py-1 text-sm ${
-//                                 activeMenu === "customForecasting"
-//                                   ? "text-[#BD302B]"
-//                                   : "text-[#63666A]"
-//                               } hover:text-[#BD302B]`}
-//                             >
-//                               Custom Forecasting Solutions
-//                             </button>
-
-//                             {mobileCustomOpen && (
-//                               <div className="pl-4">
-//                                 <div className="w-full">
-//                                   <button
-//                                     onClick={() => {
-//                                       if (!mobileMarketOpen) {
-//                                         setMobileMarketOpen(true);
-//                                       } else {
-//                                         window.location.href =
-//                                           "/market-research";
-//                                       }
-//                                       setActiveMenu("marketResearch");
-//                                     }}
-//                                     className={`w-full text-left py-1 text-sm ${
-//                                       activeMenu === "marketResearch"
-//                                         ? "text-[#BD302B]"
-//                                         : "text-[#63666A]"
-//                                     } hover:text-[#BD302B']`}
-//                                   >
-//                                     Market Research
-//                                   </button>
-
-//                                   {mobileMarketOpen && (
-//                                     <div className="pl-4">
-//                                       <Link
-//                                         href="/demand-studies"
-//                                         onClick={() =>
-//                                           setActiveMenu("demandStudies")
-//                                         }
-//                                         className={`block py-1 text-sm ${
-//                                           activeMenu === "demandStudies"
-//                                             ? "text-[#BD302B]"
-//                                             : "text-[#63666A]"
-//                                         } hover:text-[#BD302B]`}
-//                                       >
-//                                         Demand Studies
-//                                       </Link>
-//                                     </div>
-//                                   )}
-//                                 </div>
-
-//                                 <Link
-//                                   href="/models-and-platforms"
-//                                   onClick={() => setActiveMenu("models")}
-//                                   className={`block py-1 text-sm ${
-//                                     activeMenu === "models"
-//                                       ? "text-[#BD302B]"
-//                                       : "text-[#63666A]"
-//                                   } hover:text-[#BD302B]`}
-//                                 >
-//                                   Models & Platform
-//                                 </Link>
-//                                 <Link
-//                                   href="/cycle-support"
-//                                   onClick={() => setActiveMenu("cycleSupport")}
-//                                   className={`block py-1 text-sm ${
-//                                     activeMenu === "cycleSupport"
-//                                       ? "text-[#BD302B]"
-//                                       : "text-[#63666A]"
-//                                   } hover:text-[#BD302B]`}
-//                                 >
-//                                   Cycle Support
-//                                 </Link>
-//                               </div>
-//                             )}
-//                           </div>
-
-//                           <Link
-//                             href="/therapeutic-areas"
-//                             onClick={() => setActiveMenu("therapeutic")}
-//                             className={`block py-1 text-sm ${
-//                               activeMenu === "therapeutic"
-//                                 ? "text-[#BD302B]"
-//                                 : "text-[#63666A]"
-//                             } hover:text-[#BD302B]`}
-//                           >
-//                             Forecasting in Therapeutic Areas
-//                           </Link>
-//                           <Link
-//                             href="/who-we-serve"
-//                             onClick={() => setActiveMenu("whoWeServe")}
-//                             className={`block py-1 text-sm ${
-//                               activeMenu === "whoWeServe"
-//                                 ? "text-[#BD302B]"
-//                                 : "text-[#63666A]"
-//                             } hover:text-[#BD302B]`}
-//                           >
-//                             Who We Serve – Clients and Partners
-//                           </Link>
-//                         </div>
-//                       )}
-//                     </div>
-
-//                     {/* Case Studies */}
-//                     <div className="w-full">
-//                       <button
-//                         onClick={() => {
-//                           if (!mobileCaseStudiesOpen) {
-//                             setMobileCaseStudiesOpen(true);
-//                           } else {
-//                             window.location.href = "/case-studies";
-//                           }
-//                           setActiveMenu("caseStudies");
-//                         }}
-//                         className={`w-full text-left py-2 text-base font-normal ${
-//                           activeMenu === "caseStudies"
-//                             ? "text-[#BD302B]"
-//                             : "text-[#63666A]"
-//                         } hover:text-[#BD302B']`}
-//                       >
-//                         Case Studies & White Papers
-//                       </button>
-
-//                       {mobileCaseStudiesOpen && (
-//                         <div className="pl-4">
-//                           <Link
-//                             href="/case-studies"
-//                             onClick={() => setActiveMenu("case")}
-//                             className={`block py-1 text-sm ${
-//                               activeMenu === "case"
-//                                 ? "text-[#BD302B]"
-//                                 : "text-[#63666A]"
-//                             } hover:text-[#BD302B]`}
-//                           >
-//                             Case Studies
-//                           </Link>
-//                           <Link
-//                             href="/case-studies#white-paper"
-//                             onClick={() => setActiveMenu("whitepapers")}
-//                             className={`block py-1 text-sm ${
-//                               activeMenu === "whitepapers"
-//                                 ? "text-[#BD302B]"
-//                                 : "text-[#63666A]"
-//                             } hover:text-[#BD302B]`}
-//                           >
-//                             White Papers
-//                           </Link>
-//                         </div>
-//                       )}
-//                     </div>
-//                     {/* Leadership */}
-//                     <Link
-//                       href="/leadership/"
-//                       onClick={() => setActiveMenu("leadership")}
-//                       className={`py-2 text-base font-normal ${
-//                         activeMenu === "leadership"
-//                           ? "text-[#BD302B]"
-//                           : "text-[#63666A]"
-//                       } hover:text-[#BD302B]`}
-//                     >
-//                       Leadership
-//                     </Link>
-
-//                     {/* Events & Webinars */}
-//                     <div className="w-full">
-//                       <button
-//                         onClick={() => {
-//                           if (!mobileEventsWebinarsOpen) {
-//                             setMobileEventsWebinarsOpen(true);
-//                           } else {
-//                             window.location.href = "/events";
-//                           }
-//                           setActiveMenu("eventsWebinars");
-//                         }}
-//                         className={`w-full text-left py-2 text-base font-normal ${
-//                           activeMenu === "eventsWebinars"
-//                             ? "text-[#BD302B]"
-//                             : "text-[#63666A]"
-//                         } hover:text-[#BD302B']`}
-//                       >
-//                         Events & Webinars
-//                       </button>
-
-//                       {mobileEventsWebinarsOpen && (
-//                         <div className="pl-4">
-//                           {/* Events */}
-//                           <div className="w-full">
-//                             <button
-//                               onClick={() => {
-//                                 setMobileEventsOpen(!mobileEventsOpen);
-//                                 setActiveMenu("events");
-//                               }}
-//                               className={`w-full text-left py-1 text-sm ${
-//                                 activeMenu === "events"
-//                                   ? "text-[#BD302B]"
-//                                   : "text-[#63666A]"
-//                               } hover:text-[#BD302B]`}
-//                             >
-//                               Events
-//                             </button>
-
-//                             {mobileEventsOpen && (
-//                               <div className="pl-4 h-52 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-400 scrollbar-track-gray-100 hover:scrollbar-thumb-gray-500">
-//                                 {events?.map((event) => (
-//                                   <Link
-//                                     key={event.id}
-//                                     href={`/events/${event.slug}`}
-//                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                   >
-//                                     {event.title}
-//                                   </Link>
-//                                 ))}
-//                               </div>
-//                             )}
-//                           </div>
-
-//                           {/* Webinars */}
-//                           <div className="w-full">
-//                             <button
-//                               onClick={() => {
-//                                 if (!mobileWebinarsOpen) {
-//                                   setMobileWebinarsOpen(true);
-//                                 } else {
-//                                   window.location.href = "/webinars";
-//                                 }
-//                                 setActiveMenu("webinars");
-//                               }}
-//                               className={`w-full text-left py-1 text-sm ${
-//                                 activeMenu === "webinars"
-//                                   ? "text-[#BD302B]"
-//                                   : "text-[#63666A]"
-//                               } hover:text-[#BD302B']`}
-//                             >
-//                               Webinars
-//                             </button>
-
-//                             {mobileWebinarsOpen && (
-//                               <div className="pl-4">
-//                                 {webinars?.map((webinar) => (
-//                                   <Link
-//                                     key={webinar.id}
-//                                     href={`/webinars/${webinar.slug}`}
-//                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
-//                                   >
-//                                     {webinar.sub_heading}
-//                                   </Link>
-//                                 ))}
-//                               </div>
-//                             )}
-//                           </div>
-//                         </div>
-//                       )}
-//                     </div>
-
-//                     {/* Join Viscadia */}
-//                     <div className="w-full">
-//                       <button
-//                         onClick={() => {
-//                           if (!mobileJoinOpen) {
-//                             setMobileJoinOpen(true);
-//                           } else {
-//                             window.location.href = "/join-viscadia";
-//                           }
-//                           setActiveMenu("join");
-//                         }}
-//                         className={`w-full text-left py-2 text-base font-normal ${
-//                           activeMenu === "join"
-//                             ? "text-[#BD302B]"
-//                             : "text-[#63666A]"
-//                         } hover:text-[#BD302B]`}
-//                       >
-//                         Join Viscadia
-//                       </button>
-
-//                       {mobileJoinOpen && (
-//                         <div className="pl-4">
-//                           <Link
-//                             href="/life-at-viscadia"
-//                             onClick={() => setActiveMenu("life")}
-//                             className={`block py-1 text-sm ${
-//                               activeMenu === "life"
-//                                 ? "text-[#BD302B]"
-//                                 : "text-[#63666A]"
-//                             } hover:text-[#BD302B]`}
-//                           >
-//                             Life at Viscadia
-//                           </Link>
-//                           <Link
-//                             href="/careers"
-//                             onClick={() => setActiveMenu("careers")}
-//                             className={`block py-1 text-sm ${
-//                               activeMenu === "careers"
-//                                 ? "text-[#BD302B]"
-//                                 : "text-[#63666A]"
-//                             } hover:text-[#BD302B]`}
-//                           >
-//                             Careers
-//                           </Link>
-//                         </div>
-//                       )}
-//                     </div>
-
-//                     {/* Contact Us */}
-//                     <Link href="/contact-us">
-//                       <button className="w-full bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light mt-2">
-//                         Contact Us
-//                       </button>
-//                     </Link>
-//                   </div>
-//                 </div>
-//               )}
-//             </div>
-//           </nav>
-
-//           <style jsx>
-//             {`
-//               @keyframes slideDown {
-//                 from {
-//                   opacity: 0;
-//                   max-height: 0;
-//                   transform: translateY(-20px);
-//                 }
-//                 to {
-//                   opacity: 1;
-//                   max-height: 2000px;
-//                   transform: translateY(0);
-//                 }
-//               }
-
-//               @keyframes slideUp {
-//                 from {
-//                   opacity: 1;
-//                   max-height: 2000px;
-//                   transform: translateY(0);
-//                 }
-//                 to {
-//                   opacity: 0;
-//                   max-height: 0;
-//                   transform: translateY(-20px);
-//                 }
-//               }
-
-//               .animate-slideDown {
-//                 animation: slideDown 1.7s ease-out forwards;
-//               }
-
-//               .animate-slideUp {
-//                 animation: slideUp 1.2s ease-in forwards;
-//               }
-
-//               @media (max-width: 1022px) {
-//                 .flex.flex-wrap {
-//                   display: none;
-//                 }
-//                 .md\\:block.hidden {
-//                   display: none;
-//                 }
-//               }
-//             `}
-//           </style>
-//         </div>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default CommonNavbar;
-
 "use client";
 import Link from "next/link";
 import React, { useState, useEffect } from "react";
@@ -1265,9 +6,6 @@ import axios from "axios";
 const CommonNavbar = () => {
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [activeTab, setActiveTab] = useState("");
-  const [activeForecastingItem, setActiveForecastingItem] = useState("");
-  const [activeDropdownItem, setActiveDropdownItem] = useState("");
-  const [activeCaseStudyItem, setActiveCaseStudyItem] = useState("");
   const [activeMenu, setActiveMenu] = useState("");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
@@ -1281,7 +19,6 @@ const CommonNavbar = () => {
   const [isAnimating, setIsAnimating] = useState(false);
   const [events, setEvents] = useState([]);
   const [webinars, setWebinars] = useState([]);
-  const [activeJoinItem, setActiveJoinItem] = useState("");
   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
     useState(false);
   const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
@@ -1289,8 +26,6 @@ const CommonNavbar = () => {
   const [isDropdownItemClickedviscadia, setIsDropdownItemClickedviscadia] =
     useState(false);
   const [isDropdownItemClicked, setIsDropdownItemClicked] = useState(false);
-
-  const [activeEventItem, setActiveEventItem] = useState("");
   const [
     isDropdownItemClickedforecasting,
     setIsDropdownItemClickedforecasting,
@@ -1334,21 +69,7 @@ const CommonNavbar = () => {
   }, [pathname]);
 
   const handleTabClick = (tabName) => {
-    // Set only the clicked tab as active
     setActiveTab(tabName);
-
-    // Reset all dropdown and submenu states so only one stays active
-    setActiveDropdown(null);
-    setActiveDropdownItem("");
-    setActiveForecastingItem("");
-    setActiveCaseStudyItem("");
-    setActiveEventItem("");
-    setActiveJoinItem("");
-
-    setIsDropdownItemClicked(false);
-    setIsDropdownItemClickedforecasting(false);
-    setIsDropdownItemClickedcasestudy(false);
-    setIsDropdownItemClickedviscadia(false);
   };
 
   const toggleMobileMenu = () => {
@@ -1468,43 +189,42 @@ const CommonNavbar = () => {
                       onMouseLeave={handleMouseLeave}
                     >
                       <Link
-                        href="/about-us"
-                        onClick={() => handleTabClick("About Viscadia")}
-                        className={`active-link relative inline-block py-8 text-base ${
+                        href={"/about-us"}
+                        onClick={() => {
+                          handleTabClick("About Viscadia");
+                          setIsDropdownItemClicked(false);
+                        }}
+                        className={`relative inline-block headevents [word-spacing:1px]  py-8 tracking-normal text-base font-normal ${
                           activeTab === "About Viscadia"
                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                            : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
                         About Viscadia
                       </Link>
 
                       {activeDropdown === "about" && (
-                        <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
+                        <div className="absolute  tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
+                          {/* Core Values */}
                           <Link
                             href="/core-values"
-                            onClick={() => {
-                              setActiveDropdownItem("core-values");
-                              setActiveTab("About Viscadia");
-                            }}
-                            className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeDropdownItem === "core-values"
+                            onClick={() => setIsDropdownItemClicked(true)}
+                            className={`block px-4  py-1 text-sm whitespace-nowrap ${
+                              isDropdownItemClicked
                                 ? "text-black font-normal"
                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
                           >
                             Our Core Values
                           </Link>
-
                           <div className="relative group/social">
                             <Link
                               href="/social-impact"
-                              onClick={() => {
-                                setActiveDropdownItem("social-impact");
-                                setActiveTab("About Viscadia");
-                              }}
+                              onClick={() =>
+                                setIsDropdownItemClickedforecasting(true)
+                              }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeDropdownItem === "social-impact"
+                                isDropdownItemClicked
                                   ? "text-black font-normal"
                                   : "text-[#63666A] font-normal hover:text-[#BD302B]"
                               }`}
@@ -1515,27 +235,20 @@ const CommonNavbar = () => {
                             <div className="absolute top-0 ms-[2px] left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
                               <Link
                                 href="/charity-water"
-                                onClick={() => {
-                                  setActiveDropdownItem("charity-water");
-                                  setActiveTab("About Viscadia");
-                                }}
+                                onClick={() => setIsDropdownItemClicked(true)}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  activeDropdownItem === "charity-water"
+                                  isDropdownItemClicked
                                     ? "text-black font-normal"
                                     : "text-[#63666A] font-normal hover:text-[#BD302B]"
                                 }`}
                               >
                                 Charity:water
                               </Link>
-
                               <Link
                                 href="/viscadia-volunteers"
-                                onClick={() => {
-                                  setActiveDropdownItem("viscadia-volunteers");
-                                  setActiveTab("About Viscadia");
-                                }}
+                                onClick={() => setIsDropdownItemClicked(true)}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  activeDropdownItem === "viscadia-volunteers"
+                                  isDropdownItemClicked
                                     ? "text-black font-normal"
                                     : "text-[#63666A] font-normal hover:text-[#BD302B]"
                                 }`}
@@ -1547,12 +260,9 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/news-press-releases"
-                            onClick={() => {
-                              setActiveDropdownItem("news-press");
-                              setActiveTab("About Viscadia");
-                            }}
+                            onClick={() => setIsDropdownItemClicked(true)}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeDropdownItem === "news-press"
+                              isDropdownItemClicked
                                 ? "text-black font-normal"
                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
@@ -1572,13 +282,12 @@ const CommonNavbar = () => {
                         href={"/expertise"}
                         onClick={() => {
                           handleTabClick("Forecasting Expertise");
-                          setActiveForecastingItem("");
+                          setIsDropdownItemClickedforecasting(false);
                         }}
-                        className={`relative inline-block [word-spacing:1px] py-8 text-base font-normal ${
-                          activeTab === "Forecasting Expertise" ||
-                          activeForecastingItem !== ""
-                            ? 'text-black font-bold after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                            : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                        className={`relative  inline-block [word-spacing:1px] py-8 text-base font-normal ${
+                          activeTab === "Forecasting Expertise"
+                            ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
                         Forecasting Expertise
@@ -1589,16 +298,12 @@ const CommonNavbar = () => {
                           <div className="relative group/custom">
                             <Link
                               href="/forecasting-solutions"
-                              onClick={() => {
-                                setActiveForecastingItem(
-                                  "forecasting-solutions"
-                                );
-                                setActiveTab("Forecasting Expertise");
-                              }}
+                              onClick={() =>
+                                setIsDropdownItemClickedforecasting(false)
+                              }
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeForecastingItem ===
-                                "forecasting-solutions"
-                                  ? "text-black font-normal"
+                                isDropdownItemClickedforecasting
+                                  ? "text-black font-light"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
                             >
@@ -1609,13 +314,12 @@ const CommonNavbar = () => {
                               <div className="relative group/market">
                                 <Link
                                   href="/market-research"
-                                  onClick={() => {
-                                    setActiveForecastingItem("market-research");
-                                    setActiveTab("Forecasting Expertise");
-                                  }}
+                                  onClick={() =>
+                                    setIsDropdownItemClickedforecasting(true)
+                                  }
                                   className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                    activeForecastingItem === "market-research"
-                                      ? "text-black font-normal"
+                                    isDropdownItemClickedforecasting
+                                      ? "text-black font-light"
                                       : "text-[#63666A] hover:text-[#BD302B]"
                                   }`}
                                 >
@@ -1625,15 +329,12 @@ const CommonNavbar = () => {
                                 <div className="absolute top-0 ms-[2px] left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
                                   <Link
                                     href="/demand-studies"
-                                    onClick={() => {
-                                      setActiveForecastingItem(
-                                        "demand-studies"
-                                      );
-                                      setActiveTab("Forecasting Expertise");
-                                    }}
+                                    onClick={() =>
+                                      setIsDropdownItemClickedforecasting(true)
+                                    }
                                     className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                      activeForecastingItem === "demand-studies"
-                                        ? "text-black font-normal"
+                                      isDropdownItemClickedforecasting
+                                        ? "text-black font-light"
                                         : "text-[#63666A] hover:text-[#BD302B]"
                                     }`}
                                   >
@@ -1644,31 +345,25 @@ const CommonNavbar = () => {
 
                               <Link
                                 href="/models-and-platforms"
-                                onClick={() => {
-                                  setActiveForecastingItem(
-                                    "models-and-platforms"
-                                  );
-                                  setActiveTab("Forecasting Expertise");
-                                }}
+                                onClick={() =>
+                                  setIsDropdownItemClickedforecasting(true)
+                                }
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  activeForecastingItem ===
-                                  "models-and-platforms"
-                                    ? "text-black font-normal"
+                                  isDropdownItemClickedforecasting
+                                    ? "text-black font-light"
                                     : "text-[#63666A] hover:text-[#BD302B]"
                                 }`}
                               >
                                 Models & Platform
                               </Link>
-
                               <Link
                                 href="/cycle-support"
-                                onClick={() => {
-                                  setActiveForecastingItem("cycle-support");
-                                  setActiveTab("Forecasting Expertise");
-                                }}
+                                onClick={() =>
+                                  setIsDropdownItemClickedforecasting(true)
+                                }
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  activeForecastingItem === "cycle-support"
-                                    ? "text-black normal"
+                                  isDropdownItemClickedforecasting
+                                    ? "text-black font-light"
                                     : "text-[#63666A] hover:text-[#BD302B]"
                                 }`}
                               >
@@ -1679,28 +374,25 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/therapeutic-areas"
-                            onClick={() => {
-                              setActiveForecastingItem("therapeutic-areas");
-                              setActiveTab("Forecasting Expertise");
-                            }}
+                            onClick={() =>
+                              setIsDropdownItemClickedforecasting(true)
+                            }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeForecastingItem === "therapeutic-areas"
-                                ? "text-black font-normal"
+                              isDropdownItemClickedforecasting
+                                ? "text-black font-light"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Forecasting in Therapeutic Areas
                           </Link>
-
                           <Link
                             href="/who-we-serve"
-                            onClick={() => {
-                              setActiveForecastingItem("who-we-serve");
-                              setActiveTab("Forecasting Expertise");
-                            }}
+                            onClick={() =>
+                              setIsDropdownItemClickedforecasting(true)
+                            }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeForecastingItem === "who-we-serve"
-                                ? "text-black font-normal"
+                              isDropdownItemClickedforecasting
+                                ? "text-black font-light"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -1719,13 +411,12 @@ const CommonNavbar = () => {
                         <span
                           onClick={() => {
                             handleTabClick("Case Studies & White Papers");
-                            setActiveCaseStudyItem("");
+                            setIsDropdownItemClickedcasestudy(false);
                           }}
                           className={`relative [word-spacing:1px] inline-block py-8 text-base font-normal ${
-                            activeTab === "Case Studies & White Papers" ||
-                            activeCaseStudyItem !== ""
-                              ? 'text-black font-bold after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                              : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                            activeTab === "Case Studies & White Papers"
+                              ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                              : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                           }`}
                         >
                           Case Studies & White Papers
@@ -1736,28 +427,25 @@ const CommonNavbar = () => {
                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/case-studies#case-study"
-                            onClick={() => {
-                              setActiveCaseStudyItem("case-study");
-                              setActiveTab("Case Studies & White Papers");
-                            }}
+                            onClick={() =>
+                              setIsDropdownItemClickedcasestudy(true)
+                            }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeCaseStudyItem === "case-study"
-                                ? "text-black font-normal"
+                              isDropdownItemClickedcasestudy
+                                ? "text-black font-light"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Case Studies
                           </Link>
-
                           <Link
                             href="/case-studies#white-paper"
-                            onClick={() => {
-                              setActiveCaseStudyItem("white-paper");
-                              setActiveTab("Case Studies & White Papers");
-                            }}
+                            onClick={() =>
+                              setIsDropdownItemClickedcasestudy(true)
+                            }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeCaseStudyItem === "white-paper"
-                                ? "text-black font-normal"
+                              isDropdownItemClickedcasestudy
+                                ? "text-black font-light"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -1766,7 +454,6 @@ const CommonNavbar = () => {
                         </div>
                       )}
                     </div>
-
                     {/* Leadership */}
                     <div
                       className="relative group"
@@ -1793,89 +480,50 @@ const CommonNavbar = () => {
                     >
                       <span
                         onClick={() => handleTabClick("Events & Webinars")}
-                        className={`relative [word-spacing:1px] font-normal inline-block py-8 text-base ${
-                          activeTab === "Events & Webinars" ||
-                          activeEventItem !== ""
-                            ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                        className={`relative [word-spacing:1px] cursor-pointer inline-block py-8 text-base ${
+                          activeTab === "Events & Webinars"
+                            ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
                         Events & Webinars
                       </span>
-
                       {activeDropdown === "events" && (
                         <div className="absolute cursor-pointer tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
-                          {/* --- Events --- */}
                           <div className="relative group/custom">
                             <Link
                               href="/events"
-                              onClick={() => {
-                                setActiveEventItem("events");
-                                setActiveTab("Events & Webinars");
-                              }}
-                              className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeEventItem === "events"
-                                  ? "text-black font-normal"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Events
                             </Link>
-
                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                               {events?.map((event) => (
                                 <Link
                                   key={event.id}
                                   href={`/events/${event.slug}`}
-                                  onClick={() => {
-                                    setActiveEventItem(event.slug);
-                                    setActiveTab("Events & Webinars");
-                                  }}
-                                  className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                    activeEventItem === event.slug
-                                      ? "text-black font-normal"
-                                      : "text-[#63666A] hover:text-[#BD302B]"
-                                  }`}
+                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   {event.title}
                                 </Link>
                               ))}
                             </div>
                           </div>
-
-                          {/* --- Webinars --- */}
                           <div className="relative z-[9999] group/custom">
                             <Link
                               href="/webinars"
-                              onClick={() => {
-                                setActiveEventItem("webinars");
-                                setActiveTab("Events & Webinars");
-                              }}
-                              className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                activeEventItem === "webinars"
-                                  ? "text-black font-normal"
-                                  : "text-[#63666A] hover:text-[#BD302B]"
-                              }`}
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                             >
                               Webinars
                             </Link>
-
-                            <div className="absolute top-0 left-full capitalize ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                            <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                               {webinars?.map((webinar) => (
                                 <Link
                                   key={webinar.id}
                                   href={`/webinars/${webinar.slug}`}
-                                  onClick={() => {
-                                    setActiveEventItem(webinar.slug);
-                                    setActiveTab("Events & Webinars");
-                                  }}
-                                  className={`block px-4 py-1 text-sm whitespace-nowrap capitalize ${
-                                    activeEventItem === webinar.slug
-                                      ? "text-black font-normal"
-                                      : "text-[#63666A] hover:text-[#BD302B]"
-                                  }`}
+                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                                 >
-                                  {webinar.slug.replace(/-/g, " ")}
+                                  {webinar.sub_heading}
                                 </Link>
                               ))}
                             </div>
@@ -1883,7 +531,6 @@ const CommonNavbar = () => {
                         </div>
                       )}
                     </div>
-
                     <div
                       className="relative group eventsrepsonsive"
                       onMouseEnter={() => handleMouseEnter("join")}
@@ -1893,11 +540,13 @@ const CommonNavbar = () => {
                         href={"/join-viscadia"}
                         onClick={() => {
                           handleTabClick("Join Viscadia");
-                          setActiveJoinItem("");
+                          setIsDropdownItemClickedviscadia(false);
                         }}
                         className={`relative [word-spacing:1px] inline-block py-8 text-base ${
-                          activeTab === "Join Viscadia" || activeJoinItem !== ""
-                            ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                          activeTab === "Join Viscadia"
+                            ? `text-black ${
+                                isBold ? "font-bold" : "font-normal"
+                              } after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black`
                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
@@ -1908,28 +557,25 @@ const CommonNavbar = () => {
                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/life-at-viscadia"
-                            onClick={() => {
-                              setActiveJoinItem("life-at-viscadia");
-                              setActiveTab("Join Viscadia");
-                            }}
+                            onClick={() =>
+                              setIsDropdownItemClickedviscadia(true)
+                            }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeJoinItem === "life-at-viscadia"
+                              isDropdownItemClickedviscadia
                                 ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Life at Viscadia
                           </Link>
-
                           <Link
                             href="/careers"
-                            onClick={() => {
-                              setActiveJoinItem("careers");
-                              setActiveTab("Join Viscadia");
-                            }}
+                            onClick={() =>
+                              setIsDropdownItemClickedviscadia(true)
+                            }
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              activeJoinItem === "careers"
-                                ? "text-black font-normal"
+                              isDropdownItemClickedviscadia
+                                ? "text-black font-normal "
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -1940,18 +586,8 @@ const CommonNavbar = () => {
                     </div>
                   </div>
 
-                  <Link
-                    href="/contact-us"
-                    className="contactus"
-                    onClick={() => handleTabClick("Contact Us")}
-                  >
-                    <button
-                      className={`cursor-pointer border px-3 xl:px-5 py-[5.5px] text-base transition-all duration-200 ${
-                        activeTab === "Contact Us"
-                          ? "bg-[#BD302B] text-white border-[#BD302B] font-bold" // Active look
-                          : "bg-white text-[#BD302B] border-[#BD302B] hover:text-white hover:bg-[#BD302B] font-light"
-                      }`}
-                    >
+                  <Link href="/contact-us" className="contactus ">
+                    <button className="cursor-pointer bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-3 xl:px-5 py-[5.5px] text-base font-light">
                       Contact Us
                     </button>
                   </Link>
@@ -2153,10 +789,7 @@ const CommonNavbar = () => {
                         <div className="pl-4">
                           <Link
                             href="/core-values"
-                            onClick={() => {
-                              setActiveMenu("coreValues");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            onClick={() => setActiveMenu("coreValues")}
                             className={`block py-1 text-sm ${
                               activeMenu === "coreValues"
                                 ? "text-[#BD302B]"
@@ -2189,10 +822,7 @@ const CommonNavbar = () => {
                               <div className="pl-4">
                                 <Link
                                   href="/charity-water"
-                                  onClick={() => {
-                                    setActiveMenu("charityWater");
-                                    setIsMobileMenuOpen(false);
-                                  }}
+                                  onClick={() => setActiveMenu("charityWater")}
                                   className={`block py-1 text-sm ${
                                     activeMenu === "charityWater"
                                       ? "text-[#BD302B]"
@@ -2203,10 +833,7 @@ const CommonNavbar = () => {
                                 </Link>
                                 <Link
                                   href="/viscadia-volunteers"
-                                  onClick={() => {
-                                    setActiveMenu("volunteers");
-                                    setIsMobileMenuOpen(false);
-                                  }}
+                                  onClick={() => setActiveMenu("volunteers")}
                                   className={`block py-1 text-sm ${
                                     activeMenu === "volunteers"
                                       ? "text-[#BD302B]"
@@ -2221,10 +848,7 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/news-press-releases"
-                            onClick={() => {
-                              setActiveMenu("news");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            onClick={() => setActiveMenu("news")}
                             className={`block py-1 text-sm ${
                               activeMenu === "news"
                                 ? "text-[#BD302B]"
@@ -2241,11 +865,7 @@ const CommonNavbar = () => {
                     <div className="w-full">
                       <button
                         onClick={() => {
-                          if (!mobileForecastingOpen) {
-                            setMobileForecastingOpen(true); // dropdown khol do
-                          } else {
-                            window.location.href = "/expertise"; // agar already open hai to redirect karo
-                          }
+                          setMobileForecastingOpen(!mobileForecastingOpen);
                           setActiveMenu("forecasting");
                         }}
                         className={`w-full text-left py-2 text-base font-normal ${
@@ -2322,10 +942,7 @@ const CommonNavbar = () => {
 
                                 <Link
                                   href="/models-and-platforms"
-                                  onClick={() => {
-                                    setActiveMenu("models");
-                                    setIsMobileMenuOpen(false);
-                                  }}
+                                  onClick={() => setActiveMenu("models")}
                                   className={`block py-1 text-sm ${
                                     activeMenu === "models"
                                       ? "text-[#BD302B]"
@@ -2336,10 +953,7 @@ const CommonNavbar = () => {
                                 </Link>
                                 <Link
                                   href="/cycle-support"
-                                  onClick={() => {
-                                    setActiveMenu("cycleSupport");
-                                    setIsMobileMenuOpen(false);
-                                  }}
+                                  onClick={() => setActiveMenu("cycleSupport")}
                                   className={`block py-1 text-sm ${
                                     activeMenu === "cycleSupport"
                                       ? "text-[#BD302B]"
@@ -2354,10 +968,7 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/therapeutic-areas"
-                            onClick={() => {
-                              setActiveMenu("therapeutic");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            onClick={() => setActiveMenu("therapeutic")}
                             className={`block py-1 text-sm ${
                               activeMenu === "therapeutic"
                                 ? "text-[#BD302B]"
@@ -2368,10 +979,7 @@ const CommonNavbar = () => {
                           </Link>
                           <Link
                             href="/who-we-serve"
-                            onClick={() => {
-                              setActiveMenu("whoWeServe");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            onClick={() => setActiveMenu("whoWeServe")}
                             className={`block py-1 text-sm ${
                               activeMenu === "whoWeServe"
                                 ? "text-[#BD302B]"
@@ -2408,10 +1016,7 @@ const CommonNavbar = () => {
                         <div className="pl-4">
                           <Link
                             href="/case-studies"
-                            onClick={() => {
-                              setActiveMenu("case");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            onClick={() => setActiveMenu("case")}
                             className={`block py-1 text-sm ${
                               activeMenu === "case"
                                 ? "text-[#BD302B]"
@@ -2422,10 +1027,7 @@ const CommonNavbar = () => {
                           </Link>
                           <Link
                             href="/case-studies#white-paper"
-                            onClick={() => {
-                              setActiveMenu("whitepapers");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            onClick={() => setActiveMenu("whitepapers")}
                             className={`block py-1 text-sm ${
                               activeMenu === "whitepapers"
                                 ? "text-[#BD302B]"
@@ -2440,10 +1042,7 @@ const CommonNavbar = () => {
                     {/* Leadership */}
                     <Link
                       href="/leadership/"
-                      onClick={() => {
-                        setActiveMenu("leadership");
-                        setIsMobileMenuOpen(false);
-                      }}
+                      onClick={() => setActiveMenu("leadership")}
                       className={`py-2 text-base font-normal ${
                         activeMenu === "leadership"
                           ? "text-[#BD302B]"
@@ -2479,11 +1078,7 @@ const CommonNavbar = () => {
                           <div className="w-full">
                             <button
                               onClick={() => {
-                                if (!mobileEventsOpen) {
-                                  setMobileEventsOpen(true); // dropdown khol do
-                                } else {
-                                  window.location.href = "/events"; // agar already open hai to redirect karo
-                                }
+                                setMobileEventsOpen(!mobileEventsOpen);
                                 setActiveMenu("events");
                               }}
                               className={`w-full text-left py-1 text-sm ${
@@ -2501,7 +1096,6 @@ const CommonNavbar = () => {
                                   <Link
                                     key={event.id}
                                     href={`/events/${event.slug}`}
-                                    onClick={() => setIsMobileMenuOpen(false)}
                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                   >
                                     {event.title}
@@ -2537,7 +1131,6 @@ const CommonNavbar = () => {
                                   <Link
                                     key={webinar.id}
                                     href={`/webinars/${webinar.slug}`}
-                                    onClick={() => setIsMobileMenuOpen(false)}
                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                   >
                                     {webinar.sub_heading}
@@ -2574,10 +1167,7 @@ const CommonNavbar = () => {
                         <div className="pl-4">
                           <Link
                             href="/life-at-viscadia"
-                            onClick={() => {
-                              setActiveMenu("life");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            onClick={() => setActiveMenu("life")}
                             className={`block py-1 text-sm ${
                               activeMenu === "life"
                                 ? "text-[#BD302B]"
@@ -2588,10 +1178,7 @@ const CommonNavbar = () => {
                           </Link>
                           <Link
                             href="/careers"
-                            onClick={() => {
-                              setActiveMenu("careers");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            onClick={() => setActiveMenu("careers")}
                             className={`block py-1 text-sm ${
                               activeMenu === "careers"
                                 ? "text-[#BD302B]"
@@ -2605,10 +1192,7 @@ const CommonNavbar = () => {
                     </div>
 
                     {/* Contact Us */}
-                    <Link
-                      href="/contact-us"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
+                    <Link href="/contact-us">
                       <button className="w-full bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light mt-2">
                         Contact Us
                       </button>
@@ -2672,3 +1256,1456 @@ const CommonNavbar = () => {
 };
 
 export default CommonNavbar;
+
+// "use client";
+// import Link from "next/link";
+// import React, { useState, useEffect } from "react";
+// import { usePathname } from "next/navigation";
+// import axios from "axios";
+// const CommonNavbar = () => {
+//   const [activeDropdown, setActiveDropdown] = useState(null);
+//   const [activeTab, setActiveTab] = useState("");
+//   const [activeForecastingItem, setActiveForecastingItem] = useState("");
+//   const [activeDropdownItem, setActiveDropdownItem] = useState("");
+//   const [activeCaseStudyItem, setActiveCaseStudyItem] = useState("");
+//   const [activeMenu, setActiveMenu] = useState("");
+//   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+//   const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
+//   const [mobileSocialOpen, setMobileSocialOpen] = useState(false);
+//   const [mobileForecastingOpen, setMobileForecastingOpen] = useState(false);
+//   const [mobileCustomOpen, setMobileCustomOpen] = useState(false);
+//   const [mobileMarketOpen, setMobileMarketOpen] = useState(false);
+//   const [mobileCaseStudiesOpen, setMobileCaseStudiesOpen] = useState(false);
+//   const [isBold, setIsBold] = useState(false);
+//   const [isOpen, setIsOpen] = useState(false);
+//   const [isAnimating, setIsAnimating] = useState(false);
+//   const [events, setEvents] = useState([]);
+//   const [webinars, setWebinars] = useState([]);
+//   const [activeJoinItem, setActiveJoinItem] = useState("");
+//   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
+//     useState(false);
+//   const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
+//     useState(false);
+//   const [isDropdownItemClickedviscadia, setIsDropdownItemClickedviscadia] =
+//     useState(false);
+//   const [isDropdownItemClicked, setIsDropdownItemClicked] = useState(false);
+
+//   const [activeEventItem, setActiveEventItem] = useState("");
+//   const [
+//     isDropdownItemClickedforecasting,
+//     setIsDropdownItemClickedforecasting,
+//   ] = useState(false);
+//   const [isSocialImpact, setIsSocialImpact] = useState(false);
+//   const [mobileEventsOpen, setMobileEventsOpen] = useState(false);
+//   const [mobileWebinarsOpen, setMobileWebinarsOpen] = useState(false);
+//   const [mobileJoinOpen, setMobileJoinOpen] = useState(false);
+
+//   const pathname = usePathname();
+
+//   const handleMouseEnter = (dropdown) => {
+//     setActiveDropdown(dropdown);
+//   };
+
+//   const handleMouseLeave = () => {
+//     setActiveDropdown(null);
+//   };
+//   useEffect(() => {
+//     if (pathname === "/expertise") {
+//       setActiveTab("Forecasting Expertise");
+//       setIsDropdownItemClickedforecasting(false);
+//     } else if (pathname === "/case-studies") {
+//       setActiveTab("Case Studies & White Papers");
+//       setIsDropdownItemClickedcasestudy(false);
+//     } else if (pathname === "/about-us") {
+//       setActiveTab("About Viscadia");
+//       setIsDropdownItemClickedcasestudy(false);
+//     } else if (pathname === "/leadership") {
+//       setActiveTab("Leadership");
+//       setIsDropdownItemClickedcasestudy(false);
+//     } else if (pathname === "/life-at-viscadia") {
+//       setActiveTab("Join Viscadia");
+//       setIsDropdownItemClickedviscadia(false);
+//       setIsDropdownItemClickedcasestudy(false);
+//     } else {
+//       setActiveTab("");
+//       setIsDropdownItemClickedforecasting(false);
+//       setIsDropdownItemClickedcasestudy(false);
+//     }
+//   }, [pathname]);
+//   const handleTabClick = (tabName) => {
+//     setActiveTab(tabName);
+
+//     // Reset all other dropdowns and submenu states
+//     setActiveDropdown(null);
+//     setActiveDropdownItem("");
+//     setActiveForecastingItem("");
+//     setActiveCaseStudyItem("");
+//     setActiveEventItem("");
+//     setActiveJoinItem("");
+
+//     // Reset all "clicked" flags
+//     setIsDropdownItemClicked(false);
+//     setIsDropdownItemClickedforecasting(false);
+//     setIsDropdownItemClickedcasestudy(false);
+//     setIsDropdownItemClickedviscadia(false);
+//   };
+
+//   const toggleMobileMenu = () => {
+//     setIsMobileMenuOpen(!isMobileMenuOpen);
+//   };
+
+//   const eventsItems = [
+//     "Events",
+//     "INTELLUS INSTITUTE 2025",
+//     "FPW 2025",
+//     "BIO 2025",
+//     "PMSA USA 2025",
+//     "PMRC EU 2025",
+//     "INTELLUS SUMMIT 2025",
+//     "PMRC USA 2025",
+//     "NPP 2024",
+//   ];
+//   const webinarsItems = [
+//     "Webinars",
+//     "Unpacking Vaccine Forecasting",
+//     "EU Pharma and MedTech Forecasts",
+//     "Global MedTech Forecasts",
+//     "Cervical Cancer Forecasts",
+//     "Early-Stage Risk Forecasts",
+//     "Begin With The End",
+//     "Estimating Bolus Patients",
+//     "Breast Cancer Forecasting",
+//   ];
+
+//   useEffect(() => {
+//     const fetchEvents = async () => {
+//       try {
+//         const res = await axios.get("https://api.viscadia.com/api/v1/events");
+//         if (res.data?.success) {
+//           setEvents(res.data.data);
+//         }
+//       } catch (error) {
+//         console.error("Error fetching events:", error);
+//       }
+//     };
+//     fetchEvents();
+//   }, []);
+//   useEffect(() => {
+//     if (
+//       pathname === "/about-us" ||
+//       pathname === "/core-values" ||
+//       pathname === "/social-impact" ||
+//       pathname === "/charity-water" ||
+//       pathname === "/viscadia-volunteers" ||
+//       pathname === "/news-press-releases"
+//     ) {
+//       setActiveTab("About Viscadia");
+//     } else if (
+//       pathname === "/expertise" ||
+//       pathname === "/forecasting-solutions" ||
+//       pathname === "/market-research" ||
+//       pathname === "/demand-studies" ||
+//       pathname === "/models-and-platforms" ||
+//       pathname === "/cycle-support" ||
+//       pathname === "/therapeutic-areas" ||
+//       pathname === "/who-we-serve"
+//     ) {
+//       setActiveTab("Forecasting Expertise");
+//     } else if (
+//       pathname === "/case-studies" ||
+//       pathname === "/case-studies#case-study" ||
+//       pathname === "/case-studies#white-paper"
+//     ) {
+//       setActiveTab("Case Studies & White Papers");
+//     } else if (
+//       pathname === "/life-at-viscadia" ||
+//       pathname === "/careers" ||
+//       pathname === "/join-viscadia"
+//     ) {
+//       setActiveTab("Join Viscadia");
+//     } else if (pathname === "/leadership") {
+//       setActiveTab("Leadership");
+//     } else if (
+//       pathname === "/events" ||
+//       pathname.startsWith("/events/") ||
+//       pathname === "/webinars" ||
+//       pathname.startsWith("/webinars/")
+//     ) {
+//       setActiveTab("Events & Webinars");
+//     } else {
+//       setActiveTab("");
+//     }
+//   }, [pathname]);
+
+//   useEffect(() => {
+//     const fetchWebinars = async () => {
+//       try {
+//         const res = await axios.get("https://api.viscadia.com/api/v1/webinar");
+//         if (res.data?.success) {
+//           setWebinars(res.data.data);
+//         }
+//       } catch (error) {
+//         console.error("Error fetching webinars:", error);
+//       }
+//     };
+//     fetchWebinars();
+//   }, []);
+//   return (
+//     <div className="fixed sm:h-[86px] sm:pt-0 pt-1 top-0 left-0 right-0 bg-white z-50">
+//       <div className="container max-w-[1600px] mx-auto navbarmain items-center justify-center">
+//         <div className="relative ">
+//           <nav className="navbarsight relative  z-50 ">
+//             <div className="mx-auto">
+//               <div className="flex justify-between mx-auto cursor-pointer items-center">
+//                 <div className="flex items-center">
+//                   <Link href={"/"}>
+//                     <img
+//                       src="/commonnavbar/Viscadia_logo_with-tagline_red-gray_PANTONE.svg"
+//                       className="logonavbar cursor-pointer "
+//                       alt="Flowbite Logo"
+//                     />
+//                   </Link>
+//                 </div>
+//                 {/* Mobile menu button */}
+//                 <button
+//                   onClick={toggleMobileMenu}
+//                   className="p-1 hamburger bg-[#f2f2f2]"
+//                 >
+//                   {isMobileMenuOpen ? (
+//                     <svg
+//                       className="w-6 h-6 text-gray-600"
+//                       fill="none"
+//                       stroke="currentColor"
+//                       viewBox="0 0 24 24"
+//                       xmlns="http://www.w3.org/2000/svg"
+//                     >
+//                       <path
+//                         strokeLinecap="round"
+//                         strokeLinejoin="round"
+//                         strokeWidth={2}
+//                         d="M6 18L18 6M6 6l12 12"
+//                       />
+//                     </svg>
+//                   ) : (
+//                     <svg
+//                       className="w-6 h-6 text-gray-600"
+//                       fill="none"
+//                       stroke="currentColor"
+//                       viewBox="0 0 24 24"
+//                       xmlns="http://www.w3.org/2000/svg"
+//                     >
+//                       <path
+//                         strokeLinecap="round"
+//                         strokeLinejoin="round"
+//                         strokeWidth={2}
+//                         d="M4 6h16M4 12h16M4 18h16"
+//                       />
+//                     </svg>
+//                   )}
+//                 </button>
+
+//                 {/* Desktop Menu */}
+//                 <div className="desktophead mx-auto flex items-center ">
+//                   <div className="desktopmenu ml-6 mx-auto flex items-center">
+//                     <div
+//                       className="relative group"
+//                       onMouseEnter={() => handleMouseEnter("about")}
+//                       onMouseLeave={handleMouseLeave}
+//                     >
+//                       {/* MAIN TAB */}
+//                       <Link
+//                         href="/about-us"
+//                         onClick={() => handleTabClick("About Viscadia")}
+//                         className={`relative inline-block py-8 text-base ${
+//                           activeTab === "About Viscadia"
+//                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+//                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:w-full group-hover:after:bg-black'
+//                         }`}
+//                       >
+//                         About Viscadia
+//                       </Link>
+
+//                       {/* DROPDOWN */}
+//                       {activeDropdown === "about" && (
+//                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
+//                           {/* Core Values */}
+//                           <Link
+//                             href="/core-values"
+//                             onClick={() => {
+//                               setActiveDropdownItem("core-values");
+//                               setActiveTab("About Viscadia"); // ✅ Keeps parent active
+//                             }}
+//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                               activeDropdownItem === "core-values"
+//                                 ? "text-black font-normal"
+//                                 : "text-[#63666A] hover:text-[#BD302B]"
+//                             }`}
+//                           >
+//                             Our Core Values
+//                           </Link>
+
+//                           {/* Social Impact (has sub-menu) */}
+//                           <div className="relative group/social">
+//                             <Link
+//                               href="/social-impact"
+//                               onClick={() => {
+//                                 setActiveDropdownItem("social-impact");
+//                                 setActiveTab("About Viscadia"); // ✅ Keeps parent active
+//                               }}
+//                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                 activeDropdownItem === "social-impact"
+//                                   ? "text-black font-normal"
+//                                   : "text-[#63666A] hover:text-[#BD302B]"
+//                               }`}
+//                             >
+//                               Social Impact
+//                             </Link>
+
+//                             {/* Nested dropdown */}
+//                             <div className="absolute top-0 left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
+//                               <Link
+//                                 href="/charity-water"
+//                                 onClick={() => {
+//                                   setActiveDropdownItem("charity-water");
+//                                   setActiveTab("About Viscadia"); // ✅ Keeps parent active
+//                                 }}
+//                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                   activeDropdownItem === "charity-water"
+//                                     ? "text-black font-normal"
+//                                     : "text-[#63666A] hover:text-[#BD302B]"
+//                                 }`}
+//                               >
+//                                 Charity:water
+//                               </Link>
+
+//                               <Link
+//                                 href="/viscadia-volunteers"
+//                                 onClick={() => {
+//                                   setActiveDropdownItem("viscadia-volunteers");
+//                                   setActiveTab("About Viscadia"); // ✅ Keeps parent active
+//                                 }}
+//                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                   activeDropdownItem === "viscadia-volunteers"
+//                                     ? "text-black font-normal"
+//                                     : "text-[#63666A] hover:text-[#BD302B]"
+//                                 }`}
+//                               >
+//                                 Viscadia Volunteers
+//                               </Link>
+//                             </div>
+//                           </div>
+
+//                           {/* Latest News */}
+//                           <Link
+//                             href="/news-press-releases"
+//                             onClick={() => {
+//                               setActiveDropdownItem("news-press");
+//                               setActiveTab("About Viscadia"); // ✅ Keeps parent active
+//                             }}
+//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                               activeDropdownItem === "news-press"
+//                                 ? "text-black font-normal"
+//                                 : "text-[#63666A] hover:text-[#BD302B]"
+//                             }`}
+//                           >
+//                             Latest News and Press Releases
+//                           </Link>
+//                         </div>
+//                       )}
+//                     </div>
+
+//                     <div
+//                       className="relative group"
+//                       onMouseEnter={() => handleMouseEnter("forecasting")}
+//                       onMouseLeave={handleMouseLeave}
+//                     >
+//                       <Link
+//                         href="/expertise"
+//                         onClick={() => handleTabClick("Forecasting Expertise")}
+//                         className={`relative inline-block py-8 text-base ${
+//                           activeTab === "Forecasting Expertise"
+//                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+//                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:w-full group-hover:after:bg-black'
+//                         }`}
+//                       >
+//                         Forecasting Expertise
+//                       </Link>
+
+//                       {activeDropdown === "forecasting" && (
+//                         <div className="absolute tracking-wide top-[72px] left-0 w-max bg-white shadow-xl z-50">
+//                           <div className="relative group/custom">
+//                             <Link
+//                               href="/forecasting-solutions"
+//                               onClick={() => {
+//                                 setActiveForecastingItem(
+//                                   "forecasting-solutions"
+//                                 );
+//                                 setActiveTab("Forecasting Expertise");
+//                               }}
+//                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                 activeForecastingItem ===
+//                                 "forecasting-solutions"
+//                                   ? "text-black font-normal"
+//                                   : "text-[#63666A] hover:text-[#BD302B]"
+//                               }`}
+//                             >
+//                               Custom Forecasting Solutions
+//                             </Link>
+
+//                             <div className="absolute top-0 ms-[2px] left-full hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+//                               <div className="relative group/market">
+//                                 <Link
+//                                   href="/market-research"
+//                                   onClick={() => {
+//                                     setActiveForecastingItem("market-research");
+//                                     setActiveTab("Forecasting Expertise");
+//                                   }}
+//                                   className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                     activeForecastingItem === "market-research"
+//                                       ? "text-black font-normal"
+//                                       : "text-[#63666A] hover:text-[#BD302B]"
+//                                   }`}
+//                                 >
+//                                   Market Research
+//                                 </Link>
+
+//                                 <div className="absolute top-0 ms-[2px] left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
+//                                   <Link
+//                                     href="/demand-studies"
+//                                     onClick={() => {
+//                                       setActiveForecastingItem(
+//                                         "demand-studies"
+//                                       );
+//                                       setActiveTab("Forecasting Expertise");
+//                                     }}
+//                                     className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                       activeForecastingItem === "demand-studies"
+//                                         ? "text-black font-normal"
+//                                         : "text-[#63666A] hover:text-[#BD302B]"
+//                                     }`}
+//                                   >
+//                                     Demand Studies
+//                                   </Link>
+//                                 </div>
+//                               </div>
+
+//                               <Link
+//                                 href="/models-and-platforms"
+//                                 onClick={() => {
+//                                   setActiveForecastingItem(
+//                                     "models-and-platforms"
+//                                   );
+//                                   setActiveTab("Forecasting Expertise");
+//                                 }}
+//                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                   activeForecastingItem ===
+//                                   "models-and-platforms"
+//                                     ? "text-black font-normal"
+//                                     : "text-[#63666A] hover:text-[#BD302B]"
+//                                 }`}
+//                               >
+//                                 Models & Platform
+//                               </Link>
+
+//                               <Link
+//                                 href="/cycle-support"
+//                                 onClick={() => {
+//                                   setActiveForecastingItem("cycle-support");
+//                                   setActiveTab("Forecasting Expertise");
+//                                 }}
+//                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                   activeForecastingItem === "cycle-support"
+//                                     ? "text-black normal"
+//                                     : "text-[#63666A] hover:text-[#BD302B]"
+//                                 }`}
+//                               >
+//                                 Cycle Support
+//                               </Link>
+//                             </div>
+//                           </div>
+
+//                           <Link
+//                             href="/therapeutic-areas"
+//                             onClick={() => {
+//                               setActiveForecastingItem("therapeutic-areas");
+//                               setActiveTab("Forecasting Expertise");
+//                             }}
+//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                               activeForecastingItem === "therapeutic-areas"
+//                                 ? "text-black font-normal"
+//                                 : "text-[#63666A] hover:text-[#BD302B]"
+//                             }`}
+//                           >
+//                             Forecasting in Therapeutic Areas
+//                           </Link>
+
+//                           <Link
+//                             href="/who-we-serve"
+//                             onClick={() => {
+//                               setActiveForecastingItem("who-we-serve");
+//                               setActiveTab("Forecasting Expertise");
+//                             }}
+//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                               activeForecastingItem === "who-we-serve"
+//                                 ? "text-black font-normal"
+//                                 : "text-[#63666A] hover:text-[#BD302B]"
+//                             }`}
+//                           >
+//                             Who We Serve – Clients and Partners
+//                           </Link>
+//                         </div>
+//                       )}
+//                     </div>
+
+//                     <div
+//                       className="relative group"
+//                       onMouseEnter={() => handleMouseEnter("casestudies")}
+//                       onMouseLeave={handleMouseLeave}
+//                     >
+//                       <Link
+//                         href="/case-studies"
+//                         onClick={() =>
+//                           handleTabClick("Case Studies & White Papers")
+//                         }
+//                         className={`relative inline-block py-8 text-base ${
+//                           activeTab === "Case Studies & White Papers"
+//                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+//                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:w-full group-hover:after:bg-black'
+//                         }`}
+//                       >
+//                         Case Studies & White Papers
+//                       </Link>
+//                       {activeDropdown === "casestudies" && (
+//                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
+//                           <Link
+//                             href="/case-studies#case-study"
+//                             onClick={() => {
+//                               setActiveCaseStudyItem("case-study");
+//                               setActiveTab("Case Studies & White Papers");
+//                             }}
+//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                               activeCaseStudyItem === "case-study"
+//                                 ? "text-black font-normal"
+//                                 : "text-[#63666A] hover:text-[#BD302B]"
+//                             }`}
+//                           >
+//                             Case Studies
+//                           </Link>
+
+//                           <Link
+//                             href="/case-studies#white-paper"
+//                             onClick={() => {
+//                               setActiveCaseStudyItem("white-paper");
+//                               setActiveTab("Case Studies & White Papers");
+//                             }}
+//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                               activeCaseStudyItem === "white-paper"
+//                                 ? "text-black font-normal"
+//                                 : "text-[#63666A] hover:text-[#BD302B]"
+//                             }`}
+//                           >
+//                             White Papers
+//                           </Link>
+//                         </div>
+//                       )}
+//                     </div>
+
+//                     {/* Leadership */}
+//                     <div
+//                       className="relative group"
+//                       onMouseEnter={() => handleMouseEnter("leadership")}
+//                       onMouseLeave={handleMouseLeave}
+//                     >
+//                       <Link href="/leadership/">
+//                         <span
+//                           onClick={() => handleTabClick("Leadership")}
+//                           className={`relative [word-spacing:1px] font-normal inline-block py-8 text-base ${
+//                             activeTab === "Leadership"
+//                               ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+//                               : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+//                           }`}
+//                         >
+//                           Leadership
+//                         </span>
+//                       </Link>
+//                     </div>
+//                     <div
+//                       className="relative group eventsrepsonsive"
+//                       onMouseEnter={() => handleMouseEnter("events")}
+//                       onMouseLeave={handleMouseLeave}
+//                     >
+//                       <span
+//                         onClick={() => handleTabClick("Events & Webinars")}
+//                         className={`relative [word-spacing:1px] font-normal inline-block py-8 text-base ${
+//                           activeTab === "Events & Webinars" ||
+//                           activeEventItem !== ""
+//                             ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+//                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+//                         }`}
+//                       >
+//                         Events & Webinars
+//                       </span>
+
+//                       {activeDropdown === "events" && (
+//                         <div className="absolute cursor-pointer tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
+//                           {/* --- Events --- */}
+//                           <div className="relative group/custom">
+//                             <Link
+//                               href="/events"
+//                               onClick={() => {
+//                                 setActiveEventItem("events");
+//                                 setActiveTab("Events & Webinars");
+//                               }}
+//                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                 activeEventItem === "events"
+//                                   ? "text-black font-normal"
+//                                   : "text-[#63666A] hover:text-[#BD302B]"
+//                               }`}
+//                             >
+//                               Events
+//                             </Link>
+
+//                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+//                               {events?.map((event) => (
+//                                 <Link
+//                                   key={event.id}
+//                                   href={`/events/${event.slug}`}
+//                                   onClick={() => {
+//                                     setActiveEventItem(event.slug);
+//                                     setActiveTab("Events & Webinars");
+//                                   }}
+//                                   className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                     activeEventItem === event.slug
+//                                       ? "text-black font-normal"
+//                                       : "text-[#63666A] hover:text-[#BD302B]"
+//                                   }`}
+//                                 >
+//                                   {event.title}
+//                                 </Link>
+//                               ))}
+//                             </div>
+//                           </div>
+
+//                           {/* --- Webinars --- */}
+//                           <div className="relative z-[9999] group/custom">
+//                             <Link
+//                               href="/webinars"
+//                               onClick={() => {
+//                                 setActiveEventItem("webinars");
+//                                 setActiveTab("Events & Webinars");
+//                               }}
+//                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                                 activeEventItem === "webinars"
+//                                   ? "text-black font-normal"
+//                                   : "text-[#63666A] hover:text-[#BD302B]"
+//                               }`}
+//                             >
+//                               Webinars
+//                             </Link>
+
+//                             <div className="absolute top-0 left-full capitalize ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+//                               {webinars?.map((webinar) => (
+//                                 <Link
+//                                   key={webinar.id}
+//                                   href={`/webinars/${webinar.slug}`}
+//                                   onClick={() => {
+//                                     setActiveEventItem(webinar.slug);
+//                                     setActiveTab("Events & Webinars");
+//                                   }}
+//                                   className={`block px-4 py-1 text-sm whitespace-nowrap capitalize ${
+//                                     activeEventItem === webinar.slug
+//                                       ? "text-black font-normal"
+//                                       : "text-[#63666A] hover:text-[#BD302B]"
+//                                   }`}
+//                                 >
+//                                   {webinar.slug.replace(/-/g, " ")}
+//                                 </Link>
+//                               ))}
+//                             </div>
+//                           </div>
+//                         </div>
+//                       )}
+//                     </div>
+
+//                     <div
+//                       className="relative group eventsrepsonsive"
+//                       onMouseEnter={() => handleMouseEnter("join")}
+//                       onMouseLeave={handleMouseLeave}
+//                     >
+//                       <Link
+//                         href="/join-viscadia"
+//                         onClick={() => handleTabClick("Join Viscadia")}
+//                         className={`relative inline-block py-8 text-base ${
+//                           activeTab === "Join Viscadia"
+//                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+//                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:w-full group-hover:after:bg-black'
+//                         }`}
+//                       >
+//                         Join Viscadia
+//                       </Link>
+//                       {activeDropdown === "join" && (
+//                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
+//                           <Link
+//                             href="/life-at-viscadia"
+//                             onClick={() => {
+//                               setActiveJoinItem("life-at-viscadia");
+//                               setActiveTab("Join Viscadia");
+//                             }}
+//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                               activeJoinItem === "life-at-viscadia"
+//                                 ? "text-black font-normal"
+//                                 : "text-[#63666A] hover:text-[#BD302B]"
+//                             }`}
+//                           >
+//                             Life at Viscadia
+//                           </Link>
+
+//                           <Link
+//                             href="/careers"
+//                             onClick={() => {
+//                               setActiveJoinItem("careers");
+//                               setActiveTab("Join Viscadia");
+//                             }}
+//                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                               activeJoinItem === "careers"
+//                                 ? "text-black font-normal"
+//                                 : "text-[#63666A] hover:text-[#BD302B]"
+//                             }`}
+//                           >
+//                             Careers
+//                           </Link>
+//                         </div>
+//                       )}
+//                     </div>
+//                   </div>
+
+//                   <Link
+//                     href="/contact-us"
+//                     className="contactus"
+//                     onClick={() => handleTabClick("Contact Us")}
+//                   >
+//                     <button
+//                       className={`cursor-pointer border px-3 xl:px-5 py-[5.5px] text-base transition-all duration-200 ${
+//                         activeTab === "Contact Us"
+//                           ? "bg-[#BD302B] text-white border-[#BD302B] font-bold" // Active look
+//                           : "bg-white text-[#BD302B] border-[#BD302B] hover:text-white hover:bg-[#BD302B] font-light"
+//                       }`}
+//                     >
+//                       Contact Us
+//                     </button>
+//                   </Link>
+//                 </div>
+//                 {/* Desktop Contact Us Button */}
+//                 <Link href="/contact-us" className="contactusdesktop ">
+//                   <button className="cursor-pointer bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-3 xl:px-5 py-[5.5px] text-base font-light">
+//                     Contact Us
+//                   </button>
+//                 </Link>
+//               </div>
+//               <div className="text-center eventsrepsonsivelg gap-5 flex mx-auto justify-center">
+//                 {/* Events & Webinars - Dropdown */}
+//                 <div
+//                   className="relative group eventsrepsonsivelg"
+//                   onMouseEnter={() => handleMouseEnter("events")}
+//                   onMouseLeave={handleMouseLeave}
+//                 >
+//                   {/* Parent Tab */}
+//                   <span
+//                     onClick={() => handleTabClick("Events & Webinars")}
+//                     className={`relative inline-block py-8 text-base ${
+//                       activeTab === "Events & Webinars"
+//                         ? 'text-black font-bold after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+//                         : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:w-full group-hover:after:bg-black'
+//                     }`}
+//                   >
+//                     Events & Webinars
+//                   </span>
+
+//                   {activeDropdown === "events" && (
+//                     <div className="absolute text-left eventsrepsonsivelg cursor-pointer tracking-wide top-[40px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
+//                       {/* Events Menu */}
+//                       <div className="relative group/custom">
+//                         <Link
+//                           href="/events"
+//                           className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                         >
+//                           Events
+//                         </Link>
+
+//                         {/* Sub-dropdown for Events */}
+//                         <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+//                           <Link
+//                             href="/events/intellus-institute-2025"
+//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                           >
+//                             INTELLUS INSTITUTE 2025
+//                           </Link>
+//                           <Link
+//                             href="/events/fpw-2025"
+//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                           >
+//                             FPW 2025
+//                           </Link>
+//                           <Link
+//                             href="/events/bio-international-convention-2025"
+//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                           >
+//                             BIO 2025
+//                           </Link>
+//                           <Link
+//                             href="/events/pmsa-usa-2025"
+//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                           >
+//                             PMSA USA 2025
+//                           </Link>
+//                           <Link
+//                             href="/events/pmrc-eu-2025"
+//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                           >
+//                             PMRC EU 2025
+//                           </Link>
+//                           <Link
+//                             href="/events/intellus-summit-2025"
+//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                           >
+//                             INTELLUS SUMMIT 2025
+//                           </Link>
+//                           <Link
+//                             href="/events/pmrc-usa-2025"
+//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                           >
+//                             PMRC USA 2025
+//                           </Link>
+//                           <Link
+//                             href="/events/new-product-planning-summit"
+//                             className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                           >
+//                             NPP 2024
+//                           </Link>
+//                         </div>
+//                       </div>
+
+//                       {/* Webinars Menu */}
+//                       <div className="relative group/custom">
+//                         <Link
+//                           href="/webinars"
+//                           className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                         >
+//                           Webinars
+//                         </Link>
+
+//                         {/* Sub-dropdown for Webinars */}
+//                         <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+//                           {webinars?.map((webinar) => (
+//                             <Link
+//                               key={webinar.id}
+//                               href={`/webinars/${webinar.slug}`}
+//                               className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+//                             >
+//                               {webinar.sub_heading}
+//                             </Link>
+//                           ))}
+//                         </div>
+//                       </div>
+//                     </div>
+//                   )}
+//                 </div>
+
+//                 <div
+//                   className="relative group mb-8 eventsrepsonsivelg"
+//                   onMouseEnter={() => handleMouseEnter("join")}
+//                   onMouseLeave={handleMouseLeave}
+//                 >
+//                   <Link
+//                     href="/join-viscadia"
+//                     onClick={() => {
+//                       handleTabClick("Join Viscadia");
+//                       setIsDropdownItemClickedviscadia(false);
+//                     }}
+//                     className={`relative inline-block py-0 text-base ${
+//                       activeTab === "Join Viscadia"
+//                         ? 'text-black font-bold after:content-[""] after:absolute after:left-0 after:-bottom-[2px] after:h-[2px] after:w-full after:bg-black'
+//                         : 'text-[#BD302B] font-normal hover:text-black hover:font-bold hover:after:content-[""] hover:after:absolute hover:after:left-0 hover:after:-bottom-[2px] hover:after:h-[2px] hover:after:w-full hover:after:bg-black'
+//                     }`}
+//                   >
+//                     Join Viscadia
+//                   </Link>
+
+//                   {activeDropdown === "join" && (
+//                     <div className="absolute tracking-wide top-[40px] left-0 w-max bg-white shadow-xl z-50">
+//                       <Link
+//                         href="/life-at-viscadia"
+//                         onClick={() => setIsDropdownItemClickedviscadia(true)}
+//                         className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                           isDropdownItemClickedviscadia
+//                             ? "text-black font-normal"
+//                             : "text-[#63666A] hover:text-[#BD302B]"
+//                         }`}
+//                       >
+//                         Life at Viscadia
+//                       </Link>
+//                       <Link
+//                         href="/careers"
+//                         onClick={() => setIsDropdownItemClickedviscadia(true)}
+//                         className={`block px-4 py-1 text-sm whitespace-nowrap ${
+//                           isDropdownItemClickedviscadia
+//                             ? "text-black font-normal "
+//                             : "text-[#63666A] hover:text-[#BD302B]"
+//                         }`}
+//                       >
+//                         Careers
+//                       </Link>
+//                     </div>
+//                   )}
+//                 </div>
+//               </div>
+
+//               {isMobileMenuOpen && (
+//                 <div
+//                   className={`xl:hidden bg-white shadow-xl z-50 overflow-hidden ${
+//                     isMobileMenuOpen ? "animate-slideDown" : "animate-slideUp"
+//                   }`}
+//                 >
+//                   <div className="flex flex-col items-start p-4 animate-slideDown">
+//                     <div className="w-full">
+//                       <button
+//                         onClick={() => {
+//                           if (!mobileAboutOpen) {
+//                             setMobileAboutOpen(true);
+//                           } else {
+//                             window.location.href = "/about-us";
+//                           }
+//                           setActiveMenu("about");
+//                         }}
+//                         className={`w-full text-left py-2 text-base ${
+//                           activeMenu === "about"
+//                             ? "text-[#BD302B] font-normal"
+//                             : "text-[#63666A] font-normal"
+//                         } hover:text-[#BD302B']`}
+//                       >
+//                         About Viscadia
+//                       </button>
+
+//                       {mobileAboutOpen && (
+//                         <div className="pl-4">
+//                           <Link
+//                             href="/core-values"
+//                             onClick={() => {
+//                               setActiveMenu("coreValues");
+//                               setIsMobileMenuOpen(false);
+//                             }}
+//                             className={`block py-1 text-sm ${
+//                               activeMenu === "coreValues"
+//                                 ? "text-[#BD302B]"
+//                                 : "text-[#63666A]"
+//                             } hover:text-[#BD302B]`}
+//                           >
+//                             Our Core Values
+//                           </Link>
+
+//                           <div className="w-full">
+//                             <button
+//                               onClick={() => {
+//                                 if (!mobileSocialOpen) {
+//                                   setMobileSocialOpen(true);
+//                                 } else {
+//                                   window.location.href = "/social-impact"; // redirect if already open
+//                                 }
+//                                 setActiveMenu("socialImpact");
+//                               }}
+//                               className={`w-full text-left py-1 text-sm ${
+//                                 activeMenu === "socialImpact"
+//                                   ? "text-[#BD302B]"
+//                                   : "text-[#63666A]"
+//                               } hover:text-[#BD302B]`}
+//                             >
+//                               Social Impact
+//                             </button>
+
+//                             {mobileSocialOpen && (
+//                               <div className="pl-4">
+//                                 <Link
+//                                   href="/charity-water"
+//                                   onClick={() => {
+//                                     setActiveMenu("charityWater");
+//                                     setIsMobileMenuOpen(false);
+//                                   }}
+//                                   className={`block py-1 text-sm ${
+//                                     activeMenu === "charityWater"
+//                                       ? "text-[#BD302B]"
+//                                       : "text-[#63666A]"
+//                                   } hover:text-[#BD302B]`}
+//                                 >
+//                                   Charity:water
+//                                 </Link>
+//                                 <Link
+//                                   href="/viscadia-volunteers"
+//                                   onClick={() => {
+//                                     setActiveMenu("volunteers");
+//                                     setIsMobileMenuOpen(false);
+//                                   }}
+//                                   className={`block py-1 text-sm ${
+//                                     activeMenu === "volunteers"
+//                                       ? "text-[#BD302B]"
+//                                       : "text-[#63666A]"
+//                                   } hover:text-[#BD302B]`}
+//                                 >
+//                                   Viscadia Volunteers
+//                                 </Link>
+//                               </div>
+//                             )}
+//                           </div>
+
+//                           <Link
+//                             href="/news-press-releases"
+//                             onClick={() => {
+//                               setActiveMenu("news");
+//                               setIsMobileMenuOpen(false);
+//                             }}
+//                             className={`block py-1 text-sm ${
+//                               activeMenu === "news"
+//                                 ? "text-[#BD302B]"
+//                                 : "text-[#63666A]"
+//                             } hover:text-[#BD302B]`}
+//                           >
+//                             Latest News and Press Releases
+//                           </Link>
+//                         </div>
+//                       )}
+//                     </div>
+
+//                     {/* Forecasting Expertise */}
+//                     <div className="w-full">
+//                       <button
+//                         onClick={() => {
+//                           if (!mobileForecastingOpen) {
+//                             setMobileForecastingOpen(true); // dropdown khol do
+//                           } else {
+//                             window.location.href = "/expertise"; // agar already open hai to redirect karo
+//                           }
+//                           setActiveMenu("forecasting");
+//                         }}
+//                         className={`w-full text-left py-2 text-base font-normal ${
+//                           activeMenu === "forecasting"
+//                             ? "text-[#BD302B]"
+//                             : "text-[#63666A]"
+//                         } hover:text-[#BD302B]`}
+//                       >
+//                         Forecasting Expertise
+//                       </button>
+
+//                       {mobileForecastingOpen && (
+//                         <div className="pl-4">
+//                           <div className="w-full">
+//                             <button
+//                               onClick={() => {
+//                                 if (!mobileCustomOpen) {
+//                                   setMobileCustomOpen(true);
+//                                 } else {
+//                                   window.location.href =
+//                                     "/forecasting-solutions";
+//                                 }
+//                                 setActiveMenu("customForecasting");
+//                               }}
+//                               className={`w-full text-left py-1 text-sm ${
+//                                 activeMenu === "customForecasting"
+//                                   ? "text-[#BD302B]"
+//                                   : "text-[#63666A]"
+//                               } hover:text-[#BD302B]`}
+//                             >
+//                               Custom Forecasting Solutions
+//                             </button>
+
+//                             {mobileCustomOpen && (
+//                               <div className="pl-4">
+//                                 <div className="w-full">
+//                                   <button
+//                                     onClick={() => {
+//                                       if (!mobileMarketOpen) {
+//                                         setMobileMarketOpen(true);
+//                                       } else {
+//                                         window.location.href =
+//                                           "/market-research";
+//                                       }
+//                                       setActiveMenu("marketResearch");
+//                                     }}
+//                                     className={`w-full text-left py-1 text-sm ${
+//                                       activeMenu === "marketResearch"
+//                                         ? "text-[#BD302B]"
+//                                         : "text-[#63666A]"
+//                                     } hover:text-[#BD302B']`}
+//                                   >
+//                                     Market Research
+//                                   </button>
+
+//                                   {mobileMarketOpen && (
+//                                     <div className="pl-4">
+//                                       <Link
+//                                         href="/demand-studies"
+//                                         onClick={() =>
+//                                           setActiveMenu("demandStudies")
+//                                         }
+//                                         className={`block py-1 text-sm ${
+//                                           activeMenu === "demandStudies"
+//                                             ? "text-[#BD302B]"
+//                                             : "text-[#63666A]"
+//                                         } hover:text-[#BD302B]`}
+//                                       >
+//                                         Demand Studies
+//                                       </Link>
+//                                     </div>
+//                                   )}
+//                                 </div>
+
+//                                 <Link
+//                                   href="/models-and-platforms"
+//                                   onClick={() => {
+//                                     setActiveMenu("models");
+//                                     setIsMobileMenuOpen(false);
+//                                   }}
+//                                   className={`block py-1 text-sm ${
+//                                     activeMenu === "models"
+//                                       ? "text-[#BD302B]"
+//                                       : "text-[#63666A]"
+//                                   } hover:text-[#BD302B]`}
+//                                 >
+//                                   Models & Platform
+//                                 </Link>
+//                                 <Link
+//                                   href="/cycle-support"
+//                                   onClick={() => {
+//                                     setActiveMenu("cycleSupport");
+//                                     setIsMobileMenuOpen(false);
+//                                   }}
+//                                   className={`block py-1 text-sm ${
+//                                     activeMenu === "cycleSupport"
+//                                       ? "text-[#BD302B]"
+//                                       : "text-[#63666A]"
+//                                   } hover:text-[#BD302B]`}
+//                                 >
+//                                   Cycle Support
+//                                 </Link>
+//                               </div>
+//                             )}
+//                           </div>
+
+//                           <Link
+//                             href="/therapeutic-areas"
+//                             onClick={() => {
+//                               setActiveMenu("therapeutic");
+//                               setIsMobileMenuOpen(false);
+//                             }}
+//                             className={`block py-1 text-sm ${
+//                               activeMenu === "therapeutic"
+//                                 ? "text-[#BD302B]"
+//                                 : "text-[#63666A]"
+//                             } hover:text-[#BD302B]`}
+//                           >
+//                             Forecasting in Therapeutic Areas
+//                           </Link>
+//                           <Link
+//                             href="/who-we-serve"
+//                             onClick={() => {
+//                               setActiveMenu("whoWeServe");
+//                               setIsMobileMenuOpen(false);
+//                             }}
+//                             className={`block py-1 text-sm ${
+//                               activeMenu === "whoWeServe"
+//                                 ? "text-[#BD302B]"
+//                                 : "text-[#63666A]"
+//                             } hover:text-[#BD302B]`}
+//                           >
+//                             Who We Serve – Clients and Partners
+//                           </Link>
+//                         </div>
+//                       )}
+//                     </div>
+
+//                     {/* Case Studies */}
+//                     <div className="w-full">
+//                       <button
+//                         onClick={() => {
+//                           if (!mobileCaseStudiesOpen) {
+//                             setMobileCaseStudiesOpen(true);
+//                           } else {
+//                             window.location.href = "/case-studies";
+//                           }
+//                           setActiveMenu("caseStudies");
+//                         }}
+//                         className={`w-full text-left py-2 text-base font-normal ${
+//                           activeMenu === "caseStudies"
+//                             ? "text-[#BD302B]"
+//                             : "text-[#63666A]"
+//                         } hover:text-[#BD302B']`}
+//                       >
+//                         Case Studies & White Papers
+//                       </button>
+
+//                       {mobileCaseStudiesOpen && (
+//                         <div className="pl-4">
+//                           <Link
+//                             href="/case-studies"
+//                             onClick={() => {
+//                               setActiveMenu("case");
+//                               setIsMobileMenuOpen(false);
+//                             }}
+//                             className={`block py-1 text-sm ${
+//                               activeMenu === "case"
+//                                 ? "text-[#BD302B]"
+//                                 : "text-[#63666A]"
+//                             } hover:text-[#BD302B]`}
+//                           >
+//                             Case Studies
+//                           </Link>
+//                           <Link
+//                             href="/case-studies#white-paper"
+//                             onClick={() => {
+//                               setActiveMenu("whitepapers");
+//                               setIsMobileMenuOpen(false);
+//                             }}
+//                             className={`block py-1 text-sm ${
+//                               activeMenu === "whitepapers"
+//                                 ? "text-[#BD302B]"
+//                                 : "text-[#63666A]"
+//                             } hover:text-[#BD302B]`}
+//                           >
+//                             White Papers
+//                           </Link>
+//                         </div>
+//                       )}
+//                     </div>
+//                     {/* Leadership */}
+//                     <Link
+//                       href="/leadership/"
+//                       onClick={() => {
+//                         setActiveMenu("leadership");
+//                         setIsMobileMenuOpen(false);
+//                       }}
+//                       className={`py-2 text-base font-normal ${
+//                         activeMenu === "leadership"
+//                           ? "text-[#BD302B]"
+//                           : "text-[#63666A]"
+//                       } hover:text-[#BD302B]`}
+//                     >
+//                       Leadership
+//                     </Link>
+
+//                     {/* Events & Webinars */}
+//                     <div className="w-full">
+//                       <button
+//                         onClick={() => {
+//                           if (!mobileEventsWebinarsOpen) {
+//                             setMobileEventsWebinarsOpen(true);
+//                           } else {
+//                             window.location.href = "/events";
+//                           }
+//                           setActiveMenu("eventsWebinars");
+//                         }}
+//                         className={`w-full text-left py-2 text-base font-normal ${
+//                           activeMenu === "eventsWebinars"
+//                             ? "text-[#BD302B]"
+//                             : "text-[#63666A]"
+//                         } hover:text-[#BD302B']`}
+//                       >
+//                         Events & Webinars
+//                       </button>
+
+//                       {mobileEventsWebinarsOpen && (
+//                         <div className="pl-4">
+//                           {/* Events */}
+//                           <div className="w-full">
+//                             <button
+//                               onClick={() => {
+//                                 if (!mobileEventsOpen) {
+//                                   setMobileEventsOpen(true); // dropdown khol do
+//                                 } else {
+//                                   window.location.href = "/events"; // agar already open hai to redirect karo
+//                                 }
+//                                 setActiveMenu("events");
+//                               }}
+//                               className={`w-full text-left py-1 text-sm ${
+//                                 activeMenu === "events"
+//                                   ? "text-[#BD302B]"
+//                                   : "text-[#63666A]"
+//                               } hover:text-[#BD302B]`}
+//                             >
+//                               Events
+//                             </button>
+
+//                             {mobileEventsOpen && (
+//                               <div className="pl-4 h-52 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-400 scrollbar-track-gray-100 hover:scrollbar-thumb-gray-500">
+//                                 {events?.map((event) => (
+//                                   <Link
+//                                     key={event.id}
+//                                     href={`/events/${event.slug}`}
+//                                     onClick={() => setIsMobileMenuOpen(false)}
+//                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+//                                   >
+//                                     {event.title}
+//                                   </Link>
+//                                 ))}
+//                               </div>
+//                             )}
+//                           </div>
+
+//                           {/* Webinars */}
+//                           <div className="w-full">
+//                             <button
+//                               onClick={() => {
+//                                 if (!mobileWebinarsOpen) {
+//                                   setMobileWebinarsOpen(true);
+//                                 } else {
+//                                   window.location.href = "/webinars";
+//                                 }
+//                                 setActiveMenu("webinars");
+//                               }}
+//                               className={`w-full text-left py-1 text-sm ${
+//                                 activeMenu === "webinars"
+//                                   ? "text-[#BD302B]"
+//                                   : "text-[#63666A]"
+//                               } hover:text-[#BD302B']`}
+//                             >
+//                               Webinars
+//                             </button>
+
+//                             {mobileWebinarsOpen && (
+//                               <div className="pl-4">
+//                                 {webinars?.map((webinar) => (
+//                                   <Link
+//                                     key={webinar.id}
+//                                     href={`/webinars/${webinar.slug}`}
+//                                     onClick={() => setIsMobileMenuOpen(false)}
+//                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
+//                                   >
+//                                     {webinar.sub_heading}
+//                                   </Link>
+//                                 ))}
+//                               </div>
+//                             )}
+//                           </div>
+//                         </div>
+//                       )}
+//                     </div>
+
+//                     {/* Join Viscadia */}
+//                     <div className="w-full">
+//                       <button
+//                         onClick={() => {
+//                           if (!mobileJoinOpen) {
+//                             setMobileJoinOpen(true);
+//                           } else {
+//                             window.location.href = "/join-viscadia";
+//                           }
+//                           setActiveMenu("join");
+//                         }}
+//                         className={`w-full text-left py-2 text-base font-normal ${
+//                           activeMenu === "join"
+//                             ? "text-[#BD302B]"
+//                             : "text-[#63666A]"
+//                         } hover:text-[#BD302B]`}
+//                       >
+//                         Join Viscadia
+//                       </button>
+
+//                       {mobileJoinOpen && (
+//                         <div className="pl-4">
+//                           <Link
+//                             href="/life-at-viscadia"
+//                             onClick={() => {
+//                               setActiveMenu("life");
+//                               setIsMobileMenuOpen(false);
+//                             }}
+//                             className={`block py-1 text-sm ${
+//                               activeMenu === "life"
+//                                 ? "text-[#BD302B]"
+//                                 : "text-[#63666A]"
+//                             } hover:text-[#BD302B]`}
+//                           >
+//                             Life at Viscadia
+//                           </Link>
+//                           <Link
+//                             href="/careers"
+//                             onClick={() => {
+//                               setActiveMenu("careers");
+//                               setIsMobileMenuOpen(false);
+//                             }}
+//                             className={`block py-1 text-sm ${
+//                               activeMenu === "careers"
+//                                 ? "text-[#BD302B]"
+//                                 : "text-[#63666A]"
+//                             } hover:text-[#BD302B]`}
+//                           >
+//                             Careers
+//                           </Link>
+//                         </div>
+//                       )}
+//                     </div>
+
+//                     {/* Contact Us */}
+//                     <Link
+//                       href="/contact-us"
+//                       onClick={() => setIsMobileMenuOpen(false)}
+//                     >
+//                       <button className="w-full bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light mt-2">
+//                         Contact Us
+//                       </button>
+//                     </Link>
+//                   </div>
+//                 </div>
+//               )}
+//             </div>
+//           </nav>
+
+//           <style jsx>
+//             {`
+//               @keyframes slideDown {
+//                 from {
+//                   opacity: 0;
+//                   max-height: 0;
+//                   transform: translateY(-20px);
+//                 }
+//                 to {
+//                   opacity: 1;
+//                   max-height: 2000px;
+//                   transform: translateY(0);
+//                 }
+//               }
+
+//               @keyframes slideUp {
+//                 from {
+//                   opacity: 1;
+//                   max-height: 2000px;
+//                   transform: translateY(0);
+//                 }
+//                 to {
+//                   opacity: 0;
+//                   max-height: 0;
+//                   transform: translateY(-20px);
+//                 }
+//               }
+
+//               .animate-slideDown {
+//                 animation: slideDown 1.7s ease-out forwards;
+//               }
+
+//               .animate-slideUp {
+//                 animation: slideUp 1.2s ease-in forwards;
+//               }
+
+//               @media (max-width: 1022px) {
+//                 .flex.flex-wrap {
+//                   display: none;
+//                 }
+//                 .md\\:block.hidden {
+//                   display: none;
+//                 }
+//               }
+//             `}
+//           </style>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// };
+
+// export default CommonNavbar;
