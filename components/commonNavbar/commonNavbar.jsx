@@ -1265,6 +1265,9 @@ import axios from "axios";
 const CommonNavbar = () => {
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [activeTab, setActiveTab] = useState("");
+  const [activeForecastingItem, setActiveForecastingItem] = useState("");
+  const [activeDropdownItem, setActiveDropdownItem] = useState("");
+  const [activeCaseStudyItem, setActiveCaseStudyItem] = useState("");
   const [activeMenu, setActiveMenu] = useState("");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
@@ -1278,6 +1281,7 @@ const CommonNavbar = () => {
   const [isAnimating, setIsAnimating] = useState(false);
   const [events, setEvents] = useState([]);
   const [webinars, setWebinars] = useState([]);
+  const [activeJoinItem, setActiveJoinItem] = useState("");
   const [mobileEventsWebinarsOpen, setMobileEventsWebinarsOpen] =
     useState(false);
   const [isDropdownItemClickedcasestudy, setIsDropdownItemClickedcasestudy] =
@@ -1285,6 +1289,8 @@ const CommonNavbar = () => {
   const [isDropdownItemClickedviscadia, setIsDropdownItemClickedviscadia] =
     useState(false);
   const [isDropdownItemClicked, setIsDropdownItemClicked] = useState(false);
+
+  const [activeEventItem, setActiveEventItem] = useState("");
   const [
     isDropdownItemClickedforecasting,
     setIsDropdownItemClickedforecasting,
@@ -1328,7 +1334,21 @@ const CommonNavbar = () => {
   }, [pathname]);
 
   const handleTabClick = (tabName) => {
+    // Set only the clicked tab as active
     setActiveTab(tabName);
+
+    // Reset all dropdown and submenu states so only one stays active
+    setActiveDropdown(null);
+    setActiveDropdownItem("");
+    setActiveForecastingItem("");
+    setActiveCaseStudyItem("");
+    setActiveEventItem("");
+    setActiveJoinItem("");
+
+    setIsDropdownItemClicked(false);
+    setIsDropdownItemClickedforecasting(false);
+    setIsDropdownItemClickedcasestudy(false);
+    setIsDropdownItemClickedviscadia(false);
   };
 
   const toggleMobileMenu = () => {
@@ -1448,42 +1468,43 @@ const CommonNavbar = () => {
                       onMouseLeave={handleMouseLeave}
                     >
                       <Link
-                        href={"/about-us"}
-                        onClick={() => {
-                          handleTabClick("About Viscadia");
-                          setIsDropdownItemClicked(false);
-                        }}
-                        className={`relative inline-block headevents [word-spacing:1px]  py-8 tracking-normal text-base font-normal ${
+                        href="/about-us"
+                        onClick={() => handleTabClick("About Viscadia")}
+                        className={`active-link relative inline-block py-8 text-base ${
                           activeTab === "About Viscadia"
                             ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                            : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
                         About Viscadia
                       </Link>
 
                       {activeDropdown === "about" && (
-                        <div className="absolute  tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
-                          {/* Core Values */}
+                        <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/core-values"
-                            onClick={() => setIsDropdownItemClicked(true)}
-                            className={`block px-4  py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClicked
+                            onClick={() => {
+                              setActiveDropdownItem("core-values");
+                              setActiveTab("About Viscadia");
+                            }}
+                            className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                              activeDropdownItem === "core-values"
                                 ? "text-black font-normal"
                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
                           >
                             Our Core Values
                           </Link>
+
                           <div className="relative group/social">
                             <Link
                               href="/social-impact"
-                              onClick={() =>
-                                setIsDropdownItemClickedforecasting(true)
-                              }
+                              onClick={() => {
+                                setActiveDropdownItem("social-impact");
+                                setActiveTab("About Viscadia");
+                              }}
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                isDropdownItemClicked
+                                activeDropdownItem === "social-impact"
                                   ? "text-black font-normal"
                                   : "text-[#63666A] font-normal hover:text-[#BD302B]"
                               }`}
@@ -1494,20 +1515,27 @@ const CommonNavbar = () => {
                             <div className="absolute top-0 ms-[2px] left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
                               <Link
                                 href="/charity-water"
-                                onClick={() => setIsDropdownItemClicked(true)}
+                                onClick={() => {
+                                  setActiveDropdownItem("charity-water");
+                                  setActiveTab("About Viscadia");
+                                }}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  isDropdownItemClicked
+                                  activeDropdownItem === "charity-water"
                                     ? "text-black font-normal"
                                     : "text-[#63666A] font-normal hover:text-[#BD302B]"
                                 }`}
                               >
                                 Charity:water
                               </Link>
+
                               <Link
                                 href="/viscadia-volunteers"
-                                onClick={() => setIsDropdownItemClicked(true)}
+                                onClick={() => {
+                                  setActiveDropdownItem("viscadia-volunteers");
+                                  setActiveTab("About Viscadia");
+                                }}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  isDropdownItemClicked
+                                  activeDropdownItem === "viscadia-volunteers"
                                     ? "text-black font-normal"
                                     : "text-[#63666A] font-normal hover:text-[#BD302B]"
                                 }`}
@@ -1519,9 +1547,12 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/news-press-releases"
-                            onClick={() => setIsDropdownItemClicked(true)}
+                            onClick={() => {
+                              setActiveDropdownItem("news-press");
+                              setActiveTab("About Viscadia");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClicked
+                              activeDropdownItem === "news-press"
                                 ? "text-black font-normal"
                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
@@ -1541,12 +1572,13 @@ const CommonNavbar = () => {
                         href={"/expertise"}
                         onClick={() => {
                           handleTabClick("Forecasting Expertise");
-                          setIsDropdownItemClickedforecasting(false);
+                          setActiveForecastingItem("");
                         }}
-                        className={`relative  inline-block [word-spacing:1px] py-8 text-base font-normal ${
-                          activeTab === "Forecasting Expertise"
-                            ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                            : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                        className={`relative inline-block [word-spacing:1px] py-8 text-base font-normal ${
+                          activeTab === "Forecasting Expertise" ||
+                          activeForecastingItem !== ""
+                            ? 'text-black font-bold after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                            : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
                         Forecasting Expertise
@@ -1557,12 +1589,16 @@ const CommonNavbar = () => {
                           <div className="relative group/custom">
                             <Link
                               href="/forecasting-solutions"
-                              onClick={() =>
-                                setIsDropdownItemClickedforecasting(false)
-                              }
+                              onClick={() => {
+                                setActiveForecastingItem(
+                                  "forecasting-solutions"
+                                );
+                                setActiveTab("Forecasting Expertise");
+                              }}
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                isDropdownItemClickedforecasting
-                                  ? "text-black font-light"
+                                activeForecastingItem ===
+                                "forecasting-solutions"
+                                  ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
                             >
@@ -1573,12 +1609,13 @@ const CommonNavbar = () => {
                               <div className="relative group/market">
                                 <Link
                                   href="/market-research"
-                                  onClick={() =>
-                                    setIsDropdownItemClickedforecasting(true)
-                                  }
+                                  onClick={() => {
+                                    setActiveForecastingItem("market-research");
+                                    setActiveTab("Forecasting Expertise");
+                                  }}
                                   className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                    isDropdownItemClickedforecasting
-                                      ? "text-black font-light"
+                                    activeForecastingItem === "market-research"
+                                      ? "text-black font-normal"
                                       : "text-[#63666A] hover:text-[#BD302B]"
                                   }`}
                                 >
@@ -1588,12 +1625,15 @@ const CommonNavbar = () => {
                                 <div className="absolute top-0 ms-[2px] left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
                                   <Link
                                     href="/demand-studies"
-                                    onClick={() =>
-                                      setIsDropdownItemClickedforecasting(true)
-                                    }
+                                    onClick={() => {
+                                      setActiveForecastingItem(
+                                        "demand-studies"
+                                      );
+                                      setActiveTab("Forecasting Expertise");
+                                    }}
                                     className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                      isDropdownItemClickedforecasting
-                                        ? "text-black font-light"
+                                      activeForecastingItem === "demand-studies"
+                                        ? "text-black font-normal"
                                         : "text-[#63666A] hover:text-[#BD302B]"
                                     }`}
                                   >
@@ -1604,25 +1644,31 @@ const CommonNavbar = () => {
 
                               <Link
                                 href="/models-and-platforms"
-                                onClick={() =>
-                                  setIsDropdownItemClickedforecasting(true)
-                                }
+                                onClick={() => {
+                                  setActiveForecastingItem(
+                                    "models-and-platforms"
+                                  );
+                                  setActiveTab("Forecasting Expertise");
+                                }}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  isDropdownItemClickedforecasting
-                                    ? "text-black font-light"
+                                  activeForecastingItem ===
+                                  "models-and-platforms"
+                                    ? "text-black font-normal"
                                     : "text-[#63666A] hover:text-[#BD302B]"
                                 }`}
                               >
                                 Models & Platform
                               </Link>
+
                               <Link
                                 href="/cycle-support"
-                                onClick={() =>
-                                  setIsDropdownItemClickedforecasting(true)
-                                }
+                                onClick={() => {
+                                  setActiveForecastingItem("cycle-support");
+                                  setActiveTab("Forecasting Expertise");
+                                }}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  isDropdownItemClickedforecasting
-                                    ? "text-black font-light"
+                                  activeForecastingItem === "cycle-support"
+                                    ? "text-black normal"
                                     : "text-[#63666A] hover:text-[#BD302B]"
                                 }`}
                               >
@@ -1633,25 +1679,28 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/therapeutic-areas"
-                            onClick={() =>
-                              setIsDropdownItemClickedforecasting(true)
-                            }
+                            onClick={() => {
+                              setActiveForecastingItem("therapeutic-areas");
+                              setActiveTab("Forecasting Expertise");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedforecasting
-                                ? "text-black font-light"
+                              activeForecastingItem === "therapeutic-areas"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Forecasting in Therapeutic Areas
                           </Link>
+
                           <Link
                             href="/who-we-serve"
-                            onClick={() =>
-                              setIsDropdownItemClickedforecasting(true)
-                            }
+                            onClick={() => {
+                              setActiveForecastingItem("who-we-serve");
+                              setActiveTab("Forecasting Expertise");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedforecasting
-                                ? "text-black font-light"
+                              activeForecastingItem === "who-we-serve"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -1670,12 +1719,13 @@ const CommonNavbar = () => {
                         <span
                           onClick={() => {
                             handleTabClick("Case Studies & White Papers");
-                            setIsDropdownItemClickedcasestudy(false);
+                            setActiveCaseStudyItem("");
                           }}
                           className={`relative [word-spacing:1px] inline-block py-8 text-base font-normal ${
-                            activeTab === "Case Studies & White Papers"
-                              ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
-                              : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
+                            activeTab === "Case Studies & White Papers" ||
+                            activeCaseStudyItem !== ""
+                              ? 'text-black font-bold after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                              : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                           }`}
                         >
                           Case Studies & White Papers
@@ -1686,25 +1736,28 @@ const CommonNavbar = () => {
                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/case-studies#case-study"
-                            onClick={() =>
-                              setIsDropdownItemClickedcasestudy(true)
-                            }
+                            onClick={() => {
+                              setActiveCaseStudyItem("case-study");
+                              setActiveTab("Case Studies & White Papers");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedcasestudy
-                                ? "text-black font-light"
+                              activeCaseStudyItem === "case-study"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Case Studies
                           </Link>
+
                           <Link
                             href="/case-studies#white-paper"
-                            onClick={() =>
-                              setIsDropdownItemClickedcasestudy(true)
-                            }
+                            onClick={() => {
+                              setActiveCaseStudyItem("white-paper");
+                              setActiveTab("Case Studies & White Papers");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedcasestudy
-                                ? "text-black font-light"
+                              activeCaseStudyItem === "white-paper"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -1713,6 +1766,7 @@ const CommonNavbar = () => {
                         </div>
                       )}
                     </div>
+
                     {/* Leadership */}
                     <div
                       className="relative group"
@@ -1739,81 +1793,89 @@ const CommonNavbar = () => {
                     >
                       <span
                         onClick={() => handleTabClick("Events & Webinars")}
-                        className={`relative [word-spacing:1px] cursor-pointer inline-block py-8 text-base ${
-                          activeTab === "Events & Webinars"
-                            ? 'text-black font-normal after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
+                        className={`relative [word-spacing:1px] font-normal inline-block py-8 text-base ${
+                          activeTab === "Events & Webinars" ||
+                          activeEventItem !== ""
+                            ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
                         Events & Webinars
                       </span>
+
                       {activeDropdown === "events" && (
                         <div className="absolute cursor-pointer tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50 group-hover:block">
+                          {/* --- Events --- */}
                           <div className="relative group/custom">
                             <Link
                               href="/events"
-                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                              onClick={() => {
+                                setActiveEventItem("events");
+                                setActiveTab("Events & Webinars");
+                              }}
+                              className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                                activeEventItem === "events"
+                                  ? "text-black font-normal"
+                                  : "text-[#63666A] hover:text-[#BD302B]"
+                              }`}
                             >
                               Events
                             </Link>
+
                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                               {events?.map((event) => (
                                 <Link
                                   key={event.id}
                                   href={`/events/${event.slug}`}
-                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                                  onClick={() => {
+                                    setActiveEventItem(event.slug);
+                                    setActiveTab("Events & Webinars");
+                                  }}
+                                  className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                                    activeEventItem === event.slug
+                                      ? "text-black font-normal"
+                                      : "text-[#63666A] hover:text-[#BD302B]"
+                                  }`}
                                 >
                                   {event.title}
                                 </Link>
                               ))}
                             </div>
                           </div>
-                          {/* <div className="relative z-[9999] group/custom">
-                            <Link
-                              href="/webinars"
-                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                            >
-                              Webinars
-                            </Link>
-                            <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              {webinars?.map((webinar) => (
-                                <Link
-                                  key={webinar.id}
-                                  href={`/webinars/${webinar.slug}`}
-                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  {webinar.sub_heading}
-                                </Link>
-                              ))}
-                            </div>
-                          </div> */}
 
+                          {/* --- Webinars --- */}
                           <div className="relative z-[9999] group/custom">
                             <Link
                               href="/webinars"
-                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                              onClick={() => {
+                                setActiveEventItem("webinars");
+                                setActiveTab("Events & Webinars");
+                              }}
+                              className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                                activeEventItem === "webinars"
+                                  ? "text-black font-normal"
+                                  : "text-[#63666A] hover:text-[#BD302B]"
+                              }`}
                             >
                               Webinars
                             </Link>
-                            {/* <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+
+                            <div className="absolute top-0 left-full capitalize ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                               {webinars?.map((webinar) => (
                                 <Link
                                   key={webinar.id}
                                   href={`/webinars/${webinar.slug}`}
-                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                                  onClick={() => {
+                                    setActiveEventItem(webinar.slug);
+                                    setActiveTab("Events & Webinars");
+                                  }}
+                                  className={`block px-4 py-1 text-sm whitespace-nowrap capitalize ${
+                                    activeEventItem === webinar.slug
+                                      ? "text-black font-normal"
+                                      : "text-[#63666A] hover:text-[#BD302B]"
+                                  }`}
                                 >
-                                  {webinar.sub_heading}
-                                </Link>
-                              ))}
-                            </div> */}
-                            <div className="absolute top-0 left-full capitalize ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              {webinars?.map((Webinar) => (
-                                <Link
-                                  key={Webinar.id}
-                                  href={`/webinars/${Webinar.slug}`}
-                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B] capitalize"
-                                >
-                                  {Webinar.slug.replace(/-/g, " ")}
+                                  {webinar.slug.replace(/-/g, " ")}
                                 </Link>
                               ))}
                             </div>
@@ -1821,6 +1883,7 @@ const CommonNavbar = () => {
                         </div>
                       )}
                     </div>
+
                     <div
                       className="relative group eventsrepsonsive"
                       onMouseEnter={() => handleMouseEnter("join")}
@@ -1830,13 +1893,11 @@ const CommonNavbar = () => {
                         href={"/join-viscadia"}
                         onClick={() => {
                           handleTabClick("Join Viscadia");
-                          setIsDropdownItemClickedviscadia(false);
+                          setActiveJoinItem("");
                         }}
                         className={`relative [word-spacing:1px] inline-block py-8 text-base ${
-                          activeTab === "Join Viscadia"
-                            ? `text-black ${
-                                isBold ? "font-bold" : "font-normal"
-                              } after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black`
+                          activeTab === "Join Viscadia" || activeJoinItem !== ""
+                            ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] font-normal group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
                         }`}
                       >
@@ -1847,25 +1908,28 @@ const CommonNavbar = () => {
                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/life-at-viscadia"
-                            onClick={() =>
-                              setIsDropdownItemClickedviscadia(true)
-                            }
+                            onClick={() => {
+                              setActiveJoinItem("life-at-viscadia");
+                              setActiveTab("Join Viscadia");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedviscadia
+                              activeJoinItem === "life-at-viscadia"
                                 ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Life at Viscadia
                           </Link>
+
                           <Link
                             href="/careers"
-                            onClick={() =>
-                              setIsDropdownItemClickedviscadia(true)
-                            }
+                            onClick={() => {
+                              setActiveJoinItem("careers");
+                              setActiveTab("Join Viscadia");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedviscadia
-                                ? "text-black font-normal "
+                              activeJoinItem === "careers"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -1876,8 +1940,18 @@ const CommonNavbar = () => {
                     </div>
                   </div>
 
-                  <Link href="/contact-us" className="contactus ">
-                    <button className="cursor-pointer bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-3 xl:px-5 py-[5.5px] text-base font-light">
+                  <Link
+                    href="/contact-us"
+                    className="contactus"
+                    onClick={() => handleTabClick("Contact Us")}
+                  >
+                    <button
+                      className={`cursor-pointer border px-3 xl:px-5 py-[5.5px] text-base transition-all duration-200 ${
+                        activeTab === "Contact Us"
+                          ? "bg-[#BD302B] text-white border-[#BD302B] font-bold" // Active look
+                          : "bg-white text-[#BD302B] border-[#BD302B] hover:text-white hover:bg-[#BD302B] font-light"
+                      }`}
+                    >
                       Contact Us
                     </button>
                   </Link>

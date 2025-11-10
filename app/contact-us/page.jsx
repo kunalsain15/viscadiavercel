@@ -119,7 +119,7 @@ const ContactPage = () => {
 
   return (
     <>
-      <div className="grid grid-cols-12 mx-auto gap-12 justify-center pt-[50px] sm:mt-[150px] pb-[50px] sm:mb-[60px] items-start 2xl:max-w-[1400px] md:max-w-[90%]    bg-white">
+      <div className="flex flex-col mt-34 md:grid md:grid-cols-12 mx-auto gap-8 justify-center pt-8 sm:pt-[50px] pb-10 sm:pb-[60px] md:items-start max-w-[95%] sm:max-w-[90%] 2xl:max-w-[1400px] bg-white">
         {/* Left Side */}
 
         <div className="md:col-span-6 col-span-12">
@@ -149,8 +149,8 @@ const ContactPage = () => {
         </div>
 
         {/* Right Side - Form */}
-        <div className="md:col-span-6 col-span-12">
-          <div className="max-w-2xl">
+        <div className=" lg:col-span-6 col-span-12">
+          <div className="md:max-w-2xl">
             {success ? (
               <p className=" text-[14px] text-[#63666A] mt-[5px] mb-[15px] bg-[#DFF0D8] rounded-[var(--border-radius)] pt-3 pb-10 p-5 font-light">
                 {success}
@@ -163,7 +163,7 @@ const ContactPage = () => {
                   </p>
                 )}
 
-                <div className="grid grid-cols-2 gap-x-3 gap-y-5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-5">
                   {/* Name */}
                   <div className="col-span-1">
                     <input
