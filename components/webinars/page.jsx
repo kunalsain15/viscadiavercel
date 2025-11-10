@@ -34,8 +34,8 @@ const page = () => {
         />
         {/* overlay text  */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2  md:max-w-[85%] flex justify-end  lg:h-[64%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[30px] lg:text-[50px] font-light leading-14 ">
+          <div className="2xl:max-w-[1341px] sm:mt-0 mt-3 sm:px-0 px-2  md:max-w-[80%] flex justify-end  lg:h-[64%] flex-col mx-auto">
+            <h2 className="text-white text-[32px] sm:text-5xl font-light tracking-wide ">
               Webinars
             </h2>
           </div>
@@ -43,7 +43,7 @@ const page = () => {
       </div>
       <div>
         <>
-          <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:grid-cols-2 lg:grid-cols-3  gap-6 2xl:max-w-[1400px] max-w-[85%] mx-auto">
+          <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-20 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1340px] max-w-[81%] mx-auto">
             {showwebinar.map((webinar) => (
               <div
                 key={`dynamic-${webinar.slug}`}
@@ -53,7 +53,7 @@ const page = () => {
                   <img
                     src={webinar.image_one}
                     alt={webinar.heading_one}
-                    className="object-cover rounded transition-transform duration-300 ease-in-out hover:scale-110 w-full h-[260px]"
+                    className="object-cover sm:px-1 rounded transition-transform duration-300 ease-in-out hover:scale-110 w-full h-[210px] sm:h-[400px] max-h-[210px]"
                   />
                 </Link>
                 <h2

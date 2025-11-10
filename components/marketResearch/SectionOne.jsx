@@ -24,7 +24,7 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <div className="bg-white h-[40px] flex sm:py-0 py-3 flex-wrap justify-center items-center gap-3">
+      <div className="bg-white sm:h-[40px] flex sm:py-0 py-3 flex-wrap justify-center items-center gap-3">
         <Link
           href={"market-research"}
           className="text-sm text-stone-500 font-light"

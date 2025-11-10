@@ -131,7 +131,7 @@ const PeopleFirstSection = () => {
           alt="Hero Banner"
         />
         <div className="h-full w-full md:px-0 px-4 absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px]  banner1295demandstudy  md:max-w-[80%] flex justify-end  lg:h-[72%]  2xl:h-[75%] flex-col mx-auto">
+          <div className="2xl:max-w-[1345px]  banner1295demandstudy  md:max-w-[80%] flex justify-end  lg:h-[72%]  2xl:h-[75%] flex-col mx-auto">
             <h2 className="text-[24px] md:text-[32px] font-normal leading-14  ">
               Life at Viscadia
             </h2>
@@ -143,7 +143,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 1 */}
-      <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 max-w-[1100px] mx-auto px-4">
+      <div className="grid philosphy md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
         <img
           src="/lifeAtViscadia/people-img2.webp"
           alt="People First"
@@ -164,7 +164,7 @@ const PeopleFirstSection = () => {
 
       {/* Section 2 - Reverse Layout */}
       <div className="bg-[#E7E7E7] py-14">
-        <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center max-w-[1100px] mx-auto px-4">
+        <div className="grid md:grid-cols-2 philosphy grid-cols-1 gap-14 items-center md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
           <div className="order-2 md:order-1">
             <h2 className="text-[28px] md:text-[38px] font-light text-black mb-4">
               Serving our Communities
@@ -184,7 +184,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 3 */}
-      <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 max-w-[1100px] mx-auto px-4">
+      <div className="grid md:grid-cols-2 philosphy grid-cols-1 gap-14 items-center py-14 md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
         <img
           src="/lifeAtViscadia/team-img.webp"
           alt="Team Building"
@@ -206,7 +206,7 @@ const PeopleFirstSection = () => {
 
       {/* Learn More Section */}
       <div className="bg-[#E7E7E7] py-14">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto text-center">
+        <div className="grid grid-cols-1 philosphy md:grid-cols-2 gap-8 max-w-5xl mx-auto text-center">
           <div className="flex flex-col items-center">
             <img
               src="/lifeAtViscadia/logo/learn_about.png"

@@ -3,7 +3,7 @@ import React from "react";
 
 const SectionThree = () => {
   return (
-    <div className="md:max-w-[81%] space-y-4 2xl:max-w-[1400px] sm:pb-0 pb-9 sm:min-h-[350px] sm:pt-10 w-full mx-auto">
+    <div className="md:max-w-[81%] space-y-4 philosphy 2xl:max-w-[1390px] sm:pb-0 pb-9 sm:min-h-[350px] sm:pt-10 w-full mx-auto">
       <h2 className="text-xl text-black sm:px-0 px-3 sm:text-[32px] font-light sm:text-center text-left">
         Empowering You with Confidence
       </h2>

@@ -90,7 +90,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           <img
             src={data.section_one_image}
             alt={data.title || "Section image"}
-            className="max-h-[600px] w-full shadow-sm object-cover"
+            className="max-h-full w-full shadow-sm object-cover"
           />
         </div>
 
@@ -144,17 +144,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           <div className="flex justify-start sm:px-0 px-3 sm:justify-end">
             <div>
               <h3 className="text-[24px] font-light">Contact</h3>
-              {/* <div className="mt-3 space-y-1 text-sm text-neutral-700">
-                <p className="font-light text-[18px]">Sara Liu</p>
-                <p>
-                  <a
-                    href="mailto:info@viscadia.com"
-                    className="text-[#3452FF] text-[16px] font-light"
-                  >
-                    info@viscadia.com
-                  </a>
-                </p>
-              </div> */}
+
               {data?.info_email &&
                 (() => {
                   let info = null;

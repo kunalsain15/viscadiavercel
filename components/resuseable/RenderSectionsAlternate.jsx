@@ -5,7 +5,7 @@ const RenderSectionsAlternate = () => {
   return (
     <>
       <div className="w-full bg-[#EEEEEE]  sm:mt-0 mt-5 md:py-0 py-4 md:px-0 px-4">
-        <div className="md:h-[450px] sm:pt-0 sm:pb-0 pt-7 pb-3 md:max-w-[78%] md:flex justify-between flex-row 2xl:max-w-[1100px] mx-auto">
+        <div className="md:h-[450px] banner1293about sm:pt-0 sm:pb-0 pt-7 pb-3 md:max-w-[80%] md:flex justify-between flex-row 2xl:max-w-[1150px] mx-auto">
           <div className="md:h-full md:w-[50%] flex items-center justify-start">
             <img
               className="h-[330px] object-cover"
@@ -31,7 +31,7 @@ const RenderSectionsAlternate = () => {
       </div>
 
       <div className="w-full bg-white sm:mt-0 mt-5 md:px-0 px-4">
-        <div className="md:h-[450px] md:max-w-[78%] sm:pt-0 sm:pb-0  sm:flex justify-between  2xl:max-w-[1100px] mx-auto">
+        <div className="md:h-[450px] banner1293about md:max-w-[80%] sm:pt-0 sm:pb-0  sm:flex justify-between  2xl:max-w-[1150px] mx-auto">
           <div className="md:h-full sm:pb-0 pb-4 md:py-0 py-4 space-y-3  md:w-[49%] flex flex-col justify-center">
             <h3 className="text-2xl sm:text-[26px] font-light">Leadership</h3>
             <p className="text-[22px] w-[100%] sm:text-[22px] managemetnteam font-light">
@@ -62,7 +62,7 @@ const RenderSectionsAlternate = () => {
       </div>
 
       <div className="w-full bg-[#DFDFDF]  sm:mt-0 mt-5 md:py-0 py-4  md:px-0 px-4">
-        <div className="md:h-[450px] 2xl:max-w-[1100px] mx-auto md:max-w-[78%] sm:pt-0 sm:pb-0 pt-7 pb-7 md:flex justify-between flex-row ">
+        <div className="md:h-[450px] banner1293about 2xl:max-w-[1150px] mx-auto md:max-w-[80%] sm:pt-0 sm:pb-0 pt-7 pb-7 md:flex justify-between flex-row ">
           <div className="md:h-full   flex items-center justify-start">
             <img
               className="h-[310px] object-cover"

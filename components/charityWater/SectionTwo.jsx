@@ -13,7 +13,7 @@ const CharityWaterSection = () => {
           Our communities need our support.
         </h3>
       </div>
-      <div className="max-w-[1250px] sm:mt-22 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9 ">
+      <div className="md:max-w-[89%] philosphy 2xl:max-w-[1400px] sm:mt-22 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9 ">
         {/* Left: Image */}
         <div className="w-full px-2">
           <img

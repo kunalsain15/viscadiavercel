@@ -12,7 +12,7 @@ const SectionOne = () => {
           />
           {/* overlay text */}
           <div className="h-full w-full absolute top-0 left-0 z-10">
-            <div className="2xl:max-w-[1400px]  sm:px-0 px-2 banner1295therapeutic md:max-w-[80%] flex justify-end lg:h-[68%] xl:h-[70%]  2xl:h-[75%] flex-col mx-auto">
+            <div className="2xl:max-w-[1350px]  sm:px-0 px-2 banner1295therapeutic md:max-w-[81%] flex justify-end lg:h-[68%] xl:h-[70%]  2xl:h-[75%] flex-col mx-auto">
               <h2 className="text-[24px] md:text-[32px] font-normal leading-14  ">
                 Forecasting Solutions
               </h2>

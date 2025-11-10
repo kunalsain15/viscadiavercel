@@ -25,7 +25,7 @@ const SectionOne = () => {
         {/* Overlay text */}
 
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px] sm:mt-0 mt-3 sm:px-0 px-2 banner1294volunteers md:max-w-[85%] flex justify-end  lg:h-[70%] flex-col mx-auto">
+          <div className="2xl:max-w-[1350px] sm:mt-0 mt-3 sm:px-0 px-2 banner1294volunteers md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
             <h2 className="text-[24px] text-white font-normal md:text-[30px] leading-14 ">
               Social Impact
             </h2>
@@ -38,11 +38,11 @@ const SectionOne = () => {
 
       {/* Statement Section */}
       <div className="py-14 bg-[#f1f1f1] text-center mx-auto">
-        <h3 className="text-[18px] sm:text-[30px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
+        <h3 className="text-[18px] sm:text-[22px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-xl sm:text-[30px] text-[#BE302C] font-normal mt-1 mainColor  text-center">
+        <h3 className="text-xl sm:text-[26px] text-[#BE302C] font-normal mt-1 mainColor  text-center">
           Our communities need our support.
         </h3>
       </div>

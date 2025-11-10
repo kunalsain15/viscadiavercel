@@ -13,7 +13,7 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
             }`}
           >
             <div
-              className={`lg:h-[450px] gap-10 xl:py-0 py-3 xl:max-w-[80%] md:flex justify-between ${
+              className={`lg:h-[450px] gap-10 xl:py-0 py-3 xl:max-w-[80%] 2xl:max-w-[1400px] mx-auto md:flex justify-between ${
                 indx % 2 === 0 ? "flex-row" : "flex-row-reverse"
               }  2xl:max-w-[1400px] mx-auto`}
             >

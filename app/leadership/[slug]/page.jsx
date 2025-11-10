@@ -228,9 +228,9 @@ const page = () => {
   }
 
   return (
-    <section className="bg-white mt-[60px]  md:mt-[80px] text-gray-900 md:py-12">
-      <div className="max-w-[1028px] mx-auto">
-        <div className="xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16 px-3 md:px-2">
+    <section className="bg-white mt-[60px]   md:mt-[80px] text-gray-900 md:py-12">
+      <div className="max-w-[1200px] xl:px-0 sm:p-0 p-2 sm:px-3 mx-auto 2xl:max-w-[1470px]">
+        <div className="xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16 px-3 sm:px-2">
           <Link href="/leadership">
             <p className="text-base text-[#133D66] font-light hover:text-black cursor-pointer transition-colors">
               &lt; Back
@@ -238,7 +238,7 @@ const page = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-12 xl:px-0 px-3 sm:px-5 gap-8 md:gap-12 items-center">
+        <div className="grid grid-cols-12 max-w-[1200px] mx-auto 2xl:max-w-[1470px] xl:px-0 px-3 sm:px-5 gap-8 md:gap-12 items-center">
           <div className="space-y-6 pt-8 sm:pt-0 col-span-12 md:col-span-7 order-2 md:order-1">
             <h1 className="text-4xl lg:text-6xl font-light text-black mb-3 leading-tight">
               {leader.banner_heading}
@@ -278,33 +278,37 @@ const page = () => {
       </div>
 
       <div className="bg-[#ECECEC] pt-10 pb-10 px-4 md:px-5 mt-10 md:mt-14">
-        <div className="max-w-[1028px] mx-auto">
-          <h2 className="text-[34px] font-light text-black mb-4">Experience</h2>
+        <div className="mx-auto max-w-[1200px] lg:px-0 px-4  2xl:max-w-[1470px]">
+          <div className=" mx-auto">
+            <h2 className="text-[34px] font-light text-black mb-4">
+              Experience
+            </h2>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-            <div className="col-span-7 space-y-6">
-              <p className="text-[#63666A] font-light text-[14px]">
-                {leader.experience_subheading}
-              </p>
-            </div>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-14">
+              <div className="col-span-7 space-y-6">
+                <p className="text-[#63666A] font-light text-[14px]">
+                  {leader.experience_subheading}
+                </p>
+              </div>
 
-            <div className="col-span-5">
-              {/* <p className="text-black font-light text-[16px] mb-2">
-                {leader.title}
-              </p> */}
-              <div className="space-y-2">
-                {leader.company.map((c, i) => (
-                  <p key={i} className="text-[14px] text-black font-light">
-                    {c}
-                  </p>
-                ))}
+              <div className="col-span-5">
+                {/* <p className="text-black font-light text-[16px] mb-2">
+                  {leader.title}
+                </p> */}
+                <div className="space-y-2">
+                  {leader.company.map((c, i) => (
+                    <p key={i} className="text-[14px] text-black font-light">
+                      {c}
+                    </p>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:gap-0 gap-8  md:grid-cols-3 xl:px-0 px-5 mt-8 sm:mb-0 mb-8 sm:mt-15 max-w-[1028px] justify-center mx-auto h-auto">
+      <div className="grid grid-cols-1 sm:gap-0 gap-8  md:grid-cols-3 xl:px-0 px-5 py-8 sm:py-18 max-w-[1028px] justify-center mx-auto h-auto">
         {leader.section_three.map((item, i) => (
           <div key={i} className="text-center space-y-5">
             <img

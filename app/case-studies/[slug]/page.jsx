@@ -55,7 +55,7 @@ const CaseStudy = () => {
               <img className="h-full w-full " src={caseStudyData?.banner_img} />
               {/* overlay text  */}
               <div className="h-full w-full absolute top-0 left-0 z-10">
-                <div className="2xl:max-w-[1400px]  sm:px-0 px-2 banner1293 md:max-w-[85%] flex justify-end  lg:h-[70%] flex-col mx-auto">
+                <div className="2xl:max-w-[1350px]  sm:px-0 px-2 banner1293casestudy md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
                   <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
                     Case Studies
                   </h2>
@@ -70,33 +70,31 @@ const CaseStudy = () => {
 
             {/* Section 2 */}
             {/* ===== Section 2 (Intro) ===== */}
-            <div className="relative min-h-[400px] max-w-[85%] mx-auto">
-              <div className="min-h-[300px] sm:flex w-full bg-white shadow-lg my-8 relative z-20">
+            <div className="2xl:max-w-[1350px] max-w-[80%] mx-auto">
+              <div className="flex flex-col md:flex-row bg-white shadow-lg my-8 rounded-md overflow-hidden h-[250px]">
                 {/* Left Image */}
-                <div className="sm:w-[35%] relative">
-                  <div className="flex min-h-[100%] w-full relative flex-col items-center justify-center">
-                    <img
-                      className="h-full w-full object-cover"
-                      src={caseStudyData?.img}
-                      alt="Case Study Logo"
-                    />
-                  </div>
+                <div className="flex-shrink-0">
+                  <img
+                    className="w-[250px] h-[250px] object-cover"
+                    src={caseStudyData?.img}
+                    alt="Case Study"
+                  />
                 </div>
 
-                {/* Right Text */}
-                <div className="sm:w-[65%] h-full p-5 sm:p-14 pt-10">
-                  <h1 className="w-full text-black text-[37px] leading-[38px] font-light">
+                {/* Right Text Section */}
+                <div className="flex flex-col  p-6 sm:px-10">
+                  <h1 className="text-black text-[22px] sm:text-[24px] font-light leading-snug">
                     {caseStudyData?.title}
                   </h1>
 
-                  <div className="flex flex-col mt-4 gap-2">
+                  <div className="mt-3 space-y-2">
                     {caseStudyData?.texts?.map((text, i) => (
-                      <h2
+                      <p
                         key={i}
-                        className="text-base mt-8 font-light text-[#63666A] leading-[20px] max-w-[85%]"
+                        className="text-[16px] font-light text-[#63666A] leading-[20px] max-w-[95%]"
                       >
                         {text}
-                      </h2>
+                      </p>
                     ))}
                   </div>
                 </div>
@@ -104,8 +102,8 @@ const CaseStudy = () => {
             </div>
 
             <div className="bg-[#F8F8F8] md:px-0 px-3  sm:h-[150px] mt-10 flex items-center justify-center pb-5">
-              <div className="md:max-w-[80%] mx-auto">
-                <p className="text-[24px] pt-5 font-light text-center sm:leading-8 text-[#BD2F2C]">
+              <div className="md:max-w-[80%] philosphy 2xl:max-w-[70%] mx-auto">
+                <p className="text-[20px] sm:text-[32px] pt-5 font-light text-center sm:leading-8 text-[#BD2F2C]">
                   {(() => {
                     try {
                       const parsed = JSON.parse(
@@ -123,7 +121,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Challenges */}
-            <div className="md:max-w-[85%] 2xl:max-w-[1400px] mx-auto pt-7 pb-0">
+            <div className="2xl:max-w-[1350px] max-w-[80%] mx-auto pt-23 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Caution-2.png"
@@ -166,7 +164,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Approach */}
-            <div className="md:max-w-[85%] 2xl:max-w-[1400px] mx-auto md:px-0 px-5 pt-10 pb-0">
+            <div className="2xl:max-w-[1350px] max-w-[80%] mx-auto md:px-0 px-5 pt-21 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Approach-1.png"
@@ -209,7 +207,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Outcomes */}
-            <div className="md:max-w-[85%] 2xl:max-w-[1400px] mx-auto pt-10 pb-0">
+            <div className="2xl:max-w-[1350px] max-w-[80%] mx-auto pt-20 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Outcomes-2.png"
@@ -250,7 +248,7 @@ const CaseStudy = () => {
                 ))}
               </div>
             </div>
-            <div className="h-[100px] bg-white w-full flex justify-center items-center">
+            <div className="h-[230px]  bg-white w-full flex justify-center items-center">
               <button
                 onClick={() => {
                   setPdfLink(caseStudyData?.pdf);

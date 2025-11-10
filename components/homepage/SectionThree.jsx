@@ -97,12 +97,19 @@ const SectionThree = () => {
   ];
   return (
     <div>
-      <div className="2xl:max-w-[1300px] mt-[447px] md:px-0 px-6 justify-between lg:mt-[156px] md:max-w-[81%] mx-auto min-h-[380px] flex md:flex-row flex-col mb-16">
+      <div className="2xl:max-w-[1300px] mt-[450px] sm:mt-[180px]  md:px-0 px-6 justify-between lg:mt-[156px] md:max-w-[81%] mx-auto min-h-[380px] flex lg:flex-row flex-col mb-16">
         <div className="md:w-[74%] h-full">
           <h3 className="text-[24px]  md:text-[38px] leading-[1.1] sm:leading-[45px] font-light">
             The Devil is in the Details - A Checklist for Developing Successful
             EU Pharma and MedTech Forecasts
           </h3>
+          <div className="md:w-[25%]  block h-full sm:hidden mt-10 lg:mt-0 sm:mt-10 justify-start lg:justify-end">
+            <img
+              className="lg:w-[88%] sm:w-[50%]"
+              src="./homeAssets/Viscadia-Opens-European-Offices.png"
+              alt=""
+            />
+          </div>
           <p className="text-[16px] text-[#63666A] leading-[30px]  mt-5 font-light">
             Discover how Viscadia’s presence and experience in the EU empowers
             European Pharma and MedTech companies to elevate their forecasting
@@ -121,7 +128,7 @@ const SectionThree = () => {
             </button>
           </Link>
         </div>
-        <div className="md:w-[25%] h-full flex mt-10 lg:mt-0 sm:mt-10 justify-start lg:justify-end">
+        <div className="lg:w-[25%]  hidden h-full sm:flex mt-10 lg:mt-0 sm:mt-10 justify-start lg:justify-end">
           <img
             className="lg:w-[88%] sm:w-[50%]"
             src="./homeAssets/Viscadia-Opens-European-Offices.png"

@@ -59,7 +59,7 @@ const SectionFive = () => {
   return (
     <div className="bg-white pb-12 sm:pb-25">
       <div className="2xl:max-w-[1900px] md:max-w-[87%] mx-auto sm:px-6 px-5">
-        <h2 className="sm:text-center text-left text-[22px] sm:text-[27px] sm:leading-[45px] font-light mb-13">
+        <h2 className="sm:text-center text-left text-[22px] sm:text-[27px] sm:leading-[45px] font-light mb-10 sm:mb-13">
           Viscadia forecasting delivers value throughout each stage of the life
           sciences product journey
         </h2>
@@ -74,16 +74,16 @@ const SectionFive = () => {
                 {startCount ? <CountUp end={item.value} duration={3} /> : 0}
                 {item.suffix}
               </h3>
-              <p className="uppercase  mb-4 text-[24px] font-light text-black">
+              <p className="uppercase  mb-5 text-[24px] font-light text-black">
                 {item.label}
               </p>
-              <div className="w-full bg-gray-300 h-[3px] my-3"></div>
-              <p className="text-[15px] tracking-wide mt-4 text-black font-light min-h-[80px] max-w-[90%] text-start">
+              <div className="w-full bg-gray-300 h-[3px] my-1 sm:my-3"></div>
+              <p className="text-[16px] tracking-wide mt-4 text-[#4E4E4E] font-normal min-h-0 sm:py-0 py-0 sm:min-h-[80px] max-w-[90%] text-start">
                 {item.description}
               </p>
               <Link
                 href={item.link}
-                className="mt-4 mainBg font-light text-white w-[fit-content] text-[15px] px-5 py-2"
+                className="sm:mt-4 mt-5 mainBg font-light text-white w-[fit-content] text-[16px] px-5 py-2"
               >
                 {item.btn}
               </Link>

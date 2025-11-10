@@ -47,11 +47,11 @@ const Footer = () => {
           </div>
 
           <div className="flex sm:space-y-0 pt-2 space-y-6 justify-center gap-9 sm:gap-27">
-            <div className="flex flex-col items-center md:items-start">
-              <h2 className="text-2xl md:text-[21px] font-light mb-4 font-arial">
+            <div className="flex flex-col sm:items-center md:items-start">
+              <h2 className="text-2xl md:text-[21px] text-left text-white font-medium mb-4 font-arial">
                 Useful Links
               </h2>
-              <ul className="space-y-4 text-center md:text-left">
+              <ul className="space-y-4 text-left md:text-left">
                 <li>
                   <Link
                     href="/case-studies/"
@@ -86,11 +86,11 @@ const Footer = () => {
                 </li>
               </ul>
             </div>
-            <div className="flex flex-col items-center md:items-start">
-              <h2 className="text-2xl md:text-[21px] font-light mb-4 font-arial">
+            <div className="flex flex-col items-center md:items-start ">
+              <h2 className="text-2xl text-left md:text-[21px] text-white font-medium mb-4 font-arial">
                 Company
               </h2>
-              <ul className="space-y-4 text-center md:text-left">
+              <ul className="space-y-4 text-left md:text-left">
                 <li>
                   <Link
                     href="/about-us/"

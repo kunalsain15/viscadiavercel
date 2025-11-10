@@ -1,5 +1,3 @@
-
-
 // "use client";
 // import Link from "next/link";
 // import React, { useState, useEffect } from "react";
@@ -1259,22 +1257,6 @@
 
 // export default CommonNavbar;
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 "use client";
 import Link from "next/link";
 import React, { useState, useEffect } from "react";
@@ -1786,7 +1768,7 @@ const CommonNavbar = () => {
                               ))}
                             </div>
                           </div>
-                          <div className="relative z-[9999] group/custom">
+                          {/* <div className="relative z-[9999] group/custom">
                             <Link
                               href="/webinars"
                               className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
@@ -1801,6 +1783,37 @@ const CommonNavbar = () => {
                                   className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                                 >
                                   {webinar.sub_heading}
+                                </Link>
+                              ))}
+                            </div>
+                          </div> */}
+
+                          <div className="relative z-[9999] group/custom">
+                            <Link
+                              href="/webinars"
+                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                            >
+                              Webinars
+                            </Link>
+                            {/* <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                              {webinars?.map((webinar) => (
+                                <Link
+                                  key={webinar.id}
+                                  href={`/webinars/${webinar.slug}`}
+                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                                >
+                                  {webinar.sub_heading}
+                                </Link>
+                              ))}
+                            </div> */}
+                            <div className="absolute top-0 left-full capitalize ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                              {webinars?.map((Webinar) => (
+                                <Link
+                                  key={Webinar.id}
+                                  href={`/webinars/${Webinar.slug}`}
+                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B] capitalize"
+                                >
+                                  {Webinar.slug.replace(/-/g, " ")}
                                 </Link>
                               ))}
                             </div>
@@ -2066,18 +2079,15 @@ const CommonNavbar = () => {
                         <div className="pl-4">
                           <Link
                             href="/core-values"
-    onClick={() => {
-    setActiveMenu("coreValues");
-    setIsMobileMenuOpen(false);
-  }}
-                            
+                            onClick={() => {
+                              setActiveMenu("coreValues");
+                              setIsMobileMenuOpen(false);
+                            }}
                             className={`block py-1 text-sm ${
                               activeMenu === "coreValues"
                                 ? "text-[#BD302B]"
                                 : "text-[#63666A]"
                             } hover:text-[#BD302B]`}
-
-
                           >
                             Our Core Values
                           </Link>
@@ -2104,11 +2114,11 @@ const CommonNavbar = () => {
                             {mobileSocialOpen && (
                               <div className="pl-4">
                                 <Link
-                                 href="/charity-water"
-    onClick={() => {
-    setActiveMenu("charityWater");
-    setIsMobileMenuOpen(false);
-  }}
+                                  href="/charity-water"
+                                  onClick={() => {
+                                    setActiveMenu("charityWater");
+                                    setIsMobileMenuOpen(false);
+                                  }}
                                   className={`block py-1 text-sm ${
                                     activeMenu === "charityWater"
                                       ? "text-[#BD302B]"
@@ -2119,10 +2129,10 @@ const CommonNavbar = () => {
                                 </Link>
                                 <Link
                                   href="/viscadia-volunteers"
-                                 onClick={() => {
-    setActiveMenu("volunteers");
-    setIsMobileMenuOpen(false);
-  }}
+                                  onClick={() => {
+                                    setActiveMenu("volunteers");
+                                    setIsMobileMenuOpen(false);
+                                  }}
                                   className={`block py-1 text-sm ${
                                     activeMenu === "volunteers"
                                       ? "text-[#BD302B]"
@@ -2137,10 +2147,10 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/news-press-releases"
-                       onClick={() => {
-    setActiveMenu("news");
-    setIsMobileMenuOpen(false);
-  }}
+                            onClick={() => {
+                              setActiveMenu("news");
+                              setIsMobileMenuOpen(false);
+                            }}
                             className={`block py-1 text-sm ${
                               activeMenu === "news"
                                 ? "text-[#BD302B]"
@@ -2155,23 +2165,23 @@ const CommonNavbar = () => {
 
                     {/* Forecasting Expertise */}
                     <div className="w-full">
-                  <button
-  onClick={() => {
-    if (!mobileForecastingOpen) {
-      setMobileForecastingOpen(true); // dropdown khol do
-    } else {
-      window.location.href = "/expertise"; // agar already open hai to redirect karo
-    }
-    setActiveMenu("forecasting");
-  }}
-  className={`w-full text-left py-2 text-base font-normal ${
-    activeMenu === "forecasting"
-      ? "text-[#BD302B]"
-      : "text-[#63666A]"
-  } hover:text-[#BD302B]`}
->
-  Forecasting Expertise
-</button>
+                      <button
+                        onClick={() => {
+                          if (!mobileForecastingOpen) {
+                            setMobileForecastingOpen(true); // dropdown khol do
+                          } else {
+                            window.location.href = "/expertise"; // agar already open hai to redirect karo
+                          }
+                          setActiveMenu("forecasting");
+                        }}
+                        className={`w-full text-left py-2 text-base font-normal ${
+                          activeMenu === "forecasting"
+                            ? "text-[#BD302B]"
+                            : "text-[#63666A]"
+                        } hover:text-[#BD302B]`}
+                      >
+                        Forecasting Expertise
+                      </button>
 
                       {mobileForecastingOpen && (
                         <div className="pl-4">
@@ -2238,11 +2248,10 @@ const CommonNavbar = () => {
 
                                 <Link
                                   href="/models-and-platforms"
-                             onClick={() => {
-    setActiveMenu("models");
-    setIsMobileMenuOpen(false);
-  }}
-
+                                  onClick={() => {
+                                    setActiveMenu("models");
+                                    setIsMobileMenuOpen(false);
+                                  }}
                                   className={`block py-1 text-sm ${
                                     activeMenu === "models"
                                       ? "text-[#BD302B]"
@@ -2253,10 +2262,10 @@ const CommonNavbar = () => {
                                 </Link>
                                 <Link
                                   href="/cycle-support"
-                                   onClick={() => {
-    setActiveMenu("cycleSupport");
-    setIsMobileMenuOpen(false);
-  }}
+                                  onClick={() => {
+                                    setActiveMenu("cycleSupport");
+                                    setIsMobileMenuOpen(false);
+                                  }}
                                   className={`block py-1 text-sm ${
                                     activeMenu === "cycleSupport"
                                       ? "text-[#BD302B]"
@@ -2271,10 +2280,10 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/therapeutic-areas"
-                         onClick={() => {
-    setActiveMenu("therapeutic");
-    setIsMobileMenuOpen(false);
-  }}
+                            onClick={() => {
+                              setActiveMenu("therapeutic");
+                              setIsMobileMenuOpen(false);
+                            }}
                             className={`block py-1 text-sm ${
                               activeMenu === "therapeutic"
                                 ? "text-[#BD302B]"
@@ -2285,10 +2294,10 @@ const CommonNavbar = () => {
                           </Link>
                           <Link
                             href="/who-we-serve"
-                           onClick={() => {
-    setActiveMenu("whoWeServe");
-    setIsMobileMenuOpen(false);
-  }}
+                            onClick={() => {
+                              setActiveMenu("whoWeServe");
+                              setIsMobileMenuOpen(false);
+                            }}
                             className={`block py-1 text-sm ${
                               activeMenu === "whoWeServe"
                                 ? "text-[#BD302B]"
@@ -2326,9 +2335,9 @@ const CommonNavbar = () => {
                           <Link
                             href="/case-studies"
                             onClick={() => {
-    setActiveMenu("case");
-    setIsMobileMenuOpen(false);
-  }}
+                              setActiveMenu("case");
+                              setIsMobileMenuOpen(false);
+                            }}
                             className={`block py-1 text-sm ${
                               activeMenu === "case"
                                 ? "text-[#BD302B]"
@@ -2339,10 +2348,10 @@ const CommonNavbar = () => {
                           </Link>
                           <Link
                             href="/case-studies#white-paper"
-                              onClick={() => {
-    setActiveMenu("whitepapers");
-    setIsMobileMenuOpen(false);
-  }}
+                            onClick={() => {
+                              setActiveMenu("whitepapers");
+                              setIsMobileMenuOpen(false);
+                            }}
                             className={`block py-1 text-sm ${
                               activeMenu === "whitepapers"
                                 ? "text-[#BD302B]"
@@ -2358,9 +2367,9 @@ const CommonNavbar = () => {
                     <Link
                       href="/leadership/"
                       onClick={() => {
-    setActiveMenu("leadership");
-    setIsMobileMenuOpen(false);
-  }}
+                        setActiveMenu("leadership");
+                        setIsMobileMenuOpen(false);
+                      }}
                       className={`py-2 text-base font-normal ${
                         activeMenu === "leadership"
                           ? "text-[#BD302B]"
@@ -2394,24 +2403,23 @@ const CommonNavbar = () => {
                         <div className="pl-4">
                           {/* Events */}
                           <div className="w-full">
-                         <button
-  onClick={() => {
-    if (!mobileEventsOpen) {
-      setMobileEventsOpen(true); // dropdown khol do
-    } else {
-      window.location.href = "/events"; // agar already open hai to redirect karo
-    }
-    setActiveMenu("events");
-  }}
-  className={`w-full text-left py-1 text-sm ${
-    activeMenu === "events"
-      ? "text-[#BD302B]"
-      : "text-[#63666A]"
-  } hover:text-[#BD302B]`}
->
-  Events
-</button>
-
+                            <button
+                              onClick={() => {
+                                if (!mobileEventsOpen) {
+                                  setMobileEventsOpen(true); // dropdown khol do
+                                } else {
+                                  window.location.href = "/events"; // agar already open hai to redirect karo
+                                }
+                                setActiveMenu("events");
+                              }}
+                              className={`w-full text-left py-1 text-sm ${
+                                activeMenu === "events"
+                                  ? "text-[#BD302B]"
+                                  : "text-[#63666A]"
+                              } hover:text-[#BD302B]`}
+                            >
+                              Events
+                            </button>
 
                             {mobileEventsOpen && (
                               <div className="pl-4 h-52 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-400 scrollbar-track-gray-100 hover:scrollbar-thumb-gray-500">
@@ -2419,7 +2427,7 @@ const CommonNavbar = () => {
                                   <Link
                                     key={event.id}
                                     href={`/events/${event.slug}`}
-                                     onClick={() => setIsMobileMenuOpen(false)}
+                                    onClick={() => setIsMobileMenuOpen(false)}
                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                   >
                                     {event.title}
@@ -2455,7 +2463,7 @@ const CommonNavbar = () => {
                                   <Link
                                     key={webinar.id}
                                     href={`/webinars/${webinar.slug}`}
-                                     onClick={() => setIsMobileMenuOpen(false)}
+                                    onClick={() => setIsMobileMenuOpen(false)}
                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                   >
                                     {webinar.sub_heading}
@@ -2492,10 +2500,10 @@ const CommonNavbar = () => {
                         <div className="pl-4">
                           <Link
                             href="/life-at-viscadia"
-                              onClick={() => {
-    setActiveMenu("life");
-    setIsMobileMenuOpen(false);
-  }}
+                            onClick={() => {
+                              setActiveMenu("life");
+                              setIsMobileMenuOpen(false);
+                            }}
                             className={`block py-1 text-sm ${
                               activeMenu === "life"
                                 ? "text-[#BD302B]"
@@ -2507,9 +2515,9 @@ const CommonNavbar = () => {
                           <Link
                             href="/careers"
                             onClick={() => {
-    setActiveMenu("careers");
-    setIsMobileMenuOpen(false);
-  }}
+                              setActiveMenu("careers");
+                              setIsMobileMenuOpen(false);
+                            }}
                             className={`block py-1 text-sm ${
                               activeMenu === "careers"
                                 ? "text-[#BD302B]"
@@ -2523,7 +2531,10 @@ const CommonNavbar = () => {
                     </div>
 
                     {/* Contact Us */}
-                    <Link href="/contact-us" onClick={() => setIsMobileMenuOpen(false)}>
+                    <Link
+                      href="/contact-us"
+                      onClick={() => setIsMobileMenuOpen(false)}
+                    >
                       <button className="w-full bg-white text-[#BD302B] border border-[#BD302B] hover:text-white hover:bg-[#BD302B] px-5 py-1 text-base font-light mt-2">
                         Contact Us
                       </button>
@@ -2587,18 +2598,3 @@ const CommonNavbar = () => {
 };
 
 export default CommonNavbar;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

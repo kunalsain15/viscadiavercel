@@ -68,7 +68,7 @@ const SectionThree = () => {
       {/* 
 max-w-[1250px] sm:mt-22 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9  */}
 
-      <div className="md:h-[450px] gap-12 sm:px-0  max-w-[1150px] 2xl:max-w-[1180px] grid grid-cols-1 lg:grid-cols-2 my-6 sm:my-20  lg:flex justify-between  mx-auto">
+      <div className="md:h-[450px] gap-12 sm:px-0  md:max-w-[80%] philosphy 2xl:max-w-[1300px] grid grid-cols-1 lg:grid-cols-2 my-6 sm:my-20  lg:flex justify-between  mx-auto">
         <div className="md:h-full xl:px-0 px-4 flex  items-center">
           <img
             className="object-cover lg:max-w-[552px] max-h-[532px]"

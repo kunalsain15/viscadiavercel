@@ -5,7 +5,7 @@ const RenderSectionsAlternate = () => {
   return (
     <>
       <div className="w-full bg-white sm:mt-0 mt-5 sm:px-0 px-4">
-        <div className="md:h-[450px] md:max-w-[78%] md:gap-28 sm:flex justify-between flex-row 2xl:max-w-[1100px] mx-auto">
+        <div className="md:h-[450px] md:max-w-[78%] md:gap-28 sm:flex justify-between philosphy flex-row 2xl:max-w-[1250px] mx-auto">
           <div className="md:h-full md:w-[50%] flex items-center justify-start">
             <img
               className="h-[330px] object-cover"
@@ -35,7 +35,7 @@ const RenderSectionsAlternate = () => {
         </div>
       </div>
       <div className="w-full bg-[#DFDFDF] sm:mt-0 mt-5  sm:pt-0 pt-5 sm:px-0 px-4">
-        <div className="md:h-[450px] md:max-w-[78%] sm:flex justify-between flex-row-reverse 2xl:max-w-[1100px] mx-auto">
+        <div className="md:h-[450px] md:max-w-[78%] sm:flex justify-between  philosphy flex-row-reverse 2xl:max-w-[1250px] mx-auto">
           <div className="md:h-full md:w-[50%] flex items-center justify-center">
             <img
               className="sm:px-14 px-0 bg-center object-cover"

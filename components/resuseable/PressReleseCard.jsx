@@ -322,7 +322,7 @@ export default function PressReleseCard() {
       .replace(/\s+/g, "-");
 
   return (
-    <div className="grid grid-cols-1 sm:px-0 px-3 sm:grid-cols-2 lg:grid-cols-3 py-7 sm:py-14 gap-8 w-full md:max-w-[85%] mx-auto 2xl:max-w-[1400px]">
+    <div className="grid grid-cols-1 sm:px-0 px-3 sm:grid-cols-2 lg:grid-cols-3 py-7 sm:py-14 gap-8 w-full md:max-w-[81%] mx-auto 2xl:max-w-[1340px]">
       {data?.map((item, indx) => {
         let sectionThree = {};
         try {
@@ -336,7 +336,7 @@ export default function PressReleseCard() {
             <div className="h-[260px] relative">
               <div className="h-full w-full absolute top-0 hover:top-[-10px] transition-all duration-500 left-0">
                 <img
-                  className="h-full w-full object-cover rounded-md"
+                  className="h-full w-full sm:object-contain 2xl:object-cover rounded-md"
                   src={sectionThree?.img || item?.thumbnail}
                   alt={
                     sectionThree?.imageName ||

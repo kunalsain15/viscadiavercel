@@ -74,7 +74,7 @@ const LeadershipSection = () => {
   }, []);
 
   return (
-    <div className=" mx-auto leaderhsipsection py-10 px-5 lg:py-20 lg:px-20 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 gap-10 justify-items-center">
+    <div className=" mx-auto leaderhsipsection md:max-w-[79%] philosphy 2xl:max-w-[1350px]  py-10 px-5 lg:px-0 lg:py-20  grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 gap-10 justify-items-center">
       {leaders.map((person) => {
         const slug = person.slug;
         return (
@@ -96,11 +96,11 @@ const LeadershipSection = () => {
                   </span>
                 </div>
               </div>
-              <div className="mt-2 text-center">
-                <h2 className="text-[#BD302B] hover:text-amber-300 font-roboto text-[20px] font-normal">
+              <div className="mt-3 text-center">
+                <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[21px] font-medium">
                   {person.banner_heading}
                 </h2>
-                <p className="text-black text-[14px] px-1 font-light">
+                <p className="text-[#4E4E4E] text-[15px] px-1 font-normal">
                   {person.designation}
                 </p>
               </div>

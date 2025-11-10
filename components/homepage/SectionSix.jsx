@@ -3,9 +3,9 @@ import React from "react";
 
 const SectionSix = () => {
   return (
-    <div className="bg-[#EEEEEE] py-16">
+    <div className="bg-[#EEEEEE] py-10 sm:py-16">
       <div className="md:max-w-[73%] 2xl:max-w-[1200px] mx-auto px-6">
-        <h2 className="text-center text-2xl md:text-4xl font-light mb-12">
+        <h2 className="text-center text-2xl md:text-4xl font-light xl:mb-12 mb-6 sm:mb-0">
           Leadership & Accolades
         </h2>
 
@@ -20,7 +20,7 @@ const SectionSix = () => {
                 className="w-full h-[200px] object-contain"
               />
             </div>
-            <p className="text-[16px] leading-6 text-black font-light mt-6 min-h-[100px]">
+            <p className="text-[16px] sm:mb-0 mb-5 leading-6 text-black font-light mt-6 min-h-[100px]">
               For our endeavors to promote confidence and growth in the life
               sciences industry, Viscadia was honored with the Inc. Business
               Media Power Partner Award

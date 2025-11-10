@@ -538,7 +538,7 @@ const expertise = () => {
               <SwiperSlide key={index} className="flex justify-center">
                 <div className="flex flex-col items-center text-center w-full px-4">
                   <div
-                    className="text-[#BD302B] text-[24px] sm:text-[24px] font-light mb-4"
+                    className="text-[#BD302B] italic text-[24px] sm:text-[24px] font-light mb-4"
                     style={{ lineHeight: "28px" }}
                     dangerouslySetInnerHTML={{ __html: testimonial.text }}
                   />
@@ -550,7 +550,7 @@ const expertise = () => {
                     decoding="async"
                   />
                   <div className="flex flex-col mt-3 items-center">
-                    <span className="text-black font-['Open_Sans'] sm:text-[26px] font-semibold">
+                    <span className="text-black  font-['Open_Sans'] sm:text-[26px] font-semibold">
                       {testimonial.name}
                     </span>
                     <span

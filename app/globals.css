@@ -334,15 +334,7 @@ body {
 }
 
 /************evens************/
-.leaderhsipsection {
-  margin-top: 30px;
-  max-width: 1152px;
-}
-@media (min-width: 1500px) {
-  .leaderhsipsection {
-    max-width: 1600px !important ;
-  }
-}
+
 @media screen and (max-width: 5060px) and (min-width: 3001px) {
   .logoeventsize {
     margin-left: 340px !important;
@@ -613,12 +605,30 @@ body {
   }
 }
 
+/* @media (min-width: 1367px) and (max-width: 5380px) {
+  .banner1293casestudy {
+    max-width: 80% !important;
+    margin: auto !important;
+  }
+} */
+
 @media (max-width: 1280px) {
   .banner1293 {
     max-width: 82%;
     height: 76%;
   }
+  .banner1293carreardetail {
+    max-width: 82%;
+    height: 76%;
+  }
+  .banner12931293casestudy {
+    max-width: 82%;
+    height: 76%;
+  }
   .banner1293forecasting {
+    height: 70%;
+  }
+  .banner1296providing {
     height: 70%;
   }
 
@@ -659,6 +669,10 @@ body {
     max-width: 97%;
     height: 78%;
   }
+  .banner1296providing {
+    max-width: 80%;
+    height: 78%;
+  }
   .banner1296Serve {
     max-width: 80%;
     height: 78%;
@@ -672,10 +686,18 @@ body {
   .banner1293 {
     height: 80%;
   }
+  .banner1293 {
+    height: 80%;
+  }
   .banner1293forecasting {
     height: 80%;
   }
-
+  .banner1293carreardetail {
+    height: 80%;
+  }
+  .banner1296providing {
+    height: 80%;
+  }
   .bannerHeight1293 {
     height: 400px;
   }
@@ -685,10 +707,15 @@ body {
   .banner1293social {
     height: 80% !important;
   }
+  .banner1293carreardetail {
+    max-width: 80%;
+    height: 78%;
+  }
   .banner1295therapeutic {
     max-width: 80%;
     height: 78%;
   }
+
   .banner1295demandstudy {
     max-width: 80%;
     height: 78%;
@@ -699,15 +726,37 @@ body {
   .banner1293forecasting {
     height: 80% !important;
   }
+  .banner1296providing {
+    height: 80% !important;
+  }
 }
+
+@media (min-width: 1400px) and (max-width: 1535px) {
+  .philosphy {
+    max-width: 1220px;
+  }
+  .banner1293about {
+    max-width: 1220px;
+  }
+}
+
 @media (min-width: 641px) and (max-width: 1074px) {
   .banner1294news {
-    height: 70% !important;
+    height: 74% !important;
   }
   .banner1293forecasting {
     height: 80% !important;
   }
-
+  .banner1296providing {
+    height: 80% !important;
+  }
+  .banner1293casestudy {
+    height: 70%;
+  }
+  .banner1293casestudy {
+    max-width: 93%;
+    height: 70%;
+  }
   .banner1294social {
     height: 70% !important;
   }
@@ -727,6 +776,11 @@ body {
     max-width: 93%;
     height: 78%;
   }
+  .banner1293carreardetail {
+    max-width: 80%;
+    height: 78%;
+  }
+
   .banner1294social {
     height: 70% !important;
     padding-left: 28px;
@@ -768,7 +822,9 @@ body {
   .banner1293forecasting {
     height: 70% !important;
   }
-
+  .banner1296providing {
+    height: 70% !important;
+  }
   .banner1294news {
     padding-left: 20px;
     height: 67%;
@@ -807,7 +863,9 @@ body {
   .banner1293forecasting {
     height: 70% !important;
   }
-
+  .banner1296providing {
+    height: 70% !important;
+  }
   .banner1294volunteers {
     max-width: 97%;
     height: 68%;
@@ -846,6 +904,9 @@ body {
   .banner1293forecasting {
     height: 70% !important;
   }
+  .banner1296providing {
+    height: 70% !important;
+  }
 
   .banner1294volunteers {
     max-width: 97%;
@@ -882,12 +943,16 @@ body {
     height: 68%;
     padding-left: 12px;
   }
+
   .banner1293expertise {
     max-width: 80%;
 
     margin-left: 28px;
   }
   .banner1293forecasting {
+    height: 70% !important;
+  }
+  .banner1296providing {
     height: 70% !important;
   }
 
@@ -922,6 +987,10 @@ body {
     padding-left: 7px;
     padding-top: 40px;
   }
+  .banner1293 {
+    padding-left: 20px;
+    height: 67%;
+  }
   .banner1293expertise {
     max-width: 100%;
 
@@ -939,6 +1008,10 @@ body {
 @media (min-width: 359px) and (max-width: 360px) {
   .banner1293social {
     max-width: 100%;
+  }
+  .banner1293 {
+    padding-left: 20px;
+    height: 67%;
   }
   .banner1294news {
     padding-left: 20px;
@@ -984,9 +1057,17 @@ body {
     padding-left: 20px;
     height: 67%;
   }
+  .banner1293casestudy {
+    padding-left: 20px;
+    height: 67%;
+  }
 }
 @media (min-width: 374px) and (max-width: 375px) {
   .banner1293expertise {
+    max-width: 100%;
+    padding-left: 20px;
+  }
+  .banner1293casestudy {
     max-width: 100%;
     padding-left: 20px;
   }

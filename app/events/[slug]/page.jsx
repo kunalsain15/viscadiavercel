@@ -477,16 +477,16 @@ const page = () => {
               </div>
 
               {/* Right side text section */}
-              <div className="xl:w-[60%] lg:w-[70%] sm:px-0 px-3 sm:w-[80%] h-full rightSide bg-[#BD302B] flex items-center relative">
+              <div className="xl:w-[60%] lg:w-[70%] sm:px-0 px-3 sm:w-[80%] h-full rightSide bg-[#912222] flex items-center relative">
                 <div className="w-[100%] relative z-10 flex justify-center sm:justify-end">
                   <div className="lg:w-[90%] pb-6 sm:space-y-0 space-y-3 sm:pb-[100px]">
                     <div className="h-[60px] flex items-center">
-                      <h1 className="w-full text-white text-xl sm:text-[32px] font-light leading-tight">
+                      <h1 className="w-full text-white text-xl sm:text-[24px] font-light leading-tight">
                         {pageData?.heading}
                       </h1>
                     </div>
                     <div className="sm:h-[30px] h-auto">
-                      <p className=" font-light text-base leading-[1.2] text-white lg:max-w-[80%]">
+                      <p className=" font-light text-[18px] leading-[1.2] text-white lg:max-w-[90%]">
                         {pageData?.sub_heading}
                       </p>
                     </div>
@@ -499,14 +499,14 @@ const page = () => {
 
           {/* section three starts  */}
           {pageData?.section_three_status === 1 && (
-            <div className="min-h-[350px] py-10 w-full pt-5 mt-5 shadow mb-8 relative">
+            <div className="min-h-[350px] py-10 w-full pt-5 mt-5  mb-8 relative">
               <h2 className="text-center mb-5 text-black text-3xl sm:text-4xl font-light ">
                 Speakers
               </h2>
               {/* Speakers */}
               <div className="flex mt-8 flex-col md:flex-row min-h-[55%] relative justify-center md:justify-end px-5 md:px-10 gap-5 items-center">
                 <div className="flex flex-col justify-center items-center">
-                  <div className="sm:flex flex-wrap md:flex-nowrap sm:space-y-0 space-y-5 gap-5 h-full items-center justify-center min-w-[180px] md:min-w-[230px]">
+                  <div className="sm:flex flex-wrap md:flex-nowrap sm:space-y-0 space-y-5 gap-2 h-full items-center justify-center min-w-[180px] md:min-w-[230px]">
                     {pageData?.speaker?.map(
                       (sp, index) =>
                         sp?.image &&
@@ -590,8 +590,8 @@ const page = () => {
               </div>
 
               {/* Description */}
-              <div className="w-full flex justify-center items-center mt-7">
-                <p className="w-[95%] md:w-[90%] text-center font-light text-[14px] md:text-[16px] text-[#63666A] leading-relaxed">
+              <div className="w-full flex justify-center items-center mt-10">
+                <p className="w-[95%] md:w-[80%] text-left  text-[14px] md:text-[16px] text-black font-light leading-relaxed">
                   {pageData?.description}
                 </p>
               </div>
@@ -603,7 +603,7 @@ const page = () => {
           {/* section four  */}
           {pageData?.section_four_status === 1 && (
             <div className="relative">
-              <h2 className="text-xl md:text-[30px] my-10 text-center font-light">
+              <h2 className="text-xl md:text-[29px] lg:text-[32px] my-12 text-center font-light">
                 Our Forecasting Specialists at the Event
               </h2>
               <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-10 gap-5 max-w-[95%]  2xl:max-w-[1800px] mx-auto">
@@ -636,10 +636,10 @@ const page = () => {
                                 </div>
                               </div>
                               <div className="mt-2 text-center">
-                                <h2 className="text-[#BD302B] font-roboto text-[20px] font-normal">
+                                <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[18px] font-medium">
                                   {person?.fullName}
                                 </h2>
-                                <p className="text-black text-[14px] px-1 font-light">
+                                <p className="text-[#4E4E4E] text-[14px] px-1 font-normal">
                                   {person?.designation}
                                 </p>
                               </div>
@@ -668,10 +668,10 @@ const page = () => {
                               </div>
                             </div>
                             <div className="mt-2 text-center">
-                              <h2 className="text-[#BD302B] hover:text-[#8b0e0a] font-roboto text-[20px] font-normal">
+                              <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[20px] font-normal">
                                 {person?.fullName}
                               </h2>
-                              <p className="text-black text-[14px] px-1 font-light">
+                              <p className="text-black text-[14px] px-1 font-normal">
                                 {person?.designation}
                               </p>
                             </div>

@@ -86,7 +86,7 @@ const CaseStudyCards = () => {
 
       <div
         id="case-study"
-        className="md:max-w-[90%] 2xl:max-w-[1400px] sm:px-0 px-3 mx-auto min-h-[500px] py-15 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
+        className="md:max-w-[81%] 2xl:max-w-[1350px] philosphy sm:px-0 px-3 mx-auto min-h-[500px] py-15 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
       >
         {caseStudyCardsData?.map((el, index) => (
           <div key={index} className="min-h-[600px] bg-white flex flex-col">
@@ -101,13 +101,13 @@ const CaseStudyCards = () => {
               />
             </Link>
 
-            <div className="flex flex-col justify-between py-5">
+            <div className="flex flex-col justify-between py-5 mt-1">
               <div className="min-h-[150px]">
-                <h2 className="text-[30px] leading-[33px] font-light text-black">
+                <h2 className="text-[28px] leading-[33px] font-light text-black">
                   {el?.main_subtitle?.toUpperCase()}
                 </h2>
 
-                <p className="text-[19px] text-gray-600 font-light mt-2">
+                <p className="text-[19px] text-gray-600 font-light mt-4">
                   {(() => {
                     const text = el?.title || "";
                     const words = text.split(" ");
@@ -119,7 +119,7 @@ const CaseStudyCards = () => {
               </div>
               <Link
                 href={`/case-studies/${el?.slug}`}
-                className="mt-8 mainBg text-white text-[18px] font-light px-4 py-2 w-fit"
+                className="mt-6 mainBg text-white text-[18px] font-light px-4 py-2 w-fit"
               >
                 VIEW CASE STUDY
               </Link>
@@ -131,13 +131,10 @@ const CaseStudyCards = () => {
       <div className="bg-[#EEEEEE]">
         <div
           id="white-paper"
-          className="md:max-w-[90%] 2xl:max-w-[1400px] mx-auto min-h-[500px] py-15 flex flex-wrap gap-10"
+          className="md:max-w-[81%] 2xl:max-w-[1350px] philosphy sm:px-0 px-3 mx-auto min-h-[500px] py-15 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
         >
           {whitePapersData?.map((el, index) => (
-            <div
-              key={index}
-              className="sm:w-[31%] min-h-[600px]  flex flex-col"
-            >
+            <div key={index} className=" min-h-[600px]  flex flex-col">
               <div className="sm:h-[350px] sm:px-0 px-5 w-full">
                 <img
                   onClick={() => {
@@ -155,10 +152,10 @@ const CaseStudyCards = () => {
 
               <div className="flex sm:px-0 px-3 flex-col justify-between py-5">
                 <div className="flex-1 flex flex-col justify-between min-h-[150px]">
-                  <h2 className="text-xl sm:text-[29px] leading-[33px] font-light text-black">
+                  <h2 className="text-xl sm:text-[28px] leading-[33px] font-light text-black">
                     {el?.heading}
                   </h2>
-                  <p className="text-base sm:text-[19px] text-gray-600 font-light mt-2">
+                  <p className="text-base sm:text-[19px] text-gray-600 font-light mt-3">
                     {el?.sub_heading}
                   </p>
                 </div>

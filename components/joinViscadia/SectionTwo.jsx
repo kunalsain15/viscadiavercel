@@ -18,7 +18,7 @@ const SectionTwo = () => {
         </div>
       </div>
 
-      <div className="md:max-w-[85%] 2xl:max-w-[1400px] mx-auto mb-10">
+      <div className="md:max-w-[81%] 2xl:max-w-[1400px] mx-auto mb-10">
         <div className="w-full min-h-[300px] flex gap-10 my-20 flex-row-reverse">
           <div className="w-[50%]">
             <img
@@ -40,7 +40,7 @@ const SectionTwo = () => {
       </div>
 
       <div className="bg-[#ECECEE] w-full">
-        <div className="min-h-[210px] pb-11 mx-auto md:max-w-[85%] 2xl:max-w-[1400px] flex flex-col justify-start items-center">
+        <div className="min-h-[210px] pb-11 mx-auto md:max-w-[84%] 2xl:max-w-[1400px] flex flex-col justify-start items-center">
           <img
             src="./joinViscadia/qouteIcon.png"
             alt=""
