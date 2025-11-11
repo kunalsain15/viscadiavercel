@@ -1284,11 +1284,12 @@ const CommonNavbar = () => {
     useState(false);
   const [isDropdownItemClickedviscadia, setIsDropdownItemClickedviscadia] =
     useState(false);
-  const [isDropdownItemClicked, setIsDropdownItemClicked] = useState(false);
+  const [isDropdownItemClicked, setIsDropdownItemClicked] = useState("");
+
   const [
     isDropdownItemClickedforecasting,
     setIsDropdownItemClickedforecasting,
-  ] = useState(false);
+  ] = useState("");
   const [isSocialImpact, setIsSocialImpact] = useState(false);
   const [mobileEventsOpen, setMobileEventsOpen] = useState(false);
   const [mobileWebinarsOpen, setMobileWebinarsOpen] = useState(false);
@@ -1304,26 +1305,49 @@ const CommonNavbar = () => {
     setActiveDropdown(null);
   };
   useEffect(() => {
-    if (pathname === "/expertise") {
+    if (
+      pathname === "/expertise" ||
+      pathname === "/forecasting-solutions" ||
+      pathname === "/market-research" ||
+      pathname === "/demand-studies" ||
+      pathname === "/models-and-platforms" ||
+      pathname === "/cycle-support" ||
+      pathname === "/therapeutic-areas" ||
+      pathname === "/who-we-serve"
+    ) {
       setActiveTab("Forecasting Expertise");
-      setIsDropdownItemClickedforecasting(false);
-    } else if (pathname === "/case-studies") {
+    } else if (
+      pathname === "/case-studies" ||
+      pathname === "/case-studies#case-study" ||
+      pathname === "/case-studies#white-paper"
+    ) {
       setActiveTab("Case Studies & White Papers");
-      setIsDropdownItemClickedcasestudy(false);
-    } else if (pathname === "/about-us") {
+    } else if (
+      pathname === "/events" ||
+      pathname.startsWith("/events/") ||
+      pathname === "/webinars" ||
+      pathname.startsWith("/webinars/")
+    ) {
+      setActiveTab("Events & Webinars");
+    } else if (
+      pathname === "/about-us" ||
+      pathname === "/core-values" ||
+      pathname === "/social-impact" ||
+      pathname === "/charity-water" ||
+      pathname === "/viscadia-volunteers" ||
+      pathname === "/news-press-releases"
+    ) {
       setActiveTab("About Viscadia");
-      setIsDropdownItemClickedcasestudy(false);
     } else if (pathname === "/leadership") {
       setActiveTab("Leadership");
-      setIsDropdownItemClickedcasestudy(false);
-    } else if (pathname === "/life-at-viscadia") {
+    } else if (
+      pathname === "/life-at-viscadia" ||
+      pathname === "/careers" ||
+      pathname === "/join-viscadia"
+    ) {
       setActiveTab("Join Viscadia");
-      setIsDropdownItemClickedviscadia(false);
-      setIsDropdownItemClickedcasestudy(false);
     } else {
       setActiveTab("");
-      setIsDropdownItemClickedforecasting(false);
-      setIsDropdownItemClickedcasestudy(false);
     }
   }, [pathname]);
 
@@ -1467,23 +1491,28 @@ const CommonNavbar = () => {
                           {/* Core Values */}
                           <Link
                             href="/core-values"
-                            onClick={() => setIsDropdownItemClicked(true)}
-                            className={`block px-4  py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClicked
+                            onClick={() => {
+                              setIsDropdownItemClicked("core-values");
+                              setActiveTab("About Viscadia");
+                            }}
+                            className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                              isDropdownItemClicked === "core-values"
                                 ? "text-black font-normal"
                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
                           >
                             Our Core Values
                           </Link>
+
                           <div className="relative group/social">
                             <Link
                               href="/social-impact"
-                              onClick={() =>
-                                setIsDropdownItemClickedforecasting(true)
-                              }
+                              onClick={() => {
+                                setIsDropdownItemClicked("social-impact");
+                                setActiveTab("About Viscadia");
+                              }}
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                isDropdownItemClicked
+                                isDropdownItemClicked === "social-impact"
                                   ? "text-black font-normal"
                                   : "text-[#63666A] font-normal hover:text-[#BD302B]"
                               }`}
@@ -1494,20 +1523,30 @@ const CommonNavbar = () => {
                             <div className="absolute top-0 ms-[2px] left-full hidden group-hover/social:block bg-white shadow-xl w-max z-50">
                               <Link
                                 href="/charity-water"
-                                onClick={() => setIsDropdownItemClicked(true)}
+                                onClick={() => {
+                                  setIsDropdownItemClicked("charity-water");
+                                  setActiveTab("About Viscadia");
+                                }}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  isDropdownItemClicked
+                                  isDropdownItemClicked === "charity-water"
                                     ? "text-black font-normal"
                                     : "text-[#63666A] font-normal hover:text-[#BD302B]"
                                 }`}
                               >
                                 Charity:water
                               </Link>
+
                               <Link
                                 href="/viscadia-volunteers"
-                                onClick={() => setIsDropdownItemClicked(true)}
+                                onClick={() => {
+                                  setIsDropdownItemClicked(
+                                    "viscadia-volunteers"
+                                  );
+                                  setActiveTab("About Viscadia");
+                                }}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  isDropdownItemClicked
+                                  isDropdownItemClicked ===
+                                  "viscadia-volunteers"
                                     ? "text-black font-normal"
                                     : "text-[#63666A] font-normal hover:text-[#BD302B]"
                                 }`}
@@ -1516,12 +1555,14 @@ const CommonNavbar = () => {
                               </Link>
                             </div>
                           </div>
-
                           <Link
                             href="/news-press-releases"
-                            onClick={() => setIsDropdownItemClicked(true)}
+                            onClick={() => {
+                              setIsDropdownItemClicked("news-press-releases");
+                              setActiveTab("About Viscadia");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClicked
+                              isDropdownItemClicked === "news-press-releases"
                                 ? "text-black font-normal"
                                 : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
@@ -1541,9 +1582,9 @@ const CommonNavbar = () => {
                         href={"/expertise"}
                         onClick={() => {
                           handleTabClick("Forecasting Expertise");
-                          setIsDropdownItemClickedforecasting(false);
+                          setIsDropdownItemClickedforecasting("");
                         }}
-                        className={`relative  inline-block [word-spacing:1px] py-8 text-base font-normal ${
+                        className={`relative inline-block [word-spacing:1px] py-8 text-base font-normal ${
                           activeTab === "Forecasting Expertise"
                             ? 'text-black font-light after:content-[""] after:absolute after:left-0 after:bottom-6 after:h-[3px] after:w-full after:bg-black'
                             : 'text-[#BD302B] group-hover:text-black group-hover:after:content-[""] group-hover:after:absolute group-hover:after:left-0 group-hover:after:bottom-6 group-hover:after:h-[3px] group-hover:after:w-full group-hover:after:bg-black'
@@ -1557,12 +1598,16 @@ const CommonNavbar = () => {
                           <div className="relative group/custom">
                             <Link
                               href="/forecasting-solutions"
-                              onClick={() =>
-                                setIsDropdownItemClickedforecasting(false)
-                              }
+                              onClick={() => {
+                                setIsDropdownItemClickedforecasting(
+                                  "forecasting-solutions"
+                                );
+                                setActiveTab("Forecasting Expertise");
+                              }}
                               className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                isDropdownItemClickedforecasting
-                                  ? "text-black font-light"
+                                isDropdownItemClickedforecasting ===
+                                "forecasting-solutions"
+                                  ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
                             >
@@ -1573,12 +1618,16 @@ const CommonNavbar = () => {
                               <div className="relative group/market">
                                 <Link
                                   href="/market-research"
-                                  onClick={() =>
-                                    setIsDropdownItemClickedforecasting(true)
-                                  }
+                                  onClick={() => {
+                                    setIsDropdownItemClickedforecasting(
+                                      "market-research"
+                                    );
+                                    setActiveTab("Forecasting Expertise");
+                                  }}
                                   className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                    isDropdownItemClickedforecasting
-                                      ? "text-black font-light"
+                                    isDropdownItemClickedforecasting ===
+                                    "market-research"
+                                      ? "text-black font-normal"
                                       : "text-[#63666A] hover:text-[#BD302B]"
                                   }`}
                                 >
@@ -1588,12 +1637,16 @@ const CommonNavbar = () => {
                                 <div className="absolute top-0 ms-[2px] left-full hidden group-hover/market:block bg-white shadow-xl w-max z-50">
                                   <Link
                                     href="/demand-studies"
-                                    onClick={() =>
-                                      setIsDropdownItemClickedforecasting(true)
-                                    }
+                                    onClick={() => {
+                                      setIsDropdownItemClickedforecasting(
+                                        "demand-studies"
+                                      );
+                                      setActiveTab("Forecasting Expertise");
+                                    }}
                                     className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                      isDropdownItemClickedforecasting
-                                        ? "text-black font-light"
+                                      isDropdownItemClickedforecasting ===
+                                      "demand-studies"
+                                        ? "text-black font-normal"
                                         : "text-[#63666A] hover:text-[#BD302B]"
                                     }`}
                                   >
@@ -1604,25 +1657,34 @@ const CommonNavbar = () => {
 
                               <Link
                                 href="/models-and-platforms"
-                                onClick={() =>
-                                  setIsDropdownItemClickedforecasting(true)
-                                }
+                                onClick={() => {
+                                  setIsDropdownItemClickedforecasting(
+                                    "models-and-platforms"
+                                  );
+                                  setActiveTab("Forecasting Expertise");
+                                }}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  isDropdownItemClickedforecasting
-                                    ? "text-black font-light"
+                                  isDropdownItemClickedforecasting ===
+                                  "models-and-platforms"
+                                    ? "text-black font-normal"
                                     : "text-[#63666A] hover:text-[#BD302B]"
                                 }`}
                               >
                                 Models & Platform
                               </Link>
+
                               <Link
                                 href="/cycle-support"
-                                onClick={() =>
-                                  setIsDropdownItemClickedforecasting(true)
-                                }
+                                onClick={() => {
+                                  setIsDropdownItemClickedforecasting(
+                                    "cycle-support"
+                                  );
+                                  setActiveTab("Forecasting Expertise");
+                                }}
                                 className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                                  isDropdownItemClickedforecasting
-                                    ? "text-black font-light"
+                                  isDropdownItemClickedforecasting ===
+                                  "cycle-support"
+                                    ? "text-black font-normal"
                                     : "text-[#63666A] hover:text-[#BD302B]"
                                 }`}
                               >
@@ -1633,25 +1695,34 @@ const CommonNavbar = () => {
 
                           <Link
                             href="/therapeutic-areas"
-                            onClick={() =>
-                              setIsDropdownItemClickedforecasting(true)
-                            }
+                            onClick={() => {
+                              setIsDropdownItemClickedforecasting(
+                                "therapeutic-areas"
+                              );
+                              setActiveTab("Forecasting Expertise");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedforecasting
-                                ? "text-black font-light"
+                              isDropdownItemClickedforecasting ===
+                              "therapeutic-areas"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Forecasting in Therapeutic Areas
                           </Link>
+
                           <Link
                             href="/who-we-serve"
-                            onClick={() =>
-                              setIsDropdownItemClickedforecasting(true)
-                            }
+                            onClick={() => {
+                              setIsDropdownItemClickedforecasting(
+                                "who-we-serve"
+                              );
+                              setActiveTab("Forecasting Expertise");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedforecasting
-                                ? "text-black font-light"
+                              isDropdownItemClickedforecasting ===
+                              "who-we-serve"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -1686,26 +1757,28 @@ const CommonNavbar = () => {
                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/case-studies#case-study"
-                            onClick={() =>
-                              setIsDropdownItemClickedcasestudy(true)
-                            }
+                            onClick={() => {
+                              setIsDropdownItemClickedcasestudy("case-study");
+                              setActiveTab("Case Studies & White Papers");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedcasestudy
-                                ? "text-black font-light"
-                                : "text-[#63666A] hover:text-[#BD302B]"
+                              isDropdownItemClickedcasestudy === "case-study"
+                                ? "text-black font-normal"
+                                : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
                           >
                             Case Studies
                           </Link>
                           <Link
                             href="/case-studies#white-paper"
-                            onClick={() =>
-                              setIsDropdownItemClickedcasestudy(true)
-                            }
+                            onClick={() => {
+                              setIsDropdownItemClickedcasestudy("white-paper");
+                              setActiveTab("Case Studies & White Papers");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedcasestudy
-                                ? "text-black font-light"
-                                : "text-[#63666A] hover:text-[#BD302B]"
+                              isDropdownItemClickedcasestudy === "white-paper"
+                                ? "text-black font-normal"
+                                : "text-[#63666A] font-normal hover:text-[#BD302B]"
                             }`}
                           >
                             White Papers
@@ -1752,12 +1825,18 @@ const CommonNavbar = () => {
                           <div className="relative group/custom">
                             <Link
                               href="/events"
-                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                              onClick={() => setIsDropdownItemClicked("events")}
+                              className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                                isDropdownItemClicked === "events"
+                                  ? "text-black font-normal"
+                                  : "text-[#63666A] hover:text-[#BD302B]"
+                              }`}
                             >
                               Events
                             </Link>
+
                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              {events?.map((event) => (
+                              {/* {events?.map((event) => (
                                 <Link
                                   key={event.id}
                                   href={`/events/${event.slug}`}
@@ -1765,53 +1844,63 @@ const CommonNavbar = () => {
                                 >
                                   {event.title}
                                 </Link>
-                              ))}
-                            </div>
-                          </div>
-                          {/* <div className="relative z-[9999] group/custom">
-                            <Link
-                              href="/webinars"
-                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                            >
-                              Webinars
-                            </Link>
-                            <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              {webinars?.map((webinar) => (
+                              ))} */}
+                              {events?.map((event) => (
                                 <Link
-                                  key={webinar.id}
-                                  href={`/webinars/${webinar.slug}`}
-                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                                  key={event.id}
+                                  href={`/events/${event.slug}`}
+                                  onClick={() =>
+                                    setIsDropdownItemClicked(event.slug)
+                                  }
+                                  className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                                    isDropdownItemClicked === event.slug
+                                      ? "text-black font-normal"
+                                      : "text-[#63666A] hover:text-[#BD302B]"
+                                  }`}
                                 >
-                                  {webinar.sub_heading}
+                                  {event.title}
                                 </Link>
                               ))}
                             </div>
-                          </div> */}
+                          </div>
 
                           <div className="relative z-[9999] group/custom">
                             <Link
                               href="/webinars"
-                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                              onClick={() =>
+                                setIsDropdownItemClicked("webinars")
+                              }
+                              className={`block px-4 py-1 text-sm whitespace-nowrap ${
+                                isDropdownItemClicked === "webinars"
+                                  ? "text-black font-normal"
+                                  : "text-[#63666A] hover:text-[#BD302B]"
+                              }`}
                             >
                               Webinars
                             </Link>
-                            {/* <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              {webinars?.map((webinar) => (
-                                <Link
-                                  key={webinar.id}
-                                  href={`/webinars/${webinar.slug}`}
-                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  {webinar.sub_heading}
-                                </Link>
-                              ))}
-                            </div> */}
+
                             <div className="absolute top-0 left-full capitalize ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              {webinars?.map((Webinar) => (
+                              {/* {webinars?.map((Webinar) => (
                                 <Link
                                   key={Webinar.id}
                                   href={`/webinars/${Webinar.slug}`}
                                   className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B] capitalize"
+                                >
+                                  {Webinar.slug.replace(/-/g, " ")}
+                                </Link>
+                              ))} */}
+                              {webinars?.map((Webinar) => (
+                                <Link
+                                  key={Webinar.id}
+                                  href={`/webinars/${Webinar.slug}`}
+                                  onClick={() =>
+                                    setIsDropdownItemClicked(Webinar.slug)
+                                  }
+                                  className={`block px-4 py-1 text-sm whitespace-nowrap capitalize ${
+                                    isDropdownItemClicked === Webinar.slug
+                                      ? "text-black font-normal"
+                                      : "text-[#63666A] hover:text-[#BD302B]"
+                                  }`}
                                 >
                                   {Webinar.slug.replace(/-/g, " ")}
                                 </Link>
@@ -1847,25 +1936,28 @@ const CommonNavbar = () => {
                         <div className="absolute tracking-normal top-[72px] left-0 w-max bg-white shadow-xl z-50">
                           <Link
                             href="/life-at-viscadia"
-                            onClick={() =>
-                              setIsDropdownItemClickedviscadia(true)
-                            }
+                            onClick={() => {
+                              setIsDropdownItemClickedviscadia("life");
+                              setActiveTab("Join Viscadia");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedviscadia
+                              isDropdownItemClickedviscadia === "life"
                                 ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
                             Life at Viscadia
                           </Link>
+
                           <Link
                             href="/careers"
-                            onClick={() =>
-                              setIsDropdownItemClickedviscadia(true)
-                            }
+                            onClick={() => {
+                              setIsDropdownItemClickedviscadia("career");
+                              setActiveTab("Join Viscadia");
+                            }}
                             className={`block px-4 py-1 text-sm whitespace-nowrap ${
-                              isDropdownItemClickedviscadia
-                                ? "text-black font-normal "
+                              isDropdownItemClickedviscadia === "career"
+                                ? "text-black font-normal"
                                 : "text-[#63666A] hover:text-[#BD302B]"
                             }`}
                           >
@@ -1889,6 +1981,7 @@ const CommonNavbar = () => {
                   </button>
                 </Link>
               </div>
+
               <div className="text-center eventsrepsonsivelg gap-5 flex mx-auto justify-center">
                 {/* Events & Webinars - Dropdown */}
                 <div
@@ -2098,7 +2191,7 @@ const CommonNavbar = () => {
                                 if (!mobileSocialOpen) {
                                   setMobileSocialOpen(true);
                                 } else {
-                                  window.location.href = "/social-impact"; // redirect if already open
+                                  window.location.href = "/social-impact";
                                 }
                                 setActiveMenu("socialImpact");
                               }}
@@ -2168,9 +2261,9 @@ const CommonNavbar = () => {
                       <button
                         onClick={() => {
                           if (!mobileForecastingOpen) {
-                            setMobileForecastingOpen(true); // dropdown khol do
+                            setMobileForecastingOpen(true);
                           } else {
-                            window.location.href = "/expertise"; // agar already open hai to redirect karo
+                            window.location.href = "/expertise";
                           }
                           setActiveMenu("forecasting");
                         }}
@@ -2406,9 +2499,9 @@ const CommonNavbar = () => {
                             <button
                               onClick={() => {
                                 if (!mobileEventsOpen) {
-                                  setMobileEventsOpen(true); // dropdown khol do
+                                  setMobileEventsOpen(true);
                                 } else {
-                                  window.location.href = "/events"; // agar already open hai to redirect karo
+                                  window.location.href = "/events";
                                 }
                                 setActiveMenu("events");
                               }}
@@ -2500,10 +2593,8 @@ const CommonNavbar = () => {
                         <div className="pl-4">
                           <Link
                             href="/life-at-viscadia"
-                            onClick={() => {
-                              setActiveMenu("life");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            // onClick={() => setActiveMenu("life")}
+                            onClick={() => setIsMobileMenuOpen(false)}
                             className={`block py-1 text-sm ${
                               activeMenu === "life"
                                 ? "text-[#BD302B]"
@@ -2514,10 +2605,8 @@ const CommonNavbar = () => {
                           </Link>
                           <Link
                             href="/careers"
-                            onClick={() => {
-                              setActiveMenu("careers");
-                              setIsMobileMenuOpen(false);
-                            }}
+                            // onClick={() => setActiveMenu("careers")}
+                            onClick={() => setIsMobileMenuOpen(false)}
                             className={`block py-1 text-sm ${
                               activeMenu === "careers"
                                 ? "text-[#BD302B]"

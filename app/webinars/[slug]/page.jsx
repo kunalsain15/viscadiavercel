@@ -194,7 +194,7 @@ const page = () => {
               className="absolute top-0 right-0 h-[200px]  w-auto object-contain"
             />
           </div>
-          <div className="h-[340px] w-full shadow relative sm:flex overflow-hidden">
+          <div className="sm:h-[340px] h-[320px] w-full shadow relative sm:flex overflow-hidden">
             <div className="EventPagesectionOne w-full h-[101%] object-cover absolute z-10">
               <img
                 className="h-full w-full sm:block hidden object-cover"
@@ -219,7 +219,7 @@ const page = () => {
 
             <div className="sm:w-[60%] h-full rightSide bg-[#BD302B] flex items-center justify-center relative py-2 sm:py-6">
               <div className="w-[100%] relative z-10  max-h-full flex sm:ml-6 justify-center">
-                <div className="w-[80%]">
+                <div className="sm:w-[80%] sm:px-0 px-3">
                   <div className="h-[60px]">
                     <h1 className="w-full h-full text-white text-2xl sm:text-[26px] font-light leading-tight text-[31px]">
                       {webinarData?.heading_two || "Test"}
@@ -243,252 +243,257 @@ const page = () => {
               </div>
             </div>
           </div>
-{extraStuff?.webinarVideoStatus && (
-          <div className="min-h-[300px] mt-8 mb-8  sm:mt-14 sm:mb-14 w-full   p-5">
-            <div className="w-full flex justify-center">
-              <div className="text-[30px] font-light">Webinar Video</div>
-            </div>
+          {extraStuff?.webinarVideoStatus && (
+            <div className="min-h-[300px] mt-8 mb-8  sm:mt-14 sm:mb-14 w-full   p-5">
+              <div className="w-full flex justify-center">
+                <div className="text-[30px] font-light">Webinar Video</div>
+              </div>
 
-            <div className="w-full mt-4 flex justify-center items-center">
-              <div className="relative w-full md:max-w-[740px] h-[300px] sm:h-[481px] bg-amber-200">
-                <div className="absolute left-0 top-0 h-full overflow-hidden w-full bg-white flex justify-center items-center flex-col">
-                  {isConfirmationOpen ? (
-                    <video
-                      controls
-                      muted
-                      loop
-                      src={videoData?.videoUrl}
-                      className="h-full object-cover w-[731px]  sm:h-[481px] mx-auto cursor-pointer"
-                      poster={videoData?.thumbnail}
-                    />
-                  ) : (
-                    <img
-                      src={videoData?.thumbnail}
-                      alt="Webinar Thumbnail"
-                      className="h-full  w-[731px] object-contain  sm:h-[481px] mx-auto cursor-pointer"
-                      onClick={() => setIsOpen(true)}
-                    />
-                  )}
-                  {/* Popup Form */}
-                  {isOpen && (
-                    <div className="w-full h-full fixed top-0 left-0 z-50 flex justify-center items-center ">
-                      <div className="h-[600px] max-h-[96vh] overflow-y-auto scrollbar-hide relative w-[90%] max-w-[560px] bg-white shadow-lg rounded-lg p-4 sm:p-8 flex flex-col items-center mx-4">
-                        <style jsx>{`
-                          .scrollbar-hide {
-                            -ms-overflow-style: none;
-                            scrollbar-width: none;
-                          }
-                          .scrollbar-hide::-webkit-scrollbar {
-                            display: none;
-                          }
-                        `}</style>
-                        <i
-                          onClick={() => setIsOpen(false)}
-                          className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
-                        ></i>
+              <div className="w-full mt-4 flex justify-center items-center">
+                <div className="relative w-full md:max-w-[740px] h-[300px] sm:h-[481px] bg-amber-200">
+                  <div className="absolute left-0 top-0 h-full overflow-hidden w-full bg-white flex justify-center items-center flex-col">
+                    {isConfirmationOpen ? (
+                      <video
+                        controls
+                        muted
+                        loop
+                        src={videoData?.videoUrl}
+                        className="h-full object-cover w-[731px]  sm:h-[481px] mx-auto cursor-pointer"
+                        poster={videoData?.thumbnail}
+                      />
+                    ) : (
+                      <img
+                        src={videoData?.thumbnail}
+                        alt="Webinar Thumbnail"
+                        className="h-full  w-[731px] object-contain  sm:h-[481px] mx-auto cursor-pointer"
+                        onClick={() => setIsOpen(true)}
+                      />
+                    )}
+                    {/* Popup Form */}
+                    {isOpen && (
+                      <div className="w-full h-full fixed top-0 left-0 z-50 flex justify-center items-center ">
+                        <div className="h-[600px] max-h-[96vh] overflow-y-auto scrollbar-hide relative w-[90%] max-w-[560px] bg-white shadow-lg rounded-lg p-4 sm:p-8 flex flex-col items-center mx-4">
+                          <style jsx>{`
+                            .scrollbar-hide {
+                              -ms-overflow-style: none;
+                              scrollbar-width: none;
+                            }
+                            .scrollbar-hide::-webkit-scrollbar {
+                              display: none;
+                            }
+                          `}</style>
+                          <i
+                            onClick={() => setIsOpen(false)}
+                            className="ri-close-line absolute top-0 right-0 bg-black text-md text-white h-[25px] m-2 cursor-pointer w-[25px] flex justify-center items-center rounded-full"
+                          ></i>
 
-                        <form
-                          className="w-full px-2 sm:px-6 space-y-4 sm:space-y-6 mt-4"
-                          onSubmit={handleSubmit}
-                        >
-                          <p className="text-center text-[#BD302B] max-w-[400px] mx-auto text-[16px] sm:text-[20px] md:text-[32px] font-light">
-                            To watch the video, please submit the form below:
-                          </p>
-                          <div className="mx-auto">
-                            {/* Name */}
-                            <div className="gap-3">
-                              <label className="block text-left text-black font-medium mb-1">
-                                Name <span className="text-red-600">*</span>
-                              </label>
-                              <div className="flex flex-col sm:flex-row gap-3 sm:gap-6">
-                                {/* First Name */}
-                                <div className="w-full">
-                                  <input
-                                    type="text"
-                                    name="firstName"
-                                    value={formData.firstName}
-                                    onChange={handleChange}
-                                    onBlur={(e) =>
-                                      validateField(
-                                        e.target.name,
-                                        e.target.value
-                                      )
-                                    }
-                                    className={`w-full border px-3 py-2 focus:outline-none ${
-                                      errors.firstName
-                                        ? "border-red-500"
-                                        : "border-gray-300"
-                                    }`}
-                                  />
-                                  <div className="flex justify-start">
-                                    <span className="text-gray-500 mt-1 text-sm">
-                                      First
-                                    </span>
-                                  </div>
-                                  {errors.firstName && (
-                                    <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
-                                      <img
-                                        src="/webinars/caution.png"
-                                        alt="error"
-                                        className=""
-                                      />
-                                      <p className="pt-1">
-                                        {" "}
-                                        {errors.firstName}
-                                      </p>
+                          <form
+                            className="w-full px-2 sm:px-6 space-y-4 sm:space-y-6 mt-4"
+                            onSubmit={handleSubmit}
+                          >
+                            <p className="text-center text-[#BD302B] max-w-[400px] mx-auto text-[16px] sm:text-[20px] md:text-[32px] font-light">
+                              To watch the video, please submit the form below:
+                            </p>
+                            <div className="mx-auto">
+                              {/* Name */}
+                              <div className="gap-3">
+                                <label className="block text-left text-black font-medium mb-1">
+                                  Name <span className="text-red-600">*</span>
+                                </label>
+                                <div className="flex flex-col sm:flex-row gap-3 sm:gap-6">
+                                  {/* First Name */}
+                                  <div className="w-full">
+                                    <input
+                                      type="text"
+                                      name="firstName"
+                                      value={formData.firstName}
+                                      onChange={handleChange}
+                                      onBlur={(e) =>
+                                        validateField(
+                                          e.target.name,
+                                          e.target.value
+                                        )
+                                      }
+                                      className={`w-full border px-3 py-2 focus:outline-none ${
+                                        errors.firstName
+                                          ? "border-red-500"
+                                          : "border-gray-300"
+                                      }`}
+                                    />
+                                    <div className="flex justify-start">
+                                      <span className="text-gray-500 mt-1 text-sm">
+                                        First
+                                      </span>
                                     </div>
-                                  )}
-                                </div>
-
-                                {/* Last Name */}
-                                <div className="w-full">
-                                  <input
-                                    type="text"
-                                    name="lastName"
-                                    value={formData.lastName}
-                                    onChange={handleChange}
-                                    onBlur={(e) =>
-                                      validateField(
-                                        e.target.name,
-                                        e.target.value
-                                      )
-                                    }
-                                    className={`w-full border px-3 py-2 focus:outline-none ${
-                                      errors.lastName
-                                        ? "border-red-500"
-                                        : "border-gray-300"
-                                    }`}
-                                  />
-                                  <div className="flex mt-1 justify-start">
-                                    <span className="text-gray-500 text-sm">
-                                      Last
-                                    </span>
+                                    {errors.firstName && (
+                                      <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                                        <img
+                                          src="/webinars/caution.png"
+                                          alt="error"
+                                          className=""
+                                        />
+                                        <p className="pt-1">
+                                          {" "}
+                                          {errors.firstName}
+                                        </p>
+                                      </div>
+                                    )}
                                   </div>
 
-                                  {errors.lastName && (
-                                    <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
-                                      <img
-                                        src="/webinars/caution.png"
-                                        alt="error"
-                                        className=""
-                                      />
-                                      <p className="pt-1"> {errors.lastName}</p>
+                                  {/* Last Name */}
+                                  <div className="w-full">
+                                    <input
+                                      type="text"
+                                      name="lastName"
+                                      value={formData.lastName}
+                                      onChange={handleChange}
+                                      onBlur={(e) =>
+                                        validateField(
+                                          e.target.name,
+                                          e.target.value
+                                        )
+                                      }
+                                      className={`w-full border px-3 py-2 focus:outline-none ${
+                                        errors.lastName
+                                          ? "border-red-500"
+                                          : "border-gray-300"
+                                      }`}
+                                    />
+                                    <div className="flex mt-1 justify-start">
+                                      <span className="text-gray-500 text-sm">
+                                        Last
+                                      </span>
                                     </div>
-                                  )}
+
+                                    {errors.lastName && (
+                                      <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                                        <img
+                                          src="/webinars/caution.png"
+                                          alt="error"
+                                          className=""
+                                        />
+                                        <p className="pt-1">
+                                          {" "}
+                                          {errors.lastName}
+                                        </p>
+                                      </div>
+                                    )}
+                                  </div>
                                 </div>
                               </div>
                             </div>
-                          </div>
 
-                          {/* Work Email */}
-                          <div className="text-left">
-                            <label className="block text-black font-medium mb-1">
-                              Work Email <span className="text-red-600">*</span>
-                            </label>
-                            <input
-                              type="email"
-                              name="email"
-                              value={formData.email}
-                              onChange={handleChange}
-                              onBlur={(e) =>
-                                validateField(e.target.name, e.target.value)
-                              }
-                              className={`w-full border px-3 py-2 focus:outline-none ${
-                                errors.email
-                                  ? "border-red-500"
-                                  : "border-gray-300"
-                              }`}
-                            />
-                            {errors.email && (
-                              <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
-                                <img
-                                  src="/webinars/caution.png"
-                                  alt="error"
-                                  className=""
-                                />
-                                <p className="pt-1">{errors.email}</p>
-                              </div>
-                            )}
-                          </div>
+                            {/* Work Email */}
+                            <div className="text-left">
+                              <label className="block text-black font-medium mb-1">
+                                Work Email{" "}
+                                <span className="text-red-600">*</span>
+                              </label>
+                              <input
+                                type="email"
+                                name="email"
+                                value={formData.email}
+                                onChange={handleChange}
+                                onBlur={(e) =>
+                                  validateField(e.target.name, e.target.value)
+                                }
+                                className={`w-full border px-3 py-2 focus:outline-none ${
+                                  errors.email
+                                    ? "border-red-500"
+                                    : "border-gray-300"
+                                }`}
+                              />
+                              {errors.email && (
+                                <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                                  <img
+                                    src="/webinars/caution.png"
+                                    alt="error"
+                                    className=""
+                                  />
+                                  <p className="pt-1">{errors.email}</p>
+                                </div>
+                              )}
+                            </div>
 
-                          {/* Company Name */}
-                          <div className="text-left">
-                            <label className="block text-black font-medium mb-1">
-                              Company Name{" "}
-                              <span className="text-red-600">*</span>
-                            </label>
-                            <input
-                              type="text"
-                              name="company"
-                              value={formData.company}
-                              onChange={handleChange}
-                              onBlur={(e) =>
-                                validateField(e.target.name, e.target.value)
-                              }
-                              className={`w-full border px-3 py-2 focus:outline-none ${
-                                errors.company
-                                  ? "border-red-500"
-                                  : "border-gray-300"
-                              }`}
-                            />
-                            {errors.company && (
-                              <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
-                                <img
-                                  src="/webinars/caution.png"
-                                  alt="error"
-                                  className=""
-                                />
-                                <p className="pt-1"> {errors.company}</p>
-                              </div>
-                            )}
-                          </div>
+                            {/* Company Name */}
+                            <div className="text-left">
+                              <label className="block text-black font-medium mb-1">
+                                Company Name{" "}
+                                <span className="text-red-600">*</span>
+                              </label>
+                              <input
+                                type="text"
+                                name="company"
+                                value={formData.company}
+                                onChange={handleChange}
+                                onBlur={(e) =>
+                                  validateField(e.target.name, e.target.value)
+                                }
+                                className={`w-full border px-3 py-2 focus:outline-none ${
+                                  errors.company
+                                    ? "border-red-500"
+                                    : "border-gray-300"
+                                }`}
+                              />
+                              {errors.company && (
+                                <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                                  <img
+                                    src="/webinars/caution.png"
+                                    alt="error"
+                                    className=""
+                                  />
+                                  <p className="pt-1"> {errors.company}</p>
+                                </div>
+                              )}
+                            </div>
 
-                          {/* Telephone */}
-                          <div className="text-left">
-                            <label className="block text-black font-medium mb-1">
-                              Telephone <span className="text-red-600">*</span>
-                            </label>
-                            <input
-                              type="text"
-                              name="phoneNumber"
-                              value={formData.phoneNumber}
-                              onChange={handleChange}
-                              onBlur={(e) =>
-                                validateField(e.target.name, e.target.value)
-                              }
-                              className={`w-full border px-3 py-2 focus:outline-none ${
-                                errors.phoneNumber
-                                  ? "border-red-500"
-                                  : "border-gray-300"
-                              }`}
-                            />
-                            {errors.phoneNumber && (
-                              <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
-                                <img
-                                  src="/webinars/caution.png"
-                                  alt="error"
-                                  className=""
-                                />
-                                <p className="pt-1"> {errors.phoneNumber}</p>
-                              </div>
-                            )}
-                          </div>
+                            {/* Telephone */}
+                            <div className="text-left">
+                              <label className="block text-black font-medium mb-1">
+                                Telephone{" "}
+                                <span className="text-red-600">*</span>
+                              </label>
+                              <input
+                                type="text"
+                                name="phoneNumber"
+                                value={formData.phoneNumber}
+                                onChange={handleChange}
+                                onBlur={(e) =>
+                                  validateField(e.target.name, e.target.value)
+                                }
+                                className={`w-full border px-3 py-2 focus:outline-none ${
+                                  errors.phoneNumber
+                                    ? "border-red-500"
+                                    : "border-gray-300"
+                                }`}
+                              />
+                              {errors.phoneNumber && (
+                                <div className="flex items-center gap-2 mt-1 text-red-600 text-sm">
+                                  <img
+                                    src="/webinars/caution.png"
+                                    alt="error"
+                                    className=""
+                                  />
+                                  <p className="pt-1"> {errors.phoneNumber}</p>
+                                </div>
+                              )}
+                            </div>
 
-                          <div className="flex justify-center">
-                            <button
-                              type="submit"
-                              className="bg-[#BD302B] text-white px-8 py-2 rounded hover:bg-[#972622] transition duration-300 flex items-center justify-center"
-                              disabled={loading}
-                            >
-                              {loading ? (
-                                <svg
-                                  aria-hidden="true"
-                                  className="w-5 h-5 spin-slow"
-                                  viewBox="0 0 100 101"
-                                  xmlns="http://www.w3.org/2000/svg"
-                                >
-                                  <path
-                                    d="M100 50.5908C100 78.2051 77.6142
+                            <div className="flex justify-center">
+                              <button
+                                type="submit"
+                                className="bg-[#BD302B] text-white px-8 py-2 rounded hover:bg-[#972622] transition duration-300 flex items-center justify-center"
+                                disabled={loading}
+                              >
+                                {loading ? (
+                                  <svg
+                                    aria-hidden="true"
+                                    className="w-5 h-5 spin-slow"
+                                    viewBox="0 0 100 101"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                  >
+                                    <path
+                                      d="M100 50.5908C100 78.2051 77.6142
                                               100.591 50 100.591C22.3858 100.591
                                               0 78.2051 0 50.5908C0 22.9766 22.3858
                                               0.59082 50 0.59082C77.6142 0.59082
@@ -500,11 +505,11 @@ const page = () => {
                                               9.67226 50 9.67226C27.4013
                                               9.67226 9.08144 27.9921 9.08144
                                               50.5908Z"
-                                    fill="transparent"
-                                  />
-                                  {/* Spinning part white */}
-                                  <path
-                                    d="M93.9676 39.0409C96.393
+                                      fill="transparent"
+                                    />
+                                    {/* Spinning part white */}
+                                    <path
+                                      d="M93.9676 39.0409C96.393
                                               38.4038 97.8624 35.9116
                                               97.0079 33.5539C95.2932
                                               28.8227 92.871 24.3692
@@ -529,24 +534,27 @@ const page = () => {
                                               88.1811 35.8758C89.083
                                               38.2158 91.5421 39.6781
                                               93.9676 39.0409Z"
-                                    fill="white"
-                                  />
-                                </svg>
-                              ) : (
-                                "Submit"
-                              )}
-                            </button>
-                          </div>
-                        </form>
+                                      fill="white"
+                                    />
+                                  </svg>
+                                ) : (
+                                  "Submit"
+                                )}
+                              </button>
+                            </div>
+                          </form>
 
-                        <ToastContainer position="top-right" autoClose={2000} />
+                          <ToastContainer
+                            position="top-right"
+                            autoClose={2000}
+                          />
+                        </div>
                       </div>
-                    </div>
-                  )}
+                    )}
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
           )}
           {/* {webinarData?.speaker && webinarData.speaker.length > 0 && (
             <div className="h-auto mt-0 mb-8  sm:mt-14 sm:mb-14  w-full  pt-5">

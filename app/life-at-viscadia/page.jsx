@@ -130,12 +130,12 @@ const PeopleFirstSection = () => {
           src="/lifeAtViscadia/vis_hero_interior_JOIN.gif"
           alt="Hero Banner"
         />
-        <div className="h-full w-full md:px-0 px-4 absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1345px]  banner1295demandstudy  md:max-w-[80%] flex justify-end  lg:h-[72%]  2xl:h-[75%] flex-col mx-auto">
+        <div className="h-full w-full  absolute top-0 left-0 z-10">
+          <div className="2xl:max-w-[1345px]  banner1295lifeatviscadia  md:max-w-[80%] flex justify-end  lg:h-[66%]  2xl:h-[70%] flex-col mx-auto">
             <h2 className="text-[24px] md:text-[32px] font-normal leading-14  ">
               Life at Viscadia
             </h2>
-            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-normal md:max-w-[99%] sm:leading-12 ">
+            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-normal  sm:leading-12 ">
               Working together towards shared success
             </h3>
           </div>

@@ -34,7 +34,7 @@ const page = () => {
         />
         {/* overlay text  */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1341px] sm:mt-0 mt-3 sm:px-0 px-2  md:max-w-[80%] flex justify-end  lg:h-[64%] flex-col mx-auto">
+          <div className="2xl:max-w-[1340px] sm:px-0 px-4 md:max-w-[81%] flex justify-end h-[65%] flex-col mx-auto">
             <h2 className="text-white text-[32px] sm:text-5xl font-light tracking-wide ">
               Webinars
             </h2>
@@ -43,7 +43,7 @@ const page = () => {
       </div>
       <div>
         <>
-          <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-20 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1340px] max-w-[81%] mx-auto">
+          <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1340px] max-w-[81%] mx-auto">
             {showwebinar.map((webinar) => (
               <div
                 key={`dynamic-${webinar.slug}`}
@@ -66,7 +66,9 @@ const page = () => {
                     textOverflow: "ellipsis",
                   }}
                 >
-                  {webinar.sub_heading}
+                  {webinar.sub_heading
+                    ?.toLowerCase()
+                    .replace(/\b\w/g, (char) => char.toUpperCase())}
                 </h2>
                 <p className="text-[#63666A] pt-4 font-light text-[16px] leading-relaxed flex-grow">
                   {(() => {
@@ -82,7 +84,7 @@ const page = () => {
 
                 <Link href={`/webinars/${webinar.slug}`}>
                   <button
-                    className="frm_button_submit mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-base px-[20px] py-[7px] frm_final_submit w-fit"
+                    className="frm_button_submit sm:mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-base px-[20px] py-[7px] frm_final_submit w-fit"
                     type="button"
                   >
                     VIEW WEBINAR

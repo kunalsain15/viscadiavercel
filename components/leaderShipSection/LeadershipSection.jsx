@@ -74,7 +74,7 @@ const LeadershipSection = () => {
   }, []);
 
   return (
-    <div className=" mx-auto leaderhsipsection md:max-w-[79%] philosphy 2xl:max-w-[1350px]  py-10 px-5 lg:px-0 lg:py-20  grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 gap-10 justify-items-center">
+    <div className=" mx-auto leaderhsipsection  md:max-w-[79%] philosphy 2xl:max-w-[1350px]  py-10 px-5 lg:px-0 lg:py-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 sm:gap-10 justify-items-center">
       {leaders.map((person) => {
         const slug = person.slug;
         return (
@@ -85,7 +85,7 @@ const LeadershipSection = () => {
                   src={person.banner_image}
                   alt={person.banner_heading}
                   loading="lazy"
-                  className="w-full h-[260px] object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-[460px] h-[260px] object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                   <p className="text-[14px] font-light leading-4">
@@ -96,8 +96,8 @@ const LeadershipSection = () => {
                   </span>
                 </div>
               </div>
-              <div className="mt-3 text-center">
-                <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[21px] font-medium">
+              <div className="sm:mt-3 sm:mb-0 mt-5 mb-3 text-center">
+                <h2 className="text-[#BD302B]  hover:text-[#e91815] font-roboto text-[21px] font-medium">
                   {person.banner_heading}
                 </h2>
                 <p className="text-[#4E4E4E] text-[15px] px-1 font-normal">

@@ -70,19 +70,19 @@ const CaseStudy = () => {
 
             {/* Section 2 */}
             {/* ===== Section 2 (Intro) ===== */}
-            <div className="2xl:max-w-[1350px] max-w-[80%] mx-auto">
-              <div className="flex flex-col md:flex-row bg-white shadow-lg my-8 rounded-md overflow-hidden h-[250px]">
+            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto">
+              <div className="flex flex-col md:flex-row bg-white shadow-lg my-8 rounded-md overflow-hidden lg:h-[250px]">
                 {/* Left Image */}
                 <div className="flex-shrink-0">
                   <img
-                    className="w-[250px] h-[250px] object-cover"
+                    className="lg:w-[250px] lg:h-[250px] object-cover"
                     src={caseStudyData?.img}
                     alt="Case Study"
                   />
                 </div>
 
                 {/* Right Text Section */}
-                <div className="flex flex-col  p-6 sm:px-10">
+                <div className="flex flex-col  p-6 px-3 md:px-10">
                   <h1 className="text-black text-[22px] sm:text-[24px] font-light leading-snug">
                     {caseStudyData?.title}
                   </h1>
@@ -121,7 +121,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Challenges */}
-            <div className="2xl:max-w-[1350px] max-w-[80%] mx-auto pt-23 pb-0">
+            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto pt-23 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Caution-2.png"
@@ -132,7 +132,7 @@ const CaseStudy = () => {
                   CHALLENGES
                 </h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:px-0 px-5 pt-15">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:px-0 px-2 pt-15">
                 {caseStudyData?.challenges?.map((c, i) => (
                   <div key={i} className="min-h-[220px]">
                     {c?.img && (
@@ -164,7 +164,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Approach */}
-            <div className="2xl:max-w-[1350px] max-w-[80%] mx-auto md:px-0 px-5 pt-21 pb-0">
+            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto md:px-0 px-5 pt-21 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Approach-1.png"
@@ -207,7 +207,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Outcomes */}
-            <div className="2xl:max-w-[1350px] max-w-[80%] mx-auto pt-20 pb-0">
+            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto pt-20 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Outcomes-2.png"

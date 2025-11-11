@@ -55,7 +55,7 @@ const page = () => {
       </div>
       <div className="bg-[#DfDfDf]">
         <div className="xl:w-[1180px] w-full mx-auto px-4 sm:px-6">
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 max-w-[1100px] mx-auto px-4">
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-14 items-center sm:py-14 max-w-[1100px] mx-auto px-4">
             <div className="space-y-6 md:pb-0 pb-7 order-2 lg:order-1">
               <h2 className="text-2xl lg:text-[48px] text-black font-light leading-tight">
                 Who We Are
@@ -116,7 +116,7 @@ const page = () => {
             </div>
           </div>
 
-          <div className="bg-[#EEEEEE] pt-10 xl:px-0 px-6 pb-7">
+          <div className="bg-[#EEEEEE] pt-10 xl:px-0 px-3 sm:px-6 pb-7">
             <div className="xl:w-[1180px] md:max-w-[81%] 2xl:max-w-[1400px]  w-full mx-auto">
               <h2 className="text-[32px] text-black font-light">
                 Career Opportunities
@@ -144,17 +144,17 @@ const page = () => {
                       key={job.id}
                       className="flex items-center justify-between border-b pb-6 border-gray-300"
                     >
-                      <div className="flex">
-                        <div className="text-[#BD302B] text-[18px] font-light">
+                      <div className="sm:flex">
+                        <div className="text-[#BD302B] text-[14px] sm:text-[18px] font-light">
                           {job.sub_heading},
                         </div>
-                        <span className="text-[#BD302B] ml-1 text-[18px] font-light">
+                        <span className="text-[#BD302B] ml-1 text-[14px] sm:text-[18px] font-light">
                           {job.country}
                         </span>
                       </div>
 
                       <Link href={`/job/${job.slug}`}>
-                        <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[12px] font-light px-7 py-[10px]">
+                        <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[10px] sm:text-[12px] font-light px-7 py-2 sm:py-[10px]">
                           APPLY NOW
                         </button>
                       </Link>
