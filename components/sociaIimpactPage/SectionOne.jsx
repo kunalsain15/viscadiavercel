@@ -14,7 +14,7 @@ const SectionOne = () => {
             <h2 className="text-[24px] text-white font-normal md:text-[35px]  leading-14 ">
               Social Impact
             </h2>
-            <h3 className="text-[32px] md:text-[40px] xl:text-[50px]  leading-10 sm:leading-14 font-[300]">
+            <h3 className="text-[32px] md:text-[40px] xl:text-[40px]  leading-10 sm:leading-14 font-[300]">
               Making an impact in vulnerable communities
             </h3>
           </div>

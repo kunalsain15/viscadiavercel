@@ -592,7 +592,7 @@ const page = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          `https://api.viscadia.com/api/v1/career/${slug}`
+          `https://api.viscadia.com/api/v1/career/${slug}?limit=1000`
         );
         const data = response?.data?.data;
         if (data?.section_two_sub_heading) {
@@ -859,8 +859,9 @@ const page = () => {
                   </h1>
                   <p className="text-[#63666A] font-light text-[16px] leading-relaxed">
                     If you think you are the right person for this job please{" "}
-                    <br />
-                    send us your name, contact information and a copy of <br />
+                    <br className="hidden sm:inline" />
+                    send us your name, contact information and a copy of{" "}
+                    <br className="hidden sm:inline" />
                     your resumé.
                   </p>
                 </div>

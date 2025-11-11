@@ -19,15 +19,15 @@ const SectionTwo = () => {
       </div>
 
       <div className="md:max-w-[81%] 2xl:max-w-[1400px] mx-auto mb-10">
-        <div className="w-full min-h-[300px] flex gap-10 my-20 flex-row-reverse">
-          <div className="w-[50%]">
+        <div className="w-full min-h-[300px] sm:flex gap-10 sm:px-0 px-3 my-6 sm:my-20 flex-row-reverse">
+          <div className="sm:w-[50%]">
             <img
               className="h-full"
               src="./joinViscadia/Screen-Shot-2021-03-30-at-2.46.44-PM-1-768x431.png"
               alt=""
             />
           </div>
-          <div className="w-[50%] flex flex-col justify-center">
+          <div className="sm:w-[50%] flex flex-col sm:mt-0 mt-4 justify-center">
             <h2 className="text-[32px] font-light">10 Years and Counting</h2>
             <p className="sm:text-[23px] font-light mt-5">
               In 2020, Viscadia celebrated an important milestone, our 10th
