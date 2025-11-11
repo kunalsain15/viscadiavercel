@@ -53,7 +53,6 @@ const CaseStudy = () => {
           <div>
             <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white bannerHeight1293">
               <img className="h-full w-full " src={caseStudyData?.banner_img} />
-              {/* overlay text  */}
               <div className="h-full w-full absolute top-0 left-0 z-10">
                 <div className="2xl:max-w-[1350px]  sm:px-0 px-2 banner1293casestudy md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
                   <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
@@ -69,7 +68,6 @@ const CaseStudy = () => {
             </div>
 
             {/* Section 2 */}
-            {/* ===== Section 2 (Intro) ===== */}
             <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto">
               <div className="flex flex-col md:flex-row bg-white shadow-lg my-8 rounded-md overflow-hidden lg:h-[250px]">
                 {/* Left Image */}
