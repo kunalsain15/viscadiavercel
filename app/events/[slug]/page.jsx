@@ -481,12 +481,12 @@ const page = () => {
                 <div className="w-[100%] relative z-10 flex justify-center sm:justify-end">
                   <div className="lg:w-[90%] pb-6 sm:space-y-0 space-y-3 sm:mt-0 mt-2 sm:pb-[100px]">
                     <div className="h-[60px] flex items-center">
-                      <h1 className="w-full text-white text-xl sm:text-[24px] font-light leading-tight">
+                      <h1 className="w-full text-white text-xl sm:text-[22px] font-light leading-tight">
                         {pageData?.heading}
                       </h1>
                     </div>
                     <div className="sm:h-[30px] h-auto">
-                      <p className=" font-light sm:text-[18px] text-base leading-[1.2] text-white lg:max-w-[90%]">
+                      <p className=" font-light sm:text-[16px] text-base leading-[1.2] text-white lg:max-w-[90%]">
                         {pageData?.sub_heading}
                       </p>
                     </div>

@@ -2080,7 +2080,7 @@ const CommonNavbar = () => {
                             <Link
                               key={webinar.id}
                               href={`/webinars/${webinar.slug}`}
-                              className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                              className="block px-4 py-1 text-sm whitespace-nowrap  text-[#63666A] hover:text-[#BD302B]"
                             >
                               {webinar.sub_heading}
                             </Link>
@@ -2559,7 +2559,7 @@ const CommonNavbar = () => {
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className="block py-1 text-sm text-[#63666A] hover:text-[#BD302B]"
                                   >
-                                    {webinar.sub_heading}
+                                    {webinar.slug}
                                   </Link>
                                 ))}
                               </div>

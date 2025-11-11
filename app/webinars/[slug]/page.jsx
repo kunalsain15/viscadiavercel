@@ -736,10 +736,10 @@ const page = () => {
                             </div>
                           </div>
                           <div className="mt-2 pb-4 text-center px-3">
-                            <p className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D] transition-colors">
+                            <p className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#e91815] transition-colors">
                               {el?.fullName}
                             </p>
-                            <p className="text-black text-[14px] px-1 font-light">
+                            <p className="text-black text-[14px] px-1 font-normal">
                               {el?.designation}
                             </p>
                           </div>
