@@ -16,7 +16,7 @@ const SectionOne = () => {
               <h2 className="text-[24px] font-normal md:text-[30px]  leading-14 ">
                 Forecasting Solutions
               </h2>
-              <h3 className="text-[30px] md:text-[40px] font-normal leading-9 lg:text-[40px]  sm:leading-14">
+              <h3 className="text-[30px] md:text-[40px] font-light leading-9 lg:text-[40px]  sm:leading-14">
                 Well designed and built custom models and platforms
               </h3>
             </div>

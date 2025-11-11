@@ -33,7 +33,7 @@ const SectionOne = () => {
             <h2 className="text-[24px] md:text-[32px] font-normal leading-14 ">
               Therapeutic Areas
             </h2>
-            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-normal md:max-w-[99%] sm:leading-12 ">
+            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-light md:max-w-[99%] sm:leading-12 ">
               Expertise in a wide variety of complex conditions and therapies
             </h3>
           </div>

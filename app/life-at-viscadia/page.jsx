@@ -135,7 +135,7 @@ const PeopleFirstSection = () => {
             <h2 className="text-[24px] md:text-[32px] font-normal leading-14  ">
               Life at Viscadia
             </h2>
-            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-normal  sm:leading-12 ">
+            <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-light  sm:leading-12 ">
               Working together towards shared success
             </h3>
           </div>

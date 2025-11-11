@@ -592,7 +592,7 @@ const page = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          `https://api.viscadia.com/api/v1/career/${slug}?limit=1000`
+          `https://api.viscadia.com/api/v1/career/${slug}`
         );
         const data = response?.data?.data;
         if (data?.section_two_sub_heading) {

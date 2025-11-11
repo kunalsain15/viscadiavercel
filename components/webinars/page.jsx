@@ -9,7 +9,7 @@ const page = () => {
     const showdata = async () => {
       try {
         const showAllevents = await axios.get(
-          "https://api.viscadia.com/api/v1/webinar"
+          "https://api.viscadia.com/api/v1/webinar?limit=1000"
         );
         setShowWebinar(showAllevents?.data?.data || []);
         console.log(showAllevents?.data?.data || []);
@@ -35,7 +35,7 @@ const page = () => {
         {/* overlay text  */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
           <div className="2xl:max-w-[1340px] sm:px-0 px-4 md:max-w-[81%] flex justify-end h-[65%] flex-col mx-auto">
-            <h2 className="text-white text-[32px] sm:text-5xl font-light tracking-wide ">
+            <h2 className="text-white text-[32px] sm:text-[40px] font-light tracking-wide ">
               Webinars
             </h2>
           </div>
