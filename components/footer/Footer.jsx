@@ -8,7 +8,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-13 py-8 lg:w-[90%]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="flex flex-col items-center md:items-start">
-            <h2 className="text-[16px] pt-2 font-light mb-5 sm:mb-5 font-arial">
+            <h2 className="text-[18px]  pt-2 font-light mb-5 sm:mb-5 font-arial">
               Driving decisions one forecast at a time™.
             </h2>
             <div className="flex sm:space-x-4">
@@ -36,26 +36,26 @@ const Footer = () => {
             <div className="mb-5 text-center md:text-left">
               <Link
                 href="/contact-us"
-                className="text-[14px] font-light mt-6 sm:mt-6 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
+                className="text-[16px] font-normal mt-6 sm:mt-6 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
               >
                 Contact Us
               </Link>
             </div>
-            <p className="text-base font-arial font-light">
+            <p className="text-[18px] text-white font-arial font-light">
               United States | Switzerland | India
             </p>
           </div>
 
           <div className="flex sm:space-y-0 pt-2 space-y-6 justify-center gap-9 sm:gap-27">
             <div className="flex flex-col sm:items-center md:items-start">
-              <h2 className="text-2xl md:text-[21px] text-left text-white font-medium mb-4 font-arial">
+              <h2 className="text-2xl md:text-[21px] text-left text-white font-light mb-4 font-arial">
                 Useful Links
               </h2>
               <ul className="space-y-4 text-left md:text-left">
                 <li>
                   <Link
                     href="/case-studies/"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[18px] font-normal"
                   >
                     Case Studies
                   </Link>
@@ -63,7 +63,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/expertise/"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[18px] font-normal"
                   >
                     Our Expertise
                   </Link>
@@ -71,7 +71,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/view"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[18px] font-normal"
                   >
                     Events
                   </Link>
@@ -79,7 +79,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/webinars/"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[16px] font-normal"
                   >
                     Webinars
                   </Link>
@@ -94,7 +94,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/about-us/"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[18px] font-normal"
                   >
                     About Us
                   </Link>
@@ -102,7 +102,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/leadership/"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[18px] font-normal"
                   >
                     Leadership
                   </Link>
@@ -110,7 +110,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/life-at-viscadia"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[18px] font-normal"
                   >
                     Life at Viscadia
                   </Link>
@@ -118,7 +118,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/careers/"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[18px] font-normal"
                   >
                     Careers
                   </Link>

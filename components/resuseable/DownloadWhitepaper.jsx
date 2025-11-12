@@ -82,12 +82,12 @@ export default function DownloadWhitePaper({
         <p className="text-gray-700 text-center mt-2 text-[23px] font-light">
           Please submit this form to download the {title}:
         </p>
-        <p className="italic text-gray-500 font-light text-[17px] mt-3 text-center mb-6">
+        {/* <p className="italic text-gray-500 font-light text-[17px] mt-3 text-center mb-6">
           {subTitle}
-        </p>
+        </p> */}
 
         {/* Form */}
-        <form className="w-full space-y-4" onSubmit={handleSubmit}>
+        <form className="w-full space-y-4 mb-6 mt-6" onSubmit={handleSubmit}>
           <div>
             <label className="block text-sm font-semibold text-gray-600">
               Name <span className="mainColor">*</span>

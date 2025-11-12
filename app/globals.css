@@ -573,12 +573,6 @@ body {
   }
 }
 
-@media (min-width: 1367px) and (max-width: 4839px) {
-  .banner1295demandstudy {
-    height: 70%;
-  }
-}
-
 @media (min-width: 1787px) and (max-width: 1799px) {
   .headerwebinar {
     margin-left: 70px;
@@ -614,12 +608,11 @@ body {
   }
 }
 
-/* @media (min-width: 1367px) and (max-width: 5380px) {
-    .banner1293casestudy {
-      max-width: 80% !important;
-      margin: auto !important;
-    }
-  } */
+@media (min-width: 1536px) and (max-width: 3000px) {
+  .banner1293social {
+    max-width: 1350px !important;
+  }
+}
 
 @media (max-width: 1280px) {
   .banner1293 {
@@ -740,13 +733,32 @@ body {
     height: 80% !important;
   }
 }
-
-@media (min-width: 1400px) and (max-width: 1535px) {
+@media (min-width: 1536px) and (max-width: 3035px) {
   .philosphy {
     max-width: 1220px;
   }
   .banner1293about {
+    max-width: 1350px;
+  }
+  .banner1294core {
+    max-width: 1340px;
+  }
+}
+
+@media (min-width: 1395px) and (max-width: 1535px) {
+  .philosphy {
     max-width: 1220px;
+  }
+  .banner1294core {
+    max-width: 1300px;
+  }
+}
+@media (min-width: 1366px) and (max-width: 1394px) {
+  .banner1293about {
+    max-width: 1100px;
+  }
+  .banner1294core {
+    max-width: 1100px;
   }
 }
 
@@ -1139,3 +1151,28 @@ body {
     max-width: 92%;
   }
 }
+/* @media (min-width: 1521px) and (max-width: 1900px) {
+  .banner1294news {
+    max-width: 1350px;
+  }
+}
+@media (min-width: 1415px) and (max-width: 1520px) {
+  .banner1294news {
+    max-width: 1150px;
+  }
+}
+@media (min-width: 1403px) and (max-width: 1414px) {
+  .banner1294news {
+    max-width: 1150px;
+  }
+}
+@media (min-width: 1372px) and (max-width: 1402px) {
+  .banner1294news {
+    max-width: 1150px;
+  }
+}
+@media (min-width: 1366px) and (max-width: 1371px) {
+  .banner1294news {
+    max-width: 1100px;
+  }
+} */
