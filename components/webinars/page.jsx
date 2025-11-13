@@ -16,9 +16,7 @@ const page = () => {
       } catch (err) {
         console.log(err);
       } finally {
-        setTimeout(() => {
-          setLoading(false);
-        }, 1500);
+        setLoading(false);
       }
     };
     showdata();
@@ -42,58 +40,70 @@ const page = () => {
         </div>
       </div>
       <div>
-        <>
-          <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1340px] max-w-[81%] mx-auto">
-            {showwebinar.map((webinar) => (
-              <div
-                key={`dynamic-${webinar.slug}`}
-                className="flex flex-col space-y-6"
-              >
-                <Link href={`/webinars/${webinar.slug}`}>
-                  <img
-                    src={webinar.image_one}
-                    alt={webinar.heading_one}
-                    className="object-cover sm:px-1 rounded transition-transform duration-300 ease-in-out hover:scale-110 w-full h-[210px] sm:h-[400px] max-h-[210px]"
-                  />
-                </Link>
-                <h2
-                  className="text-xl mt-2 sm:text-[22px] font-light leading-7 mb-3"
-                  style={{
-                    display: "-webkit-box",
-                    WebkitLineClamp: 3,
-                    WebkitBoxOrient: "vertical",
-                    overflow: "hidden",
-                    textOverflow: "ellipsis",
-                  }}
-                >
-                  {webinar.sub_heading
-                    ?.toLowerCase()
-                    .replace(/\b\w/g, (char) => char.toUpperCase())}
-                </h2>
-                <p className="text-[#63666A] pt-4 font-light text-[16px] leading-relaxed flex-grow">
-                  {(() => {
-                    const text =
-                      JSON.parse(webinar.extra_stuff)?.sections?.[0]
-                        ?.keyPoints?.[0] || "";
-                    const words = text.split(" ");
-                    return words.length > 58
-                      ? words.slice(0, 58).join(" ") + "..."
-                      : text;
-                  })()}
-                </p>
-
-                <Link href={`/webinars/${webinar.slug}`}>
-                  <button
-                    className="frm_button_submit sm:mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-base px-[20px] py-[7px] frm_final_submit w-fit"
-                    type="button"
+        <div className="sm:mt-24 mt-6 mb-6 sm:mb-24">
+          {loading ? (
+            <div className="flex justify-center items-center col-span-full py-20">
+              <img
+                src="/__Iphone-spinner-1.gif"
+                alt="Loading..."
+                className="w-16 h-16"
+              />
+            </div>
+          ) : (
+            <>
+              <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1340px] max-w-[81%] mx-auto">
+                {showwebinar.map((webinar) => (
+                  <div
+                    key={`dynamic-${webinar.slug}`}
+                    className="flex flex-col space-y-6"
                   >
-                    VIEW WEBINAR
-                  </button>
-                </Link>
+                    <Link href={`/webinars/${webinar.slug}`}>
+                      <img
+                        src={webinar.image_one}
+                        alt={webinar.heading_one}
+                        className="object-cover sm:px-1 rounded transition-transform duration-300 ease-in-out hover:scale-110 w-full h-[210px] sm:h-[400px] max-h-[210px]"
+                      />
+                    </Link>
+                    <h2
+                      className="text-xl mt-2 sm:text-[22px] font-light leading-7 mb-3"
+                      style={{
+                        display: "-webkit-box",
+                        WebkitLineClamp: 3,
+                        WebkitBoxOrient: "vertical",
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                      }}
+                    >
+                      {webinar.sub_heading
+                        ?.toLowerCase()
+                        .replace(/\b\w/g, (char) => char.toUpperCase())}
+                    </h2>
+                    <p className="text-[#63666A] pt-4 font-light text-[16px] leading-relaxed flex-grow">
+                      {(() => {
+                        const text =
+                          JSON.parse(webinar.extra_stuff)?.sections?.[0]
+                            ?.keyPoints?.[0] || "";
+                        const words = text.split(" ");
+                        return words.length > 58
+                          ? words.slice(0, 58).join(" ") + "..."
+                          : text;
+                      })()}
+                    </p>
+
+                    <Link href={`/webinars/${webinar.slug}`}>
+                      <button
+                        className="frm_button_submit sm:mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-base px-[20px] py-[7px] frm_final_submit w-fit"
+                        type="button"
+                      >
+                        VIEW WEBINAR
+                      </button>
+                    </Link>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-        </>
+            </>
+          )}
+        </div>
       </div>
     </>
   );

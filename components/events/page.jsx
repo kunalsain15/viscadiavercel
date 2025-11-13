@@ -16,9 +16,7 @@ const page = () => {
       } catch (err) {
         console.log(err);
       } finally {
-        setTimeout(() => {
-          setLoading(false);
-        }, 1500);
+        setLoading(false);
       }
     };
     showdata();

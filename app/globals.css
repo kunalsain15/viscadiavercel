@@ -358,8 +358,8 @@ body {
 @media screen and (max-width: 3211px) and (min-width: 1281px) {
   .leaderhsipsection {
     display: grid;
-    margin-top: 36px;
-    /* margin-bottom: 106px; */
+    margin-top: 66px;
+    margin-bottom: 40px;
     grid-template-columns: repeat(3, 1fr);
   }
 

@@ -73,14 +73,12 @@ const LeadershipSection = () => {
       })
       .catch((err) => console.error(err))
       .finally(() => {
-        setTimeout(() => {
-          setLoading(false);
-        }, 1500);
+        setLoading(false);
       });
   }, []);
 
   return (
-    <div className=" mx-auto leaderhsipsection  md:max-w-[79%] philosphy 2xl:max-w-[1350px]  py-10 px-5 lg:px-0 lg:py-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 sm:gap-10 justify-items-center">
+    <div className=" mx-auto  leaderhsipsection  md:max-w-[79%] philosphy 2xl:max-w-[1350px]  py-10 px-5 lg:px-0 lg:py-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 sm:gap-10 justify-items-center">
       {loading ? (
         <div className="flex justify-center items-center col-span-full py-20">
           <img
@@ -94,7 +92,7 @@ const LeadershipSection = () => {
           const slug = person.slug;
           return (
             <Link key={person.id} href={`/leadership/${slug}`}>
-              <div className="flex pb-3 xl:px-0 px-2 hover:shadow-[0_5px_15px_rgba(0,0,0,0.35)] flex-col items-center cursor-pointer">
+              <div className="flex  pb-3 xl:px-0 px-2 hover:shadow-[0_5px_15px_rgba(0,0,0,0.35)] flex-col items-center cursor-pointer">
                 <div className="relative group overflow-hidden shadow-lg">
                   <img
                     src={person.banner_image}
@@ -112,10 +110,10 @@ const LeadershipSection = () => {
                   </div>
                 </div>
                 <div className="sm:mt-3 sm:mb-0 mt-5 mb-3 text-center">
-                  <h2 className="text-[#BD302B]  hover:text-[#e91815] font-roboto text-[21px] font-medium">
+                  <h2 className="text-[#BD2F2C]  hover:text-[#BD302b] hover:font-bold font-roboto text-xl sm:text-[22px] font-medium">
                     {person.banner_heading}
                   </h2>
-                  <p className="text-[#4E4E4E] text-[15px] px-1 font-normal">
+                  <p className="text-[#4E4E4E] text-base sm:text-[17px] px-1 font-normal">
                     {person.designation}
                   </p>
                 </div>

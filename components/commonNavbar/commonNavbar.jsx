@@ -1836,15 +1836,6 @@ const CommonNavbar = () => {
                             </Link>
 
                             <div className="absolute top-0 left-full ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
-                              {/* {events?.map((event) => (
-                                <Link
-                                  key={event.id}
-                                  href={`/events/${event.slug}`}
-                                  className="block px-4 py-1 text-sm whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
-                                >
-                                  {event.title}
-                                </Link>
-                              ))} */}
                               {events?.map((event) => (
                                 <Link
                                   key={event.id}
@@ -1852,13 +1843,13 @@ const CommonNavbar = () => {
                                   onClick={() =>
                                     setIsDropdownItemClicked(event.slug)
                                   }
-                                  className={`block px-4 py-1 text-sm whitespace-nowrap capitalize ${
+                                  className={`block px-4 py-1 text-sm whitespace-nowrap  ${
                                     isDropdownItemClicked === event.slug
                                       ? "text-black font-normal"
                                       : "text-[#63666A] hover:text-[#BD302B]"
                                   }`}
                                 >
-                                  {event.slug.replace(/-/g, " ")}
+                                  {event.title}
                                 </Link>
                               ))}
                             </div>
@@ -1879,7 +1870,7 @@ const CommonNavbar = () => {
                               Webinars
                             </Link>
 
-                            <div className="absolute top-0 left-full capitalize ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
+                            <div className="absolute top-0 left-full  ms-[2px] hidden group-hover/custom:block bg-white shadow-xl w-max z-50">
                               {/* {webinars?.map((Webinar) => (
                                 <Link
                                   key={Webinar.id}
@@ -1896,13 +1887,13 @@ const CommonNavbar = () => {
                                   onClick={() =>
                                     setIsDropdownItemClicked(Webinar.slug)
                                   }
-                                  className={`block px-4 py-1 text-sm whitespace-nowrap capitalize ${
+                                  className={`block px-4 py-1 text-sm whitespace-nowrap  ${
                                     isDropdownItemClicked === Webinar.slug
                                       ? "text-black font-normal"
                                       : "text-[#63666A] hover:text-[#BD302B]"
                                   }`}
                                 >
-                                  {Webinar.slug.replace(/-/g, " ")}
+                                  {Webinar.sub_heading}
                                 </Link>
                               ))}
                             </div>
@@ -2021,13 +2012,14 @@ const CommonNavbar = () => {
                               onClick={() =>
                                 setIsDropdownItemClicked(event.slug)
                               }
-                              className={`block px-4 py-1 text-sm whitespace-nowrap capitalize ${
+                              className={`block px-4 py-1 text-sm whitespace-nowrap  ${
                                 isDropdownItemClicked === event.slug
                                   ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
                             >
-                              {event.slug.replace(/-/g, " ")}
+                              {/* {event.slug.replace(/-/g, " ")} */}
+                              {event.title}
                             </Link>
                           ))}
                         </div>
@@ -2051,13 +2043,14 @@ const CommonNavbar = () => {
                               onClick={() =>
                                 setIsDropdownItemClicked(Webinar.slug)
                               }
-                              className={`block px-4 py-1 text-sm whitespace-nowrap capitalize ${
+                              className={`block px-4 py-1 text-sm whitespace-nowrap  ${
                                 isDropdownItemClicked === Webinar.slug
                                   ? "text-black font-normal"
                                   : "text-[#63666A] hover:text-[#BD302B]"
                               }`}
                             >
-                              {Webinar.slug.replace(/-/g, " ")}
+                              {/* {Webinar.slug.replace(/-/g, " ")} */}
+                              {Webinar.sub_heading}
                             </Link>
                           ))}
                         </div>
@@ -2496,9 +2489,10 @@ const CommonNavbar = () => {
                                     key={event.id}
                                     href={`/events/${event.slug}`}
                                     onClick={() => setIsMobileMenuOpen(false)}
-                                    className="block py-1 text-sm capitalize text-[#63666A] hover:text-[#BD302B]"
+                                    className="block py-1 text-sm  text-[#63666A] hover:text-[#BD302B]"
                                   >
-                                    {event.slug?.replace(/-/g, " ")}
+                                    {/* {event.slug?.replace(/-/g, " ")} */}
+                                    {event.title}
                                   </Link>
                                 ))}
                               </div>
@@ -2532,9 +2526,10 @@ const CommonNavbar = () => {
                                     key={webinar.id}
                                     href={`/webinars/${webinar.slug}`}
                                     onClick={() => setIsMobileMenuOpen(false)}
-                                    className="block px-4 py-1 text-sm capitalize whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
+                                    className="block px-4 py-1 text-sm  whitespace-nowrap text-[#63666A] hover:text-[#BD302B]"
                                   >
-                                    {webinar.slug?.replace(/-/g, " ")}
+                                    {/* {webinar.slug?.replace(/-/g, " ")} */}
+                                    {webinar.sub_heading}
                                   </Link>
                                 ))}
                               </div>
