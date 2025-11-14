@@ -58,6 +58,18 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
   if (!data) {
     notFound();
   }
+  const makeLinksClickable = (text = "") => {
+    if (typeof text !== "string") return text;
+
+    return text.replace(/www\.viscadia\.com/gi, () => {
+      return `<a href="https://viscadia.com/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="text-[#3452FF] underline">
+              www.viscadia.com
+            </a>`;
+    });
+  };
 
   return (
     <div>
@@ -114,12 +126,19 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
                     <h2 className="text-2xl font-light mb-4">{sec.heading}</h2>
                   )}
                   {sec.texts?.map((text, j) => (
+                    // <p
+                    //   key={j}
+                    //   className="mb-4 text-[16px] text-[#63666A] font-light"
+                    // >
+                    //   {text}
+                    // </p>
                     <p
                       key={j}
                       className="mb-4 text-[16px] text-[#63666A] font-light"
-                    >
-                      {text}
-                    </p>
+                      dangerouslySetInnerHTML={{
+                        __html: makeLinksClickable(text),
+                      }}
+                    ></p>
                   ))}
                 </div>
               ));

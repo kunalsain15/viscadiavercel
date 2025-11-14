@@ -48,8 +48,8 @@ const SectionThree = () => {
       </div>
 
       <div className="w-full bg-[#EEEEEE]">
-        <div className="md:px-7 2xl:max-w-[1400px] py-6 sm:py-18 mx-auto">
-          <h3 className="text-xl sm:px-0  px-4 sm:text-[23px] font-light text-center mainColor">
+        <div className="md:px-7 2xl:max-w-[1400px] py-6 sm:py-10 mx-auto">
+          <h3 className="text-xl sm:leading-8 sm:px-0  px-4 text-[#BE302C] sm:text-[23px] font-light text-center mainColor">
             “Clean drinking water is something many of us take for granted, but
             over half a billion people spend hours every day collecting unsafe
             water for themselves and their families. We work with charity: water
@@ -68,7 +68,7 @@ const SectionThree = () => {
       {/* 
 max-w-[1250px] sm:mt-22 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9  */}
 
-      <div className="md:h-[450px] gap-12 sm:px-0  md:max-w-[80%] philosphy 2xl:max-w-[1300px] grid grid-cols-1 lg:grid-cols-2 my-6 sm:my-20  lg:flex justify-between  mx-auto">
+      <div className="md:h-[516px] gap-12 sm:px-0  md:max-w-[80%] philosphy 2xl:max-w-[1300px] grid grid-cols-1 lg:grid-cols-2 my-6 sm:my-20  lg:flex justify-between  mx-auto">
         <div className="md:h-full xl:px-0 px-4 flex  items-center">
           <img
             className="object-cover lg:max-w-[552px] max-h-[532px]"

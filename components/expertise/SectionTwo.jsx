@@ -4,15 +4,15 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <>
-      <div className=" md:max-w-[95%] mx-auto 2xl:max-w-[1500px] flex my-10">
-        <div className="w-[59%] min-h-[180px] px-5">
-          <h3 className="text-[#BD302B] leading-8 analytical text-[28px] font-normal">
+      <div className=" md:max-w-[95%] mx-auto 2xl:max-w-[1500px] md:flex my-10">
+        <div className="md:w-[59%] min-h-[110px] sm:min-h-[180px] px-5">
+          <h3 className="text-[#BD302B] sm:leading-8 analytical text-xl lg:text-[28px] font-normal">
             We help reduce the analytical burden and anxiety of developing,
             presenting and explaining forecasts to cross-disciplinary groups of
             key stakeholders.
           </h3>
         </div>
-        <div className="w-[56%] min-h-[180px] px-6">
+        <div className="md:w-[56%] min-h-[180px] px-6">
           <p className="text-[16px] text-[#4E4E4E] font-light">
             We work collaboratively with your teams to identify and incorporate
             the most important drivers in your forecast. Once your custom model
@@ -25,9 +25,9 @@ const SectionTwo = () => {
       </div>
       <div className="bg-white">
         <div className="bg-[#F1F1F1] mx-auto px-6">
-          <div className="min-h-[401px] flex items-center bg-[#F1F1F1] py-10 sm:py-8 2xl:max-w-[1400px] md:max-w-[98%] mx-auto">
+          <div className="min-h-[390px] flex items-center bg-[#F1F1F1] py-10 sm:py-8 2xl:max-w-[1400px] md:max-w-[98%] mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:space-y-0 space-y-4  mx-auto">
-              <div className="h-[220px] sm:h-[250px] px-3 items-center flex flex-col justify-between">
+              <div className="h-[220px] sm:h-[210px] px-3 items-center flex flex-col justify-between">
                 <div className="flex justify-center items-center flex-col">
                   <img
                     className="h-[80px] object-cover"
@@ -48,7 +48,7 @@ const SectionTwo = () => {
                   LEARN MORE
                 </Link>
               </div>
-              <div className="h-[220px] sm:h-[250px] px-3 items-center flex flex-col justify-between">
+              <div className="h-[220px] sm:h-[210px] px-3 items-center flex flex-col justify-between">
                 <div className="flex justify-center items-center flex-col">
                   <img
                     className="h-[80px]  object-cover"
@@ -69,7 +69,7 @@ const SectionTwo = () => {
                   LEARN MORE
                 </Link>
               </div>
-              <div className="h-[220px] sm:h-[250px] px-3 items-center flex flex-col justify-between">
+              <div className="h-[220px] sm:h-[210px] px-3 items-center flex flex-col justify-between">
                 <div className="flex justify-center items-center flex-col">
                   <img
                     className="h-[80px]  object-cover"
@@ -94,7 +94,7 @@ const SectionTwo = () => {
           </div>
         </div>
       </div>
-      <div className="sm:min-h-[280px] sm:px-0 px-2 h-[280px] md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex flex-col justify-center items-center">
+      <div className="sm:min-h-[250px] sm:px-0 px-2 min-h-[280px] md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex flex-col justify-center items-center">
         <h3 className="text-[22px] sm:text-[35px] font-light text-center leading-[39px]">
           Ensure your forecasts are comprehensive, dynamic, and clear. <br />
           Driving decisions one forecast at a time™.

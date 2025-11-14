@@ -119,7 +119,7 @@ const ContactPage = () => {
 
   return (
     <>
-      <div className="flex flex-col mt-34 md:grid md:grid-cols-12 mx-auto gap-8 justify-center pt-8 sm:pt-[50px] pb-10 sm:pb-[60px] md:items-start max-w-[95%] sm:max-w-[90%] 2xl:max-w-[1400px] bg-white">
+      <div className="flex flex-col mt-34 md:grid md:grid-cols-12 mx-auto gap-16 justify-center pt-8 sm:pt-[50px] pb-10 sm:pb-[60px] md:items-start max-w-[95%] sm:max-w-[90%] 2xl:max-w-[1400px] bg-white">
         {/* Left Side */}
 
         <div className="md:col-span-6 col-span-12">
@@ -131,7 +131,7 @@ const ContactPage = () => {
             />
           </div>
           <div className="mt-8 sm:text-left text-center">
-            <h1 className="sm:text-2xl text-xl md:text-left text-center md:text-[34px] font-light text-black ">
+            <h1 className="sm:text-2xl text-xl md:text-left text-center md:text-[24px] font-light text-black ">
               Contact Viscadia today!
             </h1>
             <p className="text-[#63666A] md:text-left text-center font-light text-[16px] mt-1 leading-relaxed">
@@ -172,7 +172,7 @@ const ContactPage = () => {
                       placeholder="Name*"
                       value={formData.name}
                       onChange={handleInputChange}
-                      className="w-full px-2 py-3 border-2 focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] border-[#717073] focus:border-gray-600 focus:outline-none bg-white text-gray-800 placeholder-gray-500 text-[14px]"
+                      className="w-full px-2 py-3 border placeholder:text-[16px] placeholder:text-[#63666A] focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] border-[#717073] focus:border-gray-600 focus:outline-none bg-white text-gray-800 font-medium  text-[14px]"
                     />
                     {error && (
                       <p className="text-[#444444] font-medium pt-2 text-[12px]">
@@ -188,7 +188,7 @@ const ContactPage = () => {
                       placeholder="Company"
                       value={formData.company}
                       onChange={handleInputChange}
-                      className="w-full px-2 py-3 border-2 border-[#717073] focus:border-gray-600 focus:outline-none focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] bg-white text-gray-800 placeholder-gray-500 text-[14px]"
+                      className="w-full px-2 py-3 border-[#717073] focus:border-gray-600 focus:outline-none focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] bg-white border placeholder:text-[16px] font-medium placeholder:text-[#63666A]"
                     />
                   </div>
                   {/* Email */}
@@ -199,7 +199,7 @@ const ContactPage = () => {
                       placeholder="Email*"
                       value={formData.email}
                       onChange={handleInputChange}
-                      className="w-full px-2 py-3 border-2 border-[#717073] focus:border-gray-600 focus:outline-none  bg-white text-gray-800 placeholder-gray-500 text-[14px]
+                      className="w-full px-2 py-3 border border-[#717073] focus:border-gray-600 focus:outline-none  bg-white placeholder:text-[16px] font-medium placeholder:text-[#63666A]
                focus:shadow-[0_0_5px_rgba(189,48,43,0.6)]"
                     />
                     {error && (
@@ -217,7 +217,7 @@ const ContactPage = () => {
                       placeholder="Contact Number"
                       value={formData.phone}
                       onChange={handleInputChange}
-                      className="w-full px-2 py-3 border-2 border-[#717073] focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] focus:border-gray-600 focus:outline-none bg-white text-gray-800 placeholder-gray-500 text-[14px]"
+                      className="w-full px-2 py-3 border border-[#717073] focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] focus:border-gray-600 focus:outline-none bg-white font-medium  placeholder:text-[16px] placeholder:text-[#63666A]"
                     />
                     {fieldErrors.phone && (
                       <p className="text-[#444444] font-medium pt-2 text-[12px]">
@@ -233,9 +233,9 @@ const ContactPage = () => {
                       value={formData.message}
                       onChange={handleInputChange}
                       rows={5}
-                      className="w-full px-2 py-3 border-2 focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] border-[#717073]
+                      className="w-full px-2 py-3 font-medium border focus:shadow-[0_0_5px_rgba(189,48,43,0.6)] border-[#717073]
       focus:border-gray-600 focus:outline-none
-      bg-white text-gray-800 placeholder-gray-500
+      bg-white text-[#63666A] placeholder:text-[#63666A]
       resize-none text-base"
                     />
                     {fieldErrors.message && (
@@ -266,7 +266,7 @@ const ContactPage = () => {
                 {/* Submit button */}
                 <div className="frm_submit justify-end cursor-pointer flex gap-4 md:mt-0 mt-5">
                   <button
-                    className="frm_button_submit cursor-pointer bg-[#BD302B] text-white font-sans text-[20px] px-[30px] py-[10px] rounded-sm frm_final_submit flex items-center justify-center"
+                    className="frm_button_submit cursor-pointer font-normal bg-[#BD302B] text-white font-sans text-[20px] px-[30px] py-[10px] rounded-sm frm_final_submit flex items-center justify-center"
                     type="submit"
                     disabled={loading}
                   >

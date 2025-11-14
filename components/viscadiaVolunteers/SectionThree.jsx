@@ -49,7 +49,7 @@ const SectionThree = () => {
           Our employees go above and beyond to support organizations they care
           about in their local communities.
         </p>
-        <div className="2xl:max-w-[1400px] md:max-w-[76%] mx-auto">
+        <div className="2xl:max-w-[1400px] mt-5 md:max-w-[76%] mx-auto">
           <Swiper
             spaceBetween={100}
             slidesPerView={3}
@@ -63,6 +63,10 @@ const SectionThree = () => {
                 spaceBetween: 20,
               },
               768: {
+                slidesPerView: 2,
+                spaceBetween: 100,
+              },
+              1024: {
                 slidesPerView: 3,
                 spaceBetween: 100,
               },
@@ -73,10 +77,10 @@ const SectionThree = () => {
                 key={index}
                 className="flex sm:px-0 px-4 flex-col justify-center sm:justify-start items-center"
               >
-                <div className="flex sm:justify-start justify-center w-full">
+                <div className="flex mb-4 sm:justify-start justify-center w-full">
                   <img className="h-[150px]" src={award.img} alt={award.img} />
                 </div>
-                <h3 className="sm:text-[18px] text-center sm:text-left text-xl sm:leading-6 text-black font-light sm:mt-3">
+                <h3 className="sm:text-[18px]  text-center sm:text-left text-xl sm:leading-6 text-black font-light sm:mt-3">
                   {award.title}
                 </h3>
                 <p className="text-[14px] text-center sm:text-left mt-3 leading-6 text-black font-light ">
@@ -95,20 +99,20 @@ const SectionThree = () => {
           loop={true}
           modules={[Pagination]}
           pagination={{ clickable: true }}
-          className="pb-10 min-h-[320px] sm:px-0 px-4  2xl:max-w-[1400px] md:max-w-[91%] mx-auto mt-5 sm:mt-10"
+          className="pb-10 min-h-[270px] sm:px-0 px-4  2xl:max-w-[1400px] md:max-w-[91%] mx-auto mt-5 sm:mt-10"
         >
           {volunteersData?.map((el, index) => (
             <SwiperSlide
               key={index}
-              className="flex  sm:pb-0 pb-7 flex-col justify-center text-center pt-6 sm:pt-10"
+              className="flex py-8 flex-col justify-center text-center "
             >
               <div className="flex  justify-center">
-                <p className="text-[23px]  w-full leading-6 mainColor font-light mt-3 text-center">
+                <p className="sm:text-[23px] text-xl   w-full leading-6 mainColor font-light  text-center">
                   {el.text}
                 </p>
               </div>
 
-              <h3 className="text-[16px] md:text-[25px] font-bold  text-black mt-8">
+              <h3 className="text-[22px] md:text-[25px] font-bold  text-black mt-8">
                 {el.name}
               </h3>
             </SwiperSlide>

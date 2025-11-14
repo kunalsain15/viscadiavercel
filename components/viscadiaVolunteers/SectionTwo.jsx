@@ -49,11 +49,15 @@ const SectionTwo = () => {
         className="pb-10 min-h-[530px] mt-5"
         breakpoints={{
           0: {
-            slidesPerView: 1, // 👈 for mobile (below 768px)
+            slidesPerView: 1,
             spaceBetween: 20,
           },
           768: {
-            slidesPerView: 3, // 👈 for tablet and above
+            slidesPerView: 2,
+            spaceBetween: 100,
+          },
+          1024: {
+            slidesPerView: 3,
             spaceBetween: 100,
           },
         }}
@@ -61,12 +65,12 @@ const SectionTwo = () => {
         {awards.map((award, index) => (
           <SwiperSlide
             key={index}
-            className="flex sm:px-0 px-4 flex-col justify-center sm:justify-start items-center"
+            className="flex sm:px-0 px-4 mt-7 flex-col justify-center sm:justify-start items-center"
           >
             <div className="flex sm:justify-start justify-center w-full">
               <img className="h-[150px]" src={award.img} alt={award.title} />
             </div>
-            <h3 className="text-[18px] text-center sm:text-left leading-6 text-black font-light mt-3">
+            <h3 className="text-[18px] text-center sm:text-left leading-6 text-black font-light mt-5">
               {award.title}
             </h3>
             <p className="text-[14px] text-center sm:text-left leading-6 text-black font-light mt-3">
