@@ -22,7 +22,7 @@ const SectionThree = () => {
   ];
 
   return (
-    <div className="sm:py-16 py-6">
+    <div className="sm:py-16 py-8">
       <div className="max-w-7xl mx-auto sm:px-6 px-4">
         <h2 className="text-center text-2xl md:text-[34px] font-light sm:mb-12 mb-6">
           Awards and Accolades
@@ -35,7 +35,11 @@ const SectionThree = () => {
               key={index}
               className="flex flex-col justify-start items-center"
             >
-              <img className="h-[180px]" src={award.img} alt={award.img} />
+              <img
+                className="sm:h-[180px] h-[220px]"
+                src={award.img}
+                alt={award.img}
+              />
               <p className="text-[14px] sm:mt-4 mt-4 leading-6 text-[#4E4E4E] font-normal ">
                 {award.text}
               </p>

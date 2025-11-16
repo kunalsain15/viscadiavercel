@@ -4,12 +4,12 @@ const SectionTwo = () => {
   return (
     <div>
       <div className="bg-[#F0F6FB] ">
-        <div className="flex flex-wrap max-w-full xl:px-0 px-3 md:max-w-[79%] 2xl:max-w-[1400px] mx-auto">
-          <div className="w-full lg:w-[45%] pt-4 pb-4 xl:min-h-[500px] flex flex-col justify-center">
+        <div className="flex flex-wrap max-w-full py-8 xl:px-0 px-3 md:max-w-[79%] 2xl:max-w-[1300px] mx-auto">
+          <div className="w-full lg:w-[45%] pt-4 pb-4 xl:min-h-[50px] flex flex-col justify-center">
             <h2 className="text-[18px] sm:text-[32px] font-light sm:leading-[35px]">
               Research that Asks the Optimal Questions
             </h2>
-            <p className="sm:mt-8 mt-4 text-[15px] text-[#63666A] sm:text-[16px] font-light">
+            <p className="sm:mt-8 mt-4 text-[15px]  text-[#63666A] sm:text-[16px] font-light">
               Too often, forecasting-related market research is undertaken as a
               stand-alone endeavor without full consideration of forecast needs.
               Results from the conventional approach are predictable –
@@ -21,7 +21,7 @@ const SectionTwo = () => {
             </p>
           </div>
 
-          <div className="w-full lg:w-[55%] xl:min-h-[470px] flex justify-center lg:justify-end order-2 lg:order-2">
+          <div className="w-full lg:w-[55%] h-[410px] flex justify-center lg:justify-end order-2 lg:order-2">
             <img
               src="./homePageSubPagesImg/Section-2-Vector-384x384.png"
               alt="Forecasting illustration"

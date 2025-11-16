@@ -97,7 +97,10 @@ const SectionThree = () => {
   ];
   return (
     <div>
-      <div className="2xl:max-w-[1340px] devildetailsection    md:px-0 px-6  md:max-w-[80%] lg:max-w-[81%] mx-auto  flex lg:flex-row flex-col sm:mb-16">
+      <div
+        className="2xl:max-w-[80.75rem]
+ devildetailsection    md:px-0 px-6  md:max-w-[80%] lg:max-w-[81%] mx-auto  flex lg:flex-row flex-col sm:mb-16"
+      >
         <div className="lg:w-[74%] 2xl:max-w-[1300px] h-full">
           <h3 className=" 2xl:mt-2 devilsdetailfont  leading-[1.1] md:leading-[34px] xl:leading-[40px] font-light">
             The Devil is in the Details - A Checklist for Developing Successful

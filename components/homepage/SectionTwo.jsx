@@ -4,7 +4,7 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <div>
-      <div className="sm:h-[360px] h-[430px] bg-white py-[36px] sm:py-[50px] 2xl:max-w-[1400px] md:max-w-[98%] mx-auto">
+      <div className="sm:h-[360px] h-[430px] bg-white py-[32px] sm:py-[50px] 2xl:max-w-[1400px] md:max-w-[98%] mx-auto">
         <div className="md:max-w-[100%] mx-auto">
           <h3 className="text-xl sm:text-[28px] px-2 sm:px-0 font-normal text-center homeservice sm:leading-[36px] mx-auto text-[#4E4E4E]">
             Viscadia forecasting services empower life sciences companies with
@@ -68,7 +68,7 @@ const SectionTwo = () => {
             </Link>
           </div>
         </div>
-        <div className="2xl:max-w-[1400px] md:max-w-[92%] my-[48px] sm:my-[53px] mx-auto">
+        <div className="2xl:max-w-[1400px] md:max-w-[92%] my-[32px] sm:my-[53px] mx-auto">
           <div className="border-b-[1px] border-b-black "></div>
         </div>
       </div>

@@ -24,11 +24,11 @@ const SectionOne = () => {
 
       <div className="bg-[#F1F1F1]">
         <div className="sm:min-h-[274px] h-full sm:py-0 py-6 md:max-w-[85%] mx-auto 2xl:max-w-[1300px] flex flex-col justify-center items-center">
-          <h3 className="sm:text-[32px] text-[20px] text-[#BD2F2C] font-normal sm:px-0 px-3 mainColor  sm:leading-[39px] text-center">
+          <h3 className="sm:text-[31px] text-[20px] text-[#BD2F2C] font-normal sm:px-0 px-3 mainColor  sm:leading-[39px] text-center">
             Decades of pharmaceutical and biotechnology experience have taught
             us that forecasting models expose risks and opportunities.
           </h3>
-          <p className="sm:text-[24px] text-base text-[#BE302C] sm:px-0 px-2 sm:leading-[34px] text-center mainColor font-light mt-7 sm:mt-10">
+          <p className="sm:text-[24px] text-base text-[#BE302C] sm:px-0 px-2 sm:leading-[34px] text-center mainColor font-light mt-5">
             Our forecasting platforms are carefully calibrated to support
             real-time scenario planning and "what-if" analyses by allowing
             cross-functional stakeholders to confidently characterize, compare
@@ -37,7 +37,7 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <h3 className="text-xl sm:text-[32px] text-black font-light text-center mt-9 sm:mt-18 xl:mt-25">
+      <h3 className="text-xl sm:text-[32px] text-black font-light text-center mt-9">
         Forecasting specialists for the life sciences industry
       </h3>
       <p className="text-[14px] sm:text-xl sm:px-0 px-2 text-[#474748] font-light text-center mt-1">
@@ -45,9 +45,9 @@ const SectionOne = () => {
         areas of need:
       </p>
 
-      <div className="min-h-[500px] flex items-center  py-8 2xl:max-w-[1440px] md:max-w-[85%] mx-auto">
-        <div className="grid w-full  lg:space-y-0 space-y-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-7  mx-auto">
-          <div className="min-h-[300px] px-3 items-center flex flex-col justify-between">
+      <div className="min-h-[400px] sm:min-h-[380px] flex items-center  py-8 2xl:max-w-[1440px] md:max-w-[85%] mx-auto">
+        <div className="grid w-full sm:pb-12 lg:space-y-0 space-y-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4  mx-auto">
+          <div className="min-h-[260px] px-3 items-center flex flex-col justify-between">
             <div className="flex lg:space-y-0 space-y-2  justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
