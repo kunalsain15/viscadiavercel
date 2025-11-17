@@ -57,7 +57,7 @@ const SectionOne = () => {
               slidesPerView={1}
               loop={true}
               modules={[Pagination]}
-              pagination={{ clickable: true }}
+              pagination={{ clickable: true, el: ".volunteer-pagination" }}
               className="pb-10 lg:w-[456px] h-[302px]"
             >
               {data.map((el) => (
@@ -74,9 +74,11 @@ const SectionOne = () => {
               src="./viscadiaVolunteersAssets/imageone.webp"
               className="pb-10 max-w-[456px] min-h-[302px]"
             /> */}
+            <div className="volunteer-pagination"></div>
           </div>
 
           {/* Text */}
+
           <div className="md:h-full lg:w-[46%] space-y-4 sm:space-y-2 flex flex-col justify-center pt-10">
             <h3 className="text-2xl sm:text-left text-center sm:text-[26px] font-light">
               Giving Back
@@ -109,6 +111,22 @@ const SectionOne = () => {
         .swiper-pagination-bullet {
           background: #333 !important;
           opacity: 0.5;
+          height: 10px !important;
+          width: 10px !important;
+        }
+      `}</style>
+      <style jsx>{`
+        .volunteer-pagination {
+          position: relative !important;
+          bottom: -10px !important;
+          margin-top: 10px !important;
+          display: flex !important;
+          justify-content: center !important;
+          gap: 2px !important;
+        }
+        .volunteer-pagination .swiper-pagination-bullet {
+          background: #333 !important;
+          opacity: 0.7;
           height: 10px !important;
           width: 10px !important;
         }

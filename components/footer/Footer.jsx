@@ -55,7 +55,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/case-studies/"
-                    className="text-white text-[18px] font-normal"
+                    className="text-white text-[18px] font-light"
                   >
                     Case Studies
                   </Link>
@@ -63,7 +63,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/expertise/"
-                    className="text-white text-[18px] font-normal"
+                    className="text-white text-[18px] font-light"
                   >
                     Our Expertise
                   </Link>
@@ -71,7 +71,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/view"
-                    className="text-white text-[18px] font-normal"
+                    className="text-white text-[18px] font-light"
                   >
                     Events
                   </Link>
@@ -79,7 +79,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/webinars/"
-                    className="text-white text-[16px] font-normal"
+                    className="text-white text-[16px] font-light"
                   >
                     Webinars
                   </Link>
@@ -94,7 +94,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/about-us/"
-                    className="text-white text-[18px] font-normal"
+                    className="text-white text-[18px] font-light"
                   >
                     About Us
                   </Link>
@@ -102,7 +102,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/leadership/"
-                    className="text-white text-[18px] font-normal"
+                    className="text-white text-[18px] font-light"
                   >
                     Leadership
                   </Link>
@@ -110,7 +110,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/life-at-viscadia"
-                    className="text-white text-[18px] font-normal"
+                    className="text-white text-[18px] font-light"
                   >
                     Life at Viscadia
                   </Link>
@@ -118,7 +118,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/careers/"
-                    className="text-white text-[18px] font-normal"
+                    className="text-white text-[18px] font-light"
                   >
                     Careers
                   </Link>

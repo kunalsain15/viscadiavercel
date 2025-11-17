@@ -14,7 +14,8 @@ const SectionFour = () => {
           slidesPerView={1}
           loop={true}
           modules={[Pagination]}
-          pagination={{ clickable: true }}
+          // pagination={{ clickable: true }}
+          pagination={{ clickable: true, el: ".section-four-pagination" }}
           className="pb-10 min-h-[560px] lg:min-h-[500px]  "
         >
           <SwiperSlide className="h-full w-full dflex flex-col gap-4 justify-center items-center">
@@ -139,6 +140,31 @@ const SectionFour = () => {
           </SwiperSlide>
         </Swiper>
       </div>
+      <div className="section-four-pagination"></div>
+
+      <style jsx>{`
+        .section-four-pagination {
+          position: relative !important;
+          margin-top: 20px !important;
+          display: flex !important;
+          justify-content: center !important;
+          gap: 6px !important;
+        }
+
+        .section-four-pagination .swiper-pagination-bullet {
+          background: #333 !important;
+          opacity: 0.7 !important;
+          height: 10px !important;
+          width: 10px !important;
+        }
+
+        /* Mobile fix – dots aur arrows overlap na karein */
+        @media (max-width: 640px) {
+          .section-four-pagination {
+            margin-top: 30px !important;
+          }
+        }
+      `}</style>
     </div>
   );
 };
