@@ -147,7 +147,7 @@ const SectionFive = () => {
               DAYS
             </p>
             <div className="w-full bg-gray-300 h-[3px] my-1 sm:my-0"></div>
-            <p className="text-[16px] tracking-wide mt-4 text-[#4E4E4E] font-normal min-h-[87px] sm:min-h-[90px] max-w-[90%] text-start">
+            <p className="text-[16px] tracking-wide mt-4 text-[#4E4E4E] font-normal min-h-[73px] sm:min-h-[90px] max-w-[90%] text-start">
               Rapidly delivered an in-depth commercial assessment
             </p>
             <Link
