@@ -7,7 +7,7 @@ import "swiper/css/pagination";
 
 const SectionFour = () => {
   return (
-    <div className="mb-8 sm:mb-7 pb-6 mt-10 sm:px-0 px-6 bg-[#EEEEEE]">
+    <div className="mb-8 sm:mb-7 pb-6 mt-10 sm:pt-4 sm:px-0 px-6 bg-[#EEEEEE]">
       <div className="2xl:max-w-[1400px] md:max-w-[91%] mx-auto pt-8">
         <Swiper
           spaceBetween={30}
@@ -19,7 +19,7 @@ const SectionFour = () => {
           className="pb-10 min-h-[560px] lg:min-h-[500px]  "
         >
           <SwiperSlide className="h-full w-full dflex flex-col gap-4 justify-center items-center">
-            <i className="text-[20px] sm:text-[23px] font-[300] text-[#BE302C] leading-7 text-center mainColor ">
+            <i className="text-[20px]  font-[300] text-[#BE302C] leading-7 text-center mainColor ">
               Viscadia brought additional dimensions to the existing forecast,
               which aided buy-in from our stakeholders. I needed someone to work
               alongside me, and they were the ideal partner
@@ -41,7 +41,7 @@ const SectionFour = () => {
           </SwiperSlide>
 
           <SwiperSlide className="h-full w-full dflex flex-col gap-6 justify-center items-center">
-            <i className="text-[20px] sm:text-[23px] font-[300] text-[#BE302C] leading-7 text-center mainColor ">
+            <i className="text-[20px]  font-[300] text-[#BE302C] leading-7 text-center mainColor ">
               I have worked with Viscadia across many companies and clients. I
               keep returning to them because they stay on point, grasp and
               incorporate changes quickly, and their team can provide a
@@ -67,7 +67,7 @@ const SectionFour = () => {
           </SwiperSlide>
 
           <SwiperSlide className="h-full w-full dflex flex-col gap-6 justify-center items-center">
-            <i className="text-[20px] sm:text-[23px] font-[300] text-[#BE302C] leading-7 text-center mainColor ">
+            <i className="text-[20px]  font-[300] text-[#BE302C] leading-7 text-center mainColor ">
               Viscadia has been a long-term strategic partner to Milestone on
               the forecasting front. In addition to their responsiveness and
               innovative modeling techniques, they have deep therapeutic
@@ -90,7 +90,7 @@ const SectionFour = () => {
           </SwiperSlide>
 
           <SwiperSlide className="h-full w-full dflex flex-col gap-6 justify-center items-center">
-            <i className="text-[20px] sm:text-[23px] font-[300] text-[#BE302C] leading-7 text-center mainColor ">
+            <i className="text-[20px]  font-[300] text-[#BE302C] leading-7 text-center mainColor ">
               Our forecast was accurate... that was a critical piece of allowing
               us to complete a successful and valuable acquisition.
             </i>
@@ -111,7 +111,7 @@ const SectionFour = () => {
           </SwiperSlide>
 
           <SwiperSlide className="h-full w-full dflex flex-col gap-6 justify-center items-center">
-            <i className="text-[20px] sm:text-[23px] font-[300] text-[#BE302C] leading-7 text-center mainColor ">
+            <i className="text-[20px]  font-[300] text-[#BE302C] leading-7 text-center mainColor ">
               Across multiple projects, Viscadia has listened to our needs and
               prioritized delivery of key insights that help us gain alignment
               with the broader team. Their specialization in oncology

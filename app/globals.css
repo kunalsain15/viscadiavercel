@@ -1234,7 +1234,7 @@ body {
 }
 @media (min-width: 1281px) and (max-width: 3023px) {
   .devilsdetailfont {
-    font-size: 34px;
+    font-size: 36px;
     gap: 30px;
   }
 }
@@ -1251,17 +1251,17 @@ body {
 
 @media (min-width: 1281px) and (max-width: 4080px) {
   .devildetailsection {
-    margin-top: 90px;
+    margin-top: 175px;
   }
 }
 @media (min-width: 1025px) and (max-width: 1280px) {
   .devildetailsection {
-    margin-top: 90px;
+    margin-top: 175px;
   }
 }
 @media (min-width: 914px) and (max-width: 1024px) {
   .devildetailsection {
-    margin-top: 70px;
+    margin-top: 175px;
   }
   .homeborder {
     margin-top: 40px;

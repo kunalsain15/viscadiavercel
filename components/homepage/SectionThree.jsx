@@ -261,7 +261,7 @@ const SectionThree = () => {
               alt=""
             />
           </div>
-          <p className="text-[14px] lg:text-[14px]  text-[#4E4E4E] sm:leading-[25px] lg:leading-[22px]   mt-4 font-light">
+          <p className="text-[14px] lg:text-[16px]  text-[#4E4E4E] sm:leading-[25px] lg:leading-[28px]   mt-4 font-light">
             Discover how Viscadia’s presence and experience in the EU empowers
             European Pharma and MedTech companies to elevate their forecasting
             strategies. We discuss the complex dynamics of EU markets and the
@@ -274,7 +274,7 @@ const SectionThree = () => {
             forecasting excellence across the European life sciences sector.
           </p>
           <Link href="/developing_successful_eu_pharma_and_medtech_forecasts">
-            <button className="mainBg border-0 w-[220px] font-normal text-base mt-7 h-[40px] flex justify-center items-center">
+            <button className="mainBg border-0 w-[220px] font-light text-base mt-7 h-[40px] flex justify-center items-center">
               WATCH WEBINAR NOW
             </button>
           </Link>
@@ -282,7 +282,7 @@ const SectionThree = () => {
 
         <div className="lg:w-[25%] w-full devilsdetail hidden  sm:flex mt-10 lg:mt-3 sm:mt-10 justify-start lg:justify-end">
           <img
-            className="lg:w-[90%] sm:w-[50%] "
+            className="lg:w-[97%] sm:w-[50%] "
             src="./homeAssets/Viscadia-Opens-European-Offices.png"
             alt=""
           />
