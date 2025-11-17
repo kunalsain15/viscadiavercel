@@ -17,7 +17,7 @@ const SectionOne = () => {
           <h2 className="fade-in-1 text-[32px] sm:text-[32px] sm:px-0 px-3 text-center md:text-[50px] text-[#CCCCCC] font-thin">
             Clear, Confident, Actionable
           </h2>
-          <h3 className="fade-in-2 max-w-[1100px] font-normal text-center text-[32px] md:text-[50px]  ">
+          <h3 className="fade-in-2 max-w-[1100px] font-light text-center text-[32px] md:text-[50px]  ">
             Forecasting from Life Sciences Specialists
           </h3>
         </div>

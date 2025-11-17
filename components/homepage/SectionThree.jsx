@@ -98,8 +98,8 @@ const SectionThree = () => {
   return (
     <div>
       <div
-        className="2xl:max-w-[74.75rem]
- devildetailsection    md:px-0 px-6  md:max-w-[80%] lg:max-w-[81%] mx-auto  flex lg:flex-row flex-col sm:mb-16"
+        className="2xl:max-w-[84.75rem]
+ devildetailsection  2xl:gap-12  md:px-0 px-6  md:max-w-[80%] lg:max-w-[81%] mx-auto  flex lg:flex-row flex-col sm:mb-16"
       >
         <div className="lg:w-[74%] 2xl:max-w-[1300px] h-full">
           <h3 className=" 2xl:mt-2 devilsdetailfont  leading-[1.1] md:leading-[34px] xl:leading-[40px] font-light">
@@ -108,7 +108,7 @@ const SectionThree = () => {
           </h3>
           <div className="md:w-[25%]  block h-full sm:hidden mt-6 lg:mt-0 sm:mt-10 justify-start lg:justify-end">
             <img
-              className="lg:w-[88%] sm:w-[50%]"
+              className="lg:w-[90%] sm:w-[50%]"
               src="./homeAssets/Viscadia-Opens-European-Offices.png"
               alt=""
             />

@@ -59,7 +59,7 @@ const SectionFive = () => {
 
   return (
     <div className="bg-white pb-12 sm:pb-18 ">
-      <div className="2xl:max-w-[1100px] forecastinghome md:max-w-[83%] mx-auto sm:px-0 px-5">
+      <div className="2xl:max-w-[1150px] forecastinghome md:max-w-[83%] mx-auto sm:px-0 px-5">
         <h2 className="sm:text-center text-left text-[22px] sm:text-[24px] sm:leading-[45px] font-light mb-10 sm:mb-[35px]">
           Viscadia forecasting delivers value throughout each stage of the life
           sciences product journey

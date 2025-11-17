@@ -8,7 +8,7 @@ const page = () => {
         {/* overlay text */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
           <div className="2xl:max-w-[1320px]    max-w-[90%] md:max-w-[80%] flex justify-end h-[65%] sm:h-[65%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[32px] font-normal leading-14 ">
+            <h2 className="text-[24px] md:text-[32px] font-extralight leading-14 ">
               Terms of Use
             </h2>
           </div>

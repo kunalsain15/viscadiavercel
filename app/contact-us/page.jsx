@@ -125,7 +125,7 @@ const ContactPage = () => {
         <div className="md:col-span-6 col-span-12">
           <div className="mb-8">
             <img
-              src="/contact/VIS-map.png"
+              src="/contactus.png"
               alt="World Map"
               className="w-full  h-full"
             />

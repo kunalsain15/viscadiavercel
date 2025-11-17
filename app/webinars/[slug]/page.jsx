@@ -656,7 +656,7 @@ const page = () => {
           )} */}
 
           {extraStuff?.speakersStatus && webinarData?.speaker?.length > 0 && (
-            <div className="h-auto mt-0 mb-8 sm:mt-0 sm:mb-14 w-full sm:pt-0">
+            <div className="h-auto mt-0 mb-8 sm:mt-10 sm:mb-14 w-full sm:pt-0">
               <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
                 Speaker
               </h2>
