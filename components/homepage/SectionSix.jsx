@@ -4,7 +4,7 @@ import React from "react";
 const SectionSix = () => {
   return (
     <div className="bg-[#EEEEEE] py-10 sm:py-10">
-      <div className="md:max-w-[74%] 2xl:max-w-[1000px] mx-auto px-6">
+      <div className="md:max-w-[74%] 2xl:max-w-[1360px] mx-auto px-6">
         <h2 className="text-center text-2xl md:text-[38px] font-light lg:mb-6 mb-6 sm:mb-0">
           Leadership & Accolades
         </h2>
@@ -17,10 +17,10 @@ const SectionSix = () => {
               <img
                 src="./homeAssets/Inc-PP-1-681x385.png"
                 alt=""
-                className="w-full h-[170px] object-contain"
+                className="w-full h-[170px] 2xl:h-[200px] object-contain"
               />
             </div>
-            <p className="text-[16px] sm:mb-0 mb-5 leading-6 text-black font-light mt-6 sm:mt-0 min-h-[100px]">
+            <p className="text-[16px] 2xl:mt-6 sm:mb-0 mb-5 leading-6 text-black font-light mt-6 sm:mt-0 min-h-[100px]">
               For our endeavors to promote confidence and growth in the life
               sciences industry, Viscadia was honored with the Inc. Business
               Media Power Partner Award
@@ -33,10 +33,10 @@ const SectionSix = () => {
               <img
                 src="./homeAssets/Group-849.webp"
                 alt=""
-                className="w-full h-[170px] object-contain"
+                className="w-full h-[170px] 2xl:h-[200px] object-contain"
               />
             </div>
-            <p className="text-[16px] leading-6  text-black font-light sm:mt-0 mt-6 min-h-[100px]">
+            <p className="text-[16px] 2xl:mt-6 leading-6  text-black font-light sm:mt-0 mt-6 min-h-[100px]">
               In both 2022 and 2023, Viscadia earned Inc.'s Best in Business
               Award for our innovative, value-driven life sciences industry
               forecasting
@@ -49,10 +49,10 @@ const SectionSix = () => {
               <img
                 src="./homeAssets/GPTW-All-Badges-681x385.png"
                 alt=""
-                className="w-full h-[170px] object-contain"
+                className="w-full h-[170px] 2xl:h-[200px] object-contain"
               />
             </div>
-            <p className="text-[16px] leading-6  text-black font-light sm:mt-0 mt-6 min-h-[100px]">
+            <p className="text-[16px] 2xl:mt-6 leading-6  text-black font-light sm:mt-0 mt-6 min-h-[100px]">
               Viscadia is a Great Place to Work-Certified organization. GPTW®
               Certification is considered the gold standard in identifying and
               recognizing great workplace cultures

@@ -16,7 +16,7 @@ const SectionFour = () => {
           modules={[Pagination]}
           // pagination={{ clickable: true }}
           pagination={{ clickable: true, el: ".section-four-pagination" }}
-          className="pb-10 min-h-[560px] lg:min-h-[500px]  "
+          className="pb-10 min-h-[560px] lg:min-h-[450px]  "
         >
           <SwiperSlide className="h-full w-full dflex flex-col gap-4 justify-center items-center">
             <i className="text-[20px]  font-[300] text-[#BE302C] leading-7 text-center mainColor ">
@@ -146,6 +146,7 @@ const SectionFour = () => {
         .section-four-pagination {
           position: relative !important;
           margin-top: 20px !important;
+          margin-bottom: 30px !important;
           display: flex !important;
           justify-content: center !important;
           gap: 6px !important;

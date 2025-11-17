@@ -5,7 +5,7 @@ import Link from "next/link";
 const Footer = () => {
   return (
     <footer className="bg-[#63666A] h-full lg:h-[330px] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-13 py-7 lg:w-[90%]">
+      <div className="max-w-7xl mx-auto 2xl:max-w-[1550px] px-4 sm:px-6 lg:px-13 py-7 lg:w-[90%]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="flex flex-col items-center md:items-start">
             <h2 className="text-[18px]  pt-2 font-light mb-5 sm:mb-5 font-arial">
@@ -48,7 +48,7 @@ const Footer = () => {
 
           <div className="flex sm:space-y-0 pt-2 space-y-6 justify-center gap-9 sm:gap-27">
             <div className="flex flex-col sm:items-center md:items-start">
-              <h2 className="text-2xl md:text-[21px] text-left text-white font-medium mb-4 font-arial">
+              <h2 className="text-2xl md:text-[21px] text-left text-white font-normal mb-4 font-arial">
                 Useful Links
               </h2>
               <ul className="space-y-4 text-left md:text-left">
@@ -87,7 +87,7 @@ const Footer = () => {
               </ul>
             </div>
             <div className="flex flex-col items-center md:items-start ">
-              <h2 className="text-2xl text-left md:text-[21px] text-white font-medium mb-4 font-arial">
+              <h2 className="text-2xl text-left md:text-[21px] text-white font-normal mb-4 font-arial">
                 Company
               </h2>
               <ul className="space-y-4 text-left md:text-left">
