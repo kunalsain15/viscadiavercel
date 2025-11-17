@@ -143,14 +143,14 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 1 */}
-      <div className="grid philosphy md:grid-cols-2 grid-cols-1 gap-14 items-center py-14 md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
+      <div className="grid philosphy md:grid-cols-2 grid-cols-1 gap-8 sm:gap-14 items-center py-11 sm:py-14 md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
         <img
           src="/lifeAtViscadia/people-img2.webp"
           alt="People First"
-          className="w-full rounded-lg"
+          className="w-full "
         />
         <div>
-          <h2 className="ttext-[28px] md:text-[38px] font-light text-black mb-4">
+          <h2 className="text-[23px] md:text-[38px] font-light text-black mb-4">
             Our People First Philosophy
           </h2>
           <p className="text-[18px] md:text-[24px] text-black font-light leading-7.5">
@@ -163,8 +163,8 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 2 - Reverse Layout */}
-      <div className="bg-[#E7E7E7] py-14">
-        <div className="grid md:grid-cols-2 philosphy grid-cols-1 gap-14 items-center md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
+      <div className="bg-[#E7E7E7] py-10 sm:py-14">
+        <div className="grid md:grid-cols-2 philosphy grid-cols-1 gap-8 sm:gap-14 items-center md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
           <div className="order-2 md:order-1">
             <h2 className="text-[28px] md:text-[38px] font-light text-black mb-4">
               Serving our Communities
@@ -178,17 +178,17 @@ const PeopleFirstSection = () => {
           <img
             src="/community-img1.webp"
             alt="Serving Communities"
-            className="order-1 md:order-2 w-full rounded-lg"
+            className="order-1 md:order-2 w-full "
           />
         </div>
       </div>
 
       {/* Section 3 */}
-      <div className="grid md:grid-cols-2 philosphy grid-cols-1 gap-14 items-center py-14 md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
+      <div className="grid md:grid-cols-2 philosphy grid-cols-1 gap-7 sm:gap-14 items-center py-10 sm:py-14 md:max-w-[1100px] 2xl:max-w-[1345px] mx-auto px-4">
         <img
           src="/lifeAtViscadia/team-img.webp"
           alt="Team Building"
-          className="w-full rounded-lg"
+          className="w-full "
         />
         <div>
           <h2 className="text-[28px] md:text-[38px] font-light text-black mb-4">
@@ -205,7 +205,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Learn More Section */}
-      <div className="bg-[#E7E7E7] py-14">
+      <div className="bg-[#E7E7E7] py-10 sm:py-14">
         <div className="grid grid-cols-1 philosphy md:grid-cols-2 gap-8 max-w-5xl mx-auto text-center">
           <div className="flex flex-col items-center">
             <img
@@ -242,7 +242,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Bottom Section */}
-      <div className="text-center mt-14 mb-14">
+      <div className="text-center sm:mt-14 sm:mb-14 mt-10 mb-10">
         <h2 className="text-[38px] font-light text-black mb-4">
           Do you fit in?
         </h2>

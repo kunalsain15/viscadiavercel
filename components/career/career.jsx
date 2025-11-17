@@ -15,7 +15,7 @@ const Career = ({
 }) => {
   return (
     <div
-      className={`grid grid-cols-1 mt-8 md:grid-cols-1  justify-center mx-auto  px-6 items-center`}
+      className={`grid grid-cols-1 mt-8 md:grid-cols-1  justify-center mx-auto  sm:px-6 items-center`}
     >
       <div
         className={`relative w-full flex justify-center ${
@@ -45,7 +45,7 @@ const Career = ({
               <img
                 src={s.img}
                 alt={`Slide ${index}`}
-                className=" object-cover rounded-lg"
+                className=" object-cover "
               />
             </SwiperSlide>
           ))}

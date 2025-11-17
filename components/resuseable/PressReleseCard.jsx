@@ -110,7 +110,7 @@ export default function PressReleseCard() {
   };
 
   return (
-    <div className="grid grid-cols-1 sm:px-0 px-3 sm:grid-cols-2 lg:grid-cols-3 py-10 sm:py-14 gap-8 w-full md:max-w-[81%] philosphy mx-auto 2xl:max-w-[1330px]">
+    <div className="grid grid-cols-1 sm:px-0 px-4 sm:grid-cols-2 lg:grid-cols-3 py-10 sm:py-19 gap-8 w-full md:max-w-[81%]  mx-auto 2xl:max-w-[1290px]">
       {data?.map((item, indx) => {
         let sectionThree = {};
         try {
@@ -136,7 +136,7 @@ export default function PressReleseCard() {
             </div>
 
             <div className="pt-0">
-              <p className="text-[14px] text-stone-700 mt-3">NEWS</p>
+              <p className="text-[14px] text-stone-700 mt-4">NEWS</p>
 
               <h3 className="text-[23px] leading-[30px] font-light">
                 {item?.title || item?.section_three_details}
@@ -160,7 +160,9 @@ export default function PressReleseCard() {
                 toggleExpand(indx);
               }}
             >
-              <span>{expandedIndex === indx ? "View Less" : "View More"}</span>
+              <span className="sm:mt-0 mt-3">
+                {expandedIndex === indx ? "View Less" : "View More"}
+              </span>
 
               {expandedIndex === indx ? (
                 <img

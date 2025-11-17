@@ -4,7 +4,7 @@ import Link from "next/link";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#63666A] h-full md:h-[330px] text-white">
+    <footer className="bg-[#63666A] h-full lg:h-[330px] text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-13 py-7 lg:w-[90%]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="flex flex-col items-center md:items-start">

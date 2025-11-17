@@ -13,9 +13,9 @@ const CharityWaterSection = () => {
           Our communities need our support.
         </h3>
       </div>
-      <div className="md:max-w-[89%] philosphy 2xl:max-w-[1400px] sm:mt-22 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9 ">
+      <div className="md:max-w-[89%] mt-[32px]  2xl:max-w-[1360px] sm:mt-17 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-0 sm:gap-9 ">
         {/* Left: Image */}
-        <div className="w-full px-2">
+        <div className="w-full my-2 sm:px-2">
           <img
             src="./charityWater/Charity-Water-Family-on-Road-1.webp"
             alt="charity: water"
@@ -25,18 +25,18 @@ const CharityWaterSection = () => {
 
         {/* Right: Content */}
         <div className="space-y-5">
-          <h3 className="text-2xl mt-3 sm:text-[34px] font-light">
+          <h3 className="text-2xl mt-1 2xl:mt-0 sm:text-[34px] font-light">
             charity: water
           </h3>
           <p className="text-[20px] md:max-w-[90%] font-light">
             663 million people around the world live without clean water.
           </p>
-          <p className="text-base font-light mt-4 text-[#63666A]">
+          <p className="text-base font-light mt-4 2xl:mt-0 text-[#63666A]">
             Clean water changes everything. Viscadia is proud to partner with
             charity: water to help provide clean and safe drinking water to
             people in developing nations.
           </p>
-          <p className="text-base font-light mt-2 text-[#63666A]">
+          <p className="text-base font-light mt-2 2xl:mt-0 text-[#63666A]">
             Nearly 1 in 10 people worldwide, or twice the population of the
             United States, don’t have access to clean water. The majority live
             in isolated rural areas and spend hours every day walking to collect

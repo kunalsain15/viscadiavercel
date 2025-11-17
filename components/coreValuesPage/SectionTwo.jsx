@@ -3,7 +3,7 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <div className="mx-auto">
-      <div className="md:max-w-[85%] 2xl:max-w-[1400px] justify-center pt-7 pb-13 sm:pt-[40px] mx-auto">
+      <div className="md:max-w-[85%] 2xl:max-w-[1400px] justify-center pt-7 pb-11 sm:pb-6 sm:pt-[40px] mx-auto">
         <h2 className="text-center sm:px-0 px-3 text-2xl sm:text-[32px] text-[#4E4E4E] font-normal  ">
           Our "R.I.S.E." core values drive our vision and success
         </h2>

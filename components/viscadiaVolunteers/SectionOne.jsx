@@ -37,18 +37,18 @@ const SectionOne = () => {
       </div>
 
       {/* Statement Section */}
-      <div className="py-14 bg-[#f1f1f1] text-center mx-auto">
-        <h3 className="text-[18px] sm:text-[22px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
+      <div className="sm:py-10 py-6 bg-[#f1f1f1] text-center mx-auto">
+        <h3 className="text-[18px] sm:text-[20px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-xl sm:text-[26px] text-[#BE302C] font-normal mt-1 mainColor  text-center">
+        <h3 className="text-xl sm:text-[26px] text-[#BE302C] font-normal  mainColor  text-center">
           Our communities need our support.
         </h3>
       </div>
 
       {/* Swiper & Text Section */}
-      <div className="mx-auto md:max-w-[80%] 2xl:max-w-[1100px] py-9 sm:py-16 mb-9">
+      <div className="mx-auto md:max-w-[80%] 2xl:max-w-[1100px] py-9 sm:py-14 mb-9">
         <div className=" lg:flex justify-between">
           {/* Swiper */}
           <div className="lg:w-[50%] w-full sm:px-0 px-4">

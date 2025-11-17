@@ -233,7 +233,7 @@ const page = () => {
       </div>
       <div className="bg-[#DfDfDf]">
         <div className="md:max-w-[79%] 2xl:max-w-[1345px] w-full mx-auto px-4 sm:px-0">
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-14 items-center sm:py-14  mx-auto ">
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-14 items-center sm:py-8  mx-auto ">
             <div className="space-y-6 md:pb-0 pb-7 order-2 lg:order-1">
               <h2 className="text-2xl lg:text-[48px] text-black font-light leading-tight">
                 Who We Are
@@ -250,7 +250,7 @@ const page = () => {
             </div>
             <div className="order-1 lg:order-2">
               <Career
-                className="w-full h-full rounded-lg"
+                className="w-full h-full "
                 slides={[
                   { img: "/careers/HRC09366.webp" },
                   { img: "/careers/HRC09187.webp" },
@@ -262,10 +262,10 @@ const page = () => {
         </div>
         <div className="bg-white">
           <div className="md:max-w-[83%] 2xl:max-w-[1390px] w-full mx-auto px-4 sm:px-0">
-            <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-25 items-center sm:py-14  mx-auto ">
+            <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-25 items-center sm:py-8  mx-auto ">
               <div className="order-1 lg:order-1">
                 <Career
-                  className="w-full h-full rounded-lg"
+                  className="w-full h-full "
                   slides={[
                     { img: "/careers/Sathish_1800x.webp" },
                     { img: "/careers/HRC09260.webp" },
@@ -292,19 +292,20 @@ const page = () => {
               </div>
             </div>
           </div>
-          <div className="bg-[#EEEEEE] pt-10 xl:px-0 px-3 sm:px-0 pb-7">
+          <div className="bg-[#EEEEEE] pt-7 sm:pt-10 xl:px-0 px-3 sm:px-0 pb-7">
             <div className=" md:max-w-[79%] 2xl:max-w-[1345px]  w-full mx-auto">
               <h2 className="text-[32px] text-black font-light">
                 Career Opportunities
               </h2>
               <p className="text-[#63666A] text-[18px] font-light">
                 We are looking for smart team workers with go-getter attitude to
-                work in an intellectually stimulating <br /> ecosystem. Up for a
+                work in an intellectually stimulating{" "}
+                <br className="hidden sm:block" /> ecosystem. Up for a
                 challenge?
               </p>
             </div>
 
-            <div className="bg-[#EEEEEE]  md:max-w-[79%] 2xl:max-w-[1345px] w-full  mx-auto py-7">
+            <div className="bg-[#EEEEEE]  md:max-w-[79%] 2xl:max-w-[1345px] w-full  mx-auto py-5 sm:py-0">
               {loading ? (
                 <div className="flex justify-center items-center  h-[300px]">
                   <img
@@ -318,7 +319,7 @@ const page = () => {
                   {joblist.map((job) => (
                     <div
                       key={job.id}
-                      className="flex items-center justify-between border-b pb-6 border-gray-300"
+                      className="flex items-center justify-between border-b pb-5 border-gray-300"
                     >
                       <div className="sm:flex">
                         <div className="text-[#BD302B] text-[14px] sm:text-[18px] font-light">
@@ -330,7 +331,7 @@ const page = () => {
                       </div>
 
                       <Link href={`/job/${job.slug}`}>
-                        <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[10px] sm:text-[12px] font-light px-7 py-2 sm:py-[10px]">
+                        <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[10px] sm:text-[12px] font-normal px-7 py-2 sm:py-[10px]">
                           APPLY NOW
                         </button>
                       </Link>

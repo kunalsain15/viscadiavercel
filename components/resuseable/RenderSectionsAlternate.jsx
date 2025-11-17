@@ -33,9 +33,9 @@ const RenderSectionsAlternate = () => {
       </div>
 
       <div className="w-full bg-white">
-        <div className="md:h-[410px] sm:py-[50px] py-[14px] banner1293aboutforcasting  md:max-w-[80%] md:flex justify-between flex-row 2xl:max-w-[1150px] mx-auto">
+        <div className="md:h-[440px] sm:py-[35px] py-[35px] banner1293aboutforcasting  md:max-w-[80%] md:flex justify-between flex-row 2xl:max-w-[1150px] mx-auto">
           <div className="md:h-full  space-y-3  md:w-[49%] flex flex-col justify-center">
-            <div className="block md:hidden md:h-full leadershpaboutone md:w-[60%] items-center justify-center">
+            <div className="block  md:hidden md:h-full leadershpaboutone md:w-[60%] items-center justify-center">
               <img
                 className="sm:px-10 forwardthinking bg-center object-cover"
                 src="./viscadia-leadership-1-1-768x510.webp"
@@ -64,7 +64,7 @@ const RenderSectionsAlternate = () => {
               LEARN MORE
             </Link>
           </div>
-          <div className="hidden md:flex md:h-full leadershpabouttwo md:w-[60%] items-center justify-center">
+          <div className="hidden md:flex md:h-full leadershpabouttwo  md:w-[60%] items-center justify-center">
             <img
               className="sm:px-10 sm:h-[330px] object-cover forwardthinking bg-center"
               src="./viscadia-leadership-1-1-768x510.webp"
@@ -75,7 +75,7 @@ const RenderSectionsAlternate = () => {
       </div>
 
       <div className="w-full bg-[#DFDFDF]  sm:py-[50px] py-[32px]">
-        <div className="md:h-[450px] sm:py-[50px] py-[7px] banner1293aboutforcasting md:max-w-[80%]   sm:flex justify-between  2xl:max-w-[1150px] mx-auto">
+        <div className="md:h-[355px]  py-[7px] banner1293aboutforcasting md:max-w-[80%]   sm:flex justify-between  2xl:max-w-[1150px] mx-auto">
           <div className="md:h-full md:w-[50%] flex items-center justify-start">
             <img
               className="sm:h-[330px] object-cover"

@@ -27,7 +27,7 @@ const RenderSectionsAlternate = () => {
             </p>
             <Link
               href="/charity-water"
-              className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
+              className="mt-4 mainBg text-white w-[fit-content] font-normal text-sm px-5 py-2"
             >
               LEARN MORE
             </Link>
@@ -58,7 +58,7 @@ const RenderSectionsAlternate = () => {
               </p>
               <Link
                 href="/viscadia-volunteers"
-                className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
+                className="mt-4 mainBg text-white w-[fit-content] font-normal text-sm px-5 py-2"
               >
                 LEARN MORE
               </Link>

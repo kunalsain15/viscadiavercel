@@ -8,14 +8,14 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
         return (
           <div
             key={indx}
-            className={`px-2 w-full ${
+            className={`sm:px-2 px-4  w-full ${
               indx % 2 === colorType ? "bg-[#E7E7E7]" : "bg-white"
             }`}
           >
             <div
-              className={`lg:h-[450px] gap-10 xl:py-0 py-3 xl:max-w-[80%] 2xl:max-w-[1400px] mx-auto md:flex justify-between ${
+              className={`lg:h-[450px] gap-10 mt-3 sm:mt-9 sm:mb-9 xl:py-0 py-3 xl:max-w-[80%] 2xl:max-w-[1200px] mx-auto md:flex justify-between ${
                 indx % 2 === 0 ? "flex-row" : "flex-row-reverse"
-              }  2xl:max-w-[1400px] mx-auto`}
+              }  2xl:max-w-[1200px] mx-auto`}
             >
               <div
                 className={`md:h-full xl:py-0 py-3 md:w-[50%] lg:w-[70%] flex  items-center ${
@@ -40,7 +40,7 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
                 </p>
                 <Link
                   href={el?.link}
-                  className="mt-4 bg-[#BD302B] hover:bg-[#8B0E0A] text-white font-light tracking-[0.6px] rounded-none px-[22px] py-[12px] w-fit"
+                  className="mt-4 bg-[#BD302B] hover:bg-[#8B0E0A] text-white font-normal tracking-[0.6px] rounded-none px-[22px] py-[12px] w-fit"
                 >
                   Learn More
                 </Link>

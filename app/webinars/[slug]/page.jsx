@@ -125,7 +125,7 @@ const page = () => {
         </div>
       ) : (
         <div>
-          <div className="lg:h-[480px] sm:h-[530px] h-full w-full sm:relative sm:flex ">
+          <div className="xl:h-[480px] sm:h-[530px] h-full w-full sm:relative sm:flex ">
             <div className="EventPagesectionOne sm:block hidden w-full  h-full object-cover absolute z-10">
               <img
                 className="h-full  w-full object-cover"
@@ -244,7 +244,7 @@ const page = () => {
             </div>
           </div>
           {extraStuff?.webinarVideoStatus && (
-            <div className="min-h-[300px] mt-8 mb-8  sm:mt-14 sm:mb-14 w-full   p-5">
+            <div className="sm:min-h-[300px] mt-3 mb-2  sm:mt-9 sm:mb-0 w-full   p-5">
               <div className="w-full flex justify-center">
                 <div className="text-[30px] font-light">Webinar Video</div>
               </div>
@@ -656,11 +656,11 @@ const page = () => {
           )} */}
 
           {extraStuff?.speakersStatus && webinarData?.speaker?.length > 0 && (
-            <div className="h-auto mt-0 mb-8 sm:mt-14 sm:mb-14 w-full pt-5">
+            <div className="h-auto mt-0 mb-8 sm:mt-0 sm:mb-14 w-full sm:pt-0">
               <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
                 Speaker
               </h2>
-              <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-10 gap-5 max-w-[85%] 2xl:max-w-[1400px] mx-auto place-items-center">
+              <div className="flex flex-wrap justify-center  sm:px-0 mb-10 gap-5 max-w-[90%] sm:max-w-[85%] 2xl:max-w-[1400px] mx-auto place-items-center">
                 {webinarData?.speaker?.map((el, index) => (
                   <>
                     {el?.profileUrl ? (

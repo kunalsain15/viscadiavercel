@@ -24,28 +24,28 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <div className="bg-white sm:h-[40px] flex sm:py-2 py-3 flex-wrap justify-center items-center gap-3">
+      <div className="bg-white sm:h-[40px] sm:px-0 px-2 flex sm:py-2 py-3 flex-wrap justify-center items-center gap-3">
         <Link
           href={"market-research"}
-          className="text-sm text-[#4E4E4E] font-light"
+          className="text-sm text-[#4E4E4E] font-normal"
         >
           Market Research
         </Link>
         <Link
           href={"demand-studies"}
-          className="text-sm mainColor text-[#4E4E4E] font-light"
+          className="text-sm mainColor text-[#4E4E4E] font-normal"
         >
           Demand Studies
         </Link>
         <Link
           href={"models-and-platforms"}
-          className="text-sm mainColor text-[#4E4E4E] font-light"
+          className="text-sm mainColor text-[#4E4E4E] font-normal"
         >
           Models and Platforms
         </Link>
         <Link
           href={"cycle-support"}
-          className="text-sm mainColor text-[#4E4E4E] font-light"
+          className="text-sm mainColor text-[#4E4E4E] font-normal"
         >
           Cycle Support
         </Link>

@@ -29,7 +29,7 @@ const SectionTwo = () => {
     },
   ];
   return (
-    <div className="sm:min-h-[700px] sm:py-0 py-9 2xl:max-w-[1400px] md:max-w-[75%] mx-auto ">
+    <div className="sm:min-h-[700px] sm:py-0 py-9 2xl:max-w-[1060px] md:max-w-[75%] mx-auto ">
       <h2 className="sm:text-[26px] text-2xl font-light text-center">
         Our Charitable Partners
       </h2>

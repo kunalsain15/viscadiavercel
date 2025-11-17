@@ -21,12 +21,12 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <div className=" space-y-2 sm:px-0 px-4 py-6 sm:py-12 bg-[#EEEEEE] text-center mx-auto">
-        <h3 className="text-base  sm:text-[20px] sm:leading-[32px] mainColor font-light text-center">
+      <div className=" space-y-1 sm:px-0 px-4 py-6 sm:py-10 bg-[#EEEEEE] text-center mx-auto">
+        <h3 className="text-[18px] sm:text-[20px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-xl sm:text-[26px] leading-[20px] mainColor font-normal text-center">
+        <h3 className="text-xl sm:text-[26px] text-[#BE302C] font-normal  mainColor  text-center">
           Our communities need our support.
         </h3>
       </div>

@@ -340,7 +340,7 @@ const ContactPage = () => {
       </div>
 
       {/* Office Locations */}
-      <div className="bg-[#f1f1f1] py-16">
+      <div className="bg-[#f1f1f1] py-10 sm:py-16">
         <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
           {offices.map((office) => (
             <div

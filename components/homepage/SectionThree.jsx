@@ -98,7 +98,7 @@ const SectionThree = () => {
   return (
     <div>
       <div
-        className="2xl:max-w-[80.75rem]
+        className="2xl:max-w-[74.75rem]
  devildetailsection    md:px-0 px-6  md:max-w-[80%] lg:max-w-[81%] mx-auto  flex lg:flex-row flex-col sm:mb-16"
       >
         <div className="lg:w-[74%] 2xl:max-w-[1300px] h-full">
@@ -126,18 +126,12 @@ const SectionThree = () => {
             forecasting excellence across the European life sciences sector.
           </p>
           <Link href="/developing_successful_eu_pharma_and_medtech_forecasts">
-            <button className="mainBg border-0 w-[220px] font-light text-base mt-7 h-[40px] flex justify-center items-center">
+            <button className="mainBg border-0 w-[220px] font-normal text-base mt-7 h-[40px] flex justify-center items-center">
               WATCH WEBINAR NOW
             </button>
           </Link>
         </div>
-        {/* <div className="lg:w-[25%] w-full hidden  sm:flex mt-10 lg:mt-3 sm:mt-10 justify-start lg:justify-end">
-            <img
-              className="lg:w-[90%] sm:w-[50%] "
-              src="./homeAssets/Viscadia-Opens-European-Offices.png"
-              alt=""
-            />
-          </div> */}
+
         <div className="lg:w-[25%] w-full devilsdetail hidden  sm:flex mt-10 lg:mt-3 sm:mt-10 justify-start lg:justify-end">
           <img
             className="lg:w-[90%] sm:w-[50%] "

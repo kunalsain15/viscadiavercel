@@ -4,15 +4,15 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <>
-      <div className=" md:max-w-[95%] mx-auto 2xl:max-w-[1500px] md:flex my-10">
+      <div className=" md:max-w-[95%] mx-auto 2xl:max-w-[1500px] md:flex my-7 sm:my-10">
         <div className="md:w-[59%] min-h-[110px] sm:min-h-[180px] px-5">
-          <h3 className="text-[#BD302B] sm:leading-8 analytical text-xl lg:text-[28px] font-normal">
+          <h3 className="text-[#BD302B] sm:leading-8 analytical text-xl lg:text-[28px] font-light sm:font-normal">
             We help reduce the analytical burden and anxiety of developing,
             presenting and explaining forecasts to cross-disciplinary groups of
             key stakeholders.
           </h3>
         </div>
-        <div className="md:w-[56%] min-h-[180px] px-6">
+        <div className="md:w-[56%] sm:mt-0 mt-5 min-h-[180px] px-6">
           <p className="text-[16px] text-[#4E4E4E] font-light">
             We work collaboratively with your teams to identify and incorporate
             the most important drivers in your forecast. Once your custom model
@@ -43,7 +43,7 @@ const SectionTwo = () => {
                 </div>
                 <Link
                   href={"/forecasting-solutions"}
-                  className="mainBg border-0 font-light text-[16px]  w-[134px] h-[38px] flex justify-center items-center"
+                  className="mainBg border-0 font-normal text-[16px]  w-[134px] h-[38px] flex justify-center items-center"
                 >
                   LEARN MORE
                 </Link>
@@ -64,7 +64,7 @@ const SectionTwo = () => {
                 </div>
                 <Link
                   href={"/therapeutic-areas"}
-                  className="mainBg border-0 font-light text-[16px]  w-[134px] h-[38px] flex justify-center items-center"
+                  className="mainBg border-0 font-normal text-[16px]  w-[134px] h-[38px] flex justify-center items-center"
                 >
                   LEARN MORE
                 </Link>
@@ -85,7 +85,7 @@ const SectionTwo = () => {
                 </div>
                 <Link
                   href={"/who-we-serve"}
-                  className="mainBg border-0 font-light text-[16px]  w-[134px] h-[38px] flex justify-center items-center"
+                  className="mainBg border-0 font-normal text-[16px]  w-[134px] h-[38px] flex justify-center items-center"
                 >
                   LEARN MORE
                 </Link>
@@ -94,14 +94,16 @@ const SectionTwo = () => {
           </div>
         </div>
       </div>
-      <div className="sm:min-h-[250px] sm:px-0 px-2 min-h-[280px] md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex flex-col justify-center items-center">
-        <h3 className="text-[22px] sm:text-[35px] font-light text-center leading-[39px]">
-          Ensure your forecasts are comprehensive, dynamic, and clear. <br />
+      <div className="sm:min-h-[220px] sm:py-0 py-7 sm:px-0 px-2 min-h-[280px] md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex flex-col justify-center items-center">
+        <h3 className="text-[20px] sm:text-[28px] lg:text-[32px] font-light text-center leading-[39px]">
+          Ensure your forecasts are comprehensive, dynamic, and clear.
+          <br className="hidden md:block md:mt-2 mt-0" />
           Driving decisions one forecast at a time™.
         </h3>
+
         <Link
           href={"/contact-us"}
-          className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center uppercase mt-8 font-light"
+          className="mainBg border-0  w-[150px] h-[40px] flex justify-center items-center uppercase mt-8 font-normal"
         >
           Contact us
         </Link>

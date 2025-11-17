@@ -76,7 +76,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
       <main className="mx-auto mt-[80px] 2xl:max-w-[1400px] md:max-w-[85%] md:py-12">
         <Link
           href="/news-press-releases"
-          className="h-[33px] sm:mx-0 mx-3 w-fit px-3 mainBg font-light text-[15px] flex justify-center items-center gap-1 rounded-sm mb-4"
+          className="h-[33px] sm:mx-0 mx-3 w-fit px-3  mt-2   mainBg font-light text-[15px] flex justify-center items-center gap-1 rounded-sm mb-5"
         >
           <i className="ri-arrow-left-s-line font-bold text-2xl"></i> News &
           Press Releases
@@ -110,7 +110,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           {data?.titlethree}
         </h1>
 
-        <article className="prose prose-neutral sm:px-0 px-3 max-w-none md:prose-lg mt-3">
+        <article className="prose prose-neutral sm:px-0 mb-21 px-3 max-w-none md:prose-lg mt-3">
           {data?.section_two_details &&
             (() => {
               let sectionTwo = [];
@@ -123,7 +123,9 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
               return sectionTwo.map((sec, i) => (
                 <div key={i}>
                   {sec.heading && (
-                    <h2 className="text-2xl font-light mb-4">{sec.heading}</h2>
+                    <h2 className="text-2xl font-light mb-4 mt-10 sm:mt-21">
+                      {sec.heading}
+                    </h2>
                   )}
                   {sec.texts?.map((text, j) => (
                     // <p
@@ -146,13 +148,13 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
         </article>
 
         {/* Media contact */}
-        <h2 className="text-[24px] sm:px-0 px-3 mb-8 mt-24 text-[#000000] font-light">
+        {/* <h2 className="text-[24px] sm:px-0 px-3 mb-8 mt-24 text-[#000000] font-light">
           Media Contact
-        </h2>
+        </h2> */}
 
         <section
           id="contact"
-          className="mt-4 grid gap-4 border-t-2 bg-white py-6 md:grid-cols-2"
+          className="  mt-25 grid gap-4 border-t-2  bg-white py-6 md:grid-cols-2"
         >
           <div>
             <p className="text-[#63666A] sm:px-0 px-3 font-light">

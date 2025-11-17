@@ -26,7 +26,7 @@ const SectionTwo = () => {
             </div>
             <Link
               href={"/market-research"}
-              className="mainBg  font-light text-base border-0 sm:mt-0 mt-4  w-[140px] h-[40px] flex justify-center items-center"
+              className="mainBg  font-normal text-base border-0 sm:mt-0 mt-4  w-[140px] h-[40px] flex justify-center items-center"
             >
               LEARN MORE
             </Link>
@@ -44,7 +44,7 @@ const SectionTwo = () => {
             </div>
             <Link
               href={"/models-and-platforms"}
-              className="mainBg border-0 font-light text-base sm:mt-0 mt-4 w-[140px] h-[40px] flex justify-center items-center"
+              className="mainBg border-0 font-normal text-base sm:mt-0 mt-4 w-[140px] h-[40px] flex justify-center items-center"
             >
               LEARN MORE
             </Link>
@@ -62,7 +62,7 @@ const SectionTwo = () => {
             </div>
             <Link
               href={"/cycle-support"}
-              className="mainBg border-0 font-light text-base mt-4 sm:mt-0 w-[140px] h-[40px] flex justify-center items-center"
+              className="mainBg border-0 font-normal text-base mt-4 sm:mt-0 w-[140px] h-[40px] flex justify-center items-center"
             >
               LEARN MORE
             </Link>

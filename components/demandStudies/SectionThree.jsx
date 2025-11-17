@@ -56,7 +56,7 @@ const SectionThree = () => {
       <div className="w-full flex justify-center mt-10">
         <Link
           href={"/contact-us"}
-          className='className="mt-8 mainBg text-white text-[16px] font-light px-3 py-2 w-fit"'
+          className='className="mt-8 mainBg text-white text-[16px] font-normal px-3 py-2 w-fit"'
         >
           Get in Touch
         </Link>

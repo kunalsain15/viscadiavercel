@@ -499,7 +499,7 @@ const page = () => {
 
           {/* section three starts  */}
           {pageData?.section_three_status === 1 && (
-            <div className="min-h-[350px] py-10 w-full pt-5 mt-5  mb-8 relative">
+            <div className="sm:min-h-[350px] sm:py-10 w-full pt-5 mt-5  sm:mb-8 relative">
               <h2 className="text-center mb-5 text-black text-3xl sm:text-4xl font-light ">
                 Speakers
               </h2>
@@ -603,10 +603,10 @@ const page = () => {
           {/* section four  */}
           {pageData?.section_four_status === 1 && (
             <div className="relative">
-              <h2 className="text-xl md:text-[29px] lg:text-[32px] my-12 text-center font-light">
+              <h2 className="text-xl md:text-[29px] lg:text-[32px] my-8 sm:my-12 text-center font-light">
                 Our Forecasting Specialists at the Event
               </h2>
-              <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-10 gap-5 max-w-[95%]  2xl:max-w-[1800px] mx-auto">
+              <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-8 sm:mb-10 gap-5 max-w-[95%]  2xl:max-w-[1800px] mx-auto">
                 {pageData?.forecasting_specialists?.map((person) => (
                   <>
                     {person?.image && person.fullName && (

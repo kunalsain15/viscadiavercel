@@ -41,7 +41,7 @@ const SectionThree = () => {
 
   return (
     <div>
-      <div className="sm:min-h-[580px] min-h-full 2xl:max-w-[1400px]   mx-auto">
+      <div className="sm:min-h-[580px] min-h-full 2xl:max-w-[1100px]   mx-auto">
         <h2 className="text-2xl sm:text-[26px] font-light text-center">
           Employee Supported
         </h2>

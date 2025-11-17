@@ -3,15 +3,18 @@ import React from "react";
 const page = () => {
   return (
     <div>
-      <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white">
+      <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white ">
         <img className="h-full w-full opacity-40" src="./termsPageBnner.png" />
-
+        {/* overlay text */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px]  sm:px-0 px-2  md:max-w-[80%] flex justify-end  lg:h-[66%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[45px]">Terms of Use</h2>
+          <div className="2xl:max-w-[1320px]    max-w-[90%] md:max-w-[80%] flex justify-end h-[65%] sm:h-[65%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[32px] font-normal leading-14 ">
+              Terms of Use
+            </h2>
           </div>
         </div>
       </div>
+
       <div className="2xl:max-w-[1400px] lg:px-0 px-3 md:max-w-[83%] mx-auto lg:py-24 py-6">
         <h1 className="text-xl sm:text-[22px] text-black font-light">
           Please read these terms of use carefully before using or obtaining any

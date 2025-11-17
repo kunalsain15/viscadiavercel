@@ -3,8 +3,8 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <div className=" w-full">
-      <div className="bg-[#F4D35E] w-full">
-        <div className="md:min-h-[230px] mx-auto md:max-w-[85%] lg:px-0 px-3 2xl:max-w-[1400px] flex flex-col justify-start items-center">
+      <div className="bg-[#F4D35E]  w-full">
+        <div className="md:min-h-[230px] mx-auto md:max-w-[85%] lg:px-0 px-3 2xl:max-w-[1200px] flex flex-col justify-start items-center">
           <img src="./joinViscadia/qouteIcon.png" alt="" />
           <q className="text-center text-[22px] font-light leading-[28px] mt-5">
             As someone who thrives in team settings, I felt right at home in
@@ -18,7 +18,7 @@ const SectionTwo = () => {
         </div>
       </div>
 
-      <div className="md:max-w-[81%] 2xl:max-w-[1400px] mx-auto mb-10">
+      <div className="md:max-w-[81%] 2xl:max-w-[1400px]  mx-auto mb-10">
         <div className="w-full min-h-[300px] sm:flex gap-10 sm:px-0 px-3 my-6 sm:my-20 flex-row-reverse">
           <div className="sm:w-[50%]">
             <img
