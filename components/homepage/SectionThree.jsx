@@ -250,7 +250,7 @@ const SectionThree = () => {
  devildetailsection sm:gap-5 2xl:gap-12  md:px-0 px-6  md:max-w-[80%] lg:max-w-[81%] mx-auto  flex lg:flex-row flex-col sm:mb-16"
       >
         <div className="lg:w-[74%] 2xl:space-y-5 2xl:max-w-[1300px] h-full">
-          <h3 className=" 2xl:mt-2 devilsdetailfont  leading-[1.1] md:leading-[34px] xl:leading-[40px] font-light">
+          <h3 className=" 2xl:mt-2 devilsdetailfont  leading-[1.1] md:leading-[34px] xl:leading-[45px] font-light">
             The Devil is in the Details - A Checklist for Developing Successful
             EU Pharma and MedTech Forecasts
           </h3>
@@ -261,7 +261,7 @@ const SectionThree = () => {
               alt=""
             />
           </div>
-          <p className="text-[14px]  text-[#4E4E4E] leading-[20px]   mt-4 font-normal">
+          <p className="text-[14px] lg:text-[14px]  text-[#4E4E4E] sm:leading-[25px] lg:leading-[22px]   mt-4 font-light">
             Discover how Viscadia’s presence and experience in the EU empowers
             European Pharma and MedTech companies to elevate their forecasting
             strategies. We discuss the complex dynamics of EU markets and the
