@@ -633,7 +633,7 @@ const page = () => {
 
       setFormData((prev) => ({
         ...prev,
-        resumeUrl: uploadResponse.data.data.url, // ✅ correct mapping
+        resumeUrl: uploadResponse.data.data.url, 
       }));
     } catch (error) {
       console.error("File upload failed:", error);

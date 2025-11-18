@@ -4,16 +4,17 @@ import React from "react";
 const CharityWaterSection = () => {
   return (
     <section className="bg-white ">
-      <div className=" space-y-2 sm:px-0 px-4 py-6 sm:py-12 bg-[#EEEEEE] text-center mx-auto">
-        <h3 className="text-base  sm:text-[20px] sm:leading-[32px] mainColor font-light text-center">
+      <div class=" space-y-1 sm:px-0 px-4 py-6 sm:py-18 bg-[#EEEEEE] text-center mx-auto">
+        <h3 class="text-[18px] sm:text-[30px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
+          {" "}
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-xl sm:text-[26px] leading-[20px] mainColor font-normal text-center">
+        <h3 class="text-xl sm:text-[38px] text-[#BE302C] font-light  mainColor  text-center">
           Our communities need our support.
         </h3>
       </div>
-      <div className="md:max-w-[89%] mt-[32px]  2xl:max-w-[1360px] sm:mt-17 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-0 sm:gap-9 ">
+      <div className="md:max-w-[89%] mt-[32px]  2xl:max-w-[1493px] sm:mt-17 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-0 sm:gap-9 ">
         {/* Left: Image */}
         <div className="w-full my-2 sm:px-2">
           <img
@@ -24,11 +25,11 @@ const CharityWaterSection = () => {
         </div>
 
         {/* Right: Content */}
-        <div className="space-y-5">
-          <h3 className="text-2xl mt-1 2xl:mt-0 sm:text-[34px] font-light">
+        <div className="space-y-4">
+          <h3 className="text-2xl mt-1 2xl:mt-0 sm:text-[38px] font-light">
             charity: water
           </h3>
-          <p className="text-[20px] md:max-w-[90%] font-light">
+          <p className="sm:text-[20px] md:text-2xl md:max-w-[90%] font-light">
             663 million people around the world live without clean water.
           </p>
           <p className="text-base font-light mt-4 2xl:mt-0 text-[#63666A]">

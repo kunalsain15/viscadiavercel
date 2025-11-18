@@ -11,7 +11,7 @@ const SectionOne = () => {
         {/* overlay text  */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
           <div className="sm:mt-0 mt-3   2xl:max-w-[1250px] md:max-w-[81%] flex justify-end  xl:h-[66%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[30px] text-white font-extralight leading-14 ">
+            <h2 className="text-[24px] md:text-[30px] text-white font-light leading-14 ">
               {" "}
               Core Values{" "}
             </h2>

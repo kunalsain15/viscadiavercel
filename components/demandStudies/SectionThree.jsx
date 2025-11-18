@@ -30,18 +30,18 @@ const SectionThree = () => {
   return (
     <div className="bg-white pb-7 sm:pb-25">
       <div className="2xl:max-w-[1400px] md:max-w-[85%] mx-auto px-6">
-        <h2 className="text-center text-[38px] leading-[45px] font-light mb-13">
+        <h2 className="text-center text-[38px] mt-5 sm:mt-8 leading-[45px] font-light mb-13">
           Why Viscadia?
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {stats.map((item, i) => (
             <div key={i} className="flex flex-col">
               {/* Animated number */}
-              <h3 className="sm:text-[70px] text-[40px] font-[300] mainColor leading-[83px]">
+              <h3 className="sm:text-[60px] text-[40px] font-light mainColor leading-[83px]">
                 <CountUp end={item.value} duration={3} />
                 {item.suffix}
               </h3>
-              <p className=" text-[19px] font-light text-gray-900">
+              <p className=" text-[19px]  font-light text-gray-900">
                 {item.label}
               </p>
               <div className="w-20 bg-black h-[1px] my-3"></div>
@@ -56,7 +56,7 @@ const SectionThree = () => {
       <div className="w-full flex justify-center mt-10">
         <Link
           href={"/contact-us"}
-          className='className="mt-8 mainBg text-white text-[16px] font-normal px-3 py-2 w-fit"'
+          className='className="mt-8 mainBg text-white text-[15px] font-light px-6 py-2 w-fit"'
         >
           Get in Touch
         </Link>

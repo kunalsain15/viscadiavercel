@@ -36,7 +36,7 @@ const Footer = () => {
             <div className="mb-5 text-center md:text-left">
               <Link
                 href="/contact-us"
-                className="text-[16px] font-normal mt-6 sm:mt-6 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
+                className="text-[16px] font-light mt-6 sm:mt-6 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
               >
                 Contact Us
               </Link>

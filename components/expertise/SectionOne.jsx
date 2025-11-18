@@ -15,7 +15,7 @@ const SectionOne = () => {
               {" "}
               Expertise{" "}
             </h2>
-            <h3 className="text-[32px] md:text-[40ppx] lg:text-[40px] font-light  sm:leading-14 font-[300]">
+            <h3 className="text-[32px] md:text-[40px] lg:text-[50px] md:max-w-[500px] 2xl:max-w-[670px]  sm:leading-14 font-[300]">
               {" "}
               Deep pharmaceutical industry experience{" "}
             </h3>{" "}
