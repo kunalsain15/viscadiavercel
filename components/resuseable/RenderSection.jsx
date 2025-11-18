@@ -4,8 +4,8 @@ import React from "react";
 const RenderSectionsAlternate = () => {
   return (
     <>
-      <div className="w-full bg-white mx-auto lg:max-w-[86%] xl:max-w-[72%] 2xl:max-w-[1400px] mx-auto sm:mt-0 mt-8 mb-8 lg:px-0 px-4">
-        <div className="lg:h-[450px]  md:h-[400px] gap-16 lg:gap-28 md:flex justify-between philosphy flex-row ">
+      <div className="w-full bg-white  lg:max-w-[86%] Cleanwater xl:max-w-[72%]  mx-auto sm:mt-0 mt-8 mb-8 lg:px-0 px-4">
+        <div className="lg:h-[450px]  md:h-[400px] 2xl:min-h-[530px] gap-16 lg:gap-28 2xl:gap-10 md:flex justify-between philosphy flex-row ">
           <div className="md:h-full md:w-[50%]  2xl:w-[80%] flex items-center justify-start">
             <img
               className="sm:h-[330px] 2xl:h-[400px] object-cover"
@@ -27,7 +27,7 @@ const RenderSectionsAlternate = () => {
             </p>
             <Link
               href="/charity-water"
-              className="mt-4 mainBg text-white w-[fit-content] font-normal text-sm px-5 py-2"
+              className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
             >
               LEARN MORE
             </Link>
@@ -35,8 +35,8 @@ const RenderSectionsAlternate = () => {
         </div>
       </div>
       <div className="w-full bg-[#DFDFDF] sm:mt-0 mt-5   sm:pt-0 pt-5 lg:px-0 px-4">
-        <div className="2xl:max-w-[1400px] mx-auto  lg:max-w-[86%] xl:max-w-[72%]">
-          <div className="lg:h-[450px] md:h-[400px] gap-16 lg:gap-28   md:flex justify-between  philosphy flex-row-reverse ">
+        <div className="2xl:max-w-[1400px] mx-auto Cleanwater lg:max-w-[86%] xl:max-w-[72%]">
+          <div className="lg:h-[450px]  2xl:min-h-[530px] md:h-[400px] gap-16 lg:gap-28   md:flex justify-between  philosphy flex-row-reverse ">
             <div className="md:h-full sm:mt-0 2xl:ml-40 mt-4 md:w-[50%] xl:w-[80%] 2xl:w-[100%] flex items-center justify-center">
               <img
                 className="sm:h-[330px] 2xl:h-[370px]  object-cover"
@@ -58,7 +58,7 @@ const RenderSectionsAlternate = () => {
               </p>
               <Link
                 href="/viscadia-volunteers"
-                className="mt-4 mainBg text-white w-[fit-content] font-normal text-sm px-5 py-2"
+                className="mt-4 mainBg text-white w-[fit-content] font-light text-sm px-5 py-2"
               >
                 LEARN MORE
               </Link>
