@@ -5,7 +5,7 @@ const RenderSectionsAlternate = () => {
   return (
     <>
       <div className="w-full bg-[#EEEEEE]  py-4">
-        <div className="md:h-[450px] 2xl:h-[510px] sm:py-[50px] py-[14px]   md:max-w-[80%] md:flex justify-between flex-row idealdrive mx-auto">
+        <div className="md:h-[450px] sm:px-0 px-3 2xl:h-[510px] sm:py-[50px] py-[14px]   md:max-w-[80%] md:flex justify-between flex-row idealdrive mx-auto">
           <div className="md:h-full md:w-[50%] flex items-center justify-start">
             <img
               className="sm:h-[330px] 2xl:h-[400px] object-cover"
@@ -13,7 +13,7 @@ const RenderSectionsAlternate = () => {
               alt="charity-water"
             />
           </div>
-          <div className="md:h-full space-y-3 sm:py-3 sm:mt-0 mt-2  md:w-[44%] flex flex-col justify-center">
+          <div className="md:h-full space-y-3  sm:py-3 sm:mt-0 mt-2  md:w-[44%] flex flex-col justify-center">
             <h3 className="text-2xl sm:text-[38px] sm:mt-0 mt-4 font-light">
               Core Values
             </h3>
@@ -33,7 +33,7 @@ const RenderSectionsAlternate = () => {
       </div>
 
       <div className="w-full bg-white">
-        <div className="md:h-[450px] 2xl:h-[570px] sm:py-[35px] py-[35px] idealdrive  md:max-w-[80%] md:flex justify-between flex-row  mx-auto">
+        <div className="md:h-[450px] sm:px-0 px-3 2xl:h-[570px] sm:py-[35px] py-[35px] idealdrive  md:max-w-[80%] md:flex justify-between flex-row  mx-auto">
           <div className="md:h-full  space-y-3  md:w-[49%] flex flex-col justify-center">
             <div className="block  md:hidden md:h-full leadershpaboutone md:w-[60%] items-center justify-center">
               <img
@@ -75,7 +75,7 @@ const RenderSectionsAlternate = () => {
       </div>
 
       <div className="w-full bg-[#DFDFDF]  sm:py-[50px] py-[32px]">
-        <div className="md:h-[450px] 2xl:h-[510px]  py-[7px]  md:max-w-[80%]   sm:flex justify-between  idealdrive mx-auto">
+        <div className="md:h-[450px] sm:px-0 px-3 2xl:h-[510px]  py-[7px]  md:max-w-[80%]   sm:flex justify-between  idealdrive mx-auto">
           <div className="md:h-full md:w-[50%] flex items-center justify-start">
             <img
               className="sm:h-[330px] 2xl:h-[400px] object-cover"

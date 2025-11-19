@@ -14,11 +14,14 @@ const SectionOne = () => {
       {/* overlay text */}
       <div className="h-full w-full absolute top-0 left-0 z-10 flex justify-center items-center flex-col">
         <div className="pt-15">
-          <h2 className="fade-in-1 text-[32px] md:text-[54px] sm:px-0 px-3 text-center  text-[#CCCCCC] font-thin">
+          <h2 className="fade-in-1 text-[32px] md:text-[54px] sm:px-0 px-3 text-center  text-[#CCCCCC] font-extralight">
             Clear, Confident, Actionable
           </h2>
-          <h3 className="fade-in-2 max-w-[1100px] font-light text-center text-[32px] md:text-[54px]  leading-15">
-            Forecasting from Life Sciences <br className="hidden md:block" />{" "}
+          <h3 className="fade-in-2 max-w-[1100px] font-normal sm:font-light text-center text-[32px] md:text-[54px] leading-tight">
+            Forecasting from Life Sciences
+            <span className="hidden md:inline">
+              <br />
+            </span>
             Specialists
           </h3>
         </div>

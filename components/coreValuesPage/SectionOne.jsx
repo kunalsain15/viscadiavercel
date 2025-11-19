@@ -10,12 +10,12 @@ const SectionOne = () => {
         />
         {/* overlay text  */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="sm:mt-0 mt-3   2xl:max-w-[1250px] md:max-w-[81%] flex justify-end  xl:h-[66%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[30px] text-white font-light leading-14 ">
+          <div className="  sm:px-0 px-2 banner1294news sm:max-w-[81%] flex justify-end 2xl:h-[70%]  lg:h-[69%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[30px] text-white font-extralight leading-14 ">
               {" "}
               Core Values{" "}
             </h2>
-            <h3 className="text-[32px] md:text-[40ppx] lg:text-[50px] lg:max-w-[55%] sm:leading-14 font-[300]">
+            <h3 className="text-[32px] md:text-[40ppx] lg:text-[50px] lg:max-w-[55%] sm:leading-14 font-light">
               {" "}
               The ideals that drive us{" "}
             </h3>{" "}

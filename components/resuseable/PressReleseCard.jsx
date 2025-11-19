@@ -110,7 +110,7 @@ export default function PressReleseCard() {
   };
 
   return (
-    <div className="grid grid-cols-1 sm:px-0 px-4 sm:grid-cols-2 lg:grid-cols-3 py-10 sm:py-19 gap-8 w-full md:max-w-[81%]  mx-auto 2xl:max-w-[1290px]">
+    <div className="grid grid-cols-1 sm:px-0 px-4 sm:grid-cols-2 lg:grid-cols-3 py-10 sm:py-19 gap-8 xl:gap-10 w-full md:max-w-[81%]  2xl:gap-24 mx-auto bannerinternanews ">
       {data?.map((item, indx) => {
         let sectionThree = {};
         try {
@@ -160,7 +160,7 @@ export default function PressReleseCard() {
                 toggleExpand(indx);
               }}
             >
-              <span className="sm:mt-0 mt-3">
+              <span className="sm:mt-0 mt-1">
                 {expandedIndex === indx ? "View Less" : "View More"}
               </span>
 
@@ -168,13 +168,13 @@ export default function PressReleseCard() {
                 <img
                   src="/viscadiaVolunteersAssets/sliderimgsone/lower.svg"
                   alt="Less arrow"
-                  className="w-3 h-3"
+                  className="w-3 sm:mt-0 mt-1 h-3"
                 />
               ) : (
                 <img
                   src="/viscadiaVolunteersAssets/sliderimgsone/upper.svg"
                   alt="More arrow"
-                  className="w-3 h-3"
+                  className="w-3 sm:mt-0 mt-1 h-3"
                 />
               )}
             </div>
