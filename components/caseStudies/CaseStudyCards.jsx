@@ -86,7 +86,7 @@ const CaseStudyCards = () => {
 
       <div
         id="case-study"
-        className="md:max-w-[81%] 2xl:max-w-[1350px] philosphy sm:px-0 px-4 mx-auto min-h-[500px] py-11 sm:py-15 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
+        className="md:max-w-[80%] 2xl:max-w-[1220px] sm:px-0 px-4 mx-auto min-h-[500px] py-11 sm:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
       >
         {caseStudyCardsData?.map((el, index) => (
           <div key={index} className="min-h-[600px] bg-white flex flex-col">
@@ -119,7 +119,7 @@ const CaseStudyCards = () => {
               </div>
               <Link
                 href={`/case-studies/${el?.slug}`}
-                className="mt-6 mainBg text-white text-[18px] font-normal px-4 py-2 w-fit"
+                className="mt-6 mainBg text-white text-[16px] font-light px-6 py-[10px] w-fit"
               >
                 VIEW CASE STUDY
               </Link>
@@ -131,7 +131,7 @@ const CaseStudyCards = () => {
       <div className="bg-[#EEEEEE]">
         <div
           id="white-paper"
-          className="md:max-w-[81%] 2xl:max-w-[1350px] sm:px-0 px-3 mx-auto min-h-[500px] py-15 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
+          className="md:max-w-[81%] lg:max-w-[91%] 2xl:max-w-[1220px] sm:px-0 px-3 mx-auto min-h-[500px] py-11 sm:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
         >
           {whitePapersData?.map((el, index) => (
             <div key={index} className=" min-h-[600px]  flex flex-col">
@@ -167,7 +167,7 @@ const CaseStudyCards = () => {
                     setisDownloadFomrOpen(true);
                     setPdfLink(el?.pdf);
                   }}
-                  className="sm:mt-8 cursor-pointer mainBg text-white text-[18px] font-normal px-4 py-2 w-fit"
+                  className="sm:mt-8 cursor-pointer mainBg text-white text-[16px] font-light px-6 py-[10px] w-fit"
                 >
                   VIEW WHITE PAPER
                 </div>

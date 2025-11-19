@@ -456,22 +456,25 @@ const expertise = () => {
     <div className="font-arial">
       <SectionOne />
       {/* Top Section */}
-      <div className="bg-[#F1F1F1] sm:pt-2 sm:pb-0 pt-6 pb-6 sm:h-[222px]  flex    justify-center items-center">
-        <div className=" mx-auto px-4 md:max-w-[95%] 2xl:max-w-[1500px] sm:my-10 my-6 sm:px-6 lg:px-8 ">
+      <div className="bg-[#F1F1F1] sm:pt-2 sm:pb-0 pt-6 pb-6 sm:h-[320px]  flex    justify-center items-center">
+        <div className=" mx-auto px-4 md:max-w-[87%] analytical sm:my-0 my-6 sm:px-6 lg:px-8 ">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="text-white p-0 text-center">
-              <h2 className="text-xl sm:leading-[32px] text-[#BD302B]  analytical sm:text-2xl md:text-[28px] font-normal  mb-4 text-start">
+              <h2 className="text-xl sm:leading-[32px] text-[#BD302B]   lg:w-[86%] 2xl:w-[100%] sm:text-2xl md:text-[30px]  font-light  mb-4 text-start">
                 We work with large and mid-sized pharmaceutical and
                 biotechnology companies as well as emerging specialty firms.
               </h2>
             </div>
 
-            <div className="text-white p-0 text-center">
+            <div className="text-white  p-0 text-center">
               <p className="text-base font-light md:text-md text-start text-[#63666A]">
                 Our team can also support financial and investment firms,
                 including private equity and venture capital, as they build
-                portfolios in the pharmaceutical and biotechnology sectors. Our
-                experienced principals and consultants can support
+                portfolios in the pharmaceutical and biotechnology sectors.
+              </p>
+
+              <p className="text-base font-light md:text-md text-start text-[#63666A] mt-4">
+                Our experienced principals and consultants can support
                 decision-makers across all levels of your organization,
                 including Sales and Marketing, Decision Sciences, Finance,
                 Corporate Development, and C-Suite executives.
@@ -482,7 +485,7 @@ const expertise = () => {
       </div>
 
       {/* Forecasting Solutions, Therapeutic Areas, Who We Serve */}
-      <div className="max-w-[1110px]  mx-auto sm:px-6 mt-6 sm:mt-20 lg:px-8 pb-6 sm:pb-15 container">
+      <div className="2xl:max-w-[1180px] max-w-[800px] xl:max-w-[1100px]  mx-auto sm:px-6 mt-6 sm:mt-20 lg:px-8 pb-6 sm:pb-15 container">
         <section className="bg-white">
           <h2 className="text-center text-black  text-2xl sm:text-[38px] font-light mb-10">
             Select Clients
@@ -502,7 +505,7 @@ const expertise = () => {
                       src={client.src}
                       alt={client.alt}
                       title={client.title}
-                      className="w-full max-w-[200px] h-auto object-contain"
+                      className="w-full max-w-[220px] h-auto object-contain"
                       loading="lazy"
                       decoding="async"
                     />
@@ -514,7 +517,7 @@ const expertise = () => {
         </section>
       </div>
       <div className="bg-[#F1F1F1] sm:h-[550px]  py-5 flex justify-center items-center">
-        <section className="max-w-[4000px] mt-4 mx-auto px-4 sm:px-6 lg:px-8  overflow-hidden">
+        <section className="max-w-[4200px] analytical mt-4 mx-auto px-4 sm:px-6 2xl:px-0 lg:px-0  overflow-hidden">
           <Swiper
             modules={[Pagination, Autoplay]}
             slidesPerView={1}
@@ -536,7 +539,7 @@ const expertise = () => {
           >
             {testimonials.map((testimonial, index) => (
               <SwiperSlide key={index} className="flex justify-center">
-                <div className="flex flex-col items-center text-center w-full px-4">
+                <div className="flex flex-col items-center text-center w-full px-4 2xl:px-0">
                   <div
                     className="text-[#BD302B] italic text-[24px] sm:text-[24px] font-light mb-4"
                     style={{ lineHeight: "28px" }}
