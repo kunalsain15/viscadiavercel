@@ -6,11 +6,11 @@ const SectionOne = () => {
       <img className="h-full w-full " src="./casestudies/test.png" />
       {/* overlay text  */}
       <div className="h-full w-full absolute top-0 left-0 z-10">
-        <div className="2xl:max-w-[1350px]  sm:px-0 px-2  banner1296providing md:max-w-[80%] flex justify-end md:h-[70%] lg:h-[70%]  2xl:h-[70%] flex-col mx-auto">
-          <h2 className="text-[24px] md:text-[32px] font-extralight leading-14 ">
+        <div className="2xl:max-w-[81%]  sm:mt-0   px-2 banner1295therapeutic  md:max-w-[82%] flex justify-end  lg:h-[72%] flex-col mx-auto">
+          <h2 className="text-[24px] md:text-[32px] text-white font-light leading-14 ">
             Leadership
           </h2>
-          <h3 className="text-[32px] md:text-[40px] leading-10 lg:text-[40px]  md:leading-14 font-[300]">
+          <h3 className="text-[30px] md:text-[39px]  xl:text-[50px] sm:mt-3 lg:max-w-[55%] 2xl:max-w-[66%] leading-12  font-light ">
             Providing deep therapeutic, industry, and analytical expertise
           </h3>
         </div>

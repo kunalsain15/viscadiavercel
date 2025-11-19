@@ -457,7 +457,7 @@ const expertise = () => {
       <SectionOne />
       {/* Top Section */}
       <div className="bg-[#F1F1F1] sm:pt-2 sm:pb-0 pt-6 pb-6 sm:h-[320px]  flex    justify-center items-center">
-        <div className=" mx-auto px-4 md:max-w-[87%] analytical sm:my-0 my-6 sm:px-6 lg:px-8 ">
+        <div className=" mx-auto px-4 md:max-w-[87%] 2xl:max-w-[1460px]  sm:my-0 my-6 sm:px-6 lg:px-7 2xl:px-8 ">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="text-white p-0 text-center">
               <h2 className="text-xl sm:leading-[32px] text-[#BD302B]   lg:w-[86%] 2xl:w-[100%] sm:text-2xl md:text-[30px]  font-light  mb-4 text-start">
@@ -517,7 +517,7 @@ const expertise = () => {
         </section>
       </div>
       <div className="bg-[#F1F1F1] sm:h-[550px]  py-5 flex justify-center items-center">
-        <section className="max-w-[4200px] analytical mt-4 mx-auto px-4 sm:px-6 2xl:px-0 lg:px-0  overflow-hidden">
+        <section className="max-w-[1460px] analytical mt-4 mx-auto px-4 sm:px-6 2xl:px-0 lg:px-0  overflow-hidden">
           <Swiper
             modules={[Pagination, Autoplay]}
             slidesPerView={1}

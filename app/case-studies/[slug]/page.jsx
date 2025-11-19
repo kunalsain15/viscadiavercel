@@ -85,7 +85,7 @@ const CaseStudy = () => {
 
             {/* Section 2 */}
             <div className="2xl:max-w-[1404px] max-w-[90%] sm:max-w-[90%] mx-auto flex justify-center">
-              <div className="flex flex-col lg:flex-row bg-white shadow-lg my-10 sm:my-18 rounded-md overflow-hidden min-h-[298px]">
+              <div className="flex flex-col 2xl:items-center justify-center lg:flex-row bg-white shadow-lg my-10 sm:my-18 rounded-md overflow-hidden min-h-[298px]">
                 {/* Left Image */}
                 <div className="flex-shrink-0 h-full">
                   <img
@@ -96,16 +96,16 @@ const CaseStudy = () => {
                 </div>
 
                 {/* Right Text Section */}
-                <div className="flex flex-col 2xl:pt-10 lg:max-w-[600px] 2xl:max-w-[1870px] pl-6 pr-6 pt-3 sm:px-5 px-3 lg:px-8">
-                  <h1 className="text-black text-[22px] sm:text-[24px] lg:text-[38px] 2xl:max-w-[870px] sm:leading-[42px] font-light ">
+                <div className="flex flex-col lg:max-w-[680px] 2xl:max-w-[1870px] pl-6 pr-6  sm:px-5 px-3 lg:px-10">
+                  <h1 className="text-black text-[22px] sm:text-[24px] lg:max-w-[530px] lg:text-[38px] leading-[40px] 2xl:max-w-[870px] font-light ">
                     {caseStudyData?.title}
                   </h1>
 
-                  <div className="mt-4 2xl:mt-3 space-y-7">
+                  <div className="space-y-8 mt-7">
                     {caseStudyData?.texts?.map((text, i) => (
                       <p
                         key={i}
-                        className="text-[16px] font-light text-[#63666A] md:leading-[18px] max-w-[95%]"
+                        className="text-[16px] font-light text-[#63666A] md:leading-[18px] max-w-[90%] 2xl:max-w-[95%]"
                       >
                         {text}
                       </p>
@@ -115,8 +115,8 @@ const CaseStudy = () => {
               </div>
             </div>
 
-            <div className="bg-[#F8F8F8] md:px-0 px-3  sm:h-[170px] flex items-center justify-center pb-5">
-              <div className="md:max-w-[75%]  2xl:max-w-[70%] mx-auto">
+            <div className="bg-[#F8F8F8] md:px-0 px-3 -mt-[120px] sm:h-[177px] flex items-center justify-center pb-5">
+              <div className="md:max-w-[75%] mt-9  2xl:max-w-[60%] mx-auto">
                 <p className="text-[20px] sm:text-[26px] pt-5 font-light text-center sm:leading-8 text-[#BD2F2C]">
                   {(() => {
                     try {
@@ -135,18 +135,18 @@ const CaseStudy = () => {
             </div>
 
             {/* Challenges */}
-            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto pt-16 pb-0">
+            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto pt-10 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Caution-2.png"
                   className="h-[45px]"
                   alt=""
                 />
-                <h3 className="text-center text-[38px] mt-7 font-light">
+                <h3 className="text-center text-[38px] mt-5 font-light">
                   CHALLENGES
                 </h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:px-0 px-2 pt-15">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:px-0 px-2 pt-10">
                 {caseStudyData?.challenges?.map((c, i) => (
                   <div key={i} className="min-h-[220px]">
                     {c?.img && (
@@ -156,7 +156,7 @@ const CaseStudy = () => {
                         alt=""
                       />
                     )}
-                    <h3 className="text-[23px] mt-3 font-light text-[#BD2F2C]">
+                    <h3 className="text-[23px] mt-5 mb-5 font-light leading-7 text-[#BD2F2C]">
                       {c?.title}
                     </h3>
                     <ul className="list-disc ps-5">
@@ -178,7 +178,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Approach */}
-            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto md:px-0 px-5 pt-18 pb-0">
+            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto md:px-0 px-5 pt-20 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Approach-1.png"
@@ -189,7 +189,7 @@ const CaseStudy = () => {
                   APPROACH
                 </h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-16">
                 {caseStudyData?.approach?.map((a, i) => (
                   <div key={i} className="min-h-[220px]">
                     {a?.img && (
@@ -225,7 +225,7 @@ const CaseStudy = () => {
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Outcomes-2.png"
-                  className="h-[85px]"
+                  className="h-[75px]"
                   alt=""
                 />
                 <h3 className="text-center text-[38px] mt-5 font-light">
@@ -270,7 +270,7 @@ const CaseStudy = () => {
                   setDocument_id(caseStudyData?.id);
                   setisDownloadFomrOpen(true);
                 }}
-                className="mainBg text-[17px] font-normal px-4 py-2 flex justify-center items-center"
+                className="mainBg text-[17px] font-light px-4 py-2 flex justify-center items-center"
               >
                 DOWNLOAD CASE STUDY
               </button>

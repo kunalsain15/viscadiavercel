@@ -49,7 +49,7 @@ const page = () => {
 
   return (
     <section className="bg-white mt-[60px]   md:mt-[80px] text-gray-900 md:py-12">
-      <div className="max-w-[1200px] xl:px-0  px-3 sm:px-3 mx-auto 2xl:max-w-[1470px]">
+      <div className="max-w-[1080px] xl:px-0  px-3 sm:px-3 mx-auto 2xl:max-w-[1410px]">
         <div className="xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16 px-1 sm:px-2">
           <Link href="/leadership">
             <p className="text-base text-[#133D66] font-light hover:text-black cursor-pointer transition-colors">
@@ -58,8 +58,8 @@ const page = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-12 max-w-[1200px] mx-auto 2xl:max-w-[1470px] xl:px-0 px-0 sm:px-5 gap-8 md:gap-12 items-center">
-          <div className="space-y-6  pt-8 sm:pt-0 col-span-12 md:col-span-7 order-2 md:order-1">
+        <div className="grid grid-cols-12 max-w-[1080px] mx-auto 2xl:max-w-[1410px] xl:px-0 px-0 sm:px-5 gap-8 md:gap-12  items-center">
+          <div className="space-y-8  pt-8 sm:pt-0 col-span-12 md:col-span-7 order-2 md:order-1">
             <h1 className="text-4xl lg:text-6xl font-light text-black mb-3 leading-tight">
               {leader.banner_heading}
             </h1>
@@ -86,19 +86,19 @@ const page = () => {
           </div>
 
           <div className="flex sm:px-0 px-3 justify-center lg:justify-end col-span-12 md:col-span-5 order-1 md:order-2">
-            <div className="relative overflow-hidden shadow-lg sm:rounded-2xl">
+            <div className="relative overflow-hidden shadow-lg">
               <img
                 src={leader.banner_image || ""}
                 alt={leader.banner_heading}
-                className="w-full sm:max-w-[430px] h-auto object-cover"
+                className="w-full sm:max-w-[520px] 2xl:max-w-full h-auto object-cover"
               />
             </div>
           </div>
         </div>
       </div>
 
-      <div className="bg-[#ECECEC] sm:pt-14 sm:pb-14 pt-8 pb-8 px-2 md:px-5 mt-10 md:mt-14">
-        <div className="mx-auto max-w-[1200px] lg:px-0 sm:px-4 px-2  2xl:max-w-[1470px]">
+      <div className="bg-[#ECECEC] sm:pt-16 sm:pb-16 pt-8 pb-8 px-2 md:px-5 mt-10 md:mt-14">
+        <div className="mx-auto max-w-[1080px] lg:px-0 sm:px-4 px-2  2xl:max-w-[1410px]">
           <div className=" mx-auto">
             <h2 className="text-[34px] font-light text-black mb-4">
               Experience
@@ -127,7 +127,7 @@ const page = () => {
                 </p> */}
                 <div className="space-y-2">
                   {leader.company.map((c, i) => (
-                    <p key={i} className="text-[14px] text-black font-light">
+                    <p key={i} className="text-[15px] text-black font-light">
                       {c}
                     </p>
                   ))}
@@ -138,7 +138,7 @@ const page = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:gap-0 gap-8  md:grid-cols-3 xl:px-0 px-5 py-8 sm:py-18 max-w-[1028px] justify-center mx-auto h-auto">
+      <div className="grid grid-cols-1 sm:gap-0 gap-8  md:grid-cols-3 xl:px-0 px-5 py-8 sm:pt-[72px] sm:pb-[50px] max-w-[1120px] justify-center mx-auto h-auto">
         {/* {leader.section_three.map((item, i) => (
           <div key={i} className="text-center space-y-5">
             <img

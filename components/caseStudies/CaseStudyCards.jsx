@@ -86,7 +86,7 @@ const CaseStudyCards = () => {
 
       <div
         id="case-study"
-        className="md:max-w-[80%] 2xl:max-w-[1220px] sm:px-0 px-4 mx-auto min-h-[500px] py-11 sm:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
+        className="md:max-w-[80%] 2xl:max-w-[1390px] sm:px-0 px-4 mx-auto min-h-[500px] py-11 sm:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
       >
         {caseStudyCardsData?.map((el, index) => (
           <div key={index} className="min-h-[600px] bg-white flex flex-col">
