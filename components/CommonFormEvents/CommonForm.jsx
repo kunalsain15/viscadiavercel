@@ -76,7 +76,7 @@ const CommonForm = () => {
     // >
     <div
       ref={formRef}
-      className="flex flex-col items-center mb-10 bg-white sm:py-10 px-4 sm:px-6 md:px-24"
+      className="flex flex-col items-center mb-6 bg-white sm:py-5 px-4 sm:px-6 md:px-24"
     >
       <h2 className="text-center text-[28px] md:text-[38px] font-light text-black mb-5 font-['Open_Sans']">
         Book a meeting with us

@@ -697,7 +697,7 @@ const page = () => {
                                   alt={person?.fullName}
                                   className="md:max-w-[260px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
                                 />
-                                <div className="absolute inset-0 bg-gradient-to-b from-[#BD3028]/60 to-[#BD3028]/30 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
+                                <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                                   <p className="text-[14px] leading-4">
                                     {person?.introduction}
                                   </p>
@@ -741,7 +741,7 @@ const page = () => {
                               </div>
                             </div>
                             <div className="mt-2 text-center">
-                              <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[20px] font-normal">
+                              <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[18px] font-normal">
                                 {person?.fullName}
                               </h2>
                               <p className="text-[#63666A] text-[14px] px-1 font-normal">

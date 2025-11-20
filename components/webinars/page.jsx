@@ -51,7 +51,7 @@ const page = () => {
             </div>
           ) : (
             <>
-              <div className="grid grid-cols-1 sm:mt-24 mt-6 mb-6 sm:mb-24 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1340px] max-w-[86%] sm:max-w-[81%] mx-auto">
+              <div className="grid grid-cols-1 px-1 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4   gap-6 2xl:max-w-[1316px] max-w-[90%] sm:max-w-[81%] mx-auto">
                 {showwebinar.map((webinar) => (
                   <div
                     key={`dynamic-${webinar.slug}`}
@@ -92,7 +92,7 @@ const page = () => {
 
                     <Link href={`/webinars/${webinar.slug}`}>
                       <button
-                        className="frm_button_submit sm:mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-normal text-base px-[20px] py-[7px] frm_final_submit w-fit"
+                        className="frm_button_submit sm:mt-8 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-[13px] px-[22px] py-[8px] frm_final_submit w-fit"
                         type="button"
                       >
                         VIEW WEBINAR
