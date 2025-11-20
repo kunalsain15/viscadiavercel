@@ -5,10 +5,10 @@ const SectionTwo = () => {
   return (
     <div>
       <div className="sm:h-[360px] h-[430px] bg-white py-[32px] sm:py-[28px] 2xl:max-w-[1400px] md:max-w-[98%] mx-auto">
-        <div className="lg:max-w-[70%] mx-auto 2xl:max-w-[1350px]">
+        <div className="  mx-auto  ">
           <h3 className="text-xl md:text-[40px] px-3 sm:px-0 font-light text-center homeservice sm:leading-[45px] mx-auto text-black">
             Viscadia forecasting services empower life sciences companies with
-            invaluable insight, revenue guidance, an confidence to make
+            invaluable insight, revenue guidance, and confidence to make
             decisions.
           </h3>
         </div>

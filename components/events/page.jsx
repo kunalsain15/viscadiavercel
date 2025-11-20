@@ -31,8 +31,8 @@ const page = () => {
         />
 
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1340px] sm:px-0 px-4 md:max-w-[81%] flex justify-end h-[65%] flex-col mx-auto">
-            <h2 className="text-white text-[32px] sm:text-[40px] font-light tracking-wide">
+          <div className="2xl:max-w-[81%]  sm:mt-0   px-1 eventscard  md:max-w-[82%] flex justify-end  lg:h-[66%] flex-col mx-auto">
+            <h2 className="text-white text-[32px] sm:text-[40px] lg:text-[50px] font-light tracking-wide">
               Events
             </h2>
           </div>
@@ -49,7 +49,7 @@ const page = () => {
             />
           </div>
         ) : (
-          <div className="grid grid-cols-1 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 lg:grid-cols-4  gap-6 2xl:max-w-[1340px] max-w-[85%] sm:max-w-[81%] mx-auto">
+          <div className="grid grid-cols-1 px-1 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4   gap-6 2xl:max-w-[1316px] max-w-[90%] sm:max-w-[81%] mx-auto">
             {showevents.map((event) => (
               <div
                 key={`dynamic-${event.slug}`}
@@ -78,7 +78,7 @@ const page = () => {
 
                 <Link href={`/events/${event.slug}`}>
                   <button
-                    className="frm_button_submit mt-2 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-normal text-base px-[20px] py-[7px] frm_final_submit w-fit"
+                    className="frm_button_submit mt-2 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-[14px] px-[20px] py-[7px] frm_final_submit w-fit"
                     type="button"
                   >
                     VIEW EVENT
