@@ -32,8 +32,8 @@ const page = () => {
         />
         {/* overlay text  */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1340px] sm:px-0 px-4 md:max-w-[81%] flex justify-end h-[65%] flex-col mx-auto">
-            <h2 className="text-white text-[32px] sm:text-[40px] font-light tracking-wide ">
+          <div className="2xl:max-w-[81%]  sm:mt-0   px-1 eventscard  md:max-w-[82%] flex justify-end  lg:h-[66%] flex-col mx-auto">
+            <h2 className="text-white text-[32px] sm:text-[40px] lg:text-[50px] font-light tracking-wide">
               Webinars
             </h2>
           </div>

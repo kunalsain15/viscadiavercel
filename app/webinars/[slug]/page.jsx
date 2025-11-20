@@ -149,7 +149,7 @@ const page = () => {
               />
             </div>
 
-            <div className="lg:w-[60%] w-full headerwebinar  h-full px-4  flex flex-col gap-4  z-20 sm:ps-[70px]">
+            <div className="xl:w-[70%] lg:w-[80%] w-full headerwebinar  h-full px-4  flex flex-col gap-4  z-20 sm:ps-[70px]">
               <div>
                 <div className="w-full sm:mt-[120px] sm:leading-8  mt-6 flex items-center">
                   <h1 className="text-black text-[20px] md:max-w-[500px] sm:text-[22px] lg:text-[30px] xl:text-[30px] font-light leading-[1.1] xl:whitespace-pre-line">
@@ -220,8 +220,8 @@ const page = () => {
             <div className="sm:w-[60%] h-full rightSide bg-[#BD302B] flex items-center justify-center relative py-2 sm:py-6">
               <div className="w-[100%] relative z-10  max-h-full flex sm:ml-6 justify-center">
                 <div className="sm:w-[80%] sm:px-0 px-3">
-                  <div className="h-[60px]">
-                    <h1 className="w-full h-full text-white text-2xl sm:text-[26px] font-light leading-tight text-[31px]">
+                  <div className="lg:h-[60px] sm:h-[40px] sm:mb-0 mb-8">
+                    <h1 className="w-full h-full text-white text-2xl sm:text-[23px] lg:text-[32px] font-light leading-tight text-[31px]">
                       {webinarData?.heading_two || "Test"}
                     </h1>
                   </div>

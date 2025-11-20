@@ -526,7 +526,7 @@ body {
 
 @media (min-width: 2048px) and (max-width: 3047px) {
   .headerwebinar {
-    margin-left: 240px;
+    margin-left: 276px;
   }
 }
 
@@ -555,7 +555,7 @@ body {
 }
 @media (min-width: 1919px) and (max-width: 1920px) {
   .headerwebinar {
-    margin-left: 190px;
+    margin-left: 210px;
   }
 }
 @media (min-width: 1840px) and (max-width: 1918px) {
@@ -569,7 +569,16 @@ body {
     margin-left: 70px;
   }
 }
-
+@media (min-width: 1536px) and (max-width: 1537px) {
+  .headerwebinar {
+    margin-left: 30px;
+  }
+}
+@media (min-width: 1366px) and (max-width: 1637px) {
+  .headerwebinar {
+    margin-left: 30px;
+  }
+}
 @media (min-width: 1367px) and (max-width: 4839px) {
   .banner1295demandstudy {
     height: 75%;
@@ -589,7 +598,17 @@ body {
 }
 @media (min-width: 1728px) and (max-width: 1751px) {
   .headerwebinar {
-    margin-left: 56px;
+    margin-left: 92px;
+  }
+}
+@media (min-width: 1280px) and (max-width: 1281px) {
+  .headerwebinar {
+    margin-left: 12px;
+  }
+}
+@media (min-width: 1023px) and (max-width: 1024px) {
+  .headerwebinar {
+    margin-left: 12px;
   }
 }
 @media (min-width: 1660px) and (max-width: 1727px) {

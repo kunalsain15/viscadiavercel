@@ -62,10 +62,12 @@ const page = () => {
                     className="w-full h-[210px] sm:h-[400px] max-h-[210px] object-cover  transition-transform duration-300 ease-in-out hover:scale-105"
                   />
                 </Link>
-                <h2 className="text-xl sm:text-[28px] font-light leading-none pt-1 line-clamp-2">
+                {/* <h2 className="text-xl sm:text-[28px] lg:text-[28px] font-light leading-none pt-1 line-clamp-2">
+                  {event.title}
+                </h2> */}
+                <h2 className="text-xl sm:text-[28px] lg:text-[34px] font-light leading-none pt-1 line-clamp-2">
                   {event.title}
                 </h2>
-
                 <p className="text-black font-light text-base leading-relaxed flex-grow">
                   {(() => {
                     const text = event.sub_heading || event.description || "";
@@ -78,7 +80,7 @@ const page = () => {
 
                 <Link href={`/events/${event.slug}`}>
                   <button
-                    className="frm_button_submit mt-2 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-[14px] px-[20px] py-[7px] frm_final_submit w-fit"
+                    className="frm_button_submit mt-2 cursor-pointer bg-[#BD302B] hover:bg-[#8b0e0a] text-white font-sans font-light text-[14px] px-[22px] py-[7px] frm_final_submit w-fit"
                     type="button"
                   >
                     VIEW EVENT

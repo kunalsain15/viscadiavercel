@@ -676,7 +676,7 @@ const page = () => {
           {/* section four  */}
           {pageData?.section_four_status === 1 && (
             <div className="relative">
-              <h2 className="text-xl md:text-[29px] lg:text-[38px] my-8 sm:my-8 text-center font-light">
+              <h2 className="text-xl md:text-[29px] lg:text-[38px] my-8 sm:my-8 pt-6 text-center font-light">
                 Our Forecasting Specialists at the Event
               </h2>
               <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-8 sm:mb-10 gap-10 max-w-[95%]  2xl:max-w-[1800px] mx-auto">
@@ -709,10 +709,10 @@ const page = () => {
                                 </div>
                               </div>
                               <div className="mt-2 text-center">
-                                <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[16px] font-light">
+                                <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[18px] ">
                                   {person?.fullName}
                                 </h2>
-                                <p className="text-[#63666A] font-light text-[14px] px-1 ">
+                                <p className="text-black font-light text-[14px] px-1 ">
                                   {person?.designation}
                                 </p>
                               </div>
@@ -741,10 +741,10 @@ const page = () => {
                               </div>
                             </div>
                             <div className="mt-2 text-center">
-                              <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[18px] font-normal">
+                              <h2 className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[18px] ">
                                 {person?.fullName}
                               </h2>
-                              <p className="text-[#63666A] text-[14px] px-1 font-normal">
+                              <p className="text-black font-light text-[14px] px-1 ">
                                 {person?.designation}
                               </p>
                             </div>
