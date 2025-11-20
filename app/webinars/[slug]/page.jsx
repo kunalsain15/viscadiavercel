@@ -145,7 +145,7 @@ const page = () => {
               <img
                 src={webinarData.image_one}
                 alt={webinarData.heading_one}
-                className="absolute top-0 left-0 w-full h-full  object-top z-0"
+                className="absolute top-0 left-0 w-full h-full object-cover object-top z-0"
               />
             </div>
 
@@ -194,10 +194,11 @@ const page = () => {
               className="absolute top-0 right-0 h-[200px]  w-auto object-contain"
             />
           </div>
-          <div className="sm:h-[340px] h-[320px] w-full shadow relative sm:flex overflow-hidden">
+          {/* <div className="sm:h-[340px] h-[320px] w-full shadow relative sm:flex overflow-hidden"> */}
+          <div className="sm:h-[400px] h-[320px] w-full shadow relative sm:flex overflow-hidden">
             <div className="EventPagesectionOne w-full h-[101%] object-cover absolute z-10">
               <img
-                className="h-full w-full sm:block hidden object-cover"
+                className="h-full w-full sm:block hidden "
                 src="/webinars/sectionTwo.png"
                 alt=""
               />
@@ -220,16 +221,16 @@ const page = () => {
             <div className="sm:w-[60%] h-full rightSide bg-[#BD302B] flex items-center justify-center relative py-2 sm:py-6">
               <div className="w-[100%] relative z-10  max-h-full flex sm:ml-6 justify-center">
                 <div className="sm:w-[80%] sm:px-0 px-3">
-                  <div className="lg:h-[60px] sm:h-[40px] sm:mb-0 mb-8">
-                    <h1 className="w-full h-full text-white text-2xl sm:text-[23px] lg:text-[32px] font-light leading-tight text-[31px]">
+                  <div className="lg:h-[60px] sm:h-[40px] sm:mb-0 mb-6">
+                    <h1 className="w-full h-full text-white  sm:text-[23px] lg:text-[32px] font-light leading-tight text-[31px]">
                       {webinarData?.heading_two || "Test"}
                     </h1>
                   </div>
                   <div className="space-y-4">
                     {webinarData?.key_points?.map((el, index) => (
-                      <div key={index} className="flex items-start gap-3">
+                      <div key={index} className="flex items-start gap-4">
                         <img
-                          className="object-contain w-6 h-6 mt-[2px]"
+                          className="object-contain w-7 h-7 mt-[2px]"
                           src="/icons/keyPoints.png"
                           alt="icon"
                         />
@@ -556,107 +557,9 @@ const page = () => {
               </div>
             </div>
           )}
-          {/* {webinarData?.speaker && webinarData.speaker.length > 0 && (
-            <div className="h-auto mt-0 mb-8  sm:mt-14 sm:mb-14  w-full  pt-5">
-              <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
-                Speaker
-              </h2>
-              <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-10 gap-5 max-w-[85%] 2xl:max-w-[1400px] mx-auto place-items-center">
-                {webinarData?.speaker?.map((el, index) => (
-                  <>
-                    {el?.profileUrl ? (
-                      <>
-                        {" "}
-                        <Link
-                          key={index}
-                          href={
-                            el?.profileUrl ? `/leadership/${el.profileUrl}` : ""
-                          }
-                          className="flex flex-col items-center gap-3
-                    shadow-[0_4px_20px_rgba(0,0,0,0.15)]
-                    hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow
-                    duration-300 rounded-md bg-white overflow-hidden  sm:w-[350px] sm:h-[300px]
-                   "
-                        >
-                          <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
-                            <img
-                              src={
-                                el?.image ||
-                                "https://viscadia.com/casestudies/KT-Headshot.png"
-                              }
-                              alt={el?.full_name}
-                              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                            />
-                            <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between px-5 py-6">
-                              <p className="text-[14px] text-white text-left font-light leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                {el.introduction}
-                              </p>
-                              <span className="text-[14px] text-white opacity-0 font-light group-hover:opacity-100 transition-opacity duration-500">
-                                Click to learn more &gt;
-                              </span>
-                            </div>
-                          </div>
-                          <div className="mt-2 pb-4 text-center px-3">
-                            <p className="text-[#BD302B] hover:text-[#e91815] font-roboto text-[20px] font-normal transition-colors">
-                              {el?.fullName}
-                            </p>
-                            <p className="text-black text-[14px] px-1 font-normal">
-                              {el?.designation}
-                            </p>
-                          </div>
-                        </Link>
-                      </>
-                    ) : (
-                      <>
-                        {" "}
-                        <div
-                          key={index}
-                          href={
-                            el?.profileUrl ? `/leadership/${el.profileUrl}` : ""
-                          }
-                          className="flex flex-col items-center gap-3
-                    shadow-[0_4px_20px_rgba(0,0,0,0.15)]
-                    hover:shadow-[0_6px_25px_rgba(0,0,0,0.25)] transition-shadow
-                    duration-300 rounded-md bg-white overflow-hidden sm:w-[350px] sm:h-[300px]
-                    "
-                        >
-                          <div className="relative w-full h-[260px] overflow-hidden bg-[#FFF5F5] flex items-center justify-center group">
-                            <img
-                              src={
-                                el?.image ||
-                                "https://viscadia.com/casestudies/KT-Headshot.png"
-                              }
-                              alt={el?.full_name}
-                              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                            />
-                            <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between px-5 py-6">
-                              <p className="text-[14px] text-white text-left font-light leading-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                {el.introduction}
-                              </p>
-                              <span className="text-[14px] text-white opacity-0 font-light group-hover:opacity-100 transition-opacity duration-500">
-                                Click to learn more &gt;
-                              </span>
-                            </div>
-                          </div>
-                          <div className="mt-2 pb-4 text-center px-3">
-                            <p className="text-[#BD302B] font-roboto text-[20px] font-normal hover:text-[#E6BD2D] transition-colors">
-                              {el?.fullName}
-                            </p>
-                            <p className="text-black text-[14px] px-1 font-light">
-                              {el?.designation}
-                            </p>
-                          </div>
-                        </div>
-                      </>
-                    )}
-                  </>
-                ))}
-              </div>
-            </div>
-          )} */}
 
           {extraStuff?.speakersStatus && webinarData?.speaker?.length > 0 && (
-            <div className="h-auto mt-0 mb-8 sm:mt-10 sm:mb-14 w-full sm:pt-0">
+            <div className="h-auto mt-0 mb-8 sm:mt-20 xl:mb-40 sm:mb-24 w-full sm:pt-0">
               <h2 className="text-black text-[24px] text-center sm:text-[34px] font-light mb-6">
                 Speaker
               </h2>

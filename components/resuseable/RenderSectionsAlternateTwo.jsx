@@ -13,7 +13,7 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
             }`}
           >
             <div
-              className={`lg:h-[450px] gap-10 mt-3 sm:mt-9 sm:mb-9 xl:py-0 py-3 xl:max-w-[80%] 2xl:max-w-[1200px] mx-auto md:flex justify-between ${
+              className={`lg:h-[450px] gap-10 2xl:gap-0 mt-3 sm:mt-9 sm:mb-9 2xl:mt-14 xl:py-0 py-3 xl:max-w-[80%] 2xl:max-w-[1400px] mx-auto md:flex justify-between ${
                 indx % 2 === 0 ? "flex-row" : "flex-row-reverse"
               }  2xl:max-w-[1200px] mx-auto`}
             >
@@ -23,13 +23,13 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
                 }`}
               >
                 <img
-                  className="lg:h-[80%] object-cover"
+                  className="lg:h-[80%] 2xl:h-[100%] object-cover"
                   src={el?.img}
                   alt={el?.img}
                 />
               </div>
               <div className="md:h-full space-y-5 md:w-[50%] lg:w-[59%] flex flex-col justify-center">
-                <h3 className="text-2xl lg:text-[39px] text-black font-light ">
+                <h3 className="text-2xl lg:text-[38px] text-black font-light ">
                   {el?.title}
                 </h3>
                 <p className="text-[24px] leading-7 font-light">
@@ -40,7 +40,7 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
                 </p>
                 <Link
                   href={el?.link}
-                  className="mt-4 bg-[#BD302B] hover:bg-[#8B0E0A] text-white font-normal tracking-[0.6px] rounded-none px-[22px] py-[12px] w-fit"
+                  className="mt-4 bg-[#BD302B] hover:bg-[#8B0E0A] text-white font-light tracking-[0.6px] rounded-none px-[22px] py-[12px] w-fit"
                 >
                   Learn More
                 </Link>

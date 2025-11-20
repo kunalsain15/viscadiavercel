@@ -6,7 +6,7 @@ const SectionTwo = () => {
       <div className="bg-[#F4D35E]  w-full">
         <div className="md:min-h-[230px] mx-auto md:max-w-[85%] lg:px-0 px-3 2xl:max-w-[1200px] flex flex-col justify-start items-center">
           <img src="./joinViscadia/qouteIcon.png" alt="" />
-          <q className="text-center text-[22px] font-light leading-[28px] mt-5">
+          <q className="text-center text-xl sm:text-[24px] font-light leading-[28px] mt-5">
             As someone who thrives in team settings, I felt right at home in
             Viscadia’s collaborative culture. Challenging projects, experienced
             mentors, and engaging travel opportunities ensure that you are
@@ -19,7 +19,7 @@ const SectionTwo = () => {
       </div>
 
       <div className="md:max-w-[81%] 2xl:max-w-[1400px]  mx-auto mb-10">
-        <div className="w-full min-h-[300px] sm:flex gap-10 sm:px-0 px-3 my-6 sm:my-20 flex-row-reverse">
+        <div className="w-full min-h-[300px] sm:flex gap-10 sm:px-0 px-3 my-6 sm:my-12 flex-row-reverse">
           <div className="sm:w-[50%]">
             <img
               className="h-full"
@@ -28,8 +28,10 @@ const SectionTwo = () => {
             />
           </div>
           <div className="sm:w-[50%] flex flex-col sm:mt-0 mt-4 justify-center">
-            <h2 className="text-[32px] font-light">10 Years and Counting</h2>
-            <p className="sm:text-[23px] font-light mt-5">
+            <h2 className="text-[32px] lg:text-[38px] font-light">
+              10 Years and Counting
+            </h2>
+            <p className="sm:text-[24px] text-xl font-light mt-3">
               In 2020, Viscadia celebrated an important milestone, our 10th
               anniversary. To celebrate we created a video that reflects on the
               important milestones along the way and the people who helped us
@@ -46,7 +48,7 @@ const SectionTwo = () => {
             alt=""
             className="h-[60px] w-[60px]"
           />
-          <q className="text-center text-[18px] sm:text-[22px] font-light leading-[28px] mt-5">
+          <q className="text-center text-[18px] sm:text-[24px] font-light leading-[28px] mt-5">
             I started my career at a place where the analytics tasks were always
             highly structured, leaving little room for creativity. I enjoy
             working at Viscadia in a supportive environment that encourages me

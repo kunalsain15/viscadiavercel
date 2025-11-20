@@ -581,7 +581,18 @@ body {
 }
 @media (min-width: 1367px) and (max-width: 4839px) {
   .banner1295demandstudy {
-    height: 75%;
+    height: 68%;
+  }
+  .banner1295demandcarrear {
+    height: 68%;
+  }
+}
+@media (min-width: 1281px) and (max-width: 1366px) {
+  .banner1295demandstudy {
+    height: 68%;
+  }
+  .banner1295demandcarrear {
+    height: 68%;
   }
 }
 
@@ -641,7 +652,7 @@ body {
     height: 76%;
   }
   .eventscard {
-    max-width: 70%;
+    max-width: 71%;
     height: 67%;
   }
 
@@ -671,7 +682,7 @@ body {
     height: 72%;
   }
   .eventscard {
-    max-width: 74%;
+    max-width: 75%;
     height: 67%;
   }
   .whoweserve {
@@ -825,6 +836,10 @@ body {
     max-width: 82%;
     height: 70%;
   }
+  .banner1295demandcarrear {
+    max-width: 82%;
+    height: 70%;
+  }
 
   .banner1296 {
     max-width: 97%;
@@ -885,6 +900,10 @@ body {
   }
 
   .banner1295demandstudy {
+    max-width: 80%;
+    height: 78%;
+  }
+  .banner1295demandcarrear {
     max-width: 80%;
     height: 78%;
   }
@@ -1061,6 +1080,10 @@ body {
     padding-left: 28px;
   }
   .banner1295demandstudy {
+    max-width: 80%;
+    height: 74%;
+  }
+  .banner1295demandcarrear {
     max-width: 80%;
     height: 74%;
   }

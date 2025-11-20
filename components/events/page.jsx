@@ -49,7 +49,7 @@ const page = () => {
             />
           </div>
         ) : (
-          <div className="grid grid-cols-1 px-1 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4   gap-6 2xl:max-w-[1316px] max-w-[90%] sm:max-w-[81%] mx-auto">
+          <div className="grid grid-cols-1 px-1 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4   gap-6 2xl:max-w-[1430px] max-w-[90%] sm:max-w-[81%] mx-auto">
             {showevents.map((event) => (
               <div
                 key={`dynamic-${event.slug}`}

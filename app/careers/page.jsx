@@ -212,7 +212,7 @@ const page = () => {
             src="/lifeAtViscadia/vis_hero_interior_JOIN.gif"
           />
           <div className="h-full w-full absolute top-0 left-0 z-10">
-            <div className="2xl:max-w-[1350px]  banner1295demandstudy  md:max-w-[80%] flex justify-end  lg:h-[69%]  2xl:h-[75%] flex-col mx-auto">
+            <div className="2xl:max-w-[1400px]  banner1295demandcarrear  md:max-w-[80%] flex justify-end  lg:h-[69%]  2xl:h-[75%] flex-col mx-auto">
               <h2 className="text-[24px] md:text-[32px] font-extralight leading-14  ">
                 Careers
               </h2>
@@ -232,19 +232,21 @@ const page = () => {
         </div>
       </div>
       <div className="bg-[#DfDfDf]">
-        <div className="md:max-w-[79%] 2xl:max-w-[1345px] w-full mx-auto px-4 sm:px-0">
+        <div className="md:max-w-[79%] 2xl:max-w-[1400px] w-full mx-auto px-4 sm:px-0">
           <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-14 items-center sm:py-8  mx-auto ">
             <div className="space-y-6 md:pb-0 pb-7 order-2 lg:order-1">
-              <h2 className="text-2xl lg:text-[48px] text-black font-light leading-tight">
+              <h2 className="text-2xl lg:text-[38px] text-black font-light leading-tight">
                 Who We Are
               </h2>
               <div className="space-y-4">
                 <p className="text-[#63666A]  text-base font-light leading-relaxed">
                   At Viscadia, we are passionate about delivering excellence at
-                  whatever we do. We are resolute to work through challenges and
-                  create opportunities to learn and grow. As visionary leaders,
-                  we celebrate our past, embrace present, and are fueled by
-                  future.
+                  whatever we do.
+                  <br />
+                  <br className="hidden sm:block" />
+                  We are resolute to work through challenges and create
+                  opportunities to learn and grow. As visionary leaders, we
+                  celebrate our past, embrace present, and are fueled by future.
                 </p>
               </div>
             </div>
@@ -261,8 +263,8 @@ const page = () => {
           </div>
         </div>
         <div className="bg-white">
-          <div className="md:max-w-[83%] 2xl:max-w-[1390px] w-full mx-auto px-4 sm:px-0">
-            <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-25 items-center sm:py-8  mx-auto ">
+          <div className="md:max-w-[83%] 2xl:max-w-[1400px] w-full mx-auto px-4 sm:px-0">
+            <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-25 2xl:gap-17 items-center sm:py-8  mx-auto ">
               <div className="order-1 lg:order-1">
                 <Career
                   className="w-full h-full "
@@ -274,7 +276,7 @@ const page = () => {
                 />
               </div>
               <div className="space-y-6 md:pb-0 pb-7 order-2 lg:order-1">
-                <h2 className="text-2xl lg:text-[48px] text-black font-light leading-tight">
+                <h2 className="text-2xl lg:text-[38px] text-black font-light leading-tight">
                   What Drives Us
                 </h2>
                 <div className="space-y-4">
@@ -292,8 +294,8 @@ const page = () => {
               </div>
             </div>
           </div>
-          <div className="bg-[#EEEEEE] pt-7 sm:pt-10 xl:px-0 px-3 sm:px-0 pb-7">
-            <div className=" md:max-w-[79%] 2xl:max-w-[1345px]  w-full mx-auto">
+          <div className="bg-[#EEEEEE] pt-7 sm:pt-18 sm:pb-18 xl:px-0 px-3 sm:px-0 pb-7">
+            <div className=" md:max-w-[84%] 2xl:max-w-[1400px]  w-full mx-auto">
               <h2 className="text-[32px] text-black font-light">
                 Career Opportunities
               </h2>
@@ -305,7 +307,7 @@ const page = () => {
               </p>
             </div>
 
-            <div className="bg-[#EEEEEE]  md:max-w-[79%] 2xl:max-w-[1345px] w-full  mx-auto py-5 sm:py-0">
+            <div className="bg-[#EEEEEE]  md:max-w-[84%] 2xl:max-w-[1400px] w-full  mx-auto py-5 sm:py-0">
               {loading ? (
                 <div className="flex justify-center items-center  h-[300px]">
                   <img
@@ -331,7 +333,7 @@ const page = () => {
                       </div>
 
                       <Link href={`/job/${job.slug}`}>
-                        <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white text-[10px] sm:text-[12px] font-normal px-7 py-2 sm:py-[10px]">
+                        <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white tracking-wider text-[10px] sm:text-[12px] font-light px-7 py-2 sm:py-[10px]">
                           APPLY NOW
                         </button>
                       </Link>

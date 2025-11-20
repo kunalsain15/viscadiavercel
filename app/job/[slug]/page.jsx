@@ -633,7 +633,7 @@ const page = () => {
 
       setFormData((prev) => ({
         ...prev,
-        resumeUrl: uploadResponse.data.data.url, 
+        resumeUrl: uploadResponse.data.data.url,
       }));
     } catch (error) {
       console.error("File upload failed:", error);
@@ -741,23 +741,23 @@ const page = () => {
   return (
     <>
       <div className="w-full relative h-[390px] bg-[#BD3023]  top-0 left-0 z-10">
-        <div className="2xl:max-w-[1350px] lg:px-0 px-4 banner1294news md:max-w-[81%] flex justify-end   lg:h-[72%]  2xl:h-[75%] flex-col mx-auto">
+        <div className="2xl:max-w-[1400px] lg:px-0 px-4 banner1294newscarrear md:max-w-[84%] flex justify-end   lg:h-[72%]  2xl:h-[75%] flex-col mx-auto">
           <h2 className="text-[24px] text-white md:text-[30px] font-light leading-14 ">
             {"Career"}
           </h2>
-          <h3 className="text-[32px] text-white md:text-[40px]  lg:text-[40px]  leading-9 sm:leading-14 font-light">
+          <h3 className="text-[32px] text-white md:text-[40px]  lg:text-[50px]  leading-9 sm:leading-14 font-light">
             {principal.heading}
           </h3>
         </div>
       </div>
 
       <div className="bg-[#f1f0f1]">
-        <div className="text-center  mx-auto 2xl:max-w-[1350px] md:max-w-[81%] sm:px-0 px-2 pt-18 pb-18">
+        <div className="text-center  mx-auto 2xl:max-w-[1400px] md:max-w-[84%] sm:px-0 px-2 pt-18 pb-18">
           <h2 className="text-[#BD302B] text-xl sm:text-[38px] font-semibold">
             {principal.sub_heading}
           </h2>
 
-          <p className="text-[#63666A] font-light text-xl mb-[30px]">
+          <p className="text-[#63666A] font-light text-base mb-[30px]">
             {principal.country}
           </p>
           {principal?.section_two_sub_heading?.map((el, index) => (
@@ -825,7 +825,7 @@ const page = () => {
                   alt={`${section.title} Icon`}
                   className="mx-auto mb-4"
                 />
-                <h2 className="text-[#BD302B] mt-5 inline-block font-bold text-[28px] uppercase tracking-wide">
+                <h2 className="text-[#BD302B] mt-5 inline-block font-bold text-[20px] md:text-[24px] uppercase tracking-wide">
                   {section.title}
                 </h2>
               </div>
@@ -849,7 +849,7 @@ const page = () => {
         ))}
 
       <div className="Contact Information">
-        <div className="sm:py-12 mx-auto 2xl:max-w-[1400px] sm:max-w-[82%]  px-3">
+        <div className="sm:py-18 mx-auto 2xl:max-w-[1420px] sm:max-w-[84%]  px-3 md:px-0">
           <div className=" mx-auto">
             <div className="px-4">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8">
@@ -1135,7 +1135,7 @@ const page = () => {
                             placeholder="Name*"
                             value={formData.name}
                             onChange={handleInputChange}
-                            className="w-full  border-2 placeholder:text-[#63666A] font-medium border-[#717073] px-4 py-2 text-base"
+                            className="w-full  border-2 placeholder:text-[#63666A] font-normal border-[#717073] px-4 py-2 text-base"
                           />
 
                           <input
@@ -1144,7 +1144,7 @@ const page = () => {
                             placeholder="Email*"
                             value={formData.email}
                             onChange={handleInputChange}
-                            className="w-full font-medium mt-1 border-2 placeholder:text-[#63666A] border-[#717073] px-4 py-2 text-base"
+                            className="w-full font-normal mt-1 border-2 placeholder:text-[#63666A] border-[#717073] px-4 py-2 text-base"
                           />
                         </div>
 
@@ -1154,7 +1154,7 @@ const page = () => {
                           rows={2}
                           value={formData.message}
                           onChange={handleInputChange}
-                          className="w-full border-2 font-medium border-[#717073] px-4 py-2 placeholder:text-[#63666A] text-base"
+                          className="w-full border-2 font-normal border-[#717073] px-4 py-2 placeholder:text-[#63666A] text-base"
                         />
                       </div>
 
@@ -1165,7 +1165,7 @@ const page = () => {
                           placeholder="Contact Number*"
                           value={formData.contactNumber}
                           onChange={handleInputChange}
-                          className="w-full px-4 py-[15px] border-2 font-medium placeholder:text-[#63666A] border-[#717073] text-base"
+                          className="w-full px-4 py-[15px] border-2 font-normal placeholder:text-[#63666A] border-[#717073] text-base"
                           minLength={7}
                           maxLength={15}
                         />
@@ -1212,7 +1212,7 @@ const page = () => {
                         placeholder="Current Employer"
                         value={formData.currentEmployer}
                         onChange={handleInputChange}
-                        className="w-full px-4 py-3 border-2 border-[#717073] font-medium placeholder:text-[#63666A] text-base"
+                        className="w-full px-4 py-3 border-2 border-[#717073] font-normal placeholder:text-[#63666A] text-base"
                         minLength={2}
                         maxLength={100}
                       />
@@ -1225,7 +1225,7 @@ const page = () => {
                             placeholder="Undergraduate / Graduate School*"
                             value={formData.school}
                             onChange={handleInputChange}
-                            className="w-full px-4 py-3 border-2 font-medium placeholder:text-[#63666A] border-[#717073] text-base"
+                            className="w-full px-4 py-3 border-2 font-normal placeholder:text-[#63666A] border-[#717073] text-base"
                           />
                           {error && (
                             <p className="text-[#444444] font-medium  pt-3 text-[12px]">
@@ -1240,7 +1240,7 @@ const page = () => {
                             placeholder="Year of Graduation*"
                             value={formData.graduation_year}
                             onChange={handleInputChange}
-                            className="w-full px-4 py-3 border-2 font-medium placeholder:text-[#63666A] border-[#717073] text-base"
+                            className="w-full px-4 py-3 border-2 font-normal placeholder:text-[#63666A] border-[#717073] text-base"
                           />
                           {error && (
                             <p className="text-[#444444] font-medium pt-3 text-[12px]">

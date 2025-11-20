@@ -76,13 +76,16 @@ const CommonForm = () => {
     // >
     <div
       ref={formRef}
-      className="flex flex-col items-center mb-6 bg-white sm:py-5 px-4 sm:px-6 md:px-24"
+      className="flex flex-col items-center sm:mb-7 mb-7 bg-white sm:py-5 px-4 sm:px-6 md:px-24"
     >
       <h2 className="text-center text-[28px] md:text-[38px] font-light text-black mb-5 font-['Open_Sans']">
         Book a meeting with us
       </h2>
       <div className="flex justify-center w-full">
-        <form className="w-full max-w-2xl space-y-3" onSubmit={handleSubmit}>
+        <form
+          className="w-full max-w-[700px] space-y-[8px]"
+          onSubmit={handleSubmit}
+        >
           {/* inputs */}
           <div className="flex flex-col sm:flex-row gap-[9px]">
             <div className="w-full sm:w-1/2">
@@ -159,7 +162,7 @@ const CommonForm = () => {
           </div>
 
           {/* button */}
-          <div className="w-full">
+          <div className="w-full -mt-1 ">
             <button
               type="submit"
               disabled={loading}

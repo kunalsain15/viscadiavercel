@@ -10,15 +10,15 @@ function page() {
         />
         {/* overlay text */}
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1320px]    max-w-[90%] md:max-w-[80%] flex justify-end h-[65%] sm:h-[65%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[32px] font-extralight leading-14 ">
+          <div className="2xl:max-w-[1400px]    max-w-[90%] md:max-w-[80%] flex justify-end h-[65%] sm:h-[65%] flex-col mx-auto">
+            <h2 className="text-[24px] md:text-[32px] lg:text-[50px] font-extralight leading-14 ">
               Privacy Policy
             </h2>
           </div>
         </div>
       </div>
 
-      <main className="min-h-screen sm:px-0 px-4 bg-white text-[#676767] font-light py-12 md:max-w-[80%] mx-auto 2xl:max-w-[1300px]">
+      <main className="min-h-screen sm:px-0 px-4 bg-white text-[#676767] font-light py-12 md:max-w-[80%] mx-auto 2xl:max-w-[1400px]">
         <div className=" mx-auto prose prose-stone">
           <p className="text-sm md:text-[19px]">
             YOUR PRIVACY IS VERY IMPORTANT TO VISCADIA INC. (“WE” OR “US”). WE

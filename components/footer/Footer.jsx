@@ -79,7 +79,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/webinars/"
-                    className="text-white text-[16px] font-light"
+                    className="text-white text-[18px] font-light"
                   >
                     Webinars
                   </Link>

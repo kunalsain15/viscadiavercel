@@ -429,9 +429,9 @@ const page = () => {
       {!loading && (
         <div className="mt-20 bg-white">
           <div className="sm:h-[400px] w-full sm:relative sm:flex ">
-            <div className="EventPagesectionOne sm:block hidden w-full  h-[400px] object-cover absolute z-10">
+            <div className="EventPagesectionOne sm:block hidden w-full  h-[400px]  object-cover absolute z-10">
               <img
-                className="h-full  w-full object-cover"
+                className="h-full  w-full "
                 src="/events/SectionOneBg.png"
                 alt="Background"
               />
@@ -452,7 +452,7 @@ const page = () => {
               />
             </div>
 
-            <div className="sm:w-[60%] headerevents  h-full p-4 sm:pt-[40px] flex flex-col gap-4 sm:relative z-20 sm:ps-[70px]">
+            <div className="sm:w-[90%] 2xl:w-[60%] headerevents   h-full p-4 sm:pt-[40px] flex flex-col gap-4 sm:relative z-20 sm:ps-[70px]">
               <div className="w-[240px] sm:block hidden">
                 <div className="h-[200px] w-full sm:relative">
                   <div className="absolute  left-0 top-0 h-full w-full  flex justify-center items-center flex-col">
@@ -502,8 +502,8 @@ const page = () => {
             </div>
 
             {/* Right side main image */}
-            <div className="sm:block hidden sm:w-[42%] h-full rightSide z-0  justify-end relative">
-              <div className="absolute left-0 top-0 h-full w-full bg-[#FFF8F8] flex justify-center items-center flex-col">
+            <div className="sm:block hidden  sm:w-full h-full rightSide z-0  justify-end relative">
+              <div className="absolute left-0 top-0 h-full w-full bg-[#FFF8F8] flex-col">
                 <img
                   src={pageData?.image}
                   className="h-full w-full object-fit"
@@ -552,14 +552,14 @@ const page = () => {
               {/* Right side text section */}
               <div className="xl:w-[60%]  lg:w-[70%] sm:px-0 px-3 sm:w-[80%] h-full rightSide bg-[#BD302B] flex items-center relative">
                 <div className="w-[100%] relative z-10 flex justify-center sm:justify-end">
-                  <div className="lg:w-[87%] pb-6 sm:space-y-0 space-y-3 sm:mt-0 mt-2 sm:pb-[100px]">
+                  <div className="lg:w-[90%] pb-6 sm:space-y-0 space-y-3 sm:mt-0 mt-2 sm:pb-[100px]">
                     <div className="h-[60px] flex items-center">
                       <h1 className="w-full text-white text-xl sm:text-[22px] lg:text-[32px] font-light leading-tight">
                         {pageData?.heading}
                       </h1>
                     </div>
                     <div className="sm:h-[30px] h-auto">
-                      <p className=" font-light sm:text-[16px] text-base leading-[1.2] text-white lg:max-w-[80%]">
+                      <p className=" font-light sm:text-[16px] text-base leading-[1.2] text-white lg:max-w-[90%]">
                         {pageData?.sub_heading}
                       </p>
                     </div>
@@ -574,7 +574,7 @@ const page = () => {
           {pageData?.section_three_status === 1 && (
             <div className="sm:min-h-[350px] sm:py-7 w-full pt-5 mt-5  sm:mb-8 relative">
               <h2 className="text-center mb-5 text-black text-3xl sm:text-4xl font-light ">
-                Speakers
+                Speaker
               </h2>
               {/* Speakers */}
               <div className="flex mt-8 flex-col md:flex-row min-h-[55%] relative justify-center  md:justify-end px-5 md:px-10 gap-5 items-center">
@@ -664,7 +664,7 @@ const page = () => {
 
               {/* Description */}
               <div className="w-full flex justify-center items-center mt-10">
-                <p className="w-[95%] md:w-[80%] text-left  text-[14px] md:text-[16px] text-[#63666A] font-light leading-relaxed">
+                <p className="w-[95%] md:w-[80%] 2xl:max-w-[70%] text-left  text-[14px] md:text-[16px] text-[#63666A] font-light leading-relaxed">
                   {pageData?.description}
                 </p>
               </div>
@@ -695,7 +695,7 @@ const page = () => {
                                 <img
                                   src={person?.image}
                                   alt={person?.fullName}
-                                  className="md:max-w-[260px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                  className="md:max-w-[280px] 2xl:max-w-[37px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
                                 />
                                 <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                                   <p className="text-[14px] leading-4">
@@ -723,11 +723,11 @@ const page = () => {
                             key={person.id}
                             className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center"
                           >
-                            <div className="relative w-full h-[260px] group overflow-hidden">
+                            <div className="relative w-full h-[260px] 2xl:h-[270px] group overflow-hidden">
                               <img
                                 src={person?.image}
                                 alt={person?.fullName}
-                                className="md:max-w-[260px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                className="md:max-w-[280px] 2xl:max-w-[400px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
                               />
                               <div className="absolute inset-0 bg-gradient-to-b from-[#BD3028]/60 to-[#BD3028]/30 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                                 <p className="text-[14px] leading-4">
