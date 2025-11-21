@@ -40,7 +40,7 @@ function page() {
           <p className="mt-5">
             <a
               className="text-[#3452FF]  font-light"
-              href="/viscadia.com/privacy-policy-summary-for-market-research/"
+              href="/privacy-policy-summary-for-market-research/"
             >
               Privacy Policy Summary for Market Research
             </a>
@@ -184,11 +184,13 @@ function page() {
             agreement with our Terms and Conditions of Use, which are hereby
             incorporated by reference.
           </p>
-
-          <div class="elementor-widget-container">
+          <h3 className="text-black text-[22px] mt-6 mb-2 font-light">
+            EFFECTIVENESS
+          </h3>
+          <p className="text-[14px] text-[#63666A] font-light">
             This policy is effective as of July 10, 2010.
             <p class="smallText">4822-0970-5231, v. 3</p>{" "}
-          </div>
+          </p>
         </div>
       </main>
     </>

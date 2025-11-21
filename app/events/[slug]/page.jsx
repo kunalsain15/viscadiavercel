@@ -524,11 +524,12 @@ const page = () => {
             />
           </div>
 
+          {/* Second Option */}
           {pageData?.section_two_status === 1 && (
-            <div className="sm:h-[380px] h-full w-full shadow relative sm:flex ">
+            <div className="sm:h-[380px]  h-full w-full shadow relative sm:flex ">
               <div className="EventPagesectionOne w-full h-[101%] absolute z-10">
                 <img
-                  className="h-full w-full object-cover sm:block hidden bg-cover bg-no-repeat sm:bg-left-top bg-right-top"
+                  className="h-full w-full  sm:block hidden bg-cover bg-no-repeat sm:bg-left-top bg-right-top"
                   src="/webinars/sectionTwo.png"
                   alt=""
                 />

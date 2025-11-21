@@ -1126,6 +1126,12 @@ body {
     height: 67%;
   }
 }
+@media (min-width: 400px) and (max-width: 401px) {
+  .banner1293casestudyinternal {
+    padding-left: 20px;
+    height: 67%;
+  }
+}
 @media (min-width: 1536px) and (max-width: 1820px) {
   .aboutindustry {
     max-width: 66%;
