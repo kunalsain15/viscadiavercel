@@ -696,7 +696,7 @@ const page = () => {
                                 <img
                                   src={person?.image}
                                   alt={person?.fullName}
-                                  className="md:max-w-[280px] 2xl:max-w-[37px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                  className="md:max-w-[280px] 2xl:max-w-[370px] h-full object-cover transition-transform duration-500 group-hover:scale-110"
                                 />
                                 <div className="absolute inset-0 bg-[#BD302BB3] bg-opacity-70 text-white p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-between">
                                   <p className="text-[14px] leading-4">

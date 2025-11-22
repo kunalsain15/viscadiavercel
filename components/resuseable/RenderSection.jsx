@@ -48,7 +48,7 @@ const RenderSectionsAlternate = () => {
               <h3 className="text-2xl sm:text-[38px] font-light">
                 Viscadia Volunteers
               </h3>
-              <p className="text-[26px] mt-1 text-black font-light ">
+              <p className="text-[26px] sm:leading-[30px] leading-[28px]  mt-1 text-black font-light ">
                 Our colleagues donate their time and energy to a number of
                 worthwhile causes.
               </p>
