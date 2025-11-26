@@ -54,7 +54,7 @@ const SectionTwo = () => {
   return (
     <div>
       <div className="sm:min-h-[400px] w-full py-5 sm:py-10">
-        <div className="md:max-w-[81%] sm:px-0 px-3  grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:max-w-[1410px] mx-auto">
+        <div className="md:max-w-[81%] sm:px-2 px-3  grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 researchquestion mx-auto">
           {data?.map((el, index) => (
             <div
               key={index}
@@ -68,7 +68,7 @@ const SectionTwo = () => {
           ))}
         </div>
       </div>
-      <div className="md:max-w-[81%]  sm:px-0 px-3 2xl:max-w-[1410px] mx-auto mb-10">
+      <div className="md:max-w-[81%]  sm:px-3 2xl:px-1 px-3 researchquestion mx-auto mb-10">
         <div className="w-full space-y-4 min-h-[300px] md:flex gap-10 my-20">
           <div className="md:w-[40%] w-full">
             <img

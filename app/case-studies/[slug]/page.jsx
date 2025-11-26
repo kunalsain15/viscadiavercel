@@ -70,7 +70,7 @@ const CaseStudy = () => {
             <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white bannerHeight1293">
               <img className="h-full w-full " src={caseStudyData?.banner_img} />
               <div className="h-full w-full absolute top-0 left-0 z-10">
-                <div className="banner1293casestudyinternal  sm:px-0 px-2  md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
+                <div className="banner1296internalcasestudy  sm:px-0 px-2  md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
                   <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
                     Case Studies
                   </h2>
@@ -85,9 +85,9 @@ const CaseStudy = () => {
 
             {/* Section 2 */}
             <div className="2xl:max-w-[1404px] max-w-[90%] sm:max-w-[90%] mx-auto flex justify-center">
-              <div className="flex flex-col 2xl:items-center justify-center lg:flex-row bg-white shadow-lg my-10 sm:my-18 rounded-md overflow-hidden min-h-[298px]">
+              <div className="flex flex-col 2xl:items-center justify-center lg:flex-row bg-white shadow-lg my-10 sm:my-18 rounded-md overflow-hidden sm:min-h-[298px]">
                 {/* Left Image */}
-                <div className="flex-shrink-0 h-full">
+                <div className="flex-shrink-0 sm:h-full">
                   <img
                     className=" object-cover"
                     src={caseStudyData?.img}
@@ -97,11 +97,11 @@ const CaseStudy = () => {
 
                 {/* Right Text Section */}
                 <div className="flex flex-col lg:max-w-[680px] 2xl:max-w-[1870px] pl-6 pr-6  sm:px-5 px-3 lg:px-10">
-                  <h1 className="text-black text-[22px] sm:text-[24px] lg:max-w-[530px] lg:text-[38px] leading-[40px] 2xl:max-w-[870px] font-light ">
+                  <h1 className="text-black sm:pt-0 pt-4 text-[22px] sm:text-[24px] lg:max-w-[530px] lg:text-[38px] sm:leading-[40px] 2xl:max-w-[870px] font-light ">
                     {caseStudyData?.title}
                   </h1>
 
-                  <div className="space-y-8 mt-7">
+                  <div className="space-y-8 mt-7 sm:pb-0 pb-4">
                     {caseStudyData?.texts?.map((text, i) => (
                       <p
                         key={i}
@@ -116,7 +116,7 @@ const CaseStudy = () => {
             </div>
 
             <div className="bg-[#F8F8F8] md:px-0 px-3 -mt-[120px] sm:h-[177px] flex items-center justify-center pb-5">
-              <div className="md:max-w-[75%] mt-9  2xl:max-w-[60%] mx-auto">
+              <div className="md:max-w-[75%] mt-20 sm:mt-9  2xl:max-w-[60%] mx-auto">
                 <p className="text-[20px] sm:text-[26px] pt-5 font-light text-center sm:leading-8 text-[#BD2F2C]">
                   {(() => {
                     try {
@@ -189,7 +189,7 @@ const CaseStudy = () => {
                   APPROACH
                 </h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-16">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-5 sm:pt-16">
                 {caseStudyData?.approach?.map((a, i) => (
                   <div key={i} className="min-h-[220px]">
                     {a?.img && (

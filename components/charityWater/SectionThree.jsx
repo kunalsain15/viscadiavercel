@@ -25,8 +25,8 @@ const SectionThree = () => {
   ];
   return (
     <div className="">
-      <div className="sm:py-5 min-h-[300px]  mt-10 sm:mb-0 mb-6 md:max-w-[85%] 2xl:max-w-[1470px] mx-auto">
-        <div className="max-w-6xl 2xl:max-w-[1460px] mx-auto px-6">
+      <div className="sm:py-5 min-h-[300px]  mt-10 sm:mb-0 mb-6 md:max-w-[85%] charitywatereducation mx-auto">
+        <div className="  mx-auto px-6">
           {/* Text under */}
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             {data.map((award, index) => (
@@ -35,10 +35,10 @@ const SectionThree = () => {
                 className="flex flex-col justify-start items-center"
               >
                 <img className="h-[50px]" src={award.img} alt={award.img} />
-                <h4 className="text-[24px] max-w-[300px] text-center flex justify-center font-light uppercase mt-3">
+                <h4 className="text-xl sm:text-[24px] max-w-[300px] text-center flex justify-center font-light uppercase mt-3">
                   {award.title}
                 </h4>
-                <p className="text-base  leading-6 text-black font-light mt-3">
+                <p className="text-base  sm:leading-7 text-black font-light mt-5">
                   {award.text}
                 </p>
               </div>
@@ -48,7 +48,7 @@ const SectionThree = () => {
       </div>
 
       <div className="w-full bg-[#EEEEEE]">
-        <div className="md:px-7 max-w-[80%] 2xl:max-w-[1400px] py-6 sm:py-8 2xl:py-16 mx-auto">
+        <div className="md:px-7 max-w-[80%] cleancommunities py-6  sm:py-16 2xl:py-16 mx-auto">
           <h3 className="text-xl sm:leading-12 sm:px-0  px-4 text-[#BE302C] sm:text-[40px] font-light text-center mainColor">
             “Clean drinking water is something many of us take for granted, but
             over half a billion people spend hours every day collecting unsafe
@@ -68,7 +68,7 @@ const SectionThree = () => {
       {/* 
 max-w-[1250px] sm:mt-22 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9  */}
 
-      <div className="lg:h-[516px] 2xl:min-h-[630px] gap-2 sm:gap-12 sm:px-0  md:max-w-[80%]  2xl:max-w-[1415px] grid grid-cols-1 lg:grid-cols-2 my-6 sm:my-17  lg:flex justify-between  mx-auto">
+      <div className="lg:h-[516px] 2xl:min-h-[630px] gap-2 sm:gap-12 sm:px-0  md:max-w-[80%] cahrityfundedproject grid grid-cols-1 lg:grid-cols-2 my-6 sm:my-17  lg:flex justify-between  mx-auto">
         <div className="md:h-full xl:px-0 px-5 sm:px-0 flex  items-center">
           <img
             className="object-cover lg:max-w-[552px] 2xl:max-w-[8000px] max-h-[532px] 2xl:max-h-[600px]"
@@ -96,7 +96,7 @@ max-w-[1250px] sm:mt-22 mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-4 sm:gap-9
         </div>
       </div>
 
-      <div className="md:h-[400px] md:max-w-[80%] 2xl:max-w-[74%] sm:px-0 px-4 dirtywater  grid grid-cols-1 lg:grid-cols-2   lg:flex justify-between  mx-auto">
+      <div className="md:h-[400px] md:max-w-[80%]  sm:px-0 px-4 dirtywater  grid grid-cols-1 lg:grid-cols-2   lg:flex justify-between  mx-auto">
         <div className="lg:w-[50%] lg:py-0 py-7 h-[350px] sm:h-full bg-[#C2C2C2] flex flex-col justify-center items-center">
           <p className="text-2xl sm:text-[30px] font-light text-center">
             Dirty Water Impacts <br />

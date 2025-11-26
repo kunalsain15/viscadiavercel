@@ -580,17 +580,11 @@ body {
   }
 }
 @media (min-width: 1367px) and (max-width: 4839px) {
-  .banner1295demandstudy {
-    height: 68%;
-  }
   .banner1295demandcarrear {
     height: 68%;
   }
 }
 @media (min-width: 1281px) and (max-width: 1366px) {
-  .banner1295demandstudy {
-    height: 68%;
-  }
   .banner1295demandcarrear {
     height: 68%;
   }
@@ -641,32 +635,15 @@ body {
   }
 }
 
-@media (min-width: 1536px) and (max-width: 3000px) {
-  .banner1293social {
-    max-width: 1400px !important;
-  }
-}
 @media (min-width: 2048px) and (max-width: 4047px) {
-  .banner1295therapeutic {
-    max-width: 70%;
-    height: 76%;
-  }
   .eventscard {
     max-width: 71%;
     height: 67%;
   }
 
-  .whoweserve {
-    max-width: 69%;
-    height: 76%;
-  }
-
   .banner1294news {
     max-width: 1400px;
     height: 70%;
-  }
-  .bannerinternanews {
-    max-width: 1390px;
   }
 }
 
@@ -677,66 +654,30 @@ body {
 }
 
 @media (min-width: 1913px) and (max-width: 2047px) {
-  .banner1295therapeutic {
-    max-width: 75%;
-    height: 72%;
-  }
   .eventscard {
     max-width: 75%;
     height: 67%;
   }
-  .whoweserve {
-    max-width: 74%;
-    height: 72%;
-  }
-  .banner1293casestudyinternal {
-    max-width: 74%;
-    height: 68%;
-  }
+
   .banner1294news {
     max-width: 1080px;
   }
-  .bannerinternanews {
-    max-width: 1080px;
-  }
+
   .banner1294news {
     max-width: 1400px;
     height: 70%;
-  }
-  .bannerinternanews {
-    max-width: 1400px;
   }
 }
 @media (min-width: 1827px) and (max-width: 1912px) {
-  .banner1295therapeutic {
-    max-width: 72%;
-    height: 84%;
-  }
   .eventscard {
     max-width: 74%;
     height: 67%;
   }
-  .whoweserve {
-    max-width: 72%;
-    height: 84%;
-  }
-  .banner1293casestudyinternal {
-    max-width: 83%;
-    height: 68%;
-  }
 }
 @media (min-width: 1777px) and (max-width: 1826px) {
-  .banner1295therapeutic {
-    max-width: 77%;
-    height: 70%;
-  }
   .whoweserve {
     max-width: 77%;
     height: 70%;
-  }
-  .banner1293casestudyinternal {
-    max-width: 83%;
-    height: 68%;
   }
 }
 
@@ -753,25 +694,12 @@ body {
   }
 }
 @media (min-width: 1536px) and (max-width: 1766px) {
-  .banner1295therapeutic {
-    max-width: 88%;
-    height: 70%;
-  }
-
   .whoweserve {
     max-width: 84%;
     height: 70%;
   }
-  .banner1293casestudyinternal {
-    max-width: 83%;
-    height: 68%;
-  }
 }
 @media (min-width: 1281px) and (max-width: 1535px) {
-  .banner1295therapeutic {
-    max-width: 83%;
-    height: 79%;
-  }
   .whoweserve {
     max-width: 80%;
     height: 79%;
@@ -791,26 +719,17 @@ body {
     max-width: 82%;
     height: 76%;
   }
-  .banner1293forecasting {
-    height: 70%;
-  }
 
   .banner1293expertise {
     max-width: 82%;
     height: 74%;
   }
-  .banner1293about {
-    max-width: 82%;
-    height: 72%;
-  }
+
   .banner1293aboutforcasting {
     max-width: 88%;
     height: 72%;
   }
-  .banner1293social {
-    max-width: 82%;
-    height: 73%;
-  }
+
   .banner1294 {
     max-width: 82%;
     height: 71%;
@@ -824,18 +743,12 @@ body {
     max-width: 97%;
     height: 86%;
   }
-  .banner1295therapeutic {
-    max-width: 82%;
-    height: 78%;
-  }
+
   .whoweserve {
     max-width: 82%;
     height: 78%;
   }
-  .banner1295demandstudy {
-    max-width: 82%;
-    height: 70%;
-  }
+
   .banner1295demandcarrear {
     max-width: 82%;
     height: 70%;
@@ -862,9 +775,7 @@ body {
   .banner1293 {
     height: 80%;
   }
-  .banner1293forecasting {
-    height: 80%;
-  }
+
   .banner1295lifeatviscadia {
     max-width: 82%;
     height: 70%;
@@ -879,17 +790,11 @@ body {
 }
 
 @media (min-width: 637px) and (max-width: 1074px) {
-  .banner1293social {
-    height: 80% !important;
-  }
   .banner1293carreardetail {
     max-width: 80%;
     height: 78%;
   }
-  .banner1295therapeutic {
-    max-width: 80%;
-    height: 78%;
-  }
+
   .eventscard {
     max-width: 80%;
     height: 66%;
@@ -899,10 +804,6 @@ body {
     height: 78%;
   }
 
-  .banner1295demandstudy {
-    max-width: 80%;
-    height: 78%;
-  }
   .banner1295demandcarrear {
     max-width: 80%;
     height: 78%;
@@ -914,17 +815,15 @@ body {
   .banner1293expertise {
     height: 80% !important;
   }
-  .banner1293forecasting {
-    height: 80% !important;
-  }
+
   .banner1296providing {
     height: 80% !important;
   }
 }
 @media (min-width: 1536px) and (max-width: 3035px) {
   /* .philosphy {
-      max-width: 1220px;
-    } */
+          max-width: 1220px;
+        } */
 
   .banner1294core {
     max-width: 1410px;
@@ -932,29 +831,19 @@ body {
 }
 
 @media (min-width: 1536px) and (max-width: 2035px) {
-  .banner1293about {
-    max-width: 1420px;
-  }
   .banner1293aboutforcasting {
     max-width: 1455px;
   }
 }
 
 @media (min-width: 2036px) and (max-width: 3035px) {
-  .banner1293about {
-    max-width: 1350px;
-  }
   .banner1293aboutforcasting {
     max-width: 1350px;
-  }
-  .banner1293casestudyinternal {
-    max-width: 68%;
-    height: 68%;
   }
 }
 @media (min-width: 1536px) and (max-width: 1537px) {
   .banner1294news {
-    max-width: 1080px;
+    max-width: 1350px;
   }
 }
 @media (min-width: 1358px) and (max-width: 1535px) {
@@ -964,33 +853,17 @@ body {
   .banner1294core {
     max-width: 1300px;
   }
-  .banner1293casestudyinternal {
-    max-width: 81%;
-    height: 68%;
-  }
+
   .banner1294news {
-    max-width: 1080px;
-  }
-  .bannerinternanews {
     max-width: 1080px;
   }
 }
 @media (min-width: 1280px) and (max-width: 1357px) {
-  .bannerinternanews {
-    max-width: 1110px;
-  }
   .banner1294news {
     max-width: 1100px;
   }
-  .banner1293casestudyinternal {
-    max-width: 85%;
-    height: 68%;
-  }
 }
 @media (min-width: 1366px) and (max-width: 1394px) {
-  .banner1293about {
-    max-width: 1100px;
-  }
   .banner1293aboutforcasting {
     max-width: 1100px;
   }
@@ -999,23 +872,10 @@ body {
   }
 }
 
-@media (min-width: 1366px) and (max-width: 1576px) {
-  .Cleanwater {
-    max-width: 1100px;
-    margin: auto;
-  }
-}
 @media (min-width: 1867px) and (max-width: 3076px) {
   .awardsaccoaldes {
     max-width: 1610px;
     gap: 4px;
-  }
-  .Cleanwater {
-    max-width: 1400px;
-    margin: auto;
-  }
-  .banner1293forecasting {
-    height: 75% !important;
   }
 }
 
@@ -1024,15 +884,8 @@ body {
     max-width: 1170px;
   }
 }
-@media (min-width: 1567px) and (max-width: 3076px) {
-  .idealdrive {
-    max-width: 1420px;
-  }
-}
+
 @media (min-width: 1366px) and (max-width: 1576px) {
-  .idealdrive {
-    max-width: 1100px;
-  }
   .banner1293casestudy {
     max-width: 85%;
     height: 68%;
@@ -1047,31 +900,17 @@ body {
   .banner1294news {
     height: 74% !important;
   }
-  .banner1293forecasting {
-    height: 80% !important;
-  }
+
   .banner1296providing {
     height: 80% !important;
   }
   .banner1293casestudy {
     height: 70%;
   }
-  .banner1293casestudyinternal {
-    max-width: 85%;
-    height: 68%;
-  }
+
   .banner1293casestudy {
     max-width: 93%;
     height: 70%;
-  }
-  .banner1294social {
-    height: 70% !important;
-  }
-  .banner1293expertise {
-    height: 70% !important;
-  }
-  .banner1294volunteers {
-    height: 70% !important;
   }
 }
 @media (min-width: 280px) and (max-width: 640px) {
@@ -1079,18 +918,12 @@ body {
     height: 70% !important;
     padding-left: 28px;
   }
-  .banner1295demandstudy {
-    max-width: 80%;
-    height: 74%;
-  }
+
   .banner1295demandcarrear {
     max-width: 80%;
     height: 74%;
   }
-  .banner1295therapeutic {
-    max-width: 93%;
-    height: 78%;
-  }
+
   .whoweserve {
     max-width: 93%;
     height: 78%;
@@ -1106,32 +939,14 @@ body {
     max-width: 80%;
     height: 78%;
   }
-
-  .banner1294social {
-    height: 70% !important;
-    padding-left: 28px;
-  }
-  .banner1294volunteers {
-    height: 70% !important;
-    padding-left: 28px;
-  }
 }
 @media (min-width: 413px) and (max-width: 540px) {
   .banner1293casestudy {
     padding-left: 20px;
     height: 67%;
   }
-  .banner1293casestudyinternal {
-    padding-left: 20px;
-    height: 67%;
-  }
 }
-@media (min-width: 400px) and (max-width: 401px) {
-  .banner1293casestudyinternal {
-    padding-left: 20px;
-    height: 67%;
-  }
-}
+
 @media (min-width: 1536px) and (max-width: 1820px) {
   .aboutindustry {
     max-width: 66%;
@@ -1148,9 +963,6 @@ body {
   .aboutindustry {
     max-width: 62%;
   }
-  .banner1294social {
-    max-width: 73%;
-  }
 }
 @media (min-width: 1995px) and (max-width: 2140px) {
   .aboutindustry {
@@ -1163,47 +975,22 @@ body {
     max-width: 90%;
     height: 68%;
   }
+
   .banner1293casestudy {
     padding-left: 20px;
     height: 67%;
   }
-  .banner1293casestudyinternal {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1293forecasting {
-    height: 70% !important;
-  }
+
   .banner1296providing {
     height: 70% !important;
   }
-  .banner1294news {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1294social {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1294volunteers {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1293about {
-    max-width: 80%;
-    margin-top: 28px;
-    margin-left: 28px;
-  }
+
   .banner1293aboutforcasting {
     max-width: 80%;
     margin-top: 24px;
     margin-left: 28px;
   }
-  .banner1293social {
-    max-width: 100%;
 
-    margin-left: 28px;
-  }
   .banner1293expertise {
     max-width: 100%;
 
@@ -1217,45 +1004,22 @@ body {
     height: 68%;
     padding-left: 12px;
   }
+
   .banner1293casestudy {
     padding-left: 18px;
     height: 72%;
   }
-  .banner1293casestudyinternal {
-    padding-left: 18px;
-    height: 72%;
-  }
-  .banner1293forecasting {
-    height: 70% !important;
-  }
+
   .banner1296providing {
     height: 78% !important;
   }
-  .banner1294volunteers {
-    max-width: 97%;
-    height: 68%;
-    padding-left: 12px;
-  }
-  .banner1293about {
-    max-width: 80%;
-    margin-top: 24px;
-    margin-left: 28px;
-  }
-  .banner1293social {
-    max-width: 100%;
 
-    margin-left: 20px;
-  }
   .banner1293expertise {
     max-width: 100%;
 
     margin-left: 20px;
   }
   .banner1294news {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1294social {
     padding-left: 20px;
     height: 67%;
   }
@@ -1266,46 +1030,30 @@ body {
     height: 68%;
     padding-left: 12px;
   }
+  .banner1294corevalues {
+    padding-left: 20px;
+    height: 67%;
+  }
   .banner1293casestudy {
     padding-left: 20px;
     height: 73%;
   }
-  .banner1293casestudyinternal {
-    padding-left: 20px;
-    height: 73%;
-  }
-  .banner1293forecasting {
-    height: 70% !important;
-  }
+
   .banner1296providing {
     height: 70% !important;
   }
 
-  .banner1294volunteers {
-    max-width: 97%;
-    height: 68%;
-    padding-left: 12px;
-  }
   .banner1293expertise {
     max-width: 97%;
     height: 68%;
     padding-left: 12px;
   }
-  .banner1293about {
-    max-width: 80%;
-    margin-top: 30px;
-    margin-left: 28px;
-  }
-  .banner1293social {
-    max-width: 100%;
 
-    margin-left: 20px;
-  }
   .banner1294news {
     padding-left: 20px;
     height: 67%;
   }
-  .banner1294social {
+  .banner1294corevalues {
     padding-left: 20px;
     height: 67%;
   }
@@ -1320,7 +1068,7 @@ body {
     padding-left: 20px;
     height: 67%;
   }
-  .banner1293casestudyinternal {
+  .banner1294corevalues {
     padding-left: 20px;
     height: 67%;
   }
@@ -1330,33 +1078,12 @@ body {
 
     margin-left: 28px;
   }
-  .banner1293forecasting {
-    height: 70% !important;
-  }
+
   .banner1296providing {
     height: 70% !important;
   }
 
-  .banner1293about {
-    max-width: 80%;
-    margin-top: 30px;
-    margin-left: 28px;
-  }
-  .banner1293social {
-    max-width: 100%;
-
-    margin-left: 20px;
-  }
-  .banner1294volunteers {
-    max-width: 100%;
-
-    margin-left: 20px;
-  }
   .banner1294news {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1294social {
     padding-left: 20px;
     height: 67%;
   }
@@ -1372,10 +1099,7 @@ body {
     padding-left: 20px;
     height: 67%;
   }
-  .banner1293casestudyinternal {
-    padding-left: 20px;
-    height: 67%;
-  }
+
   .banner1293 {
     padding-left: 20px;
     height: 67%;
@@ -1385,27 +1109,13 @@ body {
 
     margin-left: 28px;
   }
-  .banner1294social {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1294volunteers {
-    padding-left: 20px;
-    height: 67%;
-  }
 }
 @media (min-width: 359px) and (max-width: 360px) {
-  .banner1293social {
-    max-width: 100%;
-  }
   .banner1293casestudy {
     padding-left: 20px;
     height: 67%;
   }
-  .banner1293casestudyinternal {
-    padding-left: 20px;
-    height: 67%;
-  }
+
   .banner1293 {
     padding-left: 20px;
     height: 67%;
@@ -1419,46 +1129,19 @@ body {
 
     margin-left: 28px;
   }
-  .banner1294social {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1294volunteers {
-    padding-left: 20px;
-    height: 67%;
-  }
 }
 @media (max-width: 375px) {
-  .banner1293about {
-    max-width: 90%;
-    margin-top: 40px;
-  }
   .banner1294core {
     height: 67%;
     max-width: 90%;
   }
 
-  .banner1293social {
-    max-width: 100%;
-    padding-left: 20px;
-  }
   .banner1294news {
     padding-left: 20px;
     height: 67%;
   }
-  .banner1294social {
-    padding-left: 20px;
-    height: 67%;
-  }
-  .banner1294volunteers {
-    padding-left: 20px;
-    height: 67%;
-  }
+
   .banner1293casestudy {
-    padding-left: 20px;
-    height: 70%;
-  }
-  .banner1293casestudyinternal {
     padding-left: 20px;
     height: 70%;
   }
@@ -1469,10 +1152,6 @@ body {
     padding-left: 20px;
   }
   .banner1293casestudy {
-    max-width: 100%;
-    padding-left: 20px;
-  }
-  .banner1293casestudyinternal {
     max-width: 100%;
     padding-left: 20px;
   }
@@ -1531,115 +1210,6 @@ body {
     font-size: 23px;
   }
 }
-@media (min-width: 1367px) and (max-width: 4000px) {
-  .devildetailsection {
-    margin-top: 165px;
-  }
-}
-@media (min-width: 1281px) and (max-width: 1366px) {
-  .devildetailsection {
-    margin-top: 150px;
-  }
-}
-@media (min-width: 1279px) and (max-width: 1280px) {
-  .devildetailsection {
-    margin-top: 230px;
-  }
-}
-@media (min-width: 1149px) and (max-width: 1278px) {
-  .devildetailsection {
-    margin-top: 140px;
-  }
-}
-@media (min-width: 980px) and (max-width: 1148px) {
-  .devildetailsection {
-    margin-top: 170px;
-  }
-}
-@media (min-width: 914px) and (max-width: 979px) {
-  .devildetailsection {
-    margin-top: 175px;
-  }
-  .homeborder {
-    margin-top: 40px;
-  }
-}
-@media (min-width: 911px) and (max-width: 912px) {
-  .devildetailsection {
-    margin-top: 86px;
-  }
-  .homeborder {
-    margin-top: 50px;
-  }
-}
-@media (min-width: 769px) and (max-width: 910px) {
-  .devildetailsection {
-    margin-top: 270px;
-  }
-  .homeborder {
-    margin-top: 50px;
-  }
-}
-@media (min-width: 754px) and (max-width: 768px) {
-  .devildetailsection {
-    margin-top: 270px;
-  }
-  .homeborder {
-    margin-top: 40px;
-  }
-}
-
-@media (min-width: 641px) and (max-width: 753px) {
-  .devildetailsection {
-    margin-top: 410px;
-  }
-}
-@media (min-width: 425px) and (max-width: 640px) {
-  .devildetailsection {
-    margin-top: 470px;
-  }
-}
-@media (min-width: 413px) and (max-width: 424px) {
-  .devildetailsection {
-    margin-top: 540px;
-  }
-}
-@media (min-width: 361px) and (max-width: 412px) {
-  .devildetailsection {
-    margin-top: 465px;
-  }
-}
-@media (min-width: 358px) and (max-width: 360px) {
-  .devildetailsection {
-    margin-top: 490px;
-  }
-}
-@media (min-width: 280px) and (max-width: 357px) {
-  .devildetailsection {
-    margin-top: 490px;
-  }
-}
-@media (min-width: 1642px) and (max-width: 4641px) {
-  .homeservice {
-    max-width: 2090px;
-  }
-}
-@media (min-width: 1367px) and (max-width: 1641px) {
-  .homeservice {
-    max-width: 1300px;
-  }
-}
-
-@media (min-width: 1281px) and (max-width: 1366px) {
-  .homeservice {
-    max-width: 1300px;
-  }
-}
-@media (min-width: 1080px) and (max-width: 1280px) {
-  .homeservice {
-    max-width: 1300px;
-  }
-}
 
 @media (max-width: 639px) {
   .leadershpaboutone {
@@ -1657,5 +1227,1751 @@ body {
   .eventscard {
     max-width: 92%;
     height: 64%;
+  }
+}
+
+/*************************************media every device screen************************************/
+@media (min-width: 3840px) {
+  .devildetailsection {
+    margin-top: 165px;
+    max-width: 80%;
+  }
+  .banner1293forecasting {
+    max-width: 80%;
+  }
+  .analyticalabout {
+    max-width: 80%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1394px;
+  }
+  .analyticalaboutwhoweserve {
+    max-width: 1394px;
+  }
+  .banner1295whoweserverheader {
+    max-width: 80%;
+  }
+  .banner1295therapeutic {
+    max-width: 80%;
+  }
+
+  .banner1295demandstudy {
+    max-width: 80%;
+  }
+  .researchquestion {
+    max-width: 80%;
+  }
+  .bannerinternanews {
+    max-width: 80%;
+  }
+  .banner1293expertise {
+    max-width: 80%;
+  }
+  .givingbackimage {
+    width: 606px;
+  }
+  .banner1294volunteers {
+    max-width: 80%;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 80%;
+  }
+  .dirtywater {
+    max-width: 80%;
+  }
+  .Cleanwater {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .banner1294social {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .cleancommunities {
+    max-width: 1400px;
+  }
+  .charitywatereducation {
+    max-width: 1400px;
+  }
+  .charitywatersection {
+    max-width: 1400px;
+    height: 70%;
+  }
+
+  .banner1294corevalues {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .idealdrive {
+    max-width: 1420px;
+  }
+  .homeservice {
+    max-width: 80%;
+  }
+  .homeslidersection {
+    max-width: 80%;
+  }
+  .forecastinghome {
+    max-width: 80%;
+  }
+  .banner1293about {
+    max-width: 1350px;
+    height: 72%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1350px;
+    height: 72%;
+  }
+}
+@media (min-width: 2560px) and (max-width: 3839px) {
+  .devildetailsection {
+    margin-top: 165px;
+  }
+  .banner1295therapeutic {
+    max-width: 1400px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1400px;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1400px;
+  }
+  .banner1295demandstudy {
+    max-width: 1400px;
+  }
+  .researchquestion {
+    max-width: 1400px;
+  }
+  .banner1293forecasting {
+    max-width: 1400px;
+  }
+  .banner1293expertise {
+    max-width: 1400px;
+  }
+  .analyticalabout {
+    max-width: 1400px;
+  }
+  .analyticalaboutwhoweserve {
+    max-width: 1394px;
+  }
+  .bannerinternanews {
+    max-width: 1400px;
+  }
+  .givingbackimage {
+    width: 606px;
+  }
+  .banner1294volunteers {
+    max-width: 1400px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1400px;
+  }
+  .dirtywater {
+    max-width: 1400px;
+  }
+  .cleancommunities {
+    max-width: 1400px;
+  }
+  .charitywatereducation {
+    max-width: 1400px;
+  }
+  .Cleanwater {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .charitywatersection {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .banner1294social {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .banner1293social {
+    max-width: 1400px !important;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .banner1294corevalues {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .clearforcast {
+    max-width: 1430px;
+  }
+  .banner1293about {
+    max-width: 1400px;
+    height: 72%;
+  }
+  .cahrityfundedproject {
+    max-width: 1400px;
+  }
+  .idealdrive {
+    max-width: 1400px;
+  }
+  .homeslidersection {
+    max-width: 80%;
+  }
+  .forecastinghome {
+    max-width: 70%;
+  }
+}
+
+@media (min-width: 2048px) and (max-width: 2559px) {
+  .devildetailsection {
+    margin-top: 165px;
+    max-width: 69%;
+  }
+  .banner1293forecasting {
+    max-width: 1400px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1400px;
+  }
+  .researchquestion {
+    max-width: 1400px;
+  }
+  .banner1295therapeutic {
+    max-width: 1400px;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1400px;
+  }
+  .banner1295demandstudy {
+    max-width: 1400px;
+  }
+  .aboutanxityone {
+    max-width: 53%;
+  }
+  .aboutanxitytwo {
+    max-width: 47%;
+  }
+  .analyticalabout {
+    max-width: 1400px;
+  }
+  .analyticalaboutwhoweserve {
+    max-width: 1398px;
+  }
+  .banner1293expertise {
+    max-width: 1400px;
+  }
+  .bannerinternanews {
+    max-width: 1400px;
+  }
+  .givingbackimage {
+    width: 606px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1400px;
+    height: 67%;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1400px;
+  }
+  .dirtywater {
+    max-width: 1400px;
+  }
+  .banner1294volunteers {
+    max-width: 1400px;
+  }
+  .cleancommunities {
+    max-width: 1480px;
+  }
+  .cahrityfundedproject {
+    max-width: 1400px;
+  }
+  .charitywatereducation {
+    max-width: 1400px;
+  }
+  .charitywatersection {
+    max-width: 1500px;
+    height: 70%;
+  }
+  .banner1294social {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .Cleanwater {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .banner1293social {
+    max-width: 1400px !important;
+  }
+  .banner1294corevalues {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .idealdrive {
+    max-width: 1400px;
+  }
+  .clearforcast {
+    max-width: 1430px;
+  }
+  .banner1293about {
+    max-width: 1400px;
+    height: 72%;
+  }
+  .homeservice {
+    max-width: 80%;
+  }
+  .forecastinghome {
+    max-width: 70%;
+  }
+  .homeslidersection {
+    max-width: 70%;
+  }
+}
+@media (min-width: 1920px) and (max-width: 2047px) {
+  .devildetailsection {
+    margin-top: 165px;
+    max-width: 73%;
+  }
+  .banner1295therapeutic {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .analyticalaboutwhoweserve {
+    max-width: 1398px;
+  }
+  .banner1295demandstudy {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .researchquestion {
+    max-width: 1400px;
+  }
+  .banner1293forecasting {
+    max-width: 1400px;
+  }
+  .givingbackimage {
+    width: 606px;
+  }
+  .aboutanxityone {
+    max-width: 53%;
+  }
+  .aboutanxitytwo {
+    max-width: 47%;
+  }
+  .analyticalabout {
+    max-width: 1400px;
+  }
+  .banner1293expertise {
+    max-width: 1400px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1400px;
+    height: 67%;
+  }
+  .bannerinternanews {
+    max-width: 1400px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1400px;
+  }
+  .banner1294volunteers {
+    max-width: 1400px;
+  }
+  .dirtywater {
+    max-width: 1400px;
+  }
+  .cahrityfundedproject {
+    max-width: 1400px;
+  }
+  .cleancommunities {
+    max-width: 1400px;
+  }
+  .charitywatereducation {
+    max-width: 1400px;
+  }
+  .charitywatersection {
+    max-width: 1500px;
+    height: 70%;
+  }
+  .Cleanwater {
+    max-width: 1400px;
+    height: 70%;
+  }
+  .banner1294social {
+    max-width: 1400px;
+  }
+  .banner1293social {
+    max-width: 1400px !important;
+  }
+  .clearforcast {
+    max-width: 1430px;
+  }
+  .idealdrive {
+    max-width: 1400px;
+  }
+  .banner1293about {
+    max-width: 1400px;
+    height: 72%;
+  }
+  .banner1294corevalues {
+    max-width: 1400px;
+    height: 68%;
+  }
+  .homeservice {
+    max-width: 87%;
+  }
+  .forecastinghome {
+    max-width: 73%;
+  }
+  .homeslidersection {
+    max-width: 74%;
+  }
+}
+@media (min-width: 1728px) and (max-width: 1919px) {
+  .devildetailsection {
+    margin-top: 165px;
+    max-width: 81%;
+  }
+  .researchquestion {
+    max-width: 1400px;
+  }
+  .analyticalaboutwhoweserve {
+    max-width: 1398px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1400px;
+    height: 64%;
+  }
+  .banner1293forecasting {
+    max-width: 1400px;
+    height: 75%;
+  }
+  .banner1293expertise {
+    max-width: 1400px;
+    height: 75%;
+  }
+  .aboutanxityone {
+    max-width: 53%;
+  }
+  .banner1295therapeutic {
+    max-width: 1400px;
+    height: 75%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1400px;
+    height: 75%;
+  }
+  .banner1295demandstudy {
+    max-width: 1400px;
+    height: 75%;
+  }
+  .aboutanxitytwo {
+    max-width: 47%;
+  }
+  .analyticalabout {
+    max-width: 1400px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1400px;
+    height: 67%;
+  }
+  .bannerinternanews {
+    max-width: 1400px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1400px;
+  }
+  .givingbackimage {
+    width: 606px;
+  }
+  .banner1294volunteers {
+    max-width: 1400px;
+  }
+  .dirtywater {
+    max-width: 1400px;
+  }
+  .cahrityfundedproject {
+    max-width: 1400px;
+  }
+  .cleancommunities {
+    max-width: 1480px;
+  }
+  .charitywatereducation {
+    max-width: 1400px;
+  }
+  .charitywatersection {
+    max-width: 1500px;
+  }
+  .banner1294social {
+    max-width: 81%;
+  }
+  .Cleanwater {
+    max-width: 81%;
+  }
+  .banner1293social {
+    max-width: 1400px !important;
+  }
+  .banner1294corevalues {
+    max-width: 1400px;
+  }
+  .clearforcast {
+    max-width: 1430px;
+  }
+  .banner1293about {
+    max-width: 1400px;
+    height: 72%;
+  }
+  .idealdrive {
+    max-width: 1400px;
+  }
+  .forecastinghome {
+    max-width: 70%;
+  }
+  .homeservice {
+    max-width: 90%;
+  }
+  .homeslidersection {
+    max-width: 83%;
+  }
+}
+@media (min-width: 1536px) and (max-width: 1727px) {
+  .devildetailsection {
+    margin-top: 149px;
+    max-width: 87%;
+  }
+  .analyticalaboutwhoweserve {
+    max-width: 1270px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1270px;
+    height: 67%;
+  }
+  .researchquestion {
+    max-width: 1330px;
+  }
+  .banner1293forecasting {
+    max-width: 1270px;
+    height: 78%;
+  }
+  .analyticalabout {
+    max-width: 1290px;
+  }
+  .aboutanxityone {
+    max-width: 47%;
+  }
+  .aboutanxitytwo {
+    max-width: 53%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1270px;
+    height: 66%;
+  }
+  .banner1293expertise {
+    max-width: 1270px;
+    height: 72%;
+  }
+  .banner1295therapeutic {
+    max-width: 1265px;
+    height: 72%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1265px;
+    height: 72%;
+  }
+  .banner1295demandstudy {
+    max-width: 1265px;
+    height: 72%;
+  }
+  .bannerinternanews {
+    max-width: 1270px;
+  }
+  .givingbackimage {
+    width: 620px;
+  }
+  .banner1294volunteers {
+    max-width: 1260px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1260px;
+  }
+  .cahrityfundedproject {
+    max-width: 1250px;
+  }
+  .dirtywater {
+    max-width: 1250px;
+  }
+  .cleancommunities {
+    max-width: 89%;
+  }
+  .charitywatereducation {
+    max-width: 1290px;
+  }
+  .banner1294social {
+    max-width: 83%;
+  }
+  .charitywatersection {
+    max-width: 90%;
+  }
+  .Cleanwater {
+    max-width: 87%;
+  }
+  .banner1293social {
+    max-width: 1340px !important;
+  }
+  .banner1294corevalues {
+    max-width: 1340px;
+  }
+  .clearforcast {
+    max-width: 1330px;
+  }
+  .idealdrive {
+    max-width: 1310px;
+  }
+  .banner1293about {
+    max-width: 1330px;
+    height: 72%;
+  }
+  .forecastinghome {
+    max-width: 92%;
+  }
+  .homeservice {
+    max-width: 91%;
+  }
+  .homeslidersection {
+    max-width: 88.9%;
+  }
+}
+
+@media (min-width: 1440px) and (max-width: 1535px) {
+  .devildetailsection {
+    margin-top: 165px;
+    max-width: 87%;
+  }
+  .banner1295therapeutic {
+    max-width: 1180px;
+    height: 80%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1180px;
+    height: 80%;
+  }
+  .analyticalaboutwhoweserve {
+    max-width: 1180px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1180px;
+    height: 67%;
+  }
+  .banner1295demandstudy {
+    max-width: 1180px;
+    height: 80%;
+  }
+  .researchquestion {
+    max-width: 1240px;
+  }
+  .analyticalabout {
+    max-width: 1180px;
+  }
+  .banner1293forecasting {
+    max-width: 1180px;
+  }
+  .aboutanxityone {
+    max-width: 54%;
+  }
+  .aboutanxitytwo {
+    max-width: 46%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1180px;
+  }
+  .banner1293expertise {
+    max-width: 1180px;
+  }
+  .bannerinternanews {
+    max-width: 1180px;
+  }
+  .givingbackimage {
+    width: 590px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1180px;
+  }
+  .banner1294volunteers {
+    max-width: 1180px;
+  }
+  .dirtywater {
+    max-width: 1180px;
+  }
+  .cleancommunities {
+    max-width: 1260px;
+  }
+  .cahrityfundedproject {
+    max-width: 1180px;
+  }
+  .banner1294social {
+    max-width: 1180px;
+  }
+  .charitywatersection {
+    max-width: 1280px;
+  }
+  .Cleanwater {
+    max-width: 1280px;
+  }
+
+  .banner1293social {
+    max-width: 1240px !important;
+  }
+  .banner1294corevalues {
+    max-width: 1240px;
+  }
+  .clearforcast {
+    max-width: 1280px;
+  }
+
+  .idealdrive {
+    max-width: 1240px;
+  }
+  .banner1293about {
+    max-width: 1250px;
+    height: 72%;
+  }
+  .homeservice {
+    max-width: 97%;
+  }
+}
+@media (min-width: 1366px) and (max-width: 1439px) {
+  .devildetailsection {
+    margin-top: 150px;
+    max-width: 1160px;
+  }
+  .banner1293expertise {
+    max-width: 1090px;
+    height: 74%;
+  }
+  .banner1295therapeutic {
+    max-width: 1090px;
+    height: 80%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1090px;
+    height: 80%;
+  }
+  .analyticalaboutwhoweserve {
+    max-width: 1090px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1090px;
+    height: 67%;
+  }
+  .banner1295demandstudy {
+    max-width: 1090px;
+    height: 75%;
+  }
+  .researchquestion {
+    max-width: 1160px;
+  }
+  .banner1293forecasting {
+    max-width: 1090px;
+    height: 74%;
+  }
+  .aboutanxityone {
+    max-width: 57%;
+  }
+  .aboutanxitytwo {
+    max-width: 43%;
+  }
+  .analyticalabout {
+    max-width: 1090px;
+  }
+  .givingbackimage {
+    width: 520px;
+  }
+  .cleancommunities {
+    max-width: 1160px;
+  }
+  .bannerinternanews {
+    max-width: 1080px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1080px;
+  }
+  .cahrityfundedproject {
+    max-width: 1080px;
+  }
+  .banner1293social {
+    max-width: 1080px;
+  }
+  .Cleanwater {
+    max-width: 1160px;
+  }
+  .banner1294volunteers {
+    max-width: 1100px;
+  }
+  .banner1294social {
+    max-width: 1100px;
+  }
+  .charitywatersection {
+    max-width: 1200px;
+  }
+  .banner1294corevalues {
+    max-width: 1100px;
+  }
+  .clearforcast {
+    max-width: 1120px;
+  }
+  .idealdrive {
+    max-width: 1080px;
+  }
+  .banner1293about {
+    max-width: 1100px;
+    height: 72%;
+  }
+  .homeservice {
+    max-width: 1160px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1090px;
+  }
+}
+@media (min-width: 1280px) and (max-width: 1365px) {
+  .devildetailsection {
+    margin-top: 230px;
+    max-width: 1120px;
+  }
+  .researchquestion {
+    max-width: 1120px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1120px;
+    height: 67%;
+  }
+  .banner1293forecasting {
+    max-width: 1120px;
+  }
+  .banner1295therapeutic {
+    max-width: 1120px;
+    height: 80%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1120px;
+    height: 80%;
+  }
+  .banner1295demandstudy {
+    max-width: 1120px;
+    height: 80%;
+  }
+  .banner1293expertise {
+    max-width: 1120px;
+  }
+  .aboutanxityone {
+    max-width: 53%;
+  }
+  .aboutanxitytwo {
+    max-width: 43%;
+  }
+  .analyticalabout {
+    max-width: 1120px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1120px;
+  }
+  .bannerinternanews {
+    max-width: 1120px;
+  }
+  .banner1294volunteers {
+    max-width: 1120px;
+  }
+  .banner1294social {
+    max-width: 1120px;
+  }
+  .cahrityfundedproject {
+    max-width: 1120px;
+  }
+  .dirtywater {
+    max-width: 1120px;
+  }
+  .charitywatersection {
+    max-width: 1230px;
+  }
+  .Cleanwater {
+    max-width: 1120px;
+  }
+  .banner1294corevalues {
+    max-width: 1140px;
+  }
+  .cleancommunities {
+    max-width: 1160px;
+  }
+  .banner1293social {
+    max-width: 1120px;
+  }
+
+  .banner1293about {
+    max-width: 1140px;
+    height: 72%;
+  }
+  .idealdrive {
+    max-width: 1080px;
+  }
+  .clearforcast {
+    max-width: 1160px;
+  }
+  .idealdrive {
+    max-width: 1420px;
+  }
+  .homeservice {
+    max-width: 1120px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 1120px;
+  }
+}
+@media (min-width: 1149px) and (max-width: 1278px) {
+  .devildetailsection {
+    margin-top: 140px;
+  }
+  .analyticalabout {
+    max-width: 1120px;
+  }
+  .researchquestion {
+    max-width: 1120px;
+  }
+  .aboutanxityone {
+    max-width: 57%;
+  }
+  .banner1293forecasting {
+    max-width: 1120px;
+  }
+  .banner1295therapeutic {
+    max-width: 1120px;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1120px;
+  }
+  .banner1295demandstudy {
+    max-width: 1120px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1120px;
+  }
+  .aboutanxitytwo {
+    max-width: 43%;
+  }
+  .banner1293expertise {
+    max-width: 1120px;
+  }
+  .viscadiavoluntters {
+    max-width: 1120px;
+  }
+  .bannerinternanews {
+    max-width: 1120px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 900px;
+  }
+  .banner1294volunteers {
+    max-width: 1120px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1120px;
+  }
+  .banner1294social {
+    max-width: 1120px;
+  }
+  .charitywatersection {
+    max-width: 1120px;
+  }
+  .Cleanwater {
+    max-width: 90%;
+  }
+  .clearforcast {
+    max-width: 1430px;
+  }
+  .idealdrive {
+    max-width: 1420px;
+  }
+  .banner1294social {
+    max-width: 1420px;
+  }
+  .banner1294corevalues {
+    max-width: 90%;
+    height: 72%;
+  }
+}
+@media (min-width: 980px) and (max-width: 1148px) {
+  .devildetailsection {
+    margin-top: 170px;
+  }
+  .researchquestion {
+    max-width: 90%;
+  }
+  .banner1293expertise {
+    max-width: 85%;
+  }
+  .aboutanxityone {
+    max-width: 50%;
+  }
+  .aboutanxitytwo {
+    max-width: 43%;
+  }
+  .analyticalabout {
+    max-width: 85%;
+  }
+  .banner1294volunteers {
+    max-width: 85%;
+  }
+  .viscadiavoluntters {
+    max-width: 90%;
+  }
+  .bannerinternanews {
+    max-width: 90%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 90%;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 90%;
+  }
+  .banner1294social {
+    max-width: 90%;
+  }
+  .charitywatersection {
+    max-width: 90%;
+  }
+  .Cleanwater {
+    max-width: 90%;
+  }
+  .banner1294corevalues {
+    max-width: 90%;
+    height: 72%;
+  }
+  .banner1293social {
+    max-width: 90%;
+    height: 72%;
+  }
+  .banner1295therapeutic {
+    max-width: 90%;
+    height: 90%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 90%;
+    height: 90%;
+  }
+  .banner1295demandstudy {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1293forecasting {
+    max-width: 90%;
+    height: 82%;
+  }
+  .banner1293about {
+    max-width: 90%;
+    height: 72%;
+  }
+  .clearforcast {
+    max-width: 90%;
+  }
+  .idealdrive {
+    max-width: 88%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 85%;
+  }
+}
+@media (min-width: 914px) and (max-width: 979px) {
+  .devildetailsection {
+    margin-top: 175px;
+  }
+  .clearforcast {
+    max-width: 1430px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 1420px;
+    height: 70%;
+  }
+  .banner1293forecasting {
+    max-width: 1420px;
+  }
+  .analyticalabout {
+    max-width: 1420px;
+  }
+  .banner1293expertise {
+    max-width: 1420px;
+  }
+  .banner1295therapeutic {
+    max-width: 1420px;
+  }
+  .banner1295demandstudy {
+    max-width: 1420px;
+  }
+  .banner1295whoweserverheader {
+    max-width: 1420px;
+  }
+  .researchquestion {
+    max-width: 1420px;
+  }
+  .bannerinternanews {
+    max-width: 1420px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 1430px;
+  }
+  .banner1294social {
+    max-width: 1430px;
+  }
+  .charitywatersection {
+    max-width: 1430px;
+  }
+
+  .banner1294corevalues {
+    max-width: 90%;
+    height: 70%;
+  }
+  .homeborder {
+    margin-top: 40px;
+  }
+}
+@media (min-width: 911px) and (max-width: 912px) {
+  .devildetailsection {
+    margin-top: 86px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 90%;
+  }
+  .banner1293forecasting {
+    max-width: 90%;
+    height: 82%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 90%;
+    height: 82%;
+  }
+  .banner1295therapeutic {
+    max-width: 90%;
+    height: 82%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 90%;
+    height: 82%;
+  }
+  .banner1295demandstudy {
+    max-width: 90%;
+    height: 82%;
+  }
+  .researchquestion {
+    max-width: 90%;
+  }
+  .bannerinternanews {
+    max-width: 90%;
+  }
+  .banner1293expertise {
+    max-width: 90%;
+  }
+  .analyticalabout {
+    max-width: 90%;
+  }
+  .homeborder {
+    margin-top: 50px;
+  }
+  .banner1293social {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1294social {
+    max-width: 90%;
+    height: 70%;
+  }
+  .charitywatersection {
+    max-width: 90%;
+  }
+  .banner1294corevalues {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1293about {
+    max-width: 90%;
+    height: 70%;
+  }
+  .clearforcast {
+    max-width: 90%;
+  }
+  .idealdrive {
+    max-width: 90%;
+  }
+}
+@media (min-width: 769px) and (max-width: 910px) {
+  .devildetailsection {
+    margin-top: 270px;
+  }
+  .banner1293forecasting {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1295therapeutic {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1295demandstudy {
+    max-width: 90%;
+    height: 80%;
+  }
+  .researchquestion {
+    max-width: 90%;
+  }
+  .banner1293expertise {
+    max-width: 90%;
+    height: 70%;
+  }
+  .analyticalabout {
+    max-width: 90%;
+  }
+  .banner1294volunteers {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 90%;
+    height: 70%;
+  }
+  .bannerinternanews {
+    max-width: 90%;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 90%;
+  }
+  .banner1293social {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1294social {
+    max-width: 90%;
+    height: 70%;
+  }
+  .charitywatersection {
+    max-width: 100%;
+  }
+  .banner1294corevalues {
+    max-width: 90%;
+    height: 75%;
+  }
+  .banner1294corevalues {
+    max-width: 90%;
+    height: 75%;
+  }
+  .banner1293about {
+    max-width: 90%;
+    height: 70%;
+  }
+  .clearforcast {
+    max-width: 90%;
+  }
+  .idealdrive {
+    max-width: 90%;
+  }
+  .homeborder {
+    margin-top: 50px;
+  }
+}
+@media (min-width: 754px) and (max-width: 768px) {
+  .devildetailsection {
+    margin-top: 270px;
+  }
+  .banner1295therapeutic {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1295demandstudy {
+    max-width: 90%;
+    height: 80%;
+  }
+  .researchquestion {
+    max-width: 90%;
+  }
+  .bannerinternanews {
+    max-width: 90%;
+  }
+  .banner1293forecasting {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1293expertise {
+    max-width: 90%;
+    height: 70%;
+  }
+  .analyticalabout {
+    max-width: 90%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1294volunteers {
+    max-width: 90%;
+    height: 70%;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 90%;
+  }
+  .homeborder {
+    margin-top: 40px;
+  }
+  .banner1294social {
+    max-width: 90%;
+    height: 70%;
+  }
+  .charitywatersection {
+    max-width: 90%;
+  }
+  .banner1293about {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1293social {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1294corevalues {
+    max-width: 90%;
+    height: 70%;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 753px) {
+  .devildetailsection {
+    margin-top: 410px;
+  }
+  .viscadiavolunttersgivingback {
+    max-width: 90%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1295therapeutic {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1295demandstudy {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1293forecasting {
+    max-width: 90%;
+
+    height: 70%;
+  }
+  .analyticalabout {
+    max-width: 90%;
+  }
+  .banner1293expertise {
+    max-width: 90%;
+    height: 70%;
+  }
+  .bannerinternanews {
+    max-width: 90%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1293about {
+    max-width: 90%;
+
+    height: 70%;
+  }
+  .banner1294social {
+    max-width: 90%;
+    height: 70%;
+  }
+  .charitywatersection {
+    max-width: 90%;
+  }
+  .banner1294corevalues {
+    max-width: 90%;
+
+    height: 70%;
+  }
+  .banner1294volunteers {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 67%;
+  }
+}
+@media (min-width: 425px) and (max-width: 640px) {
+  .devildetailsection {
+    margin-top: 470px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1295therapeutic {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 100%;
+    height: 80%;
+  }
+  .banner1295demandstudy {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1293forecasting {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1293expertise {
+    max-width: 90%;
+    height: 70%;
+    margin-left: 28px;
+  }
+  .banner1293social {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1294social {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1293about {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1294corevalues {
+    height: 70% !important;
+    padding-left: 28px;
+  }
+  .banner1294volunteers {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 68%;
+  }
+}
+@media (min-width: 411px) and (max-width: 424px) {
+  .devildetailsection {
+    margin-top: 540px;
+  }
+  .banner1293expertise {
+    max-width: 90%;
+    height: 68%;
+    margin-left: 28px;
+  }
+  .banner1295therapeutic {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1293forecasting {
+    max-width: 90%;
+    height: 72%;
+  }
+  .banner1295demandstudy {
+    max-width: 90%;
+    height: 70%;
+  }
+
+  .banner1294newsandpressrelease {
+    max-width: 90%;
+    height: 68%;
+  }
+  .banner1294volunteers {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 68%;
+  }
+  .banner1294social {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 68%;
+  }
+
+  .banner1293about {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1293social {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1294corevalues {
+    height: 70% !important;
+    padding-left: 28px;
+  }
+}
+@media (min-width: 389px) and (max-width: 390px) {
+  .banner1293about {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1295therapeutic {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 90%;
+    height: 80%;
+  }
+  .banner1295demandstudy {
+    max-width: 90%;
+    height: 70%;
+  }
+  .banner1293forecasting {
+    max-width: 90%;
+    height: 72%;
+  }
+  .banner1293expertise {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 90%;
+    height: 68%;
+  }
+  .banner1294volunteers {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 68%;
+  }
+  .banner1294social {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 66%;
+  }
+  .banner1293social {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 70%;
+  }
+  .banner1294corevalues {
+    padding-left: 20px;
+    height: 67%;
+  }
+  .banner1294corevalues {
+    padding-left: 20px;
+    height: 67%;
+  }
+}
+@media (min-width: 361px) and (max-width: 388px) {
+  .devildetailsection {
+    margin-top: 465px;
+  }
+  .banner1293about {
+    max-width: 80%;
+
+    height: 72%;
+  }
+  .banner1293expertise {
+    max-width: 100%;
+    height: 66%;
+    padding-left: 25px;
+  }
+  .banner1296internalcasestudy {
+    max-width: 88%;
+    height: 70%;
+  }
+  .banner1293forecasting {
+    max-width: 88%;
+    height: 80%;
+  }
+  .banner1295therapeutic {
+    max-width: 88%;
+    height: 80%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 100%;
+    height: 80%;
+    padding-left: 20px;
+  }
+  .banner1295demandstudy {
+    max-width: 88%;
+    height: 76%;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 100%;
+    height: 66%;
+    padding-left: 25px;
+  }
+  .banner1294volunteers {
+    max-width: 88%;
+    height: 66%;
+  }
+  .banner1294corevalues {
+    max-width: 92%;
+    height: 68%;
+  }
+  .banner1293social {
+    max-width: 95%;
+    height: 73%;
+    padding-left: 12px;
+  }
+  .banner1294social {
+    max-width: 88%;
+    height: 65%;
+  }
+}
+@media (min-width: 358px) and (max-width: 360px) {
+  .devildetailsection {
+    margin-top: 490px;
+  }
+  .banner1293expertise {
+    max-width: 100%;
+    height: 70%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 100%;
+    height: 76%;
+    padding-left: 25px;
+  }
+  .banner1293forecasting {
+    max-width: 100%;
+    height: 76%;
+    padding-left: 25px;
+  }
+  .banner1295therapeutic {
+    max-width: 100%;
+    height: 80%;
+    padding-left: 25px;
+  }
+  .banner1295whoweserverheader {
+    max-width: 100%;
+    height: 80%;
+    padding-left: 20px;
+  }
+  .banner1295demandstudy {
+    max-width: 100%;
+    height: 70%;
+    padding-left: 25px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 100%;
+    height: 70%;
+    padding-left: 25px;
+  }
+  .banner1294volunteers {
+    max-width: 90%;
+    margin-left: 28px;
+    height: 67%;
+  }
+  .banner1294social {
+    max-width: 80%;
+    margin-left: 28px;
+    height: 67%;
+  }
+  .banner1293about {
+    max-width: 80%;
+    margin-top: 24px;
+    margin-left: 28px;
+    height: 72%;
+  }
+  .banner1293social {
+    max-width: 88%;
+    height: 76%;
+  }
+  .banner1294corevalues {
+    max-width: 88%;
+    height: 76%;
+  }
+}
+@media (min-width: 280px) and (max-width: 357px) {
+  .devildetailsection {
+    margin-top: 490px;
+  }
+  .banner1294newsandpressrelease {
+    max-width: 88%;
+    height: 76%;
+  }
+  .banner1295therapeutic {
+    max-width: 88%;
+    height: 81%;
+  }
+  .banner1296internalcasestudy {
+    max-width: 88%;
+    height: 70%;
+  }
+  .banner1295whoweserverheader {
+    max-width: 90%;
+    height: 86%;
+  }
+  .banner1295demandstudy {
+    max-width: 88%;
+    height: 75%;
+  }
+  .banner1293forecasting {
+    max-width: 88%;
+    height: 81%;
+  }
+  .banner1293expertise {
+    max-width: 88%;
+    height: 71%;
+  }
+  .banner1294volunteers {
+    max-width: 88%;
+    height: 76%;
+  }
+  .banner1294corevalues {
+    max-width: 88%;
+    height: 76%;
+  }
+  .banner1294social {
+    max-width: 88%;
+    height: 67%;
+  }
+  .banner1293about {
+    max-width: 80%;
+    height: 72%;
+  }
+  .banner1293social {
+    max-width: 84%;
+    height: 82%;
   }
 }

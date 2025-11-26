@@ -3,14 +3,14 @@ import React from "react";
 
 const SectionSix = () => {
   return (
-    <div className="bg-[#EEEEEE] py-10 sm:py-10">
+    <div className="bg-[#EEEEEE] sm:mt-0 mt-9 py-10 sm:py-10">
       <div className="md:max-w-[74%] 2xl:max-w-[1360px] mx-auto px-6">
         <h2 className="text-center text-2xl md:text-[38px] font-light lg:mb-6 mb-6 sm:mb-0">
           Leadership & Accolades
         </h2>
 
         {/* Text under */}
-        <div className="sm:flex flex-wrap mb-5 max-w-[1450px] justify-center mx-auto items-start gap-5 text-center">
+        <div className="sm:flex flex-wrap sm:mt-12 mb-5 max-w-[1450px] justify-center mx-auto items-start gap-5 sm:gap-5 2xl:gap-3  text-center">
           {/* 1st box */}
           <div className="flex flex-col items-center justify-between sm:w-[30%] h-full text-center">
             <div className="flex justify-center h-[210px] items-center">

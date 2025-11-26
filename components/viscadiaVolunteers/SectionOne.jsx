@@ -25,11 +25,11 @@ const SectionOne = () => {
         {/* Overlay text */}
 
         <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1350px] sm:mt-0 mt-3 sm:px-0 px-2 banner1294volunteers md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
-            <h2 className="text-[24px] text-white font-extralight md:text-[30px] leading-14 ">
+          <div className=" sm:mt-0 mt-3 sm:px-0 px-2 banner1294volunteers md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
+            <h2 className="text-[24px] text-white font-extralight md:text-[30px] sm:leading-14 ">
               Social Impact
             </h2>
-            <h3 className=" text-[32px] md:text-[40px] leading-14 font-[300] ">
+            <h3 className=" text-[32px] sm:text-[40px] lg:text-[50px] sm:leading-14 font-[300] ">
               Viscadia Volunteers
             </h3>
           </div>
@@ -37,18 +37,18 @@ const SectionOne = () => {
       </div>
 
       {/* Statement Section */}
-      <div className="sm:py-10 py-6 bg-[#f1f1f1] text-center mx-auto">
-        <h3 className="text-[18px] sm:text-[20px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
+      <div className="md:py-24 py-6 bg-[#f1f1f1] text-center mx-auto">
+        <h3 className="text-[18px] sm:text-2xl lg:text-[30px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
-        <h3 className="text-xl sm:text-[26px] text-[#BE302C] font-normal  mainColor  text-center">
+        <h3 className="text-xl sm:text-2xl mt-5 lg:text-[30px] text-[#BE302C] font-normal  mainColor  text-center">
           Our communities need our support.
         </h3>
       </div>
 
       {/* Swiper & Text Section */}
-      <div className="mx-auto md:max-w-[80%] 2xl:max-w-[1100px] py-9 sm:py-14 mb-9">
+      <div className="mx-auto md:max-w-[82%] viscadiavoluntters py-9 sm:py-14 mb-9">
         <div className=" lg:flex justify-between">
           {/* Swiper */}
           <div className="lg:w-[50%] w-full sm:px-0 px-4">
@@ -58,7 +58,7 @@ const SectionOne = () => {
               loop={true}
               modules={[Pagination]}
               pagination={{ clickable: true, el: ".volunteer-pagination" }}
-              className="pb-10 lg:w-[456px] h-[302px]"
+              className="pb-10 givingbackimage"
             >
               {data.map((el) => (
                 <SwiperSlide key={el}>
@@ -80,7 +80,7 @@ const SectionOne = () => {
           {/* Text */}
 
           <div className="md:h-full lg:w-[46%] space-y-4 sm:space-y-2 flex flex-col justify-center pt-10">
-            <h3 className="text-2xl sm:text-left text-center sm:text-[26px] font-light">
+            <h3 className="text-2xl sm:text-left text-center  lg:text-[38px] font-light">
               Giving Back
             </h3>
             <p className="text-center sm:leading-8 sm:text-left sm:text-[22px] font-light w-full">

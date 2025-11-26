@@ -13,7 +13,7 @@ const RenderSectionsAlternate = () => {
               alt="charity-water"
             />
           </div>
-          <div className="md:h-full space-y-2 sm:mt-0 mt-4 md:w-[58%] flex flex-col justify-center">
+          <div className="md:h-full space-y-2 sm:mt-0 mt-4 md:w-[58%]  flex flex-col justify-center">
             <h3 className="text-2xl sm:text-[38px] font-light">
               charity: water
             </h3>
@@ -35,7 +35,7 @@ const RenderSectionsAlternate = () => {
         </div>
       </div>
       <div className="w-full bg-[#DFDFDF] sm:mt-0 mt-5   sm:pt-0 pt-5 lg:px-0 px-4">
-        <div className="2xl:max-w-[1400px] mx-auto Cleanwater lg:max-w-[86%] xl:max-w-[72%]">
+        <div className="mx-auto Cleanwater ">
           <div className="lg:h-[450px]  2xl:min-h-[530px] md:h-[400px] gap-16 lg:gap-28   md:flex justify-between  philosphy flex-row-reverse ">
             <div className="md:h-full sm:mt-0 2xl:ml-40 mt-4 md:w-[50%] xl:w-[80%] 2xl:w-[100%] flex items-center justify-center">
               <img

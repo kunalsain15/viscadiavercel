@@ -1,10 +1,35 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
-
+import axios from "axios";
+import toast, { Toaster } from "react-hot-toast";
 const Footer = () => {
+  const [email, setEmail] = useState("");
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    toast.dismiss();
+    if (!email) {
+      toast.error("Please enter a valid email");
+      return;
+    }
+
+    try {
+      await axios.post("http://192.168.0.191:4005/api/v1/subscribe", { email });
+
+      toast.success("Email Sent Successfully!");
+
+      setEmail(""); // Clear
+    } catch (error) {
+      console.log(error);
+      toast.error("Something went wrong");
+    }
+  };
+
   return (
-    <footer className="bg-[#63666A] h-full lg:h-[330px] text-white">
+    <footer className="bg-[#63666A] h-full  text-white">
+      <Toaster position="top-center" />
       <div className="max-w-7xl mx-auto 2xl:max-w-[1550px] px-4 sm:px-6 lg:px-13 py-7 lg:w-[90%]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="flex flex-col items-center md:items-start">
@@ -33,17 +58,72 @@ const Footer = () => {
               </a>
             </div>
 
-            <div className="mb-5 text-center md:text-left">
-              <Link
-                href="/contact-us"
-                className="text-[16px] font-light mt-6 sm:mt-6 inline-block px-8 sm:px-6 py-3 sm:py-2 text-sm  text-white bg-[#BD302B] hover:bg-[#a70d08] transition-all duration-300 border"
+            {/* <div className="mb-5 text-center md:text-left">
+              <form
+                onSubmit={handleSubmit}
+                className="flex items-center  border border-white mt-5 shadow-md bg-white overflow-hidden"
               >
-                Contact Us
-              </Link>
+                <input
+                  type="email"
+                  value={email}
+                  placeholder="Enter your Email"
+                  className="flex-1 px-6 tracking-wide py-[10px] text-[15px] font-medium text-gray-700 outline-none "
+                  onChange={(e) => setEmail(e.target.value)}
+                />
+
+                <button
+                  type="submit"
+                  className="text-white  text-[16px] font-light px-6 bg-[#BD302B] hover:bg-[#a70d08] py-[10px] transition-all "
+                >
+                  Subscribe
+                </button>
+              </form>
+            </div> */}
+            <div className="mb-5 text-center md:text-left">
+              <form
+                onSubmit={handleSubmit}
+                className="flex items-center gap-2 mt-5"
+              >
+                <input
+                  type="email"
+                  value={email}
+                  placeholder="Enter your email"
+                  className="px-5 py-[10px] w-[190px] bg-white text-[15px] text-gray-700 border border-gray-300 shadow-sm outline-none"
+                  onChange={(e) => setEmail(e.target.value)}
+                />
+
+                <button
+                  type="submit"
+                  className="px-6 py-[10px] border-white border bg-[#BD302B] text-white text-[16px] hover:bg-[#a70d08] shadow-sm"
+                >
+                  Subscribe
+                </button>
+              </form>
             </div>
+
             <p className="text-[18px] text-white font-arial font-light">
               United States | Switzerland | India
             </p>
+
+            {/* <form
+              onSubmit={handleSubmit}
+              className="flex items-center rounded-full mt-5 shadow-md bg-white overflow-hidden"
+            >
+              <input
+                type="email"
+                value={email}
+                placeholder="Enter your Email"
+                className="flex-1 px-6 py-[9px] text-[15px] font-medium text-gray-700 outline-none rounded-l-full"
+                onChange={(e) => setEmail(e.target.value)}
+              />
+
+              <button
+                type="submit"
+                className="text-white text-[17px] font-light px-6 bg-[#BD302B] hover:bg-[#a70d08] py-[9px] transition-all rounded-r-full"
+              >
+                Subscribe
+              </button>
+            </form> */}
           </div>
 
           <div className="flex sm:space-y-0 pt-2 space-y-6 justify-center gap-9 sm:gap-27">
@@ -78,10 +158,10 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/webinars/"
+                    href="/contact-us"
                     className="text-white text-[18px] font-light"
                   >
-                    Webinars
+                    Contact Us
                   </Link>
                 </li>
               </ul>
@@ -127,6 +207,7 @@ const Footer = () => {
             </div>
           </div>
         </div>
+
         <div className="mt-10 text-center">
           <p className="text-[12px] text-white font-arial font-light leading-relaxed">
             © 2025 Viscadia Inc. All Rights Reserved.

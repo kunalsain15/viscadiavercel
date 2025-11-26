@@ -7,8 +7,8 @@ import "swiper/css/pagination";
 
 const SectionFour = () => {
   return (
-    <div className="mb-8 sm:mb-7 pb-6 mt-10 sm:pt-4 sm:px-0 px-6 bg-[#EEEEEE]">
-      <div className="2xl:max-w-[1400px] md:max-w-[91%] mx-auto pt-8">
+    <div className="mb-2 sm:mb-7 pb-6 mt-10 sm:pt-4 sm:px-0 px-6 bg-[#EEEEEE]">
+      <div className="homeslidersection md:max-w-[91%] mx-auto pt-8">
         <Swiper
           spaceBetween={30}
           slidesPerView={1}

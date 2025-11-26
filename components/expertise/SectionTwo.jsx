@@ -4,15 +4,15 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <>
-      <div className=" md:max-w-[83%] mx-auto 2xl:max-w-[1440px] md:flex my-7 sm:my-18 ">
-        <div className="md:w-[59%] 2xl:max-w-[59%] min-h-[100px] md:min-h-0 px-5">
+      <div className=" md:max-w-[83%] mx-auto analyticalabout md:flex my-7 sm:my-18 ">
+        <div className="aboutanxityone  min-h-[100px] md:min-h-0 px-5 sm:px-0">
           <h3 className="text-[#BD302B] sm:leading-8 analytical text-xl lg:text-[30px] font-light ">
             We help reduce the analytical burden and anxiety of developing,
             presenting and explaining forecasts to cross-disciplinary groups of
             key stakeholders.
           </h3>
         </div>
-        <div className="md:w-[56%] sm:mt-0 mt-5  px-6">
+        <div className="aboutanxitytwo sm:mt-0 mt-5  px-6 sm:px-0">
           <p className="text-[16px] text-[#4E4E4E] font-light">
             We work collaboratively with your teams to identify and incorporate
             the most important drivers in your forecast. Once your custom model
