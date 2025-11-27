@@ -2683,7 +2683,7 @@ body {
 }
 @media (min-width: 411px) and (max-width: 424px) {
   .devildetailsection {
-    margin-top: 540px;
+    margin-top: 480px;
   }
   .banner1293expertise {
     max-width: 90%;
@@ -2746,6 +2746,9 @@ body {
     max-width: 90%;
     margin-left: 28px;
     height: 70%;
+  }
+  .devildetailsection {
+    margin-top: 465px;
   }
   .banner1296internalcasestudy {
     max-width: 90%;
