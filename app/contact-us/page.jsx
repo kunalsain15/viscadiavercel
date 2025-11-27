@@ -97,7 +97,7 @@ const ContactPage = () => {
     {
       id: 2,
       city: "Washington, D.C.",
-      icon: "/contact/washintondc.png",
+      icon: "/washinton.png",
       address1: "4250 North Fairfax Drive, Suite 600",
       address2: "Arlington, VA 22203",
     },
