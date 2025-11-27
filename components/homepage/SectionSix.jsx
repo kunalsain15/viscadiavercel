@@ -6,7 +6,7 @@ const SectionSix = () => {
     <div className="bg-[#EEEEEE] sm:mt-0 mt-9 py-10 sm:py-10">
       <div className="md:max-w-[74%] 2xl:max-w-[1360px] mx-auto px-6">
         <h2 className="text-center text-2xl md:text-[38px] font-light lg:mb-6 mb-6 sm:mb-0">
-          Leadership & Accolades
+          Awards & Accolades
         </h2>
 
         {/* Text under */}

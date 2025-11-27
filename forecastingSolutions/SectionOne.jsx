@@ -4,19 +4,19 @@ import React from "react";
 const SectionOne = () => {
   const forecastingData = [
     {
-      img: "/forecastingSolutions/analytics.svg",
+      img: "/forecastingSolutions/focastingone.png",
       title: "Market Research",
       desc: "Explore how customized and cross-functional market research drives confidence with stakeholders",
       link: "/market-research",
     },
     {
-      img: "/forecastingSolutions/market-search.svg",
+      img: "/forecastingSolutions/forecastingtwo.png",
       title: "Models and Platforms",
       desc: "Leverage precision forecast models and platforms to make critical decisions quickly and effectively, to meet and exceed your growth objectives",
       link: "/models-and-platforms",
     },
     {
-      img: "/forecastingSolutions/cycle-support.svg",
+      img: "/forecastingSolutions/forecastingthree.png",
       title: "Cycle Support",
       desc: "Optimize your decision-making with comprehensive cycle support - ensuring effective actions and clarity throughout the forecasting journey",
       link: "/cycle-support",

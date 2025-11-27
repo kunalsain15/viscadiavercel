@@ -9,7 +9,7 @@ const SectionTwo = () => {
           <h3 className="text-xl md:text-[37px] px-3 sm:px-0 font-light text-center  homeservice sm:leading-[45px] mx-auto text-black">
             Viscadia forecasting services empower life sciences companies with
             invaluable insight, revenue guidance, and confidence to make
-            decisions.
+            decisions
           </h3>
         </div>
         <div className="flex sm:px-0 flex-wrap sm:space-y-0 2xl:max-w-[1403px] md:max-w-[98%] space-y-3 justify-center gap-3 mt-10  mx-auto">
@@ -17,7 +17,7 @@ const SectionTwo = () => {
             <div className="flex   justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="./homeAssets/Market-Research-Icon.png"
+                src="./homeAssets/homeicon.png"
                 alt=""
               />
               <p className="text-center text-[24px] text-black font-light mt-5">
@@ -36,7 +36,7 @@ const SectionTwo = () => {
             <div className="flex   justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="./homeAssets/Platform-and-Modeling-Icon.png"
+                src="./homeAssets/forecastingmodel.png"
                 alt=""
               />
               <p className="text-center text-[24px] text-black font-light mt-5">
@@ -55,7 +55,7 @@ const SectionTwo = () => {
             <div className="flex   justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="./homeAssets/Cycle-Suppost-Icon.png"
+                src="./homeAssets/staregetic-lifycycle.png"
                 alt=""
               />
               <p className="text-center text-[24px] text-black font-light  mt-5">
