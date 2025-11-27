@@ -36,7 +36,7 @@ const SectionTwo = () => {
             <div className="flex   justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="./homeAssets/forecastingmodel.png"
+                src="./homeAssets/forcastingtwo.png"
                 alt=""
               />
               <p className="text-center text-[24px] text-black font-light mt-5">
@@ -55,7 +55,7 @@ const SectionTwo = () => {
             <div className="flex   justify-center items-center flex-col">
               <img
                 className="h-[80px] w-[80px] object-cover"
-                src="./homeAssets/staregetic-lifycycle.png"
+                src="./homeAssets/strategic-partner.png"
                 alt=""
               />
               <p className="text-center text-[24px] text-black font-light  mt-5">
