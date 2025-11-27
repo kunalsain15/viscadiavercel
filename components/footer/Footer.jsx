@@ -18,7 +18,7 @@ const Footer = () => {
     try {
       await axios.post("https://api.viscadia.com/api/v1/subscribe", { email });
 
-      toast.success("Email Sent Successfully!");
+      toast.success("Email you are subscribe now");
 
       setEmail(""); // Clear
     } catch (error) {
