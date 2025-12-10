@@ -87,19 +87,19 @@ const ContactPage = () => {
   };
 
   const offices = [
-    {
+       {
       id: 1,
+      city: "Washington, D.C.",
+      subText : "Global Headquarters",
+      icon: "/washinton.png",
+      address1: "901 N. Glebe Road Suite 750  Arlington, VA 22203",
+    },
+    {
+      id: 2,
       city: "Boston",
       icon: "/contact/home.png",
       address1: "185 Alewife Brook Pkwy, Suite 205",
       address2: "Cambridge, MA 02138",
-    },
-    {
-      id: 2,
-      city: "Washington, D.C.",
-      icon: "/washinton.png",
-      address1: "4250 North Fairfax Drive, Suite 600",
-      address2: "Arlington, VA 22203",
     },
     {
       id: 3,
@@ -341,8 +341,8 @@ const ContactPage = () => {
 
       {/* Office Locations */}
       <div className="bg-[#f1f1f1] py-10 sm:py-16">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
-          {offices.map((office) => (
+        <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center mb-[14px]">
+          {offices.map((office,index) => (
             <div
               key={office.id}
               className="flex flex-col items-center justify-between h-40 space-y-2"
@@ -351,10 +351,20 @@ const ContactPage = () => {
               <h3 className="text-[24px] text-black font-light">
                 {office.city}
               </h3>
+              {office?.subText &&  <p className=" text-black leading-1 fw400 text-[15px] mb-4">
+                  {office?.subText }
+                </p>}
+                 {!office?.subText &&  <p className="opacity-0 font-[300] text-black/60 leading-1">
+                  Tett
+                </p>}
+                
+              
               <div className="flex flex-col">
-                <p className="text-[#63666A] text-base font-light">
+                <p className={`text-[#63666A] ${index === 0 && "max-w-[90%] mx-auto"}  text-base font-light`}>
                   {office.address1}
                 </p>
+                
+                
                 <p className="text-[#63666A] text-base font-light">
                   {office.address2}
                 </p>

@@ -2978,3 +2978,7 @@ body {
     height: 82%;
   }
 }
+
+.fw400 {
+  font-weight: 300;
+}
