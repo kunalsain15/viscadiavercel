@@ -21,7 +21,7 @@ const SectionTwo = () => {
                 alt=""
               />
               <p className="text-center text-[24px] text-black font-light mt-5">
-                Life Sciences Market Research
+                Market Research
               </p>
             </div>
             <br />
@@ -40,7 +40,7 @@ const SectionTwo = () => {
                 alt=""
               />
               <p className="text-center text-[24px] text-black font-light mt-5">
-                Forecasting Models & Platforms
+                Models & Platforms
               </p>
             </div>
             <br />
@@ -59,7 +59,7 @@ const SectionTwo = () => {
                 alt=""
               />
               <p className="text-center text-[24px] text-black font-light  mt-5">
-                Strategic Lifecycle Support
+               Cycle Support
               </p>
             </div>
             <br />
