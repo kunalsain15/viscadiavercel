@@ -1,1 +1,27 @@
 @import "tailwindcss";
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+.elementor-hidden {
+    display: none;
+}
+.dropdown-menu {
+    display: none;
+    transition: all 0.3s ease;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+@media (max-width: 767px) {
+    .dropdown:hover .dropdown-menu {
+        display: none;
+    }
+
+    .dropdown.active .dropdown-menu {
+        display: block;
+    }
+}
