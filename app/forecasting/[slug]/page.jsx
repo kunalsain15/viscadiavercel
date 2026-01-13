@@ -502,7 +502,7 @@ function Forecasting({ params }) {
     <>
       <section className="bg-white  text-gray-900 py-12  min-h-screen">
         <div className="max-w-[1028px] mx-auto">
-          <div className="mb-16 xl:px-0 px-2">
+          <div className="mb-12 md:mb-16 xl:px-0 px-2">
             <Link href="/leadership" className="inline-block">
               <p className="text-base text-[#13D66] font-light hover:text-black cursor-pointer transition-colors">
                 &lt; Back

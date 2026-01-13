@@ -123,37 +123,32 @@ import Link from "next/link";
 const PeopleFirstSection = () => {
   return (
     <div>
-      {/* Hero Section */}
-      <div className="sm:h-[480px] h-[370px] w-full bg-black relative text-white">
-        <img
-          className="h-full w-full opacity-40"
-          src="/lifeAtViscadia/vis_hero_interior_JOIN.gif"
-          alt="Hero Banner"
-        />
-        <div className="h-full w-full  absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px]  banner1295lifeatviscadia  md:max-w-[80%] flex justify-end  lg:h-[66%]  2xl:h-[70%] flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[32px] font-extralight leading-14  ">
+      <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
+        <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
+        <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
+        <div className="h-full w-full absolute top-[-50] md:top-[0] px-6 md:right-53 z-10 flex justify-center items-center flex-col">
+          <div className="leading-snug md:leading-tight">
+            <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
               Life at Viscadia
             </h2>
-            <h3 className="text-[32px] md:text-[40px] lg:text-[50px]  font-light  sm:leading-12 ">
+            <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
               Working together towards shared success
             </h3>
           </div>
         </div>
       </div>
 
-      {/* Section 1 */}
-      <div className="grid philosphy md:grid-cols-2 grid-cols-1 gap-8 sm:gap-14 items-center py-11 sm:py-14 md:max-w-[1100px] 2xl:max-w-[1420px] mx-auto px-4">
+      <div className="grid md:grid-cols-2 grid-cols-1 gap-8 sm:gap-14 items-center py-11 sm:py-14 md:max-w-6xl mx-auto md:px-0 px-4">
         <img
-          src="/lifeAtViscadia/people-img2.webp"
+          src="/homeAssets/people-img2.png"
           alt="People First"
           className="w-full "
         />
         <div>
-          <h2 className="text-[23px] md:text-[38px] font-light text-black mb-4">
+          <h2 className="text-[23px] md:text-[24px] font-light text-black mb-4">
             Our People First Philosophy
           </h2>
-          <p className="text-[18px] md:text-[24px] text-black font-light leading-7.5">
+          <p className="text-[18px] md:text-[20px] text-black font-light leading-7.5">
             Viscadia embraces a People First philosophy for all its processes
             and policies. This entails three core principles: empathy, genuine
             care, and shared success. We believe that a positive employee
@@ -163,20 +158,20 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 2 - Reverse Layout */}
-      <div className="bg-[#E7E7E7] py-10 sm:py-14">
-        <div className="grid md:grid-cols-2 philosphy grid-cols-1 gap-8 sm:gap-14 items-center md:max-w-[1100px] 2xl:max-w-[1420px] mx-auto px-4">
+      <div className="bg-[#EEEEEE] py-10 sm:py-14">
+        <div className="grid md:grid-cols-2 grid-cols-1 gap-8 sm:gap-14 items-center md:max-w-6xl mx-auto md:px-0 px-4">
           <div className="order-2 md:order-1">
-            <h2 className="text-[28px] md:text-[38px] font-light text-black mb-4">
+            <h2 className="text-[28px] md:text-[24px] font-light text-black mb-4">
               Serving our Communities
             </h2>
-            <p className="text-[18px] md:text-[24px] text-black font-light leading-7.5">
+            <p className="text-[18px] md:text-[20px] text-black font-light leading-7.5">
               We understand the power of having a strong vision for a brighter
               future. We invest our time, energy, and resources in supporting
               the right causes and making our world a better place.
             </p>
           </div>
           <img
-            src="/community-img1.webp"
+            src="/homeAssets/community-img1.png"
             alt="Serving Communities"
             className="order-1 md:order-2 w-full "
           />
@@ -184,17 +179,17 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 3 */}
-      <div className="grid md:grid-cols-2 philosphy grid-cols-1 gap-7 sm:gap-14 items-center py-10 sm:py-14 md:max-w-[1100px] 2xl:max-w-[1420px] mx-auto px-4">
+      <div className="grid md:grid-cols-2 grid-cols-1 gap-7 sm:gap-14 items-center py-10 sm:py-14 md:max-w-6xl mx-auto md:px-0 px-4">
         <img
-          src="/lifeAtViscadia/team-img.webp"
+          src="/homeAssets//team-img.png"
           alt="Team Building"
           className="w-full "
         />
         <div>
-          <h2 className="text-[28px] md:text-[38px] font-light text-black mb-4">
+          <h2 className="text-[28px] md:text-[24px] font-light text-black mb-4">
             Team Building & Events
           </h2>
-          <p className="text-[18px] md:text-[24px] text-black font-light leading-7.5">
+          <p className="text-[18px] md:text-[20px] text-black font-light leading-7.5">
             Quality of life is incredibly important — especially when you work
             in a highly competitive growth industry. We are dedicated to
             promoting positive and supportive work environments and fostering a
@@ -205,7 +200,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Learn More Section */}
-      <div className="bg-[#E7E7E7] py-10 sm:py-14">
+      <div className="bg-[#EEEEEE] py-10 sm:py-14">
         <div className="grid grid-cols-1  md:grid-cols-2 gap-8 max-w-5xl 2xl:max-w-[1390px] mx-auto text-center">
           <div className="flex flex-col items-center">
             <img
@@ -213,11 +208,11 @@ const PeopleFirstSection = () => {
               alt="Core Values"
               className="mb-4 w-16"
             />
-            <h2 className="text-[24px] font-light mb-4">
+            <h2 className="text-[20px] font-light mb-4">
               Learn more about our core values
             </h2>
             <Link href="/core-values">
-              <button className="font-light cursor-pointer hover:bg-[#a71d18] tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
+              <button className="mainBg text-white/80 mt-3 md:mt-0 bg-[#bd302b] cursor-pointer font-normal text-[16px] md:text-[14px] py-2 w-[130px] h-[48px] md:h-[40px] flex justify-center items-center">
                 Learn More
               </button>
             </Link>
@@ -229,11 +224,11 @@ const PeopleFirstSection = () => {
               alt="Volunteers"
               className="mb-4 w-16"
             />
-            <h2 className="text-[24px] font-light mb-4">
+            <h2 className="text-[20px] font-light mb-4">
               Learn more about Viscadia Volunteers
             </h2>
             <Link href="/viscadia-volunteers">
-              <button className="font-light cursor-pointer hover:bg-[#a71d18] tracking-wider text-white rounded-none px-6 py-3 bg-[#BD302B]">
+              <button className="mainBg text-white/80 mt-3 md:mt-0 bg-[#bd302b] cursor-pointer font-normal text-[16px] md:text-[14px] py-2 w-[130px] h-[48px] md:h-[40px] flex justify-center items-center">
                 Learn More
               </button>
             </Link>
@@ -242,12 +237,12 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Bottom Section */}
-      <div className="text-center sm:mt-14 sm:mb-14 mt-10 mb-10">
-        <h2 className="text-[38px] font-light text-black mb-4">
-          Do you fit in?
+      <div className="text-center sm:mt-10 sm:mb-14 mt-10 mb-10">
+        <h2 className="text-2xl sm:text-[32px] font-light text-black mb-2">
+          Add to our growing culture
         </h2>
-        <Link href="/careers">
-          <button className="font-light hover:bg-[#a71d18] cursor-pointer tracking-wide text-white rounded-none px-6 py-3 bg-[#BD302B]">
+        <Link href="/careers" className="flex justify-center">
+          <button className="mainBg text-white/80 mt-3 md:mt-0 bg-[#bd302b] cursor-pointer font-normal text-[16px] md:text-[14px] py-2 w-[130px] h-[48px] md:h-[40px] flex justify-center items-center">
             Apply Now
           </button>
         </Link>

@@ -270,7 +270,6 @@ const page = () => {
                   )}
                 </div>
               </div>
-
               {event.speaker.headersix && (
                 <p className="text-left mt-4  text-[#63666A] font-light">
                   {event.speaker.headersix}

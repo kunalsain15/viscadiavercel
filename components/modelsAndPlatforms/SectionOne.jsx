@@ -4,25 +4,21 @@ import React from "react";
 const SectionOne = () => {
   return (
     <div>
-      <div>
-        <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white bannerHeight1293">
-          <img
-            className="h-full w-full opacity-40"
-            src="/market-researchbg.png"
-          />
-          {/* overlay text */}
-          <div className="h-full w-full absolute top-0 left-0 z-10">
-            <div className="  sm:px-0 px-2 banner1295therapeutic md:max-w-[80%] flex justify-end lg:h-[68%] xl:h-[70%]  2xl:h-[75%] flex-col mx-auto">
-              <h2 className="text-[24px] font-light md:text-[30px]  leading-14 ">
-                Forecasting Solutions
-              </h2>
-              <h3 className="text-[30px] md:text-[39px]  xl:text-[50px] sm:mt-3 lg:max-w-[55%] 2xl:max-w-[66%] sm:leading-12  font-light">
-                Well designed and built custom models and platforms
-              </h3>
-            </div>
+      <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
+        <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
+        <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
+        <div className="h-full w-full absolute top-[-50] md:top-[0] px-6 md:right-79 z-10 flex justify-center items-center flex-col">
+          <div className="leading-snug md:leading-tight">
+            <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
+              Forecasting Solutions
+            </h2>
+            <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
+              Well designed and built <br></br>custom models and platforms
+            </h3>
           </div>
         </div>
       </div>
+
       <div className="bg-white sm:h-[40px] flex sm:py-0 sm:mt-0 sm:mb-0 mt-3 mb-3 flex-wrap justify-center items-center gap-3">
         <Link href={"market-research"} className="text-sm mainColor font-light">
           Market Research

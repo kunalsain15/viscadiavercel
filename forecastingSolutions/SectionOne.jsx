@@ -25,26 +25,23 @@ const SectionOne = () => {
 
   return (
     <div>
-      <div className="sm:h-[470px] 2xl:h-[480px] h-[400px] w-full bg-black relative text-white bannerHeight1293">
-        <img
-          className="h-full w-full opacity-40"
-          src="/forecastingSolutions/vis_hero_interior_EXPERTISE.gif"
-        />
-        {/* overlay text */}
-        <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className="2xl:max-w-[1400px]   banner1293forecasting max-w-[90%] md:max-w-[81%]  flex justify-end  lg:h-[75%]  flex-col mx-auto">
-            <h2 className="text-[24px] md:text-[32px] font-light leading-14 ">
+      <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
+        <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
+        <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
+        <div className="h-full w-full absolute top-[-50] md:top-[0] px-6 md:right-91 z-10 flex justify-center items-center flex-col">
+          <div className="leading-snug md:leading-tight">
+            <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
               Forecasting Solutions
             </h2>
-            <h3 className="text-[32px] md:text-[40px] lg:text-[50px] lg:max-w-[55%] 2xl:max-w-[60%] leading-10 sm:leading-14 font-light">
-              Accurate forecasting for critical business needs
+            <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
+              Accurate forecasting for <br></br>critical business needs{" "}
             </h3>
           </div>
         </div>
       </div>
 
       <div className="bg-[#F1F1F1]">
-        <div className="lg:min-h-[395px] px-2 xl:px-1 h-full xl:py-0 sm:py-6 py-7 md:max-w-[85%] mx-auto 2xl:max-w-[1200px] flex flex-col justify-center items-center">
+        <div className="lg:min-h-[395px] px-2 xl:px-1 h-full xl:py-0 sm:py-6 py-7 md:max-w-6xl mx-auto flex flex-col justify-center items-center">
           <h3 className="lg:text-[38px] text-[20px] text-[#BD2F2C] font-light sm:px-0 px-3 mainColor  lg:leading-[39px] text-center">
             Decades of pharmaceutical and biotechnology experience have taught
             us that forecasting models expose risks and opportunities.
@@ -58,7 +55,7 @@ const SectionOne = () => {
         </div>
       </div>
       <div className=" mt-7 sm:mt-6 lg:mt-20 lg:mb-20">
-        <h3 className="text-xl sm:text-[24px]  lg:text-[38px] text-black font-light text-center">
+        <h3 className="text-xl sm:text-[24px] lg:text-[38px] text-black font-light text-center">
           Forecasting specialists for the life sciences industry
         </h3>
         <p className="text-[14px] sm:text-[16px]  sm:px-0 px-2 text-[#474748] font-light text-center mt-3 sm:mt-1">
@@ -66,7 +63,7 @@ const SectionOne = () => {
           areas of need:
         </p>
 
-        <div className="min-h-[400px] sm:min-h-[380px] flex items-center sm:mb-0 mb-5 py-3 lg:py-0 2xl:max-w-[1440px] md:max-w-[85%] mx-auto">
+        <div className="min-h-[400px] sm:min-h-[380px] flex items-center sm:mb-0 mb-5 py-3 lg:py-0 md:max-w-6xl mx-auto">
           <div className="grid w-full lg:space-y-0 space-y-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4 mx-auto">
             {forecastingData.map((item, index) => (
               <div

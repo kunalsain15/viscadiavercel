@@ -67,14 +67,16 @@ const CaseStudy = () => {
               </div>
             </div> */}
 
-            <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white bannerHeight1293">
-              <img className="h-full w-full " src={caseStudyData?.banner_img} />
+            <div
+              className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65px] text-white
+             bg-[url('/corevalue_homebanner.png')] bg-cover bg-center bg-no-repeat">
               <div className="h-full w-full absolute top-0 left-0 z-10">
-                <div className="banner1296internalcasestudy  sm:px-0 px-2  md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
-                  <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
+                <div className="banner1296internalcasestudy sm:px-0 px-2 md:max-w-[81%] flex justify-end lg:h-[70%] flex-col mx-auto">
+                  <h2 className="text-[24px] md:text-[30px] font-light leading-14">
                     Case Studies
                   </h2>
-                  <h3 className="text-[32px] md:text-[40px] lg:text-[50px] lg:max-w-[95%]  leading-10 sm:leading-14 font-[300]">
+
+                  <h3 className="text-[32px] md:text-[40px] lg:text-[50px] lg:max-w-[95%] leading-10 sm:leading-14 font-[300]">
                     {caseStudyData?.main_subtitle
                       ?.toLowerCase()
                       ?.replace(/\b\w/g, (char) => char.toUpperCase())}
@@ -82,6 +84,23 @@ const CaseStudy = () => {
                 </div>
               </div>
             </div>
+
+
+
+            {/* <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
+              <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
+              <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
+              <div className="h-full w-full absolute top-[-50] md:top-[0] px-6 md:right-110 z-10 flex justify-center md:items-center items-start flex-col">
+                <div className="leading-snug md:leading-tight">
+                  <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
+                    Social Impact
+                  </h2>
+                  <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
+                    charity: water
+                  </h3>
+                </div>
+              </div>
+            </div> */}
 
             {/* Section 2 */}
             <div className="2xl:max-w-[1404px] max-w-[90%] sm:max-w-[90%] mx-auto flex justify-center">

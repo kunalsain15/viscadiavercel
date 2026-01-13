@@ -4,16 +4,16 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <>
-      <div className=" md:max-w-[83%] mx-auto analyticalabout md:flex my-7 sm:my-18 ">
-        <div className="aboutanxityone  min-h-[100px] md:min-h-0 px-5 sm:px-0">
-          <h3 className="text-[#BD302B] sm:leading-8 analytical text-xl lg:text-[30px] font-light ">
+      <div className="md:max-w-6xl md:px-0 px-6 pt-10 md:pt-0 mx-auto md:flex my-7 sm:my-18">
+        <div className="aboutanxityone min-h-[100px] md:min-h-0 sm:px-0">
+          <h3 className="text-[#BD302B] sm:leading-8 md:mt-15 analytical text-xl lg:text-[30px] font-light ">
             We help reduce the analytical burden and anxiety of developing,
             presenting and explaining forecasts to cross-disciplinary groups of
             key stakeholders.
           </h3>
         </div>
-        <div className="aboutanxitytwo sm:mt-0 mt-5  px-6 sm:px-0">
-          <p className="text-[16px] text-[#4E4E4E] font-light">
+        <div className="aboutanxitytwo sm:mt-0 mt-5 sm:px-0">
+          <p className="text-[16px] text-[#4E4E4E] font-light md:mt-15">
             We work collaboratively with your teams to identify and incorporate
             the most important drivers in your forecast. Once your custom model
             is designed and built, we provide ongoing technical, analytical, and

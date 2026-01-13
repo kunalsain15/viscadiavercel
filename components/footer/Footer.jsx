@@ -17,10 +17,8 @@ const Footer = () => {
 
     try {
       await axios.post("https://api.viscadia.com/api/v1/subscribe", { email });
-
       toast.success("You are subscribed");
-
-      setEmail(""); // Clear
+      setEmail("");
     } catch (error) {
       console.log(error);
       toast.error("Something went wrong");
@@ -28,12 +26,12 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-[#63666A] h-full  text-white">
+    <footer className="bg-[#63666A] h-full text-white">
       <Toaster position="top-center" />
-      <div className="max-w-7xl mx-auto 2xl:max-w-[1550px] px-4 sm:px-6 lg:px-13 py-7 lg:w-[90%]">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div className="max-w-6xl mx-auto px-6 sm:px-6 lg:px-13 py-6 md:py-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8">
           <div className="flex flex-col items-center md:items-start">
-            <h2 className="text-[18px]  pt-2 font-light mb-5 sm:mb-5 font-arial">
+            <h2 className="text-[16px] md:text-[18px] pt-2 font-light mb-5 sm:mb-4 md:text-white/80 text-white/70">
               Driving decisions one forecast at a time™.
             </h2>
             <div className="flex sm:space-x-4">
@@ -58,84 +56,52 @@ const Footer = () => {
               </a>
             </div>
 
-            {/* <div className="mb-5 text-center md:text-left">
+            <div className="mb-5 text-center md:text-left w-[90%]">
               <form
                 onSubmit={handleSubmit}
-                className="flex items-center  border border-white mt-5 shadow-md bg-white overflow-hidden"
+                className="flex items-center gap-3 mt-5"
               >
                 <input
                   type="email"
                   value={email}
-                  placeholder="Enter your Email"
-                  className="flex-1 px-6 tracking-wide py-[10px] text-[15px] font-medium text-gray-700 outline-none "
-                  onChange={(e) => setEmail(e.target.value)}
-                />
+                  placeholder="Enter your email address"
+                  className="
+    md:px-5 px-3 py-[6.8px] w-[250px]
+    bg-white
+    text-[15px] text-gray-700
+    border border-gray-300
+    shadow-sm outline-none
+    font-roboto
+    placeholder:text-[#4E4E4E]
+    placeholder:text-[12px]
+    placeholder:font-light
+    placeholder:font-roboto
+  "
+                  onChange={(e) => setEmail(e.target.value)}/>
 
                 <button
                   type="submit"
-                  className="text-white  text-[16px] font-light px-6 bg-[#BD302B] hover:bg-[#a70d08] py-[10px] transition-all "
-                >
-                  Subscribe
-                </button>
-              </form>
-            </div> */}
-            <div className="mb-5 text-center md:text-left">
-              <form
-                onSubmit={handleSubmit}
-                className="flex items-center gap-2 mt-5"
-              >
-                <input
-                  type="email"
-                  value={email}
-                  placeholder="Enter your email"
-                  className="px-5 py-[10px] w-[190px] bg-white text-[15px] text-gray-700 border border-gray-300 shadow-sm outline-none"
-                  onChange={(e) => setEmail(e.target.value)}
-                />
-
-                <button
-                  type="submit"
-                  className="px-6 py-[10px] border-white border bg-[#BD302B] text-white text-[16px] hover:bg-[#a70d08] shadow-sm"
-                >
+                  className="px-6 cursor-pointer py-[9px] border-white/40 border font-light bg-[#BD302B] text-white/80 text-[12px] hover:bg-[#a70d08]">
                   Subscribe
                 </button>
               </form>
             </div>
 
-            <p className="text-[18px] text-white font-arial font-light">
+            <p className="text-[16px] md:text-[18px] md:text-white/80 text-white/70 font-light pt-1">
               United States | Switzerland | India
             </p>
-
-            {/* <form
-              onSubmit={handleSubmit}
-              className="flex items-center rounded-full mt-5 shadow-md bg-white overflow-hidden"
-            >
-              <input
-                type="email"
-                value={email}
-                placeholder="Enter your Email"
-                className="flex-1 px-6 py-[9px] text-[15px] font-medium text-gray-700 outline-none rounded-l-full"
-                onChange={(e) => setEmail(e.target.value)}
-              />
-
-              <button
-                type="submit"
-                className="text-white text-[17px] font-light px-6 bg-[#BD302B] hover:bg-[#a70d08] py-[9px] transition-all rounded-r-full"
-              >
-                Subscribe
-              </button>
-            </form> */}
           </div>
 
-          <div className="flex sm:space-y-0 pt-2 space-y-6 justify-center gap-9 sm:gap-27">
-            <div className="flex flex-col sm:items-center md:items-start">
-              <h2 className="text-2xl md:text-[21px] text-left text-white font-normal mb-4 font-arial">
+          <div className="flex sm:space-y-0 pt-0 md:pt-2 space-y-6 justify-center gap-17 sm:gap-27">
+            <div className="flex flex-col items-start">
+              <h2 className="text-[20px] md:text-[22px] text-left text-white font-normal mb-2.5 md:mb-4">
                 Useful Links
               </h2>
-              <ul className="space-y-4 text-left md:text-left">
+              <ul className="space-y-1.5 md:space-y-3 text-left md:text-left">
                 <li>
                   <Link
                     href="/case-studies/"
-                    className="text-white text-[18px] font-light"
+                    className="text-white/70 md:text-white/80 text-[16px] md:text-[18px] font-light"
                   >
                     Case Studies
                   </Link>
@@ -143,7 +109,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/expertise/"
-                    className="text-white text-[18px] font-light"
+                    className="text-white/70 md:text-white/80 text-[16px] md:text-[18px] font-light"
                   >
                     Our Expertise
                   </Link>
@@ -151,7 +117,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/view"
-                    className="text-white text-[18px] font-light"
+                    className="text-white/70 md:text-white/80 text-[16px] md:text-[18px] font-light"
                   >
                     Events
                   </Link>
@@ -159,22 +125,22 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/contact-us"
-                    className="text-white text-[18px] font-light"
+                    className="text-white/70 md:text-white/80 text-[16px] md:text-[18px] font-light"
                   >
                     Contact Us
                   </Link>
                 </li>
               </ul>
             </div>
-            <div className="flex flex-col items-center md:items-start ">
-              <h2 className="text-2xl text-left md:text-[21px] text-white font-normal mb-4 font-arial">
+            <div className="flex flex-col items-start">
+              <h2 className="text-[20px] text-left md:text-[22px] text-white font-normal mb-2.5 md:mb-4">
                 Company
               </h2>
-              <ul className="space-y-4 text-left md:text-left">
+              <ul className="space-y-1.5 md:space-y-3 text-left md:text-left">
                 <li>
                   <Link
                     href="/about-us/"
-                    className="text-white text-[18px] font-light"
+                    className="text-white/70 md:text-white/80 text-[16px] md:text-[18px] font-light"
                   >
                     About Us
                   </Link>
@@ -182,7 +148,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/leadership/"
-                    className="text-white text-[18px] font-light"
+                    className="text-white/70 md:text-white/80 text-[16px] md:text-[18px] font-light"
                   >
                     Leadership
                   </Link>
@@ -190,7 +156,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/life-at-viscadia"
-                    className="text-white text-[18px] font-light"
+                    className="text-white/70 md:text-white/80 text-[16px] md:text-[18px] font-light"
                   >
                     Life at Viscadia
                   </Link>
@@ -198,7 +164,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/careers/"
-                    className="text-white text-[18px] font-light"
+                    className="text-white/70 md:text-white/80 text-[16px] md:text-[18px] font-light"
                   >
                     Careers
                   </Link>
@@ -208,19 +174,19 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="mt-10 text-center">
-          <p className="text-[12px] text-white font-arial font-light leading-relaxed">
+        <div className="mt-5 md:mt-20 text-center">
+          <p className="text-[12px] md:text-white/70 text-white/60 font-light leading-relaxed">
             © 2025 Viscadia Inc. All Rights Reserved.
-            <br className="block sm:hidden" /> {/* Line break only on mobile */}
+            <br className="block sm:hidden" />
             <a
               href="/privacy-policy"
-              className="text-white underline text-[13px] font-light ml-1"
+              className="text-[12px] md:text-white/70 text-white/60 underline font-light ml-1"
             >
               Privacy Policy
             </a>{" "}
             <a
               href="/terms-of-use"
-              className="text-white underline text-[12px] font-light ml-1"
+              className="text-[12px] md:text-white/70 text-white/60 underline font-light ml-1"
             >
               Terms of Use
             </a>

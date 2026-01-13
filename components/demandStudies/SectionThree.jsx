@@ -29,7 +29,7 @@ const SectionThree = () => {
 
   return (
     <div className="bg-white pb-7 sm:pb-25">
-      <div className="2xl:max-w-[1300px] md:max-w-[85%] mx-auto px-6">
+      <div className="md:max-w-6xl mx-auto px-6 md:px-0">
         <h2 className="text-center text-[38px] mt-5 sm:mt-8 leading-[45px] font-light mb-13">
           Why Viscadia?
         </h2>

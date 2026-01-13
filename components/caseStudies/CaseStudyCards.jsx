@@ -86,7 +86,7 @@ const CaseStudyCards = () => {
 
       <div
         id="case-study"
-        className="md:max-w-[80%] banner1295therapeutic sm:px-0 px-4 mx-auto min-h-[500px] py-11 sm:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
+        className="md:max-w-6xl sm:px-0 px-4 mx-auto min-h-[500px] py-11 sm:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
       >
         {caseStudyCardsData?.map((el, index) => (
           <div key={index} className="min-h-[600px] bg-white flex flex-col">
@@ -131,7 +131,7 @@ const CaseStudyCards = () => {
       <div className="bg-[#EEEEEE]">
         <div
           id="white-paper"
-          className="md:max-w-[81%] lg:max-w-[91%] 2xl:max-w-[1220px] sm:px-0 px-3 mx-auto min-h-[500px] py-11 sm:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
+          className="md:max-w-6xl 2xl:max-w-[1220px] sm:px-0 px-3 mx-auto min-h-[500px] py-11 sm:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-25"
         >
           {whitePapersData?.map((el, index) => (
             <div key={index} className=" min-h-[600px]  flex flex-col">
@@ -146,16 +146,16 @@ const CaseStudyCards = () => {
                   }}
                   src={el?.img}
                   alt={el?.title}
-                  className="sm:w-[80%] cursor-pointer h-full  hover:scale-[1.08] transition-transform duration-300 ease-in-out"
+                  className="sm:w-[100%] cursor-pointer h-full  hover:scale-[1.08] transition-transform duration-300 ease-in-out"
                 />
               </div>
 
               <div className="flex sm:px-0 px-3 flex-col justify-between py-5">
-                <div className="flex-1 flex flex-col justify-between min-h-[150px]">
-                  <h2 className="text-xl sm:text-[28px] leading-[33px] font-light text-black">
+                <div className="flex-1 flex flex-col justify-between min-h-[120px]">
+                  <h2 className="text-xl sm:text-[22px] leading-[33px] font-light text-black">
                     {el?.heading}
                   </h2>
-                  <p className="text-base sm:text-[19px] text-gray-600 font-light mt-3">
+                  <p className="text-base sm:text-[16px] text-[#4E4E4E] font-light mt-0 md:mt-3">
                     {el?.sub_heading}
                   </p>
                 </div>
@@ -167,7 +167,7 @@ const CaseStudyCards = () => {
                     setisDownloadFomrOpen(true);
                     setPdfLink(el?.pdf);
                   }}
-                  className="sm:mt-8 cursor-pointer mainBg text-white text-[16px] font-light px-6 py-[10px] w-fit"
+                  className="sm:mt-3 cursor-pointer mainBg text-white text-[16px] font-light px-6 py-[10px] w-fit"
                 >
                   VIEW WHITE PAPER
                 </div>

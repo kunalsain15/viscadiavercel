@@ -40,8 +40,10 @@ const page = () => {
       <SectionOne />
       <SectionTwo />
       <SectionThree />
-      <SectionFour />
-      <SectionFive />
+      <div className="flex flex-col-reverse md:flex-col">
+        <SectionFive />
+        <SectionFour />
+      </div>
       <SectionSix />
     </div>
   );

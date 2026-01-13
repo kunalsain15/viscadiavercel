@@ -3,32 +3,23 @@ import React from "react";
 const SectionOne = () => {
   return (
     <div>
-      <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white bannerHeight1293">
-        <img
-          className="h-full w-full opacity-40"
-          src="./aboutAssets/vis_hero_interior_ABOUT.gif"
-        />
-        {/* overlay text  */}
-        <div className="h-full w-full absolute top-0 left-0 z-10">
-          <div className=" philosphy  banner1293social md:max-w-[80%] 2xl:mt-9 flex justify-end  lg:h-[68%] flex-col mx-auto">
-            <h2 className="text-[24px] text-white font-extralight md:text-[32px]  leading-14 ">
+      <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
+        <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
+        <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
+        <div className="h-full w-full absolute top-[-50] md:top-[0] px-6 md:right-48 z-10 flex justify-center items-center flex-col">
+          <div className="leading-snug md:leading-tight">
+            <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
               Social Impact
             </h2>
-            <h3 className="text-[32px] md:text-[40px] xl:text-[50px] 2xl:max-w-[900px] font-light  leading-10 sm:leading-14 ">
+            <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
               Making an impact in vulnerable communities
             </h3>
           </div>
         </div>
       </div>
-
-      <div className=" space-y-1 sm:px-0 px-4 py-6 sm:py-18 bg-[#EEEEEE] text-center mx-auto">
-        <h3 className="text-[18px] sm:text-[30px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
-          Forecasting is complex, but sometimes the answer is clear right from
-          the start:
-        </h3>
-        <h3 className="text-xl sm:text-[38px] text-[#BE302C] font-light  mainColor  text-center">
-          Our communities need our support.
-        </h3>
+      <div className="bg-[#F8F8F8] py-6 md:py-10 px-6 md:px-0">
+        <p className="text-center text-[#BE302C] text-[18px] md:text-[20px] font-light">Forecasting is complex, but sometimes the answer is clear right from the start:</p>
+        <h3 className="text-[20px] md:text-[26px] font-normal text-[#BE302C] text-center">Our communities need our support.</h3>
       </div>
     </div>
   );

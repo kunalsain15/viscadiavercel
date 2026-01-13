@@ -4,7 +4,7 @@ const SectionTwo = () => {
   return (
     <div>
       <div className="bg-[#F0F6FB]  sm:py-0 py-3">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-full py-6  researchquestion  sm:py-8 lg:py-12 xl:px-0 px-3 md:max-w-[81%] mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-full py-6 sm:py-8 lg:py-12 md:px-0 px-3 md:max-w-6xl mx-auto">
           <div className="w-full flex flex-col justify-center">
             <h2 className="text-[18px] sm:text-[36px] font-light sm:leading-[35px]">
               Your Trusted Partner Every Step of the Way
@@ -27,7 +27,7 @@ const SectionTwo = () => {
           </div>
         </div>
       </div>
-      <div className="md:max-w-[80%] sm:px-0 px-3 researchquestion md:min-h-[100px] mx-auto py-7 sm:py-12">
+      <div className="md:max-w-6xl sm:px-0 px-3 md:min-h-[100px] mx-auto py-7 sm:py-12">
         <p className="text-base sm:text-xl lg:text-[24px] font-light">
           At Viscadia, our team of specialists goes above and beyond to help you
           create and fulfill a seamless forecasting process that aligns with

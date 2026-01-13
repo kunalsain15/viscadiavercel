@@ -246,15 +246,15 @@ const ContactPage = () => {
                   </div>
 
                   <div className="col-span-2 relative w-max">
-                    {/* <ReCAPTCHA
+                    <ReCAPTCHA
                       sitekey="6LdPQM4rAAAAAEUTL_n_6rLyV_OiDkZolZh5FaXn"
                       onChange={() => setVerified(true)}
-                    /> */}
+                    />
 
-                    <ReCAPTCHA
+                    {/* <ReCAPTCHA
                       sitekey="6LfhcugrAAAAAHFf6n_fF4hWJELvYjkT2NcCodo5"
                       onChange={(val) => setVerified(val)}
-                    />
+                    /> */}
                     {fieldErrors.captcha && (
                       <span className=" text-[#444444] font-medium pt-1 text-[12px] pointer-events-none">
                         {fieldErrors.captcha}

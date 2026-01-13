@@ -3,56 +3,49 @@ import React from "react";
 
 const SectionSix = () => {
   return (
-    <div className="bg-[#EEEEEE] sm:mt-0 mt-9 py-10 sm:py-10">
-      <div className="md:max-w-[74%] 2xl:max-w-[1360px] mx-auto px-6">
-        <h2 className="text-center text-2xl md:text-[38px] font-light lg:mb-6 mb-6 sm:mb-0">
+    <div className="bg-[#EEEEEE] md:bg-[#FAFAFA] sm:mt-0 mt-9 md:mt-0 py-2 md:py-10 sm:py-10">
+      <div className="mx-auto px-6 md:max-w-full 2xl:max-w-[1360px]">
+        <h2 className="text-center text-[24px] md:text-[34px] font-light mt-3 md:mt-0 lg:mb-6 mb-6 sm:mb-0">
           Awards & Accolades
         </h2>
 
-        {/* Text under */}
-        <div className="sm:flex flex-wrap sm:mt-12 mb-5 max-w-[1450px] justify-center mx-auto items-start gap-5 sm:gap-5 2xl:gap-3  text-center">
-          {/* 1st box */}
+        <div className="sm:flex flex-wrap sm:mt-8 mb-5 max-w-7xl justify-center mx-auto items-start gap-5 sm:gap-3 2xl:gap-3  text-center">
           <div className="flex flex-col items-center justify-between sm:w-[30%] h-full text-center">
-            <div className="flex justify-center h-[210px] items-center">
-              <img
-                src="./homeAssets/Inc-PP-1-681x385.png"
-                alt=""
-                className="w-full h-[170px] 2xl:h-[200px] object-contain"
+            <div className="justify-center flex w-full">
+              <img src="./homeAssets/Inc-PP-1-681x385.png" alt="" className="w-full md:w-[90%] md:h-[210px] 2xl:h-[200px]"
               />
             </div>
-            <p className="text-[16px] 2xl:mt-6 sm:mb-0 mb-5 leading-6 text-black font-light mt-6 sm:mt-0 min-h-[100px]">
+            <p className="font-normal text-[16px] 2xl:mt-6 md:text-[18px] sm:mb-0 md:mb-5 mb-0 leading-5.5 text-[#4E4E4E] md:font-light mt-5 sm:mt-5 min-h-auto md:min-h-[100px] md:w-[90%]">
               For our endeavors to promote confidence and growth in the life
               sciences industry, Viscadia was honored with the Inc. Business
               Media Power Partner Award
             </p>
           </div>
 
-          {/* 2nd box */}
-          <div className="flex flex-col items-center justify-between sm:w-[30%] h-full text-center">
-            <div className="flex justify-center h-[210px] items-center">
+          <div className="flex flex-col items-center justify-between sm:w-[30%] mt-6 md:mt-0 h-full text-center">
+            <div className="justify-center flex w-full">
               <img
                 src="./homeAssets/Group-849.webp"
                 alt=""
-                className="w-full h-[170px] 2xl:h-[200px] object-contain"
+                className="w-full md:w-[90%] md:h-[210px] 2xl:h-[200px]"
               />
             </div>
-            <p className="text-[16px] 2xl:mt-6 leading-6  text-black font-light sm:mt-0 mt-6 min-h-[100px]">
+            <p className="font-normal text-[16px] 2xl:mt-6 md:text-[18px] sm:mb-0 md:mb-5 mb-0 leading-5.5 text-[#4E4E4E] md:font-light mt-5 sm:mt-5 min-h-auto md:min-h-[100px] md:w-[90%]">
               In both 2022 and 2023, Viscadia earned Inc.'s Best in Business
               Award for our innovative, value-driven life sciences industry
               forecasting
             </p>
           </div>
 
-          {/* 3rd box */}
-          <div className="flex flex-col items-center justify-between sm:w-[30%] h-full text-center">
-            <div className="flex justify-center h-[210px] items-center">
+          <div className="flex flex-col items-center justify-between sm:w-[30%] mt-6 md:mt-0 h-full text-center">
+            <div className="justify-center flex w-full">
               <img
                 src="./homeAssets/GPTW-All-Badges-681x385.png"
                 alt=""
-                className="w-full h-[170px] 2xl:h-[200px] object-contain"
+                className="w-full md:w-[90%] md:h-[210px] 2xl:h-[200px]"
               />
             </div>
-            <p className="text-[16px] 2xl:mt-6 leading-6  text-black font-light sm:mt-0 mt-6 min-h-[100px]">
+            <p className="font-normal text-[16px] 2xl:mt-6 md:text-[18px] sm:mb-0 md:mb-5 mb-0 leading-5.5 text-[#4E4E4E] md:font-light mt-5 sm:mt-5 min-h-auto md:min-h-[100px] md:w-[90%]">
               Viscadia is a Great Place to Work-Certified organization. GPTW®
               Certification is considered the gold standard in identifying and
               recognizing great workplace cultures

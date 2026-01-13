@@ -61,7 +61,7 @@
 //                 Who We Are
 //               </h2>
 //               <div className="space-y-4">
-//                 <p className="text-[#63666A] text-base font-light leading-relaxed">
+//                 <p className="text-[#4E4E4E] text-[20px] font-light leading-[28px]">
 //                   At Viscadia, we are passionate about delivering excellence at
 //                   whatever we do. We are resolute to work through challenges and
 //                   create opportunities to learn and grow. As visionary leaders,
@@ -205,41 +205,30 @@ const page = () => {
 
   return (
     <>
-      <div>
-        <div className="sm:h-[480px] h-[390px] w-full bg-black relative text-white">
-          <img
-            className="h-full bg-cover bg-center w-full opacity-40"
-            src="/lifeAtViscadia/vis_hero_interior_JOIN.gif"
-          />
-          <div className="h-full w-full absolute top-0 left-0 z-10">
-            <div className="2xl:max-w-[1400px]  banner1295demandcarrear  md:max-w-[80%] flex justify-end  lg:h-[69%]  2xl:h-[75%] flex-col mx-auto">
-              <h2 className="text-[24px] md:text-[32px] font-extralight leading-14  ">
-                Careers
-              </h2>
-              <h3 className="text-[29px] md:text-[40px] lg:text-[40px] font-light md:max-w-[99%] sm:leading-12 ">
-                At Viscadia, our people are our brand
-              </h3>
-            </div>
+      <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
+        <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
+        <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
+        <div className="h-full w-full absolute top-[-50] md:top-[0] px-6 md:right-62 z-10 flex justify-center items-center flex-col">
+          <div className="leading-snug md:leading-tight">
+            <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
+              Careers
+            </h2>
+            <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
+              At Viscadia, our people are our brands
+            </h3>
           </div>
         </div>
-
-        <div className="absolute  sm:block hidden top-22 right-16">
-          <img
-            src="/careers/GPTW-25-1.png"
-            alt="Great Place to Work Certified"
-            className="w-24 h-auto sm:w-32"
-          />
-        </div>
       </div>
-      <div className="bg-[#DfDfDf]">
-        <div className="md:max-w-[79%] 2xl:max-w-[1400px] w-full mx-auto px-4 sm:px-0">
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-14 items-center sm:py-8  mx-auto ">
-            <div className="space-y-6 md:pb-0 pb-7 order-2 lg:order-1">
-              <h2 className="text-2xl lg:text-[38px] text-black font-light leading-tight">
+
+      <div className="bg-[#EEEEEE] ">
+        <div className="md:max-w-6xl w-full mx-auto md:px-0 px-4">
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-14 items-center sm:py-8 mx-auto">
+            <div className="space-y-6 sm:mt-0 mt-6 md:pb-0 pb-7 order-2 lg:order-1">
+              <h2 className="text-2xl lg:text-[32px] text-black font-light leading-tight">
                 Who We Are
               </h2>
               <div className="space-y-4">
-                <p className="text-[#63666A]  text-base font-light leading-relaxed">
+                <p className="text-[#4E4E4E] text-[20px] font-light leading-[28px]">
                   At Viscadia, we are passionate about delivering excellence at
                   whatever we do.
                   <br />
@@ -250,37 +239,41 @@ const page = () => {
                 </p>
               </div>
             </div>
-            <div className="order-1 lg:order-2">
-              <Career
+            <div className="order-1 sm:mt-0 mt-6 lg:order-2">
+              <img src="/homeAssets/HRC09366222.png" />
+              {/* <Career
                 className="w-full h-full "
                 slides={[
                   { img: "/careers/HRC09366.webp" },
                   { img: "/careers/HRC09187.webp" },
                   { img: "/careers/HRC09366.webp" },
+                  { img: "/homeAssets/HRC09366222.png" },
                 ]}
-              />
+              /> */}
             </div>
           </div>
         </div>
         <div className="bg-white">
-          <div className="md:max-w-[83%] 2xl:max-w-[1400px] w-full mx-auto px-4 sm:px-0">
-            <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-25 2xl:gap-17 items-center sm:py-8  mx-auto ">
+          <div className="md:max-w-6xl w-full mx-auto md:px-0 px-4">
+            <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-25 2xl:gap-17 items-center sm:py-8 mx-auto">
               <div className="order-1 lg:order-1">
-                <Career
+                <img src="/homeAssets/HRC09011222bjhyv22.png" />
+                {/* <Career
                   className="w-full h-full "
                   slides={[
                     { img: "/careers/Sathish_1800x.webp" },
                     { img: "/careers/HRC09260.webp" },
                     { img: "/careers/HRC09011.webp" },
+                    { img: "/homeAssets/HRC09011222bjhyv22.png" },
                   ]}
-                />
+                /> */}
               </div>
-              <div className="space-y-6 md:pb-0 pb-7 order-2 lg:order-1">
-                <h2 className="text-2xl lg:text-[38px] text-black font-light leading-tight">
+              <div className="space-y-6 sm:mt-0 mt-6 md:pb-0 pb-7 order-2 lg:order-1">
+                <h2 className="text-2xl lg:text-[32px] text-black font-light leading-tight">
                   What Drives Us
                 </h2>
                 <div className="space-y-4">
-                  <p className="text-[#63666A] text-base font-light leading-relaxed">
+                  <p className="text-[#4E4E4E] text-[20px] font-light leading-[28px]">
                     At Viscadia, our effectiveness is driven by a clear vision,
                     results-oriented management, and highly self-driven
                     employees. We are committed to building long-lasting
@@ -294,12 +287,12 @@ const page = () => {
               </div>
             </div>
           </div>
-          <div className="bg-[#EEEEEE] pt-7 sm:pt-18 sm:pb-18 xl:px-0 px-3 sm:px-0 pb-7">
-            <div className=" md:max-w-[84%] 2xl:max-w-[1400px]  w-full mx-auto">
-              <h2 className="text-[32px] text-black font-light">
+          <div className="bg-[#EEEEEE] pt-7 sm:pt-18 sm:pb-18 xl:px-8 px-3 sm:px-0 pb-7">
+            <div className=" md:max-w-6xl w-full mx-auto">
+              <h2 className="text-[24px] sm:text-[32px] pb-3 text-black font-light">
                 Career Opportunities
               </h2>
-              <p className="text-[#63666A] text-[18px] font-light">
+              <p className="text-[#4E4E4E] text-[20px] font-light">
                 We are looking for smart team workers with go-getter attitude to
                 work in an intellectually stimulating{" "}
                 <br className="hidden sm:block" /> ecosystem. Up for a
@@ -307,7 +300,7 @@ const page = () => {
               </p>
             </div>
 
-            <div className="bg-[#EEEEEE]  md:max-w-[84%] 2xl:max-w-[1400px] w-full  mx-auto py-5 sm:py-0">
+            <div className="bg-[#EEEEEE]  md:max-w-6xl w-full  mx-auto py-5 sm:py-0">
               {loading ? (
                 <div className="flex justify-center items-center  h-[300px]">
                   <img
@@ -321,19 +314,19 @@ const page = () => {
                   {joblist.map((job) => (
                     <div
                       key={job.id}
-                      className="flex items-center justify-between border-b pb-5 border-gray-300"
+                      className="flex items-center justify-between border-b-2 pb-5 border-gray-300"
                     >
                       <div className="sm:flex">
-                        <div className="text-[#BD302B] text-[14px] sm:text-[18px] font-light">
+                        <div className="text-[#BD2F2C] text-[14px] sm:text-[20px] font-light">
                           {job.sub_heading},
                         </div>
-                        <span className="text-[#BD302B] ml-1 text-[14px] sm:text-[18px] font-light">
+                        <span className="text-[#BD2F2C] ml-1 text-[14px] sm:text-[20px] font-light">
                           {job.country}
                         </span>
                       </div>
 
                       <Link href={`/job/${job.slug}`}>
-                        <button className="bg-[#BD302B] hover:bg-red-800 cursor-pointer text-white tracking-wider text-[10px] sm:text-[12px] font-light px-7 py-2 sm:py-[10px]">
+                        <button className="text-white/80 mt-3 md:mt-0 bg-[#bd302b] font-normal text-[16px] md:text-[14px] py-2 w-[130px] h-[48px] md:h-[40px] flex justify-center items-center cursor-pointer">
                           APPLY NOW
                         </button>
                       </Link>

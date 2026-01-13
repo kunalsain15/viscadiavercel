@@ -18,7 +18,7 @@ const page = () => {
   ];
   const datatwo = [
     {
-      img: "./joinViscadia/IMG3_-681x385.png",
+      img: "./homeAssets/IMG3_-681x385.png",
       title: "Careers",
       description:
         "If you are interested, please review our available positions.",

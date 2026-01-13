@@ -1260,9 +1260,9 @@ const page = () => {
                         }
                       >
                         <ReCAPTCHA
+                          
                           // sitekey="6LfhcugrAAAAAHFf6n_fF4hWJELvYjkT2NcCodo5"
-                          // sitekey="6LfhcugrAAAAAHFf6n_fF4hWJELvYjkT2NcCodo5"
-                          sitekey="6LfhcugrAAAAAHFf6n_fF4hWJELvYjkT2NcCodo5"
+                          sitekey="6LdPQM4rAAAAAEUTL_n_6rLyV_OiDkZolZh5FaXn"
                           onChange={() => {
                             setVerified(true);
                             setCaptchaError(false);
@@ -1273,7 +1273,7 @@ const page = () => {
 
                     {captchaError && (
                       <p className="text-[#444444] font-medium pt-3 text-[12px]">
-                        The captcha is missing from this form
+                      sa  The captcha is missing from this form
                       </p>
                     )}
 

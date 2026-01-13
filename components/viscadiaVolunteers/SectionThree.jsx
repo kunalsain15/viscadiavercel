@@ -41,11 +41,11 @@ const SectionThree = () => {
 
   return (
     <div>
-      <div className="sm:min-h-[580px] min-h-full md:max-w-[75%] viscadiavolunttersgivingback   mx-auto">
-        <h2 className="text-xl sm:text-2xl lg:text-[38px] font-light text-center">
+      <div className="sm:min-h-[580px] min-h-full md:max-w-6xl mx-auto">
+        <h2 className="text-xl sm:text-2xl lg:text-[26px] font-light text-center">
           Employee Supported
         </h2>
-        <p className="sm:text-[21px] text-[18px] mt-3 text-center md:max-w-[80%] mx-auto  font-light">
+        <p className="sm:text-[22px] text-[18px] mt-3 text-center md:max-w-[100%] mx-auto  font-light">
           Our employees go above and beyond to support organizations they care
           about in their local communities.
         </p>
@@ -72,13 +72,13 @@ const SectionThree = () => {
               },
             }}
           >
-            {awards.map((award, index) => (
+            {awards?.map((award, index) => (
               <SwiperSlide
                 key={index}
                 className="flex sm:px-0 px-4 flex-col justify-center sm:justify-start items-center"
               >
                 <div className="flex mb-4 sm:justify-start justify-center w-full">
-                  <img className="h-[150px]" src={award.img} alt={award.img} />
+                  <img className="h-[120px]" src={award.img} alt={award.img} />
                 </div>
                 <h3 className="sm:text-[18px]  text-center sm:text-left text-xl sm:leading-6 text-black font-light sm:mt-3">
                   {award.title}
@@ -92,7 +92,7 @@ const SectionThree = () => {
         </div>
       </div>
 
-      <div className="bg-[#E6E7E8] sm:mt-0 mt-10 py-2 sm:py-10 sm:px-0 px-4 ">
+      <div className="bg-[#EEEEEE] sm:mt-0 mt-10 py-2 sm:px-0 px-4 ">
         <Swiper
           spaceBetween={100}
           slidesPerView={1}
@@ -100,7 +100,7 @@ const SectionThree = () => {
           modules={[Pagination]}
           pagination={{ clickable: true }}
           // className="pb-10 min-h-[270px] sm:px-0 px-4  viscadiavolunttersgivingback md:max-w-[91%] mx-auto mt-5 sm:mt-10"
-          className=" min-h-[270px] sm:px-0 px-4   viscadiavolunttersgivingback md:max-w-[91%] mx-auto "
+          className=" min-h-[270px] sm:px-0 px-4 md:max-w-7xl mx-auto "
         >
           {volunteersData?.map((el, index) => (
             <SwiperSlide
@@ -108,12 +108,12 @@ const SectionThree = () => {
               className="flex py-8  flex-col justify-center text-center "
             >
               <div className="flex  justify-center">
-                <p className="sm:text-[23px] text-xl   w-full leading-7 mainColor font-light  text-center">
+                <p className="sm:text-[24px] text-xl w-full leading-7 mainColor font-light  text-center">
                   {el.text}
                 </p>
               </div>
 
-              <h3 className="text-[18px] md:text-[18px] font-bold  text-black mt-8">
+              <h3 className="text-[18px] md:text-[26px] font-bold  text-black mt-8">
                 {el.name}
               </h3>
             </SwiperSlide>

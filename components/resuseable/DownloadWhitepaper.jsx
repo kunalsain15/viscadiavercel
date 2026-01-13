@@ -82,11 +82,6 @@ export default function DownloadWhitePaper({
         <p className="text-gray-700 text-center mt-2 text-[23px] font-light">
           Please submit this form to download the {title}:
         </p>
-        {/* <p className="italic text-gray-500 font-light text-[17px] mt-3 text-center mb-6">
-          {subTitle}
-        </p> */}
-
-        {/* Form */}
         <form className="w-full space-y-4 mb-6 mt-6" onSubmit={handleSubmit}>
           <div>
             <label className="block text-sm font-semibold text-gray-600">
@@ -168,7 +163,6 @@ export default function DownloadWhitePaper({
                   viewBox="0 0 100 101"
                   xmlns="http://www.w3.org/2000/svg"
                 >
-                  {/* Outer circle transparent */}
                   <path
                     d="M100 50.5908C100 78.2051 77.6142
                    100.591 50 100.591C22.3858 100.591
@@ -184,7 +178,7 @@ export default function DownloadWhitePaper({
                    50.5908Z"
                     fill="transparent"
                   />
-                  {/* Spinning part white */}
+
                   <path
                     d="M93.9676 39.0409C96.393
                    38.4038 97.8624 35.9116
@@ -223,7 +217,6 @@ export default function DownloadWhitePaper({
           </div>
         </form>
 
-        {/* Toast Container */}
         <ToastContainer position="top-right" autoClose={2000} />
       </div>
     </div>

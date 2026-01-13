@@ -29,12 +29,12 @@ const SectionTwo = () => {
     },
   ];
   return (
-    <div className="sm:min-h-[700px] sm:py-0 py-9 viscadiavolunttersgivingback  md:max-w-[75%] mx-auto ">
-      <h2 className="text-xl sm:text-2xl lg:text-[38px]  font-light text-center">
+    <div className="sm:min-h-[700px] sm:py-0 py-9  md:max-w-6xl mx-auto ">
+      <h2 className="text-xl sm:text-2xl lg:text-[26px] font-light text-center">
         Our Charitable Partners
       </h2>
       <div className="flex justify-center">
-        <p className="sm:text-[22px] text-[18px] sm:px-0 px-2 sm:leading-relaxed max-w-[1000px] w-full text-center mt-2 font-light">
+        <p className="sm:text-[22px] text-[18px] sm:px-0 px-2 sm:leading-[30px] max-w-[1000px] w-full text-center mt-2 font-light">
           Over the years we’ve volunteered our time and resources to help
           organizations that help improve the livelihoods of people in our
           communities.
@@ -68,7 +68,7 @@ const SectionTwo = () => {
             className="flex sm:px-0 px-4 mt-7 flex-col justify-center sm:justify-start items-center"
           >
             <div className="flex sm:justify-start justify-center w-full">
-              <img className="h-[150px]" src={award.img} alt={award.title} />
+              <img className="h-[120px]" src={award.img} alt={award.title} />
             </div>
             <h3 className="text-[18px] text-center sm:text-left leading-6 text-black font-light mt-5">
               {award.title}

@@ -94,7 +94,7 @@ const page = () => {
             </div>
           </div>
         </div>
-        <div className="bg-white ">
+        <div className="bg-white">
           <div className="grid grid-cols-1 py-15 lg:grid-cols-2 items-center justify-center mx-auto">
             <div className="flex justify-center ">
               <img
@@ -134,7 +134,7 @@ const page = () => {
             </div>
             <div className="bg-[#EEEEEE] w-[1180px] mx-auto py-16">
               <div className="mt-8 space-y-4">
-                {jobs.map((job) => (
+                {jobs?.map((job) => (
                   <div
                     key={job.id}
                     className="flex items-center justify-between border-b pb-6 border-gray-300 "
