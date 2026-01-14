@@ -45,7 +45,7 @@ const page = () => {
       {!loading && (
         <div className="mt-17 bg-white">
           <div className="sm:h-[300px] w-full sm:relative sm:flex">
-            <div className="EventPagesectionOne left-[55.5%] sm:block hidden w-full h-[300px] object-cover absolute z-10">
+            <div className="EventPagesectionOne left-[56%] sm:block hidden w-full h-[300px] object-cover absolute z-10">
               <img
                 className="h-[100%] w-[20%]"
                 src="/homeAssets/SectionOneBg2.png"
@@ -66,11 +66,11 @@ const page = () => {
               />
             </div>
 
-            <div className="sm:w-[90%] h-full px-4 flex flex-col sm:relative z-20 sm:ps-[70px]">
+            <div className="md:pl-[98px] sm:w-[90%] h-full px-4 flex flex-col sm:relative z-20 sm:ps-[70px]">
               <div className="w-[240px] sm:block hidden">
                 <div className="h-[200px] w-full sm:relative">
                   <div className="absolute  left-0 top-0 h-full w-full  flex justify-center items-center flex-col">
-                    <img src={pageData?.logo} className="w-[75%]" alt="Event Logo" />
+                    <img src={pageData?.logo} className="w-[100%]" alt="Event Logo" />
                   </div>
                 </div>
               </div>
@@ -82,7 +82,7 @@ const page = () => {
                 />
               </div>
 
-              <div className="md:pl-[38px]">
+              <div>
                 <div className="sm:h-[40px] w-full flex items-center">
                   <h1 className="text-[#133D66] text-[18px] sm:text-[28px] font-light">
                     {pageData?.title}

@@ -61,6 +61,12 @@ body {
   display: block;
 }
 
+/* @media (min-width: 576px) {
+  .aling_evt_text {
+    padding-left: 98px;
+  }
+} */
+
 @media (min-width: 1800px) {
   .rightimagewebinar {
     left: 40px;
