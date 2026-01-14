@@ -51,60 +51,40 @@ const CaseStudy = () => {
       ) : (
         caseStudyData && (
           <div>
-            {/* <div className="sm:h-[480px] h-[400px] w-full bg-black relative text-white bannerHeight1293">
-              <img className="h-full w-full " src={caseStudyData?.banner_img} />
-              <div className="h-full w-full absolute top-0 left-0 z-10">
-                <div className="2xl:max-w-[1350px]  sm:px-0 px-2 banner1293casestudy md:max-w-[81%] flex justify-end  lg:h-[70%] flex-col mx-auto">
-                  <h2 className="text-[24px] md:text-[30px] font-light leading-14 ">
-                    Case Studies
-                  </h2>
-                  <h3 className="text-[32px] md:text-[40px] lg:text-[50px] lg:max-w-[95%]  leading-10 sm:leading-14 font-[300]">
-                    {caseStudyData?.main_subtitle
-                      ?.toLowerCase()
-                      ?.replace(/\b\w/g, (char) => char.toUpperCase())}
-                  </h3>
-                </div>
-              </div>
-            </div> */}
+            <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 flex justify-start items-center relative top-[45px] md:top-[65px] text-white">
+              <img
+                src="../homeAssets/corevalue_homebanner.png"
+                className="h-full w-full hidden md:block"
+                alt="Banner"
+              />
+              <img
+                src="../homeAssets/mobile_homebanner.png"
+                className="h-full w-full block md:hidden"
+                alt="Mobile Banner"
+              />
 
-            <div
-              className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65px] text-white
-             bg-[url('/corevalue_homebanner.png')] bg-cover bg-center bg-no-repeat">
-              <div className="h-full w-full absolute top-0 left-0 z-10">
-                <div className="banner1296internalcasestudy sm:px-0 px-2 md:max-w-[81%] flex justify-end lg:h-[70%] flex-col mx-auto">
-                  <h2 className="text-[24px] md:text-[30px] font-light leading-14">
-                    Case Studies
-                  </h2>
-
-                  <h3 className="text-[32px] md:text-[40px] lg:text-[50px] lg:max-w-[95%] leading-10 sm:leading-14 font-[300]">
-                    {caseStudyData?.main_subtitle
-                      ?.toLowerCase()
-                      ?.replace(/\b\w/g, (char) => char.toUpperCase())}
-                  </h3>
+              <div className="absolute inset-0 flex justify-center items-center">
+                <div className="w-full max-w-6xl mx-auto md:px-0 px-4 flex justify-start items-center">
+                  <div className="leading-[35px] md:leading-tight">
+                    <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
+                      Case Studies
+                    </h2>
+                    <br></br>
+                    <span>
+                      <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
+                        {caseStudyData?.main_subtitle
+                          ?.toLowerCase()
+                          ?.replace(/\b\w/g, (char) => char.toUpperCase())}
+                      </h3>
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
 
-
-
-            {/* <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
-              <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
-              <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
-              <div className="h-full w-full absolute top-[-50] md:top-[0] px-6 md:right-110 z-10 flex justify-center md:items-center items-start flex-col">
-                <div className="leading-snug md:leading-tight">
-                  <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
-                    Social Impact
-                  </h2>
-                  <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
-                    charity: water
-                  </h3>
-                </div>
-              </div>
-            </div> */}
-
             {/* Section 2 */}
-            <div className="2xl:max-w-[1404px] max-w-[90%] sm:max-w-[90%] mx-auto flex justify-center">
-              <div className="flex flex-col 2xl:items-center justify-center lg:flex-row bg-white shadow-lg my-10 sm:my-18 rounded-md overflow-hidden sm:min-h-[298px]">
+            <div className="max-w-[90%] md:mt-45 mt-25 md:max-w-6xl mx-auto">
+              <div className="flex flex-col 2xl:items-center justify-center lg:flex-row bg-white shadow-[2px_2px_22.3px_0px_#0000002E] my-10 sm:my-18 overflow-hidden relative z-20 md:min-h-[250px]">
                 {/* Left Image */}
                 <div className="flex-shrink-0 sm:h-full">
                   <img
@@ -115,8 +95,8 @@ const CaseStudy = () => {
                 </div>
 
                 {/* Right Text Section */}
-                <div className="flex flex-col lg:max-w-[680px] 2xl:max-w-[1870px] pl-6 pr-6  sm:px-5 px-3 lg:px-10">
-                  <h1 className="text-black sm:pt-0 pt-4 text-[22px] sm:text-[24px] lg:max-w-[530px] lg:text-[38px] sm:leading-[40px] 2xl:max-w-[870px] font-light ">
+                <div className="flex flex-col lg:max-w-full pl-6 pr-6 sm:px-5 px-3 lg:px-8 md:justify-center md:items-center">
+                  <h1 className="text-black sm:pt-0 pt-4 text-[22px] sm:text-[24px] lg:text-[24px] sm:leading-[28px] font-light">
                     {caseStudyData?.title}
                   </h1>
 
@@ -124,7 +104,7 @@ const CaseStudy = () => {
                     {caseStudyData?.texts?.map((text, i) => (
                       <p
                         key={i}
-                        className="text-[16px] font-light text-[#63666A] md:leading-[18px] max-w-[90%] 2xl:max-w-[95%]"
+                        className="text-[16px] font-light text-[#4E4E4E] md:leading-[25px]"
                       >
                         {text}
                       </p>
@@ -134,8 +114,8 @@ const CaseStudy = () => {
               </div>
             </div>
 
-            <div className="bg-[#F8F8F8] md:px-0 px-3 -mt-[120px] sm:h-[177px] flex items-center justify-center pb-5">
-              <div className="md:max-w-[75%] mt-20 sm:mt-9  2xl:max-w-[60%] mx-auto">
+            <div className="bg-[#F8F8F8] md:px-0 px-3 -mt-[120px] sm:h-[235px] flex items-center justify-center pb-5">
+              <div className="md:max-w-6xl mt-20 sm:mt-9 mx-auto">
                 <p className="text-[20px] sm:text-[26px] pt-5 font-light text-center sm:leading-8 text-[#BD2F2C]">
                   {(() => {
                     try {
@@ -154,14 +134,14 @@ const CaseStudy = () => {
             </div>
 
             {/* Challenges */}
-            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto pt-10 pb-0">
+            <div className="max-w-[90%] sm:max-w-6xl mx-auto pt-10 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Caution-2.png"
                   className="h-[45px]"
                   alt=""
                 />
-                <h3 className="text-center text-[38px] mt-5 font-light">
+                <h3 className="text-center text-[28px] mt-5 font-light">
                   CHALLENGES
                 </h3>
               </div>
@@ -175,7 +155,7 @@ const CaseStudy = () => {
                         alt=""
                       />
                     )}
-                    <h3 className="text-[23px] mt-5 mb-5 font-light leading-7 text-[#BD2F2C]">
+                    <h3 className="text-[22px] mt-5 mb-5 font-light leading-7 text-[#BD2F2C]">
                       {c?.title}
                     </h3>
                     <ul className="list-disc ps-5">
@@ -184,7 +164,7 @@ const CaseStudy = () => {
                           text && (
                             <li
                               key={j}
-                              className="my-3 text-stone-500 font-light"
+                              className="my-2 text-[#4E4E4E] font-light"
                             >
                               {text}
                             </li>
@@ -197,14 +177,14 @@ const CaseStudy = () => {
             </div>
 
             {/* Approach */}
-            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto md:px-0 px-5 pt-20 pb-0">
+            <div className="max-w-[90%] sm:max-w-6xl mx-auto md:px-0 px-5 pt-20 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Approach-1.png"
                   className="h-[55px]"
                   alt=""
                 />
-                <h3 className="text-center text-[38px] mt-5 font-light">
+                <h3 className="text-center text-[28px] mt-5 font-light">
                   APPROACH
                 </h3>
               </div>
@@ -240,14 +220,14 @@ const CaseStudy = () => {
             </div>
 
             {/* Outcomes */}
-            <div className="2xl:max-w-[1350px] max-w-[90%] sm:max-w-[80%] mx-auto pt-6 sm:pt-16 pb-0">
+            <div className="max-w-[90%] sm:max-w-6xl mx-auto pt-6 sm:pt-16 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Outcomes-2.png"
                   className="h-[75px]"
                   alt=""
                 />
-                <h3 className="text-center text-[38px] mt-5 font-light">
+                <h3 className="text-center text-[28px] mt-5 font-light">
                   OUTCOMES
                 </h3>
               </div>
