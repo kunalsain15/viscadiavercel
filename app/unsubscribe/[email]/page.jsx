@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useRouter, useParams } from "next/navigation";
 import axios from "axios";
 import toast, { Toaster } from "react-hot-toast";
-import Image from "next/image";
+
 
 export default function Unsubscribe() {
   const router = useRouter();
@@ -39,7 +39,7 @@ export default function Unsubscribe() {
 
       <div className="relative w-full max-w-[460px] bg-white shadow-[0_10px_50px_rgba(0,0,0,0.1)] px-10 pt-16 pb-10 text-center">
         <div className="absolute -top-8 left-1/2 -translate-x-1/2 flex h-16 w-16 items-center justify-center rounded-full bg-[#c6352c]">
-          <Image src="/right.png" alt="Success" width={28} height={28} />
+          <img src="/right.png" alt="Success" width={28} height={28} />
         </div>
 
         <h1 className="text-2xl font-normal mb-3">You’re Unsubscribed</h1>
