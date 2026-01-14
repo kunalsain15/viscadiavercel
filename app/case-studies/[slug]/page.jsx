@@ -69,7 +69,7 @@ const CaseStudy = () => {
                     <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
                       Case Studies
                     </h2>
-                    <br></br>
+                    {/* <br></br> */}
                     <span>
                       <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
                         {caseStudyData?.main_subtitle

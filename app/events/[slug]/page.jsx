@@ -279,7 +279,7 @@ const page = () => {
               <h2 className="text-xl md:text-[29px] lg:text-[38px] my-8 sm:my-8 pt-6 text-center font-light">
                 Our Forecasting Specialists at the Event
               </h2>
-              <div className="flex flex-wrap justify-center px-3 sm:px-0 mb-8 sm:mb-10 gap-10 max-w-5xl 2xl:max-w-[1800px] mx-auto">
+              <div className="flex justify-center px-3 sm:px-0 mb-8 sm:mb-10 gap-10 md:gap-5 max-w-6xl mx-auto">
                 {pageData?.forecasting_specialists?.map((person) => (
                   <>
                     {person?.image && person.fullName && (
