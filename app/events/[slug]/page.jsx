@@ -66,7 +66,7 @@ const page = () => {
               />
             </div>
 
-            <div className="md:pl-[98px] sm:w-[90%] h-full px-4 flex flex-col sm:relative z-20 sm:ps-[70px]">
+            <div className="md:pl-[100px] sm:w-[90%] h-full px-4 flex flex-col sm:relative z-20 sm:ps-[70px]">
               <div className="w-[240px] sm:block hidden">
                 <div className="h-[200px] w-full sm:relative">
                   <div className="absolute  left-0 top-0 h-full w-full  flex justify-center items-center flex-col">
