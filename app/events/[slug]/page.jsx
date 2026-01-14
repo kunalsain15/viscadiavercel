@@ -141,7 +141,7 @@ const page = () => {
           {pageData?.section_two_status === 1 && (
             <div className="sm:h-[250px] h-full w-full relative sm:flex">
   
-              <div className="w-full sm:w-[39%] h-[220px] sm:h-[250px] relative">
+              <div className="w-full sm:w-[39%] h-[220px] sm:h-[250px] relative hidden md:block">
                 <img
                   src={pageData?.heading_image}
                   alt="heading"
@@ -279,7 +279,7 @@ const page = () => {
               <h2 className="text-xl md:text-[29px] lg:text-[38px] my-8 sm:my-8 pt-6 text-center font-light">
                 Our Forecasting Specialists at the Event
               </h2>
-              <div className="flex justify-center px-3 sm:px-0 mb-8 sm:mb-10 gap-10 md:gap-5 max-w-6xl mx-auto">
+              <div className="flex justify-center flex-wrap md:flex-nowrap px-3 sm:px-0 mb-8 sm:mb-10 gap-10 md:gap-5 max-w-6xl mx-auto">
                 {pageData?.forecasting_specialists?.map((person) => (
                   <>
                     {person?.image && person.fullName && (
