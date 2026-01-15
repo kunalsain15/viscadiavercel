@@ -8,7 +8,7 @@ const CarrearsComapny = ({ data, colorType = 1 }) => {
         return (
           <div
             key={indx}
-            className={`sm:px-2 px-4  w-full ${
+            className={`sm:px-2 px-5 w-full ${
               indx % 2 === colorType ? "bg-[#F8F8F8]" : "bg-[#F8F8F8]"
             }`}
           >

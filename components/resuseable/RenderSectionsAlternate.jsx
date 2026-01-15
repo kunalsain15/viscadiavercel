@@ -38,9 +38,9 @@ const RenderSectionsAlternate = () => {
         </div>
       </div> */}
 
-      <div className="bg-[#EEEEEE] py-10">
+      <div className="bg-[#EEEEEE] py-7 md:py-10">
         <div className="flex justify-center items-center min-h-auto w-full">
-          <div className="max-w-6xl w-full px-4 md:px-0">
+          <div className="max-w-6xl w-full px-5 md:px-0">
             <div className="flex flex-col sm:grid sm:grid-cols-12 gap-2 sm:gap-20">
               <div className="col-span-6">
                 <img
@@ -106,8 +106,8 @@ const RenderSectionsAlternate = () => {
         </div>
       </div> */}
 
-      <div className="flex justify-center items-center min-h-auto w-full py-10">
-        <div className="max-w-6xl w-full px-4 md:px-0">
+      <div className="flex justify-center items-center min-h-auto w-full py-7 md:py-10">
+        <div className="max-w-6xl w-full px-5 md:px-0">
           {/* flex-col-reverse: Mobile par niche wali Image ko utha kar upar kar dega */}
           <div className="flex flex-col-reverse sm:grid sm:grid-cols-12 gap-2 sm:gap-20">
 
@@ -177,10 +177,10 @@ const RenderSectionsAlternate = () => {
       </div> */}
 
 
-      <div className="bg-[#EEEEEE] py-10">
+      <div className="bg-[#EEEEEE] py-7 md:py-10">
         <div className="flex justify-center items-center min-h-auto w-full">
-          <div className="max-w-6xl w-full px-4 md:px-0">
-            <div className="flex flex-col sm:grid sm:grid-cols-12 gap-8 sm:gap-20">
+          <div className="max-w-6xl w-full px-5 md:px-0">
+            <div className="flex flex-col sm:grid sm:grid-cols-12 gap-2 sm:gap-20">
 
               {/* Image Section - Mobile par automatically Top par rahega */}
               <div className="col-span-6 flex justify-center">

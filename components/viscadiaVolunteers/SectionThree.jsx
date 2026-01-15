@@ -41,7 +41,7 @@ const SectionThree = () => {
 
   return (
     <div>
-      <div className="sm:min-h-[580px] min-h-full md:max-w-6xl mx-auto">
+      <div className="sm:min-h-[580px] min-h-full md:max-w-6xl mx-auto px-5 md:px-0">
         <h2 className="text-xl sm:text-2xl lg:text-[26px] font-light text-center">
           Employee Supported
         </h2>
@@ -49,7 +49,7 @@ const SectionThree = () => {
           Our employees go above and beyond to support organizations they care
           about in their local communities.
         </p>
-        <div className=" mt-5  mx-auto">
+        <div className="mt-5 mx-auto">
           <Swiper
             spaceBetween={100}
             slidesPerView={3}
@@ -75,7 +75,7 @@ const SectionThree = () => {
             {awards?.map((award, index) => (
               <SwiperSlide
                 key={index}
-                className="flex sm:px-0 px-4 flex-col justify-center sm:justify-start items-center"
+                className="flex sm:px-0 px-0 flex-col justify-center sm:justify-start items-center"
               >
                 <div className="flex mb-4 sm:justify-start justify-center w-full">
                   <img className="h-[120px]" src={award.img} alt={award.img} />

@@ -456,8 +456,8 @@ const expertise = () => {
     <div className="font-arial">
       <SectionOne />
       {/* Top Section */}
-      <div className="bg-[#F1F1F1] sm:pt-2 sm:pb-0 pt-2 pb-2 sm:px-0 px-3 sm:h-[320px]  flex    justify-center items-center">
-        <div className="md:max-w-6xl md:px-0 px-8 mx-auto md:flex my-7 sm:my-18 ">
+      <div className="bg-[#F1F1F1] sm:pt-2 sm:pb-0 pt-2 pb-2 sm:px-0 px-5 sm:h-[320px] flex justify-center items-center">
+        <div className="md:max-w-6xl md:px-0 px-0 mx-auto md:flex my-7 sm:my-18 ">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="text-white p-0 text-center">
               <h2 className="text-xl sm:leading-[32px] text-[#BD302B]   lg:w-[86%] 2xl:w-[100%] sm:text-2xl md:text-[30px]  font-light  mb-4 text-start">
@@ -494,7 +494,7 @@ const expertise = () => {
             {clients.map((row, rowIndex) => (
               <div
                 key={rowIndex}
-                className="flex flex-row flex-wrap sm:px-0 px-3 justify-center  sm:justify-between items-center space-y-3 sm:space-y-5 gap-2 sm:gap-10  py-2.5"
+                className="flex flex-row flex-wrap sm:px-0 px-5 justify-center  sm:justify-between items-center space-y-3 sm:space-y-5 gap-2 sm:gap-10  py-2.5"
               >
                 {row.map((client, index) => (
                   <div
@@ -517,7 +517,7 @@ const expertise = () => {
         </section>
       </div>
 
-       <div className="mb-2 md:mb-0 mt-5 md:mt-10 sm:pt-4 sm:px-0 px-6">
+       <div className="mb-2 md:mb-0 mt-5 md:mt-10 sm:pt-4 sm:px-0 px-5">
             <div className="container max-w-6xl px-0 mx-auto items-center justify-center">
               <Swiper
                 // modules={[Pagination, Autoplay]}

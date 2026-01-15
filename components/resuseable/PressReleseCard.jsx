@@ -110,7 +110,7 @@ export default function PressReleseCard() {
   };
 
   return (
-    <div className="grid grid-cols-1 sm:px-0 px-4 sm:grid-cols-2 lg:grid-cols-3 py-10 sm:py-19 gap-8 xl:gap-10 w-full md:max-w-6xl 2xl:gap-24 mx-auto">
+    <div className="grid grid-cols-1 sm:px-0 px-5 sm:grid-cols-2 lg:grid-cols-3 py-10 sm:py-19 gap-8 xl:gap-10 w-full md:max-w-6xl 2xl:gap-24 mx-auto">
       {data?.map((item, indx) => {
         let sectionThree = {};
         try {
@@ -144,7 +144,7 @@ export default function PressReleseCard() {
             </div>
 
             <p
-              className={`text-[14px] text-[#63666A] font-light mt-5 
+              className={`text-[14px] text-[#63666A] font-light mt-2 
                 sm:line-clamp-none 
                 ${expandedIndex === indx ? "line-clamp-none" : "line-clamp-2"}
               `}

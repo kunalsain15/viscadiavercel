@@ -27,7 +27,7 @@ const SectionTwo = () => {
             <img
               src="./homePageSubPagesImg/Section-2-Vector-384x384.png"
               alt="Forecasting illustration"
-              className="w-full max-w-[550px] sm:h-[500px]"
+              // className="w-full max-w-[550px] sm:h-[500px]"
             />
           </div>
         </div>

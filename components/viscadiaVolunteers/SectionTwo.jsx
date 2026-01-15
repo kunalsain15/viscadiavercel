@@ -34,7 +34,7 @@ const SectionTwo = () => {
         Our Charitable Partners
       </h2>
       <div className="flex justify-center">
-        <p className="sm:text-[22px] text-[18px] sm:px-0 px-2 sm:leading-[30px] max-w-[1000px] w-full text-center mt-2 font-light">
+        <p className="sm:text-[22px] text-[18px] sm:px-0 px-5 sm:leading-[30px] max-w-[1000px] w-full text-center mt-2 font-light">
           Over the years we’ve volunteered our time and resources to help
           organizations that help improve the livelihoods of people in our
           communities.

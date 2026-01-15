@@ -26,7 +26,7 @@ const SectionThree = () => {
   return (
     <div className="">
       <div className="sm:py-5 min-h-[250px]  mt-10 sm:mb-0 mb-6 md:max-w-[85%] charitywatereducation mx-auto">
-        <div className="  mx-auto px-6">
+        <div className="mx-auto px-5">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             {data?.map((award, index) => (
               <div
@@ -48,7 +48,7 @@ const SectionThree = () => {
 
       <div className="w-full bg-[#F8F8F8]">
         <div className="md:px-7 max-w-7xl py-6 sm:py-8 2xl:py-16 mx-auto">
-          <h3 className="text-xl sm:leading-7 sm:px-0  px-4 text-[#BE302C] sm:text-[24px] font-light text-center mainColor">
+          <h3 className="text-xl sm:leading-7 sm:px-0  px-5 text-[#BE302C] sm:text-[24px] font-light text-center mainColor">
             “Clean drinking water is something many of us take for granted, but
             over half a billion people spend hours every day collecting unsafe
             water for themselves and their families. We work with charity: water
@@ -64,7 +64,7 @@ const SectionThree = () => {
         </div>
       </div>
 
-      <div className="md:max-w-6xl mt-[32px] sm:mt-17 mx-auto px-6 lg:px-0 grid md:grid-cols-2 gap-0 sm:gap-9">
+      <div className="md:max-w-6xl mt-[32px] sm:mt-17 mx-auto px-5 lg:px-0 grid md:grid-cols-2 gap-0 sm:gap-9">
         <div className="md:h-full xl:px-0 md:px-5 px-0 sm:px-0 flex  items-center">
           <img
             className="w-full h-auto object-contain"
@@ -91,7 +91,7 @@ const SectionThree = () => {
         </div>
       </div>
 
-      <div className="mt-8 md:mt-20 md:h-[300px] md:max-w-full sm:px-0 px-4  grid grid-cols-1 lg:grid-cols-2 lg:flex justify-between  mx-auto">
+      <div className="mt-8 md:mt-20 md:h-[300px] md:max-w-full sm:px-0 px-5  grid grid-cols-1 lg:grid-cols-2 lg:flex justify-between  mx-auto">
         <div className="lg:w-[50%] lg:py-0 py-7 h-[350px] sm:h-full bg-[#C2C2C2] flex flex-col justify-center items-center">
           <p className="text-2xl sm:text-[26px] font-light text-center">
             Dirty Water Impacts <br />

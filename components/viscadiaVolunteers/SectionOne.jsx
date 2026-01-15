@@ -18,7 +18,7 @@ const SectionOne = () => {
       <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
         <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
         <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
-        <div className="h-full w-full absolute top-[-50] md:top-[0] px-5 md:right-101 z-10 flex justify-center items-center flex-col">
+        <div className="h-full w-full absolute top-[-50] md:top-[0] px-5 md:right-101 right-5 z-10 flex justify-center items-center flex-col">
           <div className="leading-snug md:leading-tight">
             <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
               Social Impact
@@ -30,8 +30,8 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <div className="md:py-24 py-6 bg-[#F8F8F8] text-center mx-auto">
-        <h3 className="text-[18px] sm:text-2xl lg:text-[30px] lg:px-0 px-2  sm:leading-[30px] mainColor font-light text-center">
+      <div className="md:py-24 py-6 px-5 md:px-0 bg-[#F8F8F8] text-center mx-auto">
+        <h3 className="text-[18px] sm:text-2xl lg:text-[30px] lg:px-0 px-0 sm:leading-[30px] mainColor font-light text-center">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
         </h3>
@@ -40,9 +40,9 @@ const SectionOne = () => {
         </h3>
       </div>
 
-      <div className="mx-auto md:max-w-6xl py-9 sm:py-14 mb-9">
+      <div className="mx-auto md:max-w-6xl py-9 px-5 md:px-0 sm:py-14 mb-9">
         <div className=" lg:flex justify-between">
-          <div className="lg:w-[50%] w-full sm:px-0 px-4">
+          <div className="lg:w-[50%] w-full sm:px-0 px-0">
             {/* <Swiper
               spaceBetween={30}
               slidesPerView={1}

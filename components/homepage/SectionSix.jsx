@@ -4,7 +4,7 @@ import React from "react";
 const SectionSix = () => {
   return (
     <div className="bg-[#EEEEEE] md:bg-[#FAFAFA] sm:mt-0 mt-9 md:mt-0 py-2 md:py-10 sm:py-10">
-      <div className="mx-auto px-6 md:max-w-full 2xl:max-w-[1360px]">
+      <div className="mx-auto px-5 md:max-w-full 2xl:max-w-[1360px]">
         <h2 className="text-center text-[24px] md:text-[34px] font-light mt-3 md:mt-0 lg:mb-6 mb-6 sm:mb-0">
           Awards & Accolades
         </h2>

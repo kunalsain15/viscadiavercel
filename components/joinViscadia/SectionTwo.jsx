@@ -4,7 +4,7 @@ const SectionTwo = () => {
   return (
     <div className=" w-full">
       <div className="bg-[#BD302B] pb-10 sm:pb-0 w-full">
-        <div className="md:min-h-[230px] sm:py-0  mx-auto md:max-w-[85%] lg:px-0 px-3 2xl:max-w-[1200px] flex flex-col justify-start items-center">
+        <div className="md:min-h-[230px] sm:py-0  mx-auto md:max-w-[85%] lg:px-0 px-5 flex flex-col justify-start items-center">
           <img src="./homeAssets/qouteIcon2.png" alt="qouteIcon2" className="w-[56px] h-[51px]"/>
           <q className="text-center  text-xl sm:text-[22px] font-light leading-[28px] mt-8 text-white">
             As someone who thrives in team settings, I felt right at home in
@@ -18,8 +18,8 @@ const SectionTwo = () => {
         </div>
       </div>
 
-      <div className="md:max-w-6xl sm:mt-0 mt-7 mx-auto mb-10">
-        <div className="w-full min-h-[300px] sm:flex gap-10 sm:px-0 px-3 my-6 sm:my-12 flex-row-reverse">
+      <div className="md:max-w-6xl sm:mt-0 mt-7 mx-auto mb-15">
+        <div className="w-full min-h-[300px] sm:flex gap-10 sm:px-0 px-5 my-6 sm:my-12 flex-row-reverse">
           <div className="sm:w-[50%]">
             <img
               className="h-full"
@@ -48,7 +48,7 @@ const SectionTwo = () => {
             alt=""
             className="w-[56px] h-[55px]"
           />
-          <q className="text-center sm:px-0 px-4 text-[18px] sm:text-[22px] font-light leading-[28px] mt-8">
+          <q className="text-center sm:px-0 px-5 text-[18px] sm:text-[22px] font-light leading-[28px] mt-8">
             I started my career at a place where the analytics tasks were always
             highly structured, leaving little room for creativity. I enjoy
             working at Viscadia in a supportive environment that encourages me

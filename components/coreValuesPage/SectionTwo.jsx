@@ -4,7 +4,7 @@ const SectionTwo = () => {
   return (
     <div className="mx-auto">
       <div className="md:max-w-[85%] 2xl:max-w-[1400px] justify-center pt-7 pb-11 sm:pb-15 sm:pt-[40px] mx-auto">
-        <h2 className="text-center sm:px-0 px-6 text-[24px] font-light leading-[30px] md:leading-[50px] sm:text-[32px] md:text-[#4E4E4E] md:font-normal">
+        <h2 className="text-center sm:px-0 px-5 text-[24px] font-light leading-[30px] md:leading-[50px] sm:text-[32px] md:text-[#4E4E4E] md:font-normal">
           Our "R.I.S.E." core values drive our vision and success
         </h2>
 
@@ -75,7 +75,7 @@ const SectionTwo = () => {
           ]?.map((item, i) => (
             <div
               key={i}
-              className="flex px-6 md:px-0 flex-col sm:flex-row items-center gap-5 sm:gap-16 w-full text-center sm:text-left">
+              className="flex px-5 md:px-0 flex-col sm:flex-row items-center gap-5 sm:gap-16 w-full text-center sm:text-left">
               <img
                 src={`./coreValuesAssets/${item.img}`}
                 alt={item.title}
@@ -94,8 +94,8 @@ const SectionTwo = () => {
         </div>
       </div>
 
-      <div className="w-full bg-[#EEEEEE] md:bg-[#F8F8F8] py-7 sm:py-8 md:px-0 px-6">
-        <div className="md:max-w-[90%] 2xl:max-w-[1200px] mx-auto px-2 sm:px-0">
+      <div className="w-full bg-[#EEEEEE] md:bg-[#F8F8F8] py-7 sm:py-8 md:px-0 px-5">
+        <div className="md:max-w-[90%] mx-auto px-0 sm:px-0">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-0 md:gap-12 items-center">
             <div className="col-span-full md:col-span-3 flex justify-center md:justify-end">
               <img

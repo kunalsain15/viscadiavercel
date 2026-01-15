@@ -4,7 +4,7 @@ import React from "react";
 const CharityWaterSection = () => {
   return (
     <section className="bg-white">
-      <div class="bg-[#F8F8F8] py-6 md:py-10 px-6 md:px-0">
+      <div class="bg-[#F8F8F8] py-6 md:py-10 px-5 md:px-0">
         <h3 class="text-center text-[#BE302C] text-[18px] md:text-[20px] font-light">
           Forecasting is complex, but sometimes the answer is clear right from
           the start:
@@ -13,7 +13,7 @@ const CharityWaterSection = () => {
           Our communities need our support.
         </h3>
       </div>
-      <div className="md:max-w-6xl mt-[32px] sm:mt-17 mx-auto px-6 lg:px-0 grid md:grid-cols-2 gap-0 sm:gap-9 ">
+      <div className="md:max-w-6xl mt-[32px] sm:mt-17 mx-auto px-5 lg:px-0 grid md:grid-cols-2 gap-0 sm:gap-9 ">
         {/* Left: Image */}
         <div className="w-full my-2">
           <img

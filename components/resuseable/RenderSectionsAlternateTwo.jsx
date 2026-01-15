@@ -8,7 +8,7 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
         return (
           <div
             key={indx}
-            className={`sm:px-2 px-4 sm:mt-35 w-full ${
+            className={`sm:px-2 px-5 sm:mt-35 w-full ${
               indx % 2 === colorType ? "bg-[#E7E7E7]" : "bg-white"
             }`}
           >

@@ -21,14 +21,14 @@ const SectionOne = () => {
         </div>
       </div>
 
-      <div className="lg:h-[320px] gap-3 py-[32px] sm:py-[50px] bg-white sm:flex lg:items-center md:max-w-6xl mx-auto md:px-0 px-0">
-        <div className="h-full md:w-[53%] md:px-0 px-6">
+      <div className="lg:h-[320px] gap-10 py-[32px] sm:py-[50px] bg-white sm:flex lg:items-center md:max-w-6xl mx-auto md:px-0 px-0">
+        <div className="h-full md:w-[53%] md:px-0 px-5">
           <h3 className="text-[20px] font-normal sm:text-[28px] md:font-light leading-[28px] md:leading-[35px] text-[#BD2F2C]">
             Our comprehensive, dynamic and clear forecasts drive optimized
             business planning and execution around the globe.
           </h3>
         </div>
-        <div className="h-full sm:mt-0 mt-3 md:w-[50%] sm:px-0 px-6">
+        <div className="h-full sm:mt-0 mt-3 md:w-[50%] sm:px-0 px-5">
           <p className="text-[16px] text-[#4E4E4E] font-normal leading-6">
             We leverage decades of experience to deliver custom forecast models
             that establish a solid foundation for accurately projecting product
