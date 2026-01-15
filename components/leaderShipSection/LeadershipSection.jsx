@@ -22,7 +22,7 @@ const LeadershipSection = () => {
   }, []);
 
   return (
-    <div className="mx-auto leaderhsipsection md:max-w-6xl py-10 px-5 lg:px-0 lg:py-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 sm:gap-10 justify-items-center">
+    <div className="mx-auto leaderhsipsection md:max-w-6xl py-2 mt-18 md:mt-0 px-5 lg:px-0 lg:py-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2 2xl:grid-cols-3 sm:gap-10 justify-items-center">
       {loading ? (
         <div className="flex justify-center items-center col-span-full py-20">
           <img

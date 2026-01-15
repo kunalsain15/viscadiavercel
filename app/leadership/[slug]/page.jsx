@@ -49,8 +49,8 @@ const page = () => {
 
   return (
     <section className="bg-white mt-[60px] md:mt-[80px] text-gray-900 md:py-12">
-      <div className="max-w-[1080px] md:max-w-6xl xl:px-0 px-3 sm:px-3 mx-auto">
-        <div className="xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16 px-1 sm:px-2">
+      <div className="max-w-[1080px] md:max-w-6xl xl:px-0 px-0 sm:px-3 mx-auto">
+        <div className="xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16 px-5 sm:px-2">
           <Link href="/leadership">
             <p className="text-base md:text-[22px] text-[#133D66] font-light hover:text-black cursor-pointer transition-colors">
               &lt; Back
@@ -58,7 +58,7 @@ const page = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-12 max-w-[1080px] md:max-w-6xl mx-auto xl:px-0 px-0 sm:px-5 gap-8 md:gap-12  items-center">
+        <div className="flex flex-col md:grid md:grid-cols-12 md:max-w-6xl mx-auto xl:px-0 px-5 sm:px-5 gap-8 md:gap-12 items-center justify-center">
           <div className="space-y-8  pt-8 sm:pt-0 col-span-12 md:col-span-7 order-2 md:order-1">
             <h1 className="text-4xl lg:text-6xl font-light text-black mb-3 leading-tight">
               {leader.banner_heading}
@@ -97,8 +97,8 @@ const page = () => {
         </div>
       </div>
 
-      <div className="bg-[#ECECEC] sm:pt-16 sm:pb-16 pt-8 pb-8 px-2 md:px-5 mt-10 md:mt-14">
-        <div className="mx-auto md:max-w-6xl lg:px-0 sm:px-4 px-2">
+      <div className="bg-[#ECECEC] sm:pt-16 sm:pb-16 pt-8 pb-8 px-5 md:px-5 mt-10 md:mt-14">
+        <div className="mx-auto md:max-w-6xl lg:px-0 sm:px-4 px-0">
           <div className=" mx-auto">
             <h2 className="text-[34px] font-light text-black mb-4">
               Experience

@@ -4,7 +4,7 @@ import React from "react";
 const SectionTwo = () => {
   return (
     <>
-      <div className="md:max-w-6xl md:px-0 px-6 pt-10 md:pt-0 mx-auto md:flex my-7 sm:my-18">
+      <div className="md:max-w-6xl md:px-0 px-5 pt-10 md:pt-0 mx-auto md:flex my-7 sm:my-18">
         <div className="aboutanxityone min-h-[100px] md:min-h-0 sm:px-0">
           <h3 className="text-[#BD302B] sm:leading-8 md:mt-15 analytical text-xl lg:text-[30px] font-light ">
             We help reduce the analytical burden and anxiety of developing,
@@ -24,10 +24,10 @@ const SectionTwo = () => {
         </div>
       </div>
       <div className="bg-white ">
-        <div className="bg-[#F1F1F1] mx-auto px-6">
+        <div className="bg-[#F1F1F1] mx-auto px-5">
           <div className="  bg-[#F1F1F1]  py-10 lg:py-28  mx-auto">
-            <div className="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-3 gap-3 2xl:max-w-[1350px] md:max-w-[88%]  sm:space-y-0 space-y-4  mx-auto">
-              <div className=" px-3 items-center flex flex-col justify-between">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 md:gap-3 md:max-w-6xl sm:space-y-0 space-y-4  mx-auto">
+              <div className="md:px-3 px-0 items-center flex flex-col justify-between">
                 <div className="flex justify-center items-center flex-col">
                   <img
                     className="h-[80px] object-cover"
@@ -95,8 +95,8 @@ const SectionTwo = () => {
         </div>
       </div>
 
-      <div className="sm:min-h-[350px] sm:py-0 py-7 sm:px-0 px-2 min-h-[280px] md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex flex-col justify-center items-center">
-        <h3 className="text-[20px] sm:text-[28px] lg:text-[34px] font-light text-center leading-[39px]">
+      <div className="sm:min-h-[350px] sm:py-0 py-7 sm:px-0 px-5 min-h-[250px] md:max-w-[85%] mx-auto 2xl:max-w-[1400px] flex flex-col justify-center items-center">
+        <h3 className="text-[20px] sm:text-[28px] lg:text-[34px] font-light text-center leading-[22px] md:leading-[38px]">
           Ensure your forecasts are comprehensive, dynamic, and clear.
           <br className="hidden md:block md:mt-2 mt-0" />
           Driving decisions one forecast at a time™.

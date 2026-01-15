@@ -28,7 +28,7 @@ const SectionOne = () => {
       <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 relative top-[45px] md:top-[65] text-white">
         <img src="./homeAssets/corevalue_homebanner.png" className="h-[100%] w-[100%] hidden md:block" />
         <img src="./homeAssets/mobile_homebanner.png" className="h-[100%] w-[100%] block md:hidden" />
-        <div className="h-full w-full absolute top-[-50] md:top-[0] px-6 md:right-91 z-10 flex justify-center items-center flex-col">
+        <div className="h-full w-full absolute top-[-50] md:top-[0] px-5 md:right-91 z-10 flex justify-center items-center flex-col">
           <div className="leading-snug md:leading-tight">
             <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
               Forecasting Solutions
@@ -41,12 +41,12 @@ const SectionOne = () => {
       </div>
 
       <div className="bg-[#F1F1F1]">
-        <div className="lg:min-h-[395px] px-2 xl:px-1 h-full xl:py-0 sm:py-6 py-7 md:max-w-6xl mx-auto flex flex-col justify-center items-center">
-          <h3 className="lg:text-[38px] text-[20px] text-[#BD2F2C] font-light sm:px-0 px-3 mainColor  lg:leading-[39px] text-center">
+        <div className="lg:min-h-[395px] px-5 xl:px-1 h-full xl:py-0 sm:py-6 py-7 md:max-w-6xl mx-auto flex flex-col justify-center items-center">
+          <h3 className="lg:text-[38px] text-[20px] text-[#BD2F2C] font-light sm:px-0 px-0 mainColor  lg:leading-[39px] text-center">
             Decades of pharmaceutical and biotechnology experience have taught
             us that forecasting models expose risks and opportunities.
           </h3>
-          <p className=" lg:text-[30px] text-xl text-[#BE302C] sm:px-0 px-2 lg:leading-[34px] text-center mainColor font-light mt-5">
+          <p className=" lg:text-[30px] text-xl text-[#BE302C] sm:px-0 px-0 lg:leading-[34px] text-center mainColor font-light mt-5">
             Our forecasting platforms are carefully calibrated to support
             real-time scenario planning and "what-if" analyses by allowing
             cross-functional stakeholders to confidently characterize, compare
@@ -54,7 +54,7 @@ const SectionOne = () => {
           </p>
         </div>
       </div>
-      <div className=" mt-7 sm:mt-6 lg:mt-20 lg:mb-20">
+      <div className=" mt-7 sm:mt-6 lg:mt-20 lg:mb-20 px-5 md:px-0">
         <h3 className="text-xl sm:text-[24px] lg:text-[38px] text-black font-light text-center">
           Forecasting specialists for the life sciences industry
         </h3>
@@ -68,7 +68,7 @@ const SectionOne = () => {
             {forecastingData.map((item, index) => (
               <div
                 key={index}
-                className="px-3 items-center flex flex-col justify-center"
+                className="md:px-3 items-center flex flex-col justify-center"
               >
                 <div className="flex space-y-2 justify-center items-center flex-col">
                   <img

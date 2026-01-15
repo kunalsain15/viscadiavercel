@@ -43,7 +43,7 @@ const page = () => {
         </div>
       )}
       {!loading && (
-        <div className="mt-17 bg-white">
+        <div className="mt-11 md:mt-17 bg-white">
           <div className="sm:h-[300px] w-full sm:relative sm:flex">
             <div className="EventPagesectionOne left-[56%] sm:block hidden w-full h-[300px] object-cover absolute z-10">
               <img

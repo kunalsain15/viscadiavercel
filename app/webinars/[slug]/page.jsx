@@ -129,11 +129,6 @@ const page = () => {
         <div className="md:mt-17 bg-white">
           <div className="sm:h-[300px] w-full sm:relative sm:flex">
             <div className="EventPagesectionOne left-[55.5%] sm:block hidden w-full h-[300px] object-cover absolute z-10">
-              {/* <img
-                className="h-full  w-full"
-                src="/events/SectionOneBg.png "
-                alt="Background"
-              /> */}
               <img
                 className="h-[100%] w-[20%]"
                 src="/homeAssets/SectionOneBg2.png"
@@ -153,7 +148,6 @@ const page = () => {
               />
             </div>
 
-            {/* <div className="xl:w-[70%] lg:w-[80%] w-full headerwebinar  h-full px-4  flex flex-col gap-4  z-20 sm:ps-[70px]"> */}
             <div className="sm:w-[90%] h-full px-4 flex flex-col sm:relative z-20 sm:ps-[85px]">
               <div className="md:pl-2.5">
                 <div className="w-full sm:mt-[30px] sm:leading-8 mt-6 flex items-center">

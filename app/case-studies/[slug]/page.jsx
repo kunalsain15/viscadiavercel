@@ -64,7 +64,7 @@ const CaseStudy = () => {
               />
 
               <div className="absolute inset-0 flex justify-center items-center">
-                <div className="w-full max-w-6xl mx-auto md:px-0 px-4 flex justify-start items-center">
+                <div className="w-full max-w-6xl mx-auto md:px-0 px-5 flex justify-start items-center">
                   <div className="leading-[35px] md:leading-tight">
                     <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
                       Case Studies
@@ -83,7 +83,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Section 2 */}
-            <div className="max-w-[90%] md:mt-45 mt-25 md:max-w-6xl mx-auto">
+            <div className="md:mt-45 mt-25 px-5 md:px-0 md:max-w-6xl mx-auto">
               <div className="flex flex-col 2xl:items-center justify-center lg:flex-row bg-white shadow-[2px_2px_22.3px_0px_#0000002E] my-10 sm:my-18 overflow-hidden relative z-20 md:min-h-[250px]">
                 {/* Left Image */}
                 <div className="flex-shrink-0 sm:h-full">
@@ -95,8 +95,8 @@ const CaseStudy = () => {
                 </div>
 
                 {/* Right Text Section */}
-                <div className="flex flex-col lg:max-w-full pl-6 pr-6 sm:px-5 px-3 lg:px-8 md:justify-center md:items-center">
-                  <h1 className="text-black sm:pt-0 pt-4 text-[22px] sm:text-[24px] lg:text-[24px] sm:leading-[28px] font-light">
+                <div className="flex flex-col lg:max-w-full pl-4 pr-4 sm:px-5 px-3 lg:px-8 md:justify-center md:items-center">
+                  <h1 className="text-black sm:pt-0 pt-4 text-[22px] sm:text-[24px] lg:text-[24px] sm:leading-[28px] leading-[25px] font-light">
                     {caseStudyData?.title}
                   </h1>
 
@@ -104,7 +104,7 @@ const CaseStudy = () => {
                     {caseStudyData?.texts?.map((text, i) => (
                       <p
                         key={i}
-                        className="text-[16px] font-light text-[#4E4E4E] md:leading-[25px]"
+                        className="text-[16px] font-light text-[#4E4E4E] md:leading-[25px] leading-[22px]"
                       >
                         {text}
                       </p>
@@ -116,7 +116,7 @@ const CaseStudy = () => {
 
             <div className="bg-[#F8F8F8] md:px-0 px-3 -mt-[120px] sm:h-[235px] flex items-center justify-center pb-5">
               <div className="md:max-w-6xl mt-20 sm:mt-9 mx-auto">
-                <p className="text-[20px] sm:text-[26px] pt-5 font-light text-center sm:leading-8 text-[#BD2F2C]">
+                <p className="text-[20px] sm:text-[26px] pt-5 font-light text-center leading-[22px] sm:leading-8 text-[#BD2F2C]">
                   {(() => {
                     try {
                       const parsed = JSON.parse(
@@ -134,7 +134,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Challenges */}
-            <div className="max-w-[90%] sm:max-w-6xl mx-auto pt-10 pb-0">
+            <div className="sm:max-w-6xl mx-auto px-5 md:px-0 pt-10 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Caution-2.png"
@@ -145,12 +145,12 @@ const CaseStudy = () => {
                   CHALLENGES
                 </h3>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:px-0 px-2 pt-10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:px-0 px-0 pt-10">
                 {caseStudyData?.challenges?.map((c, i) => (
                   <div key={i} className="min-h-[220px]">
                     {c?.img && (
                       <img
-                        className="h-[60px] object-cover"
+                        className="h-[60px] object-cover m-auto md:m-0"
                         src={c?.img}
                         alt=""
                       />
@@ -177,7 +177,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Approach */}
-            <div className="max-w-[90%] sm:max-w-6xl mx-auto md:px-0 px-5 pt-20 pb-0">
+            <div className="sm:max-w-6xl mx-auto md:px-0 px-5 pt-5 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Approach-1.png"
@@ -220,7 +220,7 @@ const CaseStudy = () => {
             </div>
 
             {/* Outcomes */}
-            <div className="max-w-[90%] sm:max-w-6xl mx-auto pt-6 sm:pt-16 pb-0">
+            <div className="sm:max-w-6xl mx-auto pt-0 sm:pt-16 pb-0">
               <div className="flex flex-col justify-center items-center">
                 <img
                   src="../caseStudiesAssets/detailsImages/Outcomes-2.png"
