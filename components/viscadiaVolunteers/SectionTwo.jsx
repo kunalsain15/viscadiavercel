@@ -29,7 +29,7 @@ const SectionTwo = () => {
     },
   ];
   return (
-    <div className="sm:min-h-[700px] sm:py-0 py-9  md:max-w-6xl mx-auto ">
+    <div className="sm:min-h-[650px] sm:py-0 py-0  md:max-w-6xl mx-auto ">
       <h2 className="text-xl sm:text-2xl lg:text-[26px] font-light text-center">
         Our Charitable Partners
       </h2>
@@ -46,7 +46,7 @@ const SectionTwo = () => {
         loop={true}
         modules={[Pagination]}
         pagination={{ clickable: true }}
-        className="pb-10 min-h-[530px] mt-5"
+        className="pb-10 min-h-[430px] mt-0 md:mt-5"
         breakpoints={{
           0: {
             slidesPerView: 1,
@@ -65,7 +65,7 @@ const SectionTwo = () => {
         {awards.map((award, index) => (
           <SwiperSlide
             key={index}
-            className="flex sm:px-0 px-4 mt-7 flex-col justify-center sm:justify-start items-center"
+            className="flex sm:px-0 px-5 mt-7 flex-col justify-center sm:justify-start items-center"
           >
             <div className="flex sm:justify-start justify-center w-full">
               <img className="h-[120px]" src={award.img} alt={award.title} />

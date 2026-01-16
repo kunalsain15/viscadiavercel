@@ -73,22 +73,22 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
 
   return (
     <div>
-      <main className="mx-auto mt-[80px] 2xl:max-w-[1400px] md:max-w-[85%] md:py-12">
+      <main className="mx-auto mt-[80px] md:mt-[65px] md:max-w-6xl md:py-12">
         <Link
           href="/news-press-releases"
-          className="h-[33px] sm:mx-0 mx-3 w-fit px-3  mt-2   mainBg font-light text-[15px] flex justify-center items-center gap-1 rounded-sm mb-5"
+          className="h-[43px] sm:mx-0 mx-5 w-[199px] px-0 mt-2 mainBg font-normal text-[14px] flex justify-center items-center gap-1 shadow-[0_2.54px_14.2px_0_#00000005] mb-5"
         >
           <i className="ri-arrow-left-s-line font-bold text-2xl"></i> News &
           Press Releases
         </Link>
 
-        <h1 className="text-xl sm:mt-0 mt-2 sm:text-3xl sm:px-0 px-2 md:text-4xl font-light leading-tight">
+        <h1 className="text-xl sm:mt-0 mt-2 sm:text-3xl sm:px-0 px-5 md:text-4xl font-light leading-tight">
           {data?.section_three_details
             ? JSON.parse(data.section_three_details)?.title
             : ""}
         </h1>
 
-        <div className="mt-3 flex sm:px-0 px-3 flex-wrap items-center gap-1 text-[17px] font-light text-neutral-600">
+        <div className="mt-3 flex sm:px-0 px-5 flex-wrap items-center gap-1 text-[17px] font-light text-neutral-600">
           <span className="text-black font-light">{data?.date}</span>
           <span className="h-4 bg-stone-400 w-[1px]" />
 
@@ -98,7 +98,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           <span className="h-4 bg-stone-400 w-[1px]" />
           <span className="text-black font-light">{data?.duration}</span>
         </div>
-        <div className="mt-6 sm:px-0 px-3 overflow-hidden">
+        <div className="mt-6 sm:px-0 px-5 overflow-hidden">
           <img
             src={data.section_one_image}
             alt={data.title || "Section image"}
@@ -110,7 +110,7 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
           {data?.titlethree}
         </h1>
 
-        <article className="prose prose-neutral sm:px-0 mb-21 px-3 max-w-none md:prose-lg mt-3">
+        <article className="prose prose-neutral sm:px-0 mb-21 px-5 max-w-none md:prose-lg mt-3">
           {data?.section_two_details &&
             (() => {
               let sectionTwo = [];
@@ -154,15 +154,25 @@ export default function ViscadiaPressRelease({ imageSrc = IMAGE_SRC }) {
 
         <section
           id="contact"
-          className="  mt-25 grid gap-4 border-t-2  bg-white py-6 md:grid-cols-2"
+          className="
+    relative px-5 md:px-0 mt-25 grid gap-4 bg-white py-6 md:grid-cols-2
+    before:content-[''] before:absolute before:top-0 before:left-1/2
+    before:h-[1px] before:w-[90%] before:-translate-x-1/2
+    before:bg-black
+    md:before:w-full
+  "
         >
+          {/* <section
+          id="contact"
+          className="px-5 md:px-0 mt-25 grid gap-4 border-t-2  bg-white py-6 md:grid-cols-2"
+        > */}
           <div>
-            <p className="text-[#63666A] sm:px-0 px-3 font-light">
+            <p className="text-[#63666A] sm:px-0 px-0 font-light">
               For more information, please contact our media relations team.
             </p>
           </div>
 
-          <div className="flex justify-start sm:px-0 px-3 sm:justify-end">
+          <div className="flex justify-start sm:px-0 px-0 sm:justify-end">
             <div>
               <h3 className="text-[24px] font-light">Contact</h3>
 

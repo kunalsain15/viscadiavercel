@@ -50,7 +50,7 @@ const page = () => {
   return (
     <section className="bg-white mt-[60px] md:mt-[80px] text-gray-900 md:py-12">
       <div className="max-w-[1080px] md:max-w-6xl xl:px-0 px-0 sm:px-3 mx-auto">
-        <div className="xl:px-0 pb-15 pt-5 sm:pt-0 sm:pb-6 md:pb-16 px-5 sm:px-2">
+        <div className="xl:px-0 pb-10 pt-5 sm:pt-0 sm:pb-6 md:pb-16 px-5 sm:px-2">
           <Link href="/leadership">
             <p className="text-base md:text-[22px] text-[#133D66] font-light hover:text-black cursor-pointer transition-colors">
               &lt; Back

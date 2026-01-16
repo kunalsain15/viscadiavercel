@@ -41,7 +41,7 @@ const SectionThree = () => {
 
   return (
     <div>
-      <div className="sm:min-h-[580px] min-h-full md:max-w-6xl mx-auto px-5 md:px-0">
+      <div className="sm:min-h-[580px] mt-[35px] md:mt-[0px] min-h-full md:max-w-6xl mx-auto px-5 md:px-0">
         <h2 className="text-xl sm:text-2xl lg:text-[26px] font-light text-center">
           Employee Supported
         </h2>
@@ -83,7 +83,7 @@ const SectionThree = () => {
                 <h3 className="sm:text-[18px]  text-center sm:text-left text-xl sm:leading-6 text-black font-light sm:mt-3">
                   {award.title}
                 </h3>
-                <p className="text-[14px] text-center sm:text-left mt-3 leading-6 text-black font-light ">
+                <p className="text-[14px] text-center sm:text-left mb-14 md:mb-0 mt-3 leading-6 text-black font-light ">
                   {award.text}
                 </p>
               </SwiperSlide>
@@ -108,7 +108,7 @@ const SectionThree = () => {
               className="flex py-8  flex-col justify-center text-center "
             >
               <div className="flex  justify-center">
-                <p className="sm:text-[24px] text-xl w-full leading-7 mainColor font-light  text-center">
+                <p className="sm:text-[24px] text-xl w-full leading-[27px] mainColor font-light  text-center">
                   {el.text}
                 </p>
               </div>

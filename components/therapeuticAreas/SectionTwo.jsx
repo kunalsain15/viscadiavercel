@@ -94,7 +94,7 @@ const SectionTwo = () => {
           </div>
         </div>
         <div className="w-full space-y-4 sm:min-h-[300px] md:flex gap-10 my-20 flex-row-reverse">
-          <div className="md:w-[40%]  w-full">
+          <div className="md:w-[40%] w-full">
             <img
               className="h-full"
               src="./therapeuticAreas/Group-286@2x-e1615490185133.webp"
