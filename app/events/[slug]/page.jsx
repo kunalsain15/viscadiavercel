@@ -52,9 +52,9 @@ const page = () => {
                 alt="Background"
               />
             </div>
-            <div className="relative sm:hidden block w-full h-[200px] overflow-hidden">
+            <div className="relative sm:hidden block w-full h-[200px]">
               <img
-                className="absolute top-0 left-[-40%] w-full h-full z-10"
+                className="absolute top-0 left-[-40%] w-full !h-[202px] z-10"
                 src="/events/SectionOneBg.png"
                 alt="Background"
               />
@@ -74,7 +74,7 @@ const page = () => {
                   </div>
                 </div>
               </div>
-              <div className=" items-start sm:hidden block text-left ">
+              <div className="items-start sm:hidden block text-left md:my-0 my-5">
                 <img
                   src={pageData.logo}
                   alt="event logo"
@@ -101,7 +101,7 @@ const page = () => {
                       {pageData?.date}
                     </p>
                   </div>
-                  <div className="flex gap-2 items-center">
+                  <div className="flex md:gap-2 gap-3 items-center">
                     <img
                       className="h-[20px]"
                       src="/icons/location.png"
@@ -133,7 +133,7 @@ const page = () => {
             />
             <img
               src="/icons/BIO_About.png"
-              className="absolute top-0 right-0 h-[200px] w-auto object-contain"
+              className="absolute top-0 right-0 !h-[200px] w-auto object-contain"
             />
           </div>
 
@@ -156,7 +156,7 @@ const page = () => {
               </div>
 
               <div className="w-full sm:w-[65%] min-h-[250px] sm:h-[250px] bg-[#BD302B] flex items-center">
-                <div className="w-full px-4 sm:px-0 flex justify-center md:w-[90%]">
+                <div className="w-full px-5 sm:px-0 flex justify-center md:w-[90%]">
                   <div className="sm:w-[98%] py-6 sm:py-[0px] space-y-3">
                     <h1 className="text-white font-light text-xl sm:text-[22px] lg:text-[32px]">
                       {pageData?.heading}
@@ -279,7 +279,7 @@ const page = () => {
               <h2 className="text-xl md:text-[29px] lg:text-[38px] my-8 sm:my-8 pt-6 text-center font-light">
                 Our Forecasting Specialists at the Event
               </h2>
-              <div className="flex justify-center flex-wrap md:flex-nowrap px-3 sm:px-0 mb-8 sm:mb-10 gap-10 md:gap-5 max-w-6xl mx-auto">
+              <div className="flex justify-center flex-wrap md:flex-nowrap px-5 sm:px-0 mb-8 sm:mb-10 gap-10 md:gap-5 max-w-6xl mx-auto">
                 {pageData?.forecasting_specialists?.map((person) => (
                   <>
                     {person?.image && person.fullName && (
