@@ -13,10 +13,10 @@ const CarrearsComapny = ({ data, colorType = 1 }) => {
             }`}
           >
             <div
-              className={`lg:h-[450px] gap-10 2xl:gap-18  mt-3 sm:mt-0 2xl:mt-14 lg:py-10 py-3 xl:max-w-6xl  md:flex justify-between flex-row mx-auto`}
+              className={`lg:h-[450px] flex flex-col sm:grid sm:grid-cols-12 md:gap-0 gap-10 2xl:gap-18  mt-3 sm:mt-0 2xl:mt-14 lg:py-10 py-3 xl:max-w-6xl  md:flex justify-between flex-row mx-auto`}
             >
               {/* CONTENT LEFT */}
-              <div className="md:h-full space-y-5 md:w-[50%] lg:w-[59%] 2xl:w-[76%] flex flex-col justify-center">
+              <div className="md:h-full col-span-6 space-y-5 md:w-[50%] lg:w-[59%] 2xl:w-[76%] flex flex-col justify-center">
                 <h3 className="text-2xl lg:text-[24px] text-black font-light">
                   {el?.title}
                 </h3>
@@ -35,13 +35,15 @@ const CarrearsComapny = ({ data, colorType = 1 }) => {
 
               {/* IMAGE RIGHT */}
               <div
-                className={`md:h-full sm:mt-0 mt-4 xl:py-0 py-3 md:w-[50%] lg:w-[70%] flex items-center justify-end`}
+                className={`md:h-full col-span-6 sm:mt-0 mt-4 xl:py-0 py-3 md:w-[50%] lg:w-[70%] flex items-center justify-end`}
               >
+                <div className="w-[526px]">
                 <img
-                  className="lg:h-[80%] 2xl:h-[100%] object-cover"
+                  className="lg:w-[100%] object-cover"
                   src={el?.img}
                   alt={el?.img}
                 />
+                </div>
               </div>
             </div>
           </div>

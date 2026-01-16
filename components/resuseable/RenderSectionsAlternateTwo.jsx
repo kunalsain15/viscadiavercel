@@ -13,22 +13,24 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
             }`}
           >
             <div
-              className={`gap-10 2xl:gap-0 mt-3 sm:mb-9 2xl:mt-14 xl:py-0 py-3 xl:max-w-6xl mx-auto md:flex justify-between ${
+              className={`md:gap-0 gap-10 flex flex-col sm:grid sm:grid-cols-12 2xl:gap-0 mt-3 sm:mb-9 2xl:mt-14 xl:py-0 py-3 xl:max-w-6xl mx-auto md:flex justify-between ${
                 indx % 2 === 0 ? "flex-row" : "flex-row-reverse"
               }  2xl:max-w-[1200px] mx-auto`}
             >
               <div
-                className={`md:h-full xl:py-0 py-3 md:w-[50%] lg:w-[70%] flex items-center ${
+                className={`md:h-full col-span-6 xl:py-0 py-3 md:w-[50%] lg:w-[70%] flex items-center ${
                   indx % 2 === 0 ? "justify-start" : "justify-center"
                 }`}
               >
+               <div className="w-[509px]">
                 <img
-                  className="lg:h-[80%] md:w-[90%] 2xl:h-[100%] object-cover"
+                  className="lg:w-[100%] object-cover"
                   src={el?.img}
                   alt={el?.img}
                 />
               </div>
-              <div className="md:h-full space-y-5 md:w-[50%] lg:w-[59%] flex flex-col justify-center">
+               </div>
+              <div className="md:h-full col-span-6 space-y-5 md:w-[50%] lg:w-[59%] flex flex-col justify-center">
                 <h3 className="text-2xl lg:text-[24px] text-black font-light ">
                   {el?.title}
                 </h3>

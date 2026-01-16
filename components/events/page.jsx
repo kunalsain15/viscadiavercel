@@ -151,7 +151,7 @@ const page = () => {
           </div>
         ) : (
           <div className="grid grid-cols-1 md:px-0 px-5 eventshomepage gap-y-8 sm:gap-y-20 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 sm:max-w-6xl mx-auto">
-            {showevents.map((event) => (
+            {showevents?.map((event) => (
               <div
                 key={`dynamic-${event.slug}`}
                 className="flex flex-col space-y-3"

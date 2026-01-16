@@ -63,7 +63,7 @@ const CaseStudy = () => {
                 alt="Mobile Banner"
               />
 
-                               <div className="absolute inset-0 flex justify-center md:items-center items-start mt-12 md:mt-0">
+              <div className="absolute inset-0 flex justify-center md:items-center items-start mt-12 md:mt-0">
                 <div className="w-full max-w-6xl mx-auto md:px-0 px-5 flex justify-start items-center">
                   <div className="leading-[35px] md:leading-tight">
                     <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
