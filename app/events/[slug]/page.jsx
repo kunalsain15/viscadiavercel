@@ -199,7 +199,7 @@ const page = () => {
             />
           </div>
 
-          {/* {pageData?.section_two_status === 1 && (
+          {pageData?.section_two_status === 1 && (
             <div className="sm:h-[250px] h-full w-full relative sm:flex">
 
               <div className="w-full sm:w-[39%] h-[220px] sm:h-[250px] relative hidden md:block">
@@ -230,9 +230,9 @@ const page = () => {
                 </div>
               </div>
             </div>
-          )} */}
+          )}
 
-          {pageData?.section_two_status === 1 && (
+          {/* {pageData?.section_two_status === 1 && (
             <div className="h-[380px] w-full shadow relative flex overflow-hidden">
               <div className="EventPagesectionOne w-full h-[101%] object-cover absolute z-10">
                 <img
@@ -242,7 +242,6 @@ const page = () => {
                 />
               </div>
 
-              {/* Left side logo section */}
               <div className="w-[45%] h-full flex flex-col gap-10 relative">
                 <div className="w-[100%] h-full">
                   <div className="h-full w-full bg-amber-200 relative">
@@ -257,7 +256,6 @@ const page = () => {
                 </div>
               </div>
 
-              {/* Right side text section */}
               <div className="w-[60%] h-full rightSide bg-red-400 flex items-center relative">
                 <div className="w-[100%] relative z-10 flex justify-end">
                   <div className="w-[90%] pb-[100px]">
@@ -275,12 +273,7 @@ const page = () => {
                 </div>
               </div>
             </div>
-          )}
-
-
-
-
-
+          )} */}
 
           {pageData?.section_three_status === 1 && (
             <div className="sm:min-h-[350px] sm:py-7 w-full pt-5 mt-5  sm:mb-8 relative">
@@ -476,19 +469,19 @@ const page = () => {
               </h2>
 
               {/* <div className="flex border items-start overflow-x-auto no-scrollbar pb-6 px-5 sm:px-0 mb-8 sm:mb-10 gap-10 md:gap-5 max-w-6xl mx-auto"> */}
-              <div className="flex items-start overflow-x-auto pb-6 px-5 sm:px-0 mb-8 sm:mb-10 gap-10 md:gap-5 max-w-6xl mx-auto 
+              <div className="flex items-start overflow-x-auto pb-6 md:pb-0 px-5 sm:px-0 mb-8 sm:mb-10 gap-10 md:gap-5 max-w-6xl mx-auto 
     /* Custom Scrollbar Classes */
     custom-scrollbar">
                 {pageData?.forecasting_specialists?.map((person) => (
                   <React.Fragment key={person.id}>
                     {person?.image && person.fullName && (
-                      <div className="flex-none w-[280px] md:w-[300px] 2xl:w-[370px]">
+                      <div className="flex-none w-[280px] md:w-[275px] 2xl:w-[370px]">
                         {person?.slug ? (
                           <Link
                             className="relative block"
                             href={`/leadership/${person?.slug}`}
                           >
-                            <div className="flex pb-3 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
+                            <div className="flex pb-3 md:pb-0 hover:shadow-[0px_3px_6px_2px_rgba(0,_0,_0,_0.1)] flex-col items-center cursor-pointer">
                               <div className="relative w-full h-[260px] group overflow-hidden">
                                 <img
                                   src={person?.image}

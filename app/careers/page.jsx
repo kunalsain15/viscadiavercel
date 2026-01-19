@@ -231,8 +231,8 @@ const page = () => {
       </div>
 
       <div className="bg-[#EEEEEE] ">
-        <div className="md:max-w-6xl w-full mx-auto md:px-0 px-4">
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-14 items-center sm:py-8 mx-auto">
+        <div className="md:max-w-6xl w-full mx-auto md:px-0 px-5">
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-14 items-center sm:py-14 mx-auto">
             <div className="space-y-6 sm:mt-0 mt-6 md:pb-0 pb-7 order-2 lg:order-1">
               <h2 className="text-2xl lg:text-[32px] text-black font-light leading-tight">
                 Who We Are
@@ -264,8 +264,8 @@ const page = () => {
           </div>
         </div>
         <div className="bg-white">
-          <div className="md:max-w-6xl w-full mx-auto md:px-0 px-4">
-            <div className="grid md:grid-cols-2 grid-cols-1 gap-0 sm:gap-25 2xl:gap-17 items-center sm:py-8 mx-auto">
+          <div className="md:max-w-6xl w-full mx-auto md:px-0 px-0">
+            <div className="grid md:grid-cols-2 grid-cols-1 gap-2 sm:gap-14 items-center py-6 sm:py-14 md:max-w-6xl mx-auto md:px-0 px-5">
               <div className="order-1 lg:order-1">
                 <img src="/homeAssets/HRC09011222bjhyv22.png" />
                 {/* <Career
@@ -297,7 +297,7 @@ const page = () => {
               </div>
             </div>
           </div>
-          <div className="bg-[#EEEEEE] pt-7 sm:pt-18 sm:pb-18 xl:px-8 px-3 sm:px-0 pb-7">
+          <div className="bg-[#EEEEEE] pt-5 sm:pt-18 sm:pb-18 xl:px-8 px-5 sm:px-0 pb-5">
             <div className=" md:max-w-6xl w-full mx-auto">
               <h2 className="text-[24px] sm:text-[32px] pb-3 text-black font-light">
                 Career Opportunities
@@ -330,7 +330,7 @@ const page = () => {
                         <div className="text-[#BD2F2C] text-[14px] sm:text-[20px] font-light">
                           {job.sub_heading},
                         </div>
-                        <span className="text-[#BD2F2C] ml-1 text-[14px] sm:text-[20px] font-light">
+                        <span className="text-[#BD2F2C] ml-0 text-[14px] sm:text-[20px] font-light">
                           {job.country}
                         </span>
                       </div>

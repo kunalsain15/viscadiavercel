@@ -13,7 +13,7 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
             }`}
           >
             <div
-              className={`md:gap-0 gap-10 flex flex-col sm:grid sm:grid-cols-12 2xl:gap-0 mt-3 sm:mb-9 2xl:mt-14 xl:py-0 py-3 xl:max-w-6xl mx-auto md:flex justify-between ${
+              className={`md:gap-0 gap-0 flex flex-col sm:grid sm:grid-cols-12 2xl:gap-0 mt-3 sm:mb-9 2xl:mt-14 xl:py-0 py-3 xl:max-w-6xl mx-auto md:flex justify-between flex-wrap md:flex-nowrap ${
                 indx % 2 === 0 ? "flex-row" : "flex-row-reverse"
               }  2xl:max-w-[1200px] mx-auto`}
             >
@@ -22,7 +22,7 @@ const RenderSectionsAlternateTwo = ({ data, colorType = 1 }) => {
                   indx % 2 === 0 ? "justify-start" : "justify-center"
                 }`}
               >
-               <div className="w-[509px]">
+               <div className="md:w-[509px]">
                 <img
                   className="lg:w-[100%] object-cover"
                   src={el?.img}

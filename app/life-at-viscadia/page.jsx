@@ -138,7 +138,7 @@ const PeopleFirstSection = () => {
         </div>
       </div>
 
-      <div className="grid md:grid-cols-2 grid-cols-1 gap-8 sm:gap-14 items-center py-11 sm:py-14 md:max-w-6xl mx-auto md:px-0 px-4">
+      <div className="grid md:grid-cols-2 grid-cols-1 gap-2 sm:gap-14 items-center py-6 sm:py-14 md:max-w-6xl mx-auto md:px-0 px-5">
         <img
           src="/homeAssets/people-img2.png"
           alt="People First"
@@ -158,8 +158,8 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 2 - Reverse Layout */}
-      <div className="bg-[#EEEEEE] py-10 sm:py-14">
-        <div className="grid md:grid-cols-2 grid-cols-1 gap-8 sm:gap-14 items-center md:max-w-6xl mx-auto md:px-0 px-4">
+      <div className="bg-[#EEEEEE] py-6 sm:py-14">
+        <div className="grid md:grid-cols-2 grid-cols-1 gap-2 sm:gap-14 items-center md:max-w-6xl mx-auto md:px-0 px-5">
           <div className="order-2 md:order-1">
             <h2 className="text-[28px] md:text-[24px] font-light text-black mb-4">
               Serving our Communities
@@ -179,7 +179,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Section 3 */}
-      <div className="grid md:grid-cols-2 grid-cols-1 gap-7 sm:gap-14 items-center py-10 sm:py-14 md:max-w-6xl mx-auto md:px-0 px-4">
+      <div className="grid md:grid-cols-2 grid-cols-1 gap-2 sm:gap-14 items-center py-10 sm:py-14 md:max-w-6xl mx-auto md:px-0 px-5">
         <img
           src="/homeAssets//team-img.png"
           alt="Team Building"
@@ -200,7 +200,7 @@ const PeopleFirstSection = () => {
       </div>
 
       {/* Learn More Section */}
-      <div className="bg-[#EEEEEE] py-10 sm:py-14">
+      <div className="bg-[#EEEEEE] py-6 sm:py-14">
         <div className="grid grid-cols-1  md:grid-cols-2 gap-8 max-w-5xl 2xl:max-w-[1390px] mx-auto text-center">
           <div className="flex flex-col items-center">
             <img

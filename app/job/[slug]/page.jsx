@@ -740,19 +740,33 @@ const page = () => {
 
   return (
     <>
-      <div className="w-full relative h-[390px] bg-[#BD3023]  top-0 left-0 z-10">
-        <div className="2xl:max-w-[1400px] lg:px-0 px-4 banner1294newscarrear md:max-w-[84%] flex justify-end   lg:h-[72%]  2xl:h-[75%] flex-col mx-auto">
-          <h2 className="text-[24px] text-white md:text-[30px] font-light leading-14 ">
-            {"Career"}
-          </h2>
-          <h3 className="text-[32px] text-white md:text-[40px]  lg:text-[50px]  leading-9 sm:leading-14 font-light">
-            {principal.heading}
-          </h3>
+      <div className="h-[400px] md:h-[300px] w-full mb-12 md:mb-16 flex justify-start items-center relative top-[45px] md:top-[65px] text-white">
+        <img
+          src="../homeAssets/corevalue_homebanner.png"
+          className="h-full w-full hidden md:block"
+          alt="Banner"
+        />
+        <img
+          src="../homeAssets/mobile_homebanner.png"
+          className="h-full w-full block md:hidden"
+          alt="Mobile Banner"
+        />
+        <div className="absolute inset-0 flex justify-center md:items-center items-start mt-12 md:mt-0">
+          <div className="w-full max-w-6xl mx-auto md:px-0 px-5 flex justify-start items-center">
+            <div className="leading-[35px] md:leading-tight">
+              <h2 className="text-[24px] md:text-[32px] text-white/90 font-extralight leading-14">
+                {"Career"}
+              </h2>
+              <h3 className="text-[32px] md:text-[40px] lg:text-[40px] text-white sm:leading-14 font-light">
+                {principal.heading}
+              </h3>
+            </div>
+          </div>
         </div>
       </div>
 
       <div className="bg-[#f1f0f1]">
-        <div className="text-center  mx-auto 2xl:max-w-[1400px] md:max-w-[84%] sm:px-0 px-2 pt-18 pb-18">
+        <div className="text-center mx-auto md:max-w-6xl sm:px-0 px-5 pt-8 pb-8">
           <h2 className="text-[#BD302B] text-xl sm:text-[38px] font-semibold">
             {principal.sub_heading}
           </h2>
@@ -763,7 +777,7 @@ const page = () => {
           {principal?.section_two_sub_heading?.map((el, index) => (
             <div
               key={index}
-              className="wpb_wrapper lg:px-0 px-3 sm:px-4 text-[#63666A] font-light text-[14px] space-y-3 text-left"
+              className="wpb_wrapper lg:px-0 px-0 sm:px-4 text-[#63666A] font-light text-[14px] space-y-3 text-left"
             >
               <p className="text-[18px] font-semibold mt-3">{el?.subHeading}</p>
               <div className="space-y-3 l">
@@ -814,11 +828,10 @@ const page = () => {
         .map((section, idx) => (
           <div
             key={idx}
-            className={`py-12 px-6 ${
-              idx % 2 === 0 ? "bg-white" : "bg-[#F1F0F1]"
-            }`}
+            className={`py-8 px-5 ${idx % 2 === 0 ? "bg-white" : "bg-[#F1F0F1]"
+              }`}
           >
-            <div className="mx-auto 2xl:max-w-[1350px] md:max-w-[81%] sm:px-0 px-2">
+            <div className="mx-auto md:max-w-6xl sm:px-0 px-0">
               <div className="text-center mb-10">
                 <img
                   src={section.img}
@@ -849,13 +862,13 @@ const page = () => {
         ))}
 
       <div className="Contact Information">
-        <div className="sm:py-18 mx-auto 2xl:max-w-[1420px] sm:max-w-[84%]  px-3 md:px-0">
+        <div className="sm:py-18 mx-auto sm:max-w-6xl px-5 md:px-0">
           <div className=" mx-auto">
-            <div className="px-4">
+            {/* <div className="px-5"> */}
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8">
                 <div className="space-y-6 md:col-span-6 lg:col-span-5">
-                  <h1 className="text-3xl md:text-4xl font-light text-gray-900 leading-tight">
-                    CONTACT <br /> INFORMATION
+                  <h1 className="text-[28px] md:text-4xl font-light text-gray-900 leading-tight">
+                    CONTACT INFORMATION
                   </h1>
                   <p className="text-[#63666A] font-light text-[16px] leading-relaxed">
                     If you think you are the right person for this job please{" "}
@@ -1154,7 +1167,7 @@ const page = () => {
                           rows={2}
                           value={formData.message}
                           onChange={handleInputChange}
-                          className="w-full border-2 font-normal border-[#717073] px-4 py-2 placeholder:text-[#63666A] text-base"
+                          className="w-full  border-2 placeholder:text-[#63666A] font-normal border-[#717073] px-4 py-2 text-base"
                         />
                       </div>
 
@@ -1181,11 +1194,10 @@ const page = () => {
                           />
                           <label
                             htmlFor="resume-upload"
-                            className={`w-full h-13 border-2 border-dashed ${
-                              isFile(formData.resume)
-                                ? "border-[#717073] bg-green-50"
-                                : "border-[#717073] bg-white"
-                            } rounded-[3px] flex items-center justify-center cursor-pointer`}
+                            className={`w-full h-13 border-2 border-dashed ${isFile(formData.resume)
+                              ? "border-[#717073] bg-green-50"
+                              : "border-[#717073] bg-white"
+                              } rounded-[3px] flex items-center justify-center cursor-pointer`}
                           >
                             <div className="flex flex-col items-center space-y-1">
                               <Upload
@@ -1260,7 +1272,7 @@ const page = () => {
                         }
                       >
                         <ReCAPTCHA
-                          
+
                           // sitekey="6LfhcugrAAAAAHFf6n_fF4hWJELvYjkT2NcCodo5"
                           sitekey="6LfhcugrAAAAAHFf6n_fF4hWJELvYjkT2NcCodo5"
                           onChange={() => {
@@ -1273,7 +1285,7 @@ const page = () => {
 
                     {captchaError && (
                       <p className="text-[#444444] font-medium pt-3 text-[12px]">
-                      sa  The captcha is missing from this form
+                        sa  The captcha is missing from this form
                       </p>
                     )}
 
@@ -1346,7 +1358,7 @@ const page = () => {
                   </form>
                 </div>
               </div>
-            </div>
+            {/* </div> */}
           </div>
         </div>
       </div>
