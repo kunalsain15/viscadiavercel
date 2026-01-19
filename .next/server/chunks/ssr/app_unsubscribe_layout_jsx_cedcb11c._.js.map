@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../app/unsubscribe/layout.jsx"],"sourcesContent":["export default function UnsubscribeLayout({ children }) {\r\n  return <>{children}</>;\r\n}\r\n\r\n\r\n\r\n"],"names":[],"mappings":"uDAAe,SAAS,EAAkB,UAAE,CAAQ,CAAE,EACpD,MAAO,CAAA,EAAA,EAAA,GAAA,EAAA,EAAA,QAAA,CAAA,UAAG,GACZ"}

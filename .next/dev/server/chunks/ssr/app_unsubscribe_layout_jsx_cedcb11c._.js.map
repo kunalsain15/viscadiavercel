@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Perfectiongeeks/Desktop/copyviscadia/app/unsubscribe/layout.jsx"],"sourcesContent":["export default function UnsubscribeLayout({ children }) {\r\n  return <>{children}</>;\r\n}\r\n\r\n\r\n\r\n"],"names":[],"mappings":";;;;;;AAAe,SAAS,kBAAkB,EAAE,QAAQ,EAAE;IACpD,qBAAO;kBAAG;;AACZ"}}]
+}
